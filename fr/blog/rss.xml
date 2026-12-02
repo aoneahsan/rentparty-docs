@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Rent Party docs: what’s new</title>
+        <link>https://rentparty-docs.aoneahsan.com/fr/blog/</link>
+        <description>Changes to the Rent Party docs, newest first.</description>
+        <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>fr</language>
+        <copyright>Made by the Rent Party team.</copyright>
+        <item>
+            <title><![CDATA[Parties sur table, pièces, joueurs en ligne et communauté]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/fr/blog/table-records-coins-and-community/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/fr/blog/table-records-coins-and-community/</guid>
+            <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cinq nouvelles pages Rent Party : parties sur table, joueurs en ligne et défis, réputation et séries, pièces et fil de communauté, ainsi que la règle de déconnexion de 2 minutes en direct.]]></description>
+            <content:encoded><![CDATA[<p>Cinq nouvelles pages présentent les nouveautés de Rent Party : parties sur table, joueurs en ligne et défis, réputation et séries, pièces et fil de communauté.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/table-records/">Parties sur table</a> : gardez les titres, les billets et la boîte d’une partie sur un vrai plateau entre deux soirées, partagez-la avec vos amis et poursuivez-la en ligne.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/online-now/">Joueurs en ligne et défis</a> : voyez qui est là, masquez votre présence, défiez un ami ou trouvez une partie à votre niveau.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/reputation/">Réputation et séries</a> : découvrez ce que compte votre score, les 10 niveaux, le statut « Nouveau » et les badges de série quotidienne.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/coins/">Pièces</a> : lots de pièces sur le site, tables à pièces, défis et transferts. Les pièces restent dans le jeu et n’ont aucune valeur en argent.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/community/">Communauté</a> : publications, visibilité, mentions J’aime, commentaires, signalements et blocages.</li>
+</ul>
+<p>La page <a class="" href="https://rentparty-docs.aoneahsan.com/fr/online-play/#offline">Jeu en ligne</a> explique maintenant la règle des 2 minutes hors ligne pendant une partie en direct.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[La documentation de Rent Party est arrivée]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/fr/blog/rent-party-docs-are-here/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/fr/blog/rent-party-docs-are-here/</guid>
+            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Les règles, les parties en ligne, votre compte, les formules et l’aide Rent Party au même endroit, avec une recherche sur chaque page.]]></description>
+            <content:encoded><![CDATA[<p>Les règles, les parties en ligne, votre compte, les formules et l’aide Rent Party sont maintenant réunis au même endroit, avec une recherche sur chaque page.</p>
+<!-- -->
+<p>Ces explications viennent du jeu lui-même : <a class="" href="https://rentparty-docs.aoneahsan.com/fr/how-to-play/rules/">les règles</a> correspondent à sa page <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">Comment jouer</a>, et <a class="" href="https://rentparty-docs.aoneahsan.com/fr/help/">l’aide et les questions fréquentes</a> à sa <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">page d’aide</a>. Ici, elles sont classées par sujet pour que vous trouviez tout de suite la règle cherchée.</p>
+<p>Vous découvrez le jeu ? Commencez par <a class="" href="https://rentparty-docs.aoneahsan.com/fr/">Premiers pas</a>. Vous préférez apprendre en jouant ? <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">Entraînez-vous contre un personnage CPU</a>.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

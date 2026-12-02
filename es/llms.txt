@@ -1,0 +1,103 @@
+# Rent Party
+
+> Qué es Rent Party, las tres formas de jugar y cómo empezar tu primera partida, con cuenta o sin ella.
+
+## Rent Party
+
+- [Primeros pasos con Rent Party](https://rentparty-docs.aoneahsan.com/es/): Qué es Rent Party, las tres formas de jugar y cómo empezar tu primera partida, con cuenta o sin ella.
+- [Recorridos por las páginas y guía del juego](https://rentparty-docs.aoneahsan.com/es/tours-and-walkthrough): Dos maneras de conocer Rent Party: recorrer la página actual con el botón del encabezado o ver seis pantallas sobre una noche de juego.
+- [Aprende a jugar](https://rentparty-docs.aoneahsan.com/es/learn-the-game): Aprende a jugar en la pantalla real de Rent Party con una mesa de demostración: una guía de 16 pasos recorre cada control y te lleva a una partida de práctica contra un personaje CPU.
+- [Jugar en línea](https://rentparty-docs.aoneahsan.com/es/online-play): Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz e intercambios.
+- [Jugadores en línea y partidas](https://rentparty-docs.aoneahsan.com/es/online-now): Quién está jugando en Rent Party ahora, cómo ocultarte de la lista, desafiar a un amigo, invitar a una sala y encontrar un rival con un nivel de reputación parecido.
+- [Reputación y rachas](https://rentparty-docs.aoneahsan.com/es/reputation): Cómo funciona la reputación en Rent Party, qué mide la puntuación, los diez niveles, la etiqueta Nuevo y las insignias por rachas de 7 y 30 días.
+- [Registro de mesa](https://rentparty-docs.aoneahsan.com/es/table-records): Conserva una partida de Rent Party con un tablero físico entre noches. Registra títulos, billetes y piezas, consulta el historial, comparte con amigos y continúa en línea.
+- [Repeticiones](https://rentparty-docs.aoneahsan.com/es/replays): Todas las partidas terminadas de Rent Party tienen repetición. Dónde abrirla, qué muestra, cómo usar los controles y cuánto tiempo se conserva una repetición en línea.
+- [Monedas: paquetes, mesas y transferencias](https://rentparty-docs.aoneahsan.com/es/coins): Cómo se consiguen las monedas de Rent Party, paquetes disponibles en el sitio web, mesas con monedas, desafíos entre amigos y transferencias a otros jugadores.
+- [Tableros de ciudades](https://rentparty-docs.aoneahsan.com/es/city-boards): Lleva tu mesa a otra ciudad. Sus calles y cartas tienen nombres locales; las reglas no cambian. Las monedas compran aspectos, nunca suerte.
+- [Tu cuenta](https://rentparty-docs.aoneahsan.com/es/account): Cómo iniciar sesión en Rent Party con Google, elegir nombre y ficha, consultar perfil y clasificación, recibir avisos, descargar datos, bloquear y reportar, o eliminar la cuenta.
+- [Comunidad](https://rentparty-docs.aoneahsan.com/es/community): Publicaciones de la comunidad de Rent Party. Cómo escribir, elegir quién ve una publicación, reaccionar y comentar, reportar o bloquear, y qué hacer si una publicación no se envía.
+- [Planes y precios](https://rentparty-docs.aoneahsan.com/es/plans-and-pricing): Rent Party se puede jugar gratis de principio a fin. Qué añaden Pro y Familiar, cómo comprar un plan, cuándo comienza y termina, y cómo ganar meses de Pro al invitar amigos.
+- [Funciones de IA y voz](https://rentparty-docs.aoneahsan.com/es/ai-features): Asistente de ayuda, resúmenes de partidas, análisis de intercambios, charlas en la mesa y grabaciones de voz en Rent Party: cómo funcionan, qué datos envían y cuáles son sus límites.
+- [Hora de actualizar](https://rentparty-docs.aoneahsan.com/es/new-versions): Actualiza ahora o Rent Party te lo pedirá la próxima vez que lo abras. Tus partidas están guardadas y podrás seguir donde las dejaste.
+- [Ayuda y preguntas frecuentes](https://rentparty-docs.aoneahsan.com/es/help): Respuestas sobre inicio de sesión, partidas guardadas, cambio de dispositivo, pausas, compra de planes, avisos, eliminación de cuentas y reportes, y cómo contactar al equipo de Rent Party.
+- [Privacidad y términos](https://rentparty-docs.aoneahsan.com/es/privacy-and-terms): Qué cubren la política de privacidad, los términos, los permisos y la página de eliminación de cuenta de Rent Party, con enlaces a las páginas aplicables del juego.
+- [¿Quién creó Rent Party?](https://rentparty-docs.aoneahsan.com/es/about-developer): Ahsan Mahmood y el equipo de Zaions crearon Rent Party para las noches de juego en familia y con amigos.
+- [Consigue Rent Party](https://rentparty-docs.aoneahsan.com/es/apps): Todos los lugares donde ya está Rent Party — el juego en el navegador, la aplicación Android en Google Play y esta documentación.
+
+## Cómo jugar
+
+- [Cómo jugar Rent Party](https://rentparty-docs.aoneahsan.com/es/how-to-play): Las reglas del juego de compraventa de propiedades, aplicadas por ti: subastas, alquileres, construcciones, hipotecas, cárcel, bancarrota, reglas de la casa, personajes CPU y pausas para terminar días después.
+- [Las reglas](https://rentparty-docs.aoneahsan.com/es/how-to-play/rules): Cómo se juega una partida de Rent Party, paso a paso: turnos, compras, subastas, alquileres, cárcel, cartas, construcciones, intercambios, hipotecas, bancarrota y victoria.
+- [Reglas de la casa](https://rentparty-docs.aoneahsan.com/es/how-to-play/house-rules): Los cuatro ajustes predefinidos y todas las reglas que puedes activar antes de una partida de Rent Party, desde el bote en Plaza Central hasta las pujas selladas y el trato rápido.
+- [Pausar una partida](https://rentparty-docs.aoneahsan.com/es/how-to-play/pausing): Cómo funciona la pausa en Rent Party. Las partidas locales y contra la CPU se detienen en cualquier momento; las partidas en línea requieren el acuerdo de toda la mesa.
+- [Personajes CPU](https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters): Los seis rivales controlados por la computadora en Rent Party, desde Sunny hasta Pip, sus niveles y cómo practicar sin una cuenta.
+- [Nombres de Rent Party](https://rentparty-docs.aoneahsan.com/es/how-to-play/names): Qué significan los términos de Rent Party, desde calles, títulos y estaciones hasta Plaza Central, Golpe de suerte, Correo del barrio, billetes, monedas y los tres tipos de invitación.
+
+## Venir a Rent Party
+
+- [Venir a Rent Party desde otro juego](https://rentparty-docs.aoneahsan.com/es/compare): Cómo se diferencia Rent Party de otros once juegos, qué se queda en el anterior y cómo sentar a tu grupo en la mesa. Cada precio y dato tiene fuente y fecha.
+- [De Board Game Arena a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/board-game-arena): Board Game Arena tiene cientos de juegos y Rent Party se centra en uno. Cuándo elegirlo, cómo empezar una partida por días y los datos fechados de ambos.
+- [De Business Tour a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/business-tour): Business Tour tiene editor de mapas y Rent Party todavía no. Qué dejas atrás, cómo jugar desde un navegador y los datos fechados de ambos.
+- [De Get Rent a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/get-rent): El tablero de Get Rent es el mundo real; Rent Party reúne a amigos en una mesa. Qué cambia, cómo empezar y los datos fechados de ambos juegos.
+- [De Jackbox Party Packs a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/jackbox-party-packs): Jackbox reúne rondas rápidas frente a una pantalla; Rent Party es una partida larga. Conserva ambos para noches distintas y consulta los datos fechados.
+- [De Ludo King a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/ludo-king): Ludo King es una carrera breve con anuncios; Rent Party ocupa una noche más larga de escrituras. Cómo enseñar a tu familia y los datos fechados de ambos.
+- [De Quadropoly a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/quadropoly): Quadropoly se centra en el juego individual con ocho niveles de IA. Qué ofrecen los personajes CPU de Rent Party y cómo traer amigos a la mesa.
+- [De Rento a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/rento): Tus cosas de Rento se quedan allí. Cómo reunir a tu grupo en una mesa de Rent Party desde el navegador, con datos fechados de ambos juegos.
+- [De Richup.io a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/richup-io): Ambos juegos se abren en un navegador. Qué se queda en Richup.io, cómo crear una sala para amigos y los datos fechados de ambas mesas.
+- [De Rumble Avenue a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/rumble-avenue): Rumble Avenue no pide cuenta; Rent Party solo la necesita para jugar en línea. Cómo montar una mesa y los datos fechados de ambos juegos.
+- [De Tabletop Simulator a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/tabletop-simulator): Tabletop Simulator es un entorno abierto para PC que cada jugador compra; Rent Party abre en el navegador y aplica las reglas. Qué cambia y los datos fechados.
+- [De Tabletopia a Rent Party](https://rentparty-docs.aoneahsan.com/es/compare/tabletopia): En Tabletopia el grupo mueve las piezas y aplica las reglas. En Rent Party lo hace el juego. Qué dejas atrás, cómo empezar y los datos fechados.
+
+## Marca blanca y licencias
+
+- [Rent Party con marca blanca](https://rentparty-docs.aoneahsan.com/es/white-label): Ofrece Rent Party con tu nombre, logotipo y dominio, alojado por nuestro equipo, o compra su código fuente. Qué incluye una licencia y cómo se diferencia de la compra.
+- [Qué incluye cada plataforma](https://rentparty-docs.aoneahsan.com/es/white-label/delivered): Qué incluye una versión de Rent Party con marca blanca para web, Android e iOS, y qué conserva del juego original.
+- [Configurar tu Rent Party](https://rentparty-docs.aoneahsan.com/es/white-label/setup): Qué sucede, paso a paso, desde el pago de una licencia de marca blanca hasta la publicación de tu versión de Rent Party.
+- [Actualizaciones y renovaciones](https://rentparty-docs.aoneahsan.com/es/white-label/updates-and-renewals): Qué actualizaciones incluye una licencia de marca blanca o una compra del código fuente, qué se considera una actualización y cómo renovar con tu clave de licencia.
+- [Verificar una licencia](https://rentparty-docs.aoneahsan.com/es/white-label/verify-a-license): Cómo comprobar si una versión de Rent Party con marca blanca tiene licencia, mediante su clave o su dominio, y qué significa cada respuesta.
+- [Preguntas sobre marca blanca](https://rentparty-docs.aoneahsan.com/es/white-label/faq): Respuestas sobre licencias de marca blanca de Rent Party y compra del código fuente: exclusividad, iOS, marcas registradas y pagos.
+
+## Desarrollo
+
+- [Rent Party para desarrolladores](https://rentparty-docs.aoneahsan.com/es/developers/): Tres formas de consultar tus datos de Rent Party desde otro lugar, mediante la API, un asistente de IA con MCP o webhooks, y los límites de cada una.
+- [Tokens de acceso e inicio de sesión de aplicaciones](https://rentparty-docs.aoneahsan.com/es/developers/authentication): Cómo autorizar a tu código para consultar tus datos de Rent Party. Tokens y permisos, plazo de diez minutos para volver a mostrarlos, caducidad, OAuth, límites y errores.
+- [La API de Rent Party](https://rentparty-docs.aoneahsan.com/es/developers/api): Dirección base de la API REST de Rent Party, datos que permite leer, paginación con cursor de 20 filas por defecto y 50 como máximo, y archivo OpenAPI de referencia.
+- [Conectar un asistente de IA (MCP)](https://rentparty-docs.aoneahsan.com/es/developers/mcp): Conecta Claude, ChatGPT, Claude Code o Cursor con tus datos de Rent Party mediante MCP. Dirección, consentimiento, confirmación para eliminar partidas guardadas y desconexión.
+- [Webhooks](https://rentparty-docs.aoneahsan.com/es/developers/webhooks): Los webhooks de Rent Party avisan a tu servidor al terminar una partida, ganar una insignia o crear o borrar una partida guardada. Firma, reintentos y ejemplos de verificación.
+- [Verificación en dos pasos](https://rentparty-docs.aoneahsan.com/es/developers/two-step-sign-in): Activa la verificación en dos pasos de Rent Party con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar este navegador durante siete días.
+- [Registro de cambios para desarrolladores](https://rentparty-docs.aoneahsan.com/es/developers/changelog): Los cambios de la API, el servidor MCP y los webhooks de Rent Party, del más reciente al más antiguo.
+
+## Más de Zaions
+
+- [Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem): Los otros juegos, aplicaciones y herramientas del equipo de Zaions, vistos desde la mesa de Rent Party.
+- [AchatAI · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/achat): Mantén cerca a las personas que eliges entre noches de juego, sin dar tu número de teléfono.
+- [CallVault · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault): La llamada que quieres conservar queda a mano para buscarla y volver a escucharla en tu teléfono.
+- [Capacitor Auth Manager · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager): Una misma forma de iniciar sesión con Google en las pantallas por las que pasa tu juego.
+- [ClearHire · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire): Dale a tu búsqueda de empleo un registro claro y un currículum construido a partir de él.
+- [Eat This · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis): Elige qué comer según lo que te aporta o según la hora del día.
+- [Empora · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/empora): Quien lleva una tienda elige los módulos de WooCommerce que necesita.
+- [HabitForge · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge): Mira cómo una rutina toma forma de cuerda, registro tras registro.
+- [LabFlow · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow): Sigue una muestra de diagnóstico desde la orden hasta el resultado validado.
+- [LifeWell · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/lifewell): Lleva un registro del sueño, el agua y el resto de tu rutina diaria.
+- [linux-cleanup · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup): Revisa qué se limpiará antes de borrar cualquier archivo de Linux.
+- [macleanup · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup): Revisa la simulación mientras tus carpetas personales siguen protegidas.
+- [Native Update · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/native-update): Envía una actualización del paquete de Capacitor mientras la publicación en la tienda sigue su curso.
+- [NetCage · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/netcage): Deja una aplicación Android sin conexión mientras el resto del teléfono sigue en línea.
+- [PregnancyPal · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/pregnancypal): Guarda tus notas semana a semana para tenerlas juntas en la próxima cita.
+- [SMS App · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/smsapp): Envía un lote programado desde el dispositivo Android que controlas.
+- [Strata Storage · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/strata-storage): Usa una sola interfaz de almacenamiento para las partidas guardadas en la web y en dispositivos nativos.
+- [Tilawah · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah): Avanza por las lecciones grabadas a tu ritmo, con recitación en vivo cuando la necesites.
+- [Trizlink · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink): Dale a un enlace corto un destino y una forma de consultar sus clics.
+- [Video Controls Plus · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus): Mira un video a tu ritmo, incluso fotograma a fotograma.
+- [Waylock · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock): Fija las paradas que elijas mientras cambia el resto de tu ruta.
+- [windowsweep · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep): Conoce cada ruta de limpieza de Windows antes de decidir qué borrar.
+- [ZTools · Más de Zaions](https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools): Abre una herramienta en tu navegador sin enviar lo que escribes a otro lugar.
+
+## Novedades de la documentación de Rent Party
+
+- [Registros de mesa, monedas, jugadores en línea y comunidad](https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community): Cinco guías nuevas de Rent Party sobre registros de mesa, partidas y jugadores en línea, reputación, monedas y comunidad, más la regla de dos minutos sin conexión.
+- [Ya están aquí las guías de Rent Party](https://rentparty-docs.aoneahsan.com/es/blog/rent-party-docs-are-here): Reglas, juego en línea, tu cuenta, planes y ayuda de Rent Party en un solo lugar, con búsqueda en todas las páginas.
+
+## llms-full.txt
+
+- [llms-full.txt](https://rentparty-docs.aoneahsan.com/es/llms-full.txt)

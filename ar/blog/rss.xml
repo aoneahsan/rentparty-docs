@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Rent Party docs: what’s new</title>
+        <link>https://rentparty-docs.aoneahsan.com/ar/blog/</link>
+        <description>Changes to the Rent Party docs, newest first.</description>
+        <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ar</language>
+        <copyright>Made by the Rent Party team.</copyright>
+        <item>
+            <title><![CDATA[سجلات الطاولة والعملات والمتصلون الآن والمجتمع]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/</guid>
+            <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.]]></description>
+            <content:encoded><![CDATA[<p>تغطي خمس صفحات جديدة إضافات Rent Party: سجلات الطاولة، والمتصلون الآن والمواجهات، والسمعة وسلاسل الاستمرار، والعملات، وخلاصة المجتمع.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/table-records/">سجلات الطاولة</a>: احتفظ بملكيات لعبة على لوح حقيقي وأموالها ومحتويات الصندوق بين الليالي، وشارك السجل مع الأصدقاء، ثم انقل اللعبة إلى الإنترنت.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-now/">المتصلون الآن والمواجهات</a>: اعرف من حولك، وأخفِ نفسك، وتحدَّ صديقًا أو اعثر على مواجهة من مستوى قريب.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/reputation/">السمعة وسلاسل الاستمرار</a>: ما تحتسبه درجتك، والمستويات العشرة، ووسم «جديد»، وشارات الحضور اليومي.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/coins/">العملات</a>: حزم العملات على الموقع، وطاولات العملات وتحدياتها وإرسالها. تُستخدم العملات داخل التطبيق فقط، بلا قيمة نقدية.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/community/">المجتمع</a>: المنشورات وجمهورها والإعجابات والتعليقات والإبلاغ والحظر.</li>
+</ul>
+<p>تشرح <a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-play/#offline">صفحة اللعب عبر الإنترنت</a> الآن قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[أدلة Rent Party أصبحت هنا]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/</guid>
+            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[القواعد واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.]]></description>
+            <content:encoded><![CDATA[<p>أصبحت قواعد Rent Party واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.</p>
+<!-- -->
+<p>تأتي الكلمات من اللعبة نفسها: تطابق <a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/">القواعد</a> صفحة <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">طريقة اللعب</a> فيها، وتطابق <a class="" href="https://rentparty-docs.aoneahsan.com/ar/help/">المساعدة والأسئلة الشائعة</a> صفحة <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">المساعدة</a>. رتبناها هنا بحسب الموضوع لتصل مباشرة إلى القاعدة التي تحتاجها.</p>
+<p>جديد هنا؟ ابدأ من <a class="" href="https://rentparty-docs.aoneahsan.com/ar/">دليل البداية</a>. تفضل التعلم باللعب؟ <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">تدرّب مع شخصية حاسوبية</a>.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

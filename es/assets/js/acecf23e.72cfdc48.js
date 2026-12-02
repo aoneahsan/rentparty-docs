@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrentparty_docs=self.webpackChunkrentparty_docs||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/es/blog","blogTitle":"Novedades de la documentaci\xf3n de Rent Party","authorsListPath":"/es/blog/authors"}')}}]);

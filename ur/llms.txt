@@ -1,0 +1,103 @@
+# Rent Party
+
+> Rent Party کیا ہے، کھیلنے کے تین طریقے، اور اکاؤنٹ کے ساتھ یا بغیر پہلا کھیل کیسے شروع کریں۔
+
+## Rent Party
+
+- [Rent Party کی شروعات](https://rentparty-docs.aoneahsan.com/ur/): Rent Party کیا ہے، کھیلنے کے تین طریقے، اور اکاؤنٹ کے ساتھ یا بغیر پہلا کھیل کیسے شروع کریں۔
+- [صفحے کی سیر اور کھیل کا تعارف](https://rentparty-docs.aoneahsan.com/ur/tours-and-walkthrough): Rent Party سیکھنے کے دو طریقے: موجودہ صفحے کی سیر، اوپر والے بٹن سے؛ اور Rent Party کیسے چلتا ہے، چھ اسکرینوں میں ایک کھیل کی رات۔
+- [کھیل سیکھیں](https://rentparty-docs.aoneahsan.com/ur/learn-the-game): Rent Party کی اصل کھیل اسکرین پر مثالی میز، 16 مرحلوں میں ہر کنٹرول کی رہنمائی، پھر CPU کردار کے خلاف مشق کا کھیل۔
+- [آن لائن کھیل](https://rentparty-docs.aoneahsan.com/ur/online-play): Rent Party آن لائن کھیلنے کا طریقہ: براہِ راست اور کئی دنوں والے کمرے، دعوت اور کوڈ، باری کی مدت اور تنبیہ، 2 منٹ کا آف لائن قاعدہ، بند بولیاں، میز کے ووٹ، اتفاق سے اختتام، تماشائی، چیٹ، آواز، دوسرے کی باری میں سودا اور درجہ بند کھیل۔
+- [اس وقت آن لائن اور میچ](https://rentparty-docs.aoneahsan.com/ur/online-now): اس وقت Rent Party پر کون موجود ہے، فہرست سے خود کو چھپانا، دوست کو عام کھیل یا سکوں کے چیلنج کی دعوت دینا، کمرے میں بلانا اور ملتی جلتی ریٹنگ کا میچ ڈھونڈنا۔
+- [ساکھ اور مسلسل دن](https://rentparty-docs.aoneahsan.com/ur/reputation): Rent Party کی ساکھ کیسے بنتی ہے، اسکور میں کیا شمار ہوتا ہے، 10 سطحیں، نئے کھلاڑی کا نشان، روزانہ کی مسلسل حاضری، اور 7 اور 30 دن کے بیجز۔
+- [میز کے ریکارڈ](https://rentparty-docs.aoneahsan.com/ur/table-records): کئی راتوں تک چلنے والے حقیقی بورڈ کھیل کا Rent Party ریکارڈ۔ ملکیتی کاغذات، رقم اور ڈبہ درج کریں، تبدیلیوں کی تاریخ پڑھیں، دوستوں سے شیئر کریں، اور کھیل کو دوستوں کے ساتھ آن لائن لے جائیں۔
+- [کھیل کی دوبارہ جھلک](https://rentparty-docs.aoneahsan.com/ur/replays): ہر ختم شدہ Rent Party کھیل کی دوبارہ جھلک ہوتی ہے۔ اسے کہاں کھولیں، کیا دکھتا ہے، کنٹرول کیسے چلتے ہیں اور آن لائن جھلک کتنی دیر رکھی جاتی ہے۔
+- [سکے: پیک، سکوں والی میزیں اور سکے بھیجنا](https://rentparty-docs.aoneahsan.com/ur/coins): Rent Party میں سکے کہاں سے آتے ہیں، ویب سائٹ پر سکے کے پیک، میز کی فیس کیسے تقسیم ہوتی ہے، دوستوں کو سکوں کا چیلنج اور دوسرے کھلاڑی کو سکے بھیجنا۔
+- [شہری بورڈ](https://rentparty-docs.aoneahsan.com/ur/city-boards): اپنی میز کسی نئے شہر میں لے جائیں۔ سڑکوں اور کارڈوں کے مقامی نام ہوتے ہیں؛ قواعد وہی رہتے ہیں۔ سکے ظاہری انداز خریدتے ہیں، قسمت نہیں۔
+- [آپ کا اکاؤنٹ](https://rentparty-docs.aoneahsan.com/ur/account): Google سے Rent Party میں لاگ اِن، نام اور ٹوکن کی ترتیب، پروفائل اور درجہ بندی، ان باکس اور اطلاعات، ڈیٹا ڈاؤن لوڈ، بلاک اور رپورٹ، اور اکاؤنٹ حذف کرنا۔
+- [کمیونٹی](https://rentparty-docs.aoneahsan.com/ur/community): Rent Party کی کمیونٹی: پوسٹ لکھنا، دیکھنے والوں کو چننا، پسند اور تبصرے، پوسٹ یا تبصرہ رپورٹ کرنا، کسی کو بلاک کرنا، اور پوسٹ نہ بھیجے جانے کی وجوہ۔
+- [منصوبے اور قیمتیں](https://rentparty-docs.aoneahsan.com/ur/plans-and-pricing): Rent Party شروع سے آخر تک مفت کھیلا جا سکتا ہے۔ Pro اور Family منصوبے کیا بڑھاتے ہیں، منصوبہ کیسے خریدا جاتا ہے، کب شروع اور ختم ہوتا ہے، اور دوستوں کی دعوت سے Pro کیسے ملتا ہے۔
+- [AI خصوصیات اور آواز](https://rentparty-docs.aoneahsan.com/ur/ai-features): Rent Party کا مددگار اسسٹنٹ، کھیل کے خلاصے، سودے کی رائے، میز کی گفتگو اور آواز کی ریکارڈنگ: ہر ایک کہاں ہے، کیا بھیجتا ہے، AI درجے اور حدیں، CPU آوازیں کیسے بند کریں، اور AI کو وقفہ ہو تو کیا ہوتا ہے۔
+- [نیا ورژن لینے کا وقت ہے](https://rentparty-docs.aoneahsan.com/ur/new-versions): ابھی اپ ڈیٹ کریں، ورنہ اگلی بار ایپ کھولنے پر Rent Party یاد دلائے گا۔ آپ کے کھیل محفوظ ہیں اور وہیں سے شروع ہوں گے جہاں رکے تھے۔
+- [مدد اور عام سوالات](https://rentparty-docs.aoneahsan.com/ur/help): لاگ اِن، کھیل کہاں محفوظ ہوتے ہیں، آلہ بدلنا، رکے کھیل، منصوبہ خریدنا، باری کی اطلاعات، اکاؤنٹ حذف کرنا، کسی کی رپورٹ اور Rent Party ٹیم سے رابطے کے جواب۔
+- [رازداری اور شرائط](https://rentparty-docs.aoneahsan.com/ur/privacy-and-terms): Rent Party کی رازداری کی پالیسی، شرائط، اجازتیں اور اکاؤنٹ حذف کرنے کے صفحات کیا بتاتے ہیں، ہر ایک کے لنک کے ساتھ۔ کھیل کے اپنے صفحات ہی لاگو ہوتے ہیں۔
+- [Rent Party کس نے بنایا؟](https://rentparty-docs.aoneahsan.com/ur/about-developer): Ahsan Mahmood اور Zaions ٹیم نے Rent Party گھر والوں اور دوستوں کے ساتھ کھیل کی رات کے لیے بنایا۔
+- [Rent Party حاصل کریں](https://rentparty-docs.aoneahsan.com/ur/apps): Rent Party کہاں دستیاب ہے — براؤزر گیم، Google Play پر Android ایپ، اور یہ رہنمائی۔
+
+## کھیلنے کا طریقہ
+
+- [Rent Party کیسے کھیلیں](https://rentparty-docs.aoneahsan.com/ur/how-to-play): جائیداد کے کھیل کے اصول، جن کا حساب گیم خود رکھتا ہے: نیلامی، کرایہ، تعمیر، رہن، جیل، دیوالیہ پن، گھریلو قواعد، CPU کردار اور کھیل روک کر بعد میں مکمل کرنا۔
+- [کھیل کے قواعد](https://rentparty-docs.aoneahsan.com/ur/how-to-play/rules): Rent Party کا کھیل کیسے چلتا ہے، قاعدہ بہ قاعدہ۔ باریاں، خریداری، نیلامی، کرایہ، جیل، کارڈوں کے دو مجموعے، تعمیر، سودا، رہن، دیوالیہ ہونا اور جیت۔
+- [گھریلو قواعد](https://rentparty-docs.aoneahsan.com/ur/how-to-play/house-rules): Rent Party شروع ہونے سے پہلے چننے کے لیے چار تیار مجموعے اور ہر گھریلو قاعدہ، Town Square کی گلک سے بند بولیوں اور فوری سودے تک۔
+- [کھیل روکنا](https://rentparty-docs.aoneahsan.com/ur/how-to-play/pausing): Rent Party میں کھیل روکنے کا طریقہ۔ مقامی اور CPU کھیل کسی بھی وقت رکتے ہیں، آن لائن کھیل پوری میز کی رضا مندی سے، اور رکے ہوئے کھیل میں ہر نشست محفوظ رہتی ہے۔
+- [CPU کردار](https://rentparty-docs.aoneahsan.com/ur/how-to-play/cpu-characters): Rent Party کے چھ کمپیوٹر حریف، Sunny سے Pip تک، ہر ایک کا موزوں درجہ اور بغیر اکاؤنٹ ان کے خلاف مشق کا طریقہ۔
+- [Rent Party کی اصطلاحات](https://rentparty-docs.aoneahsan.com/ur/how-to-play/names): Rent Party کے اپنے الفاظ کا مطلب، سڑک اور ملکیتی کاغذ سے Town Square، Lucky Break، Neighborhood Mail، کھیل کی رقم، سکوں اور تین قسم کی دعوت تک۔
+
+## Rent Party کی طرف آئیں
+
+- [دوسرے کھیلوں سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare): Rent Party گیارہ دوسرے کھیلوں سے کیسے مختلف ہے، نیا کھیل آزمانے پر کیا پیچھے رہتا ہے، اور میز کیسے شروع کریں۔ ہر قیمت اور خصوصیت کے ساتھ تاریخ اور ماخذ ہے۔
+- [Board Game Arena سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/board-game-arena): Board Game Arena میں سیکڑوں کھیل ہیں، Rent Party میں ایک۔ کب یہ ایک کھیل مناسب ہے، کئی دنوں والا کھیل کیسے شروع کریں، اور دونوں کے تاریخ وار حقائق۔
+- [Business Tour سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/business-tour): Business Tour میں نقشہ بنانے کا ایڈیٹر ہے، Rent Party میں ابھی نہیں۔ کیا پیچھے چھوڑیں گے، براؤزر میں میز کیسے لگائیں، اور دونوں کے تاریخ وار حقائق۔
+- [Get Rent سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/get-rent): Get Rent کا بورڈ حقیقی دنیا ہے، Rent Party دوستوں کے ساتھ ایک میز ہے۔ کھیل مختلف ہیں؛ جانیں کیا بدلتا ہے اور کیسے شروع کریں، تاریخ وار حقائق کے ساتھ۔
+- [Jackbox Party Pack سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/jackbox-party-packs): Jackbox پیک ایک مشترک اسکرین پر مختصر راؤنڈ ہیں، Rent Party ایک طویل کھیل ہے۔ مختلف راتوں کے لیے دونوں رکھیں۔ آغاز اور دونوں کے تاریخ وار حقائق۔
+- [Ludo King سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/ludo-king): Ludo King اشتہارات کے ساتھ دس منٹ کی دوڑ ہے، Rent Party ملکیتی کاغذات کی طویل رات۔ خاندان کو کیسے سکھائیں، کیسے شروع کریں، اور دونوں کے تاریخ وار حقائق۔
+- [Quadropoly سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/quadropoly): Quadropoly اکیلے کھیلنے اور AI کے آٹھ درجوں کے گرد بنا ہے۔ Rent Party کے CPU کردار کیا دیتے ہیں، دوست کیسے لائیں، اور دونوں کے تاریخ وار حقائق۔
+- [Rento سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/rento): Rento کا ڈیٹا یہاں منتقل نہیں ہوتا، اور اس کی ضرورت بھی نہیں۔ اپنے Rento کے دوستوں کو براؤزر میں Rent Party کی میز پر کیسے لائیں، دونوں کھیلوں کے تاریخ وار حقائق کے ساتھ۔
+- [Richup.io سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/richup-io): دونوں کھیل براؤزر میں کھلتے ہیں، اس لیے Richup.io سے آنے کے لیے ایک لنک کافی ہے۔ کیا پیچھے رہتا ہے، دوستوں کے لیے کمرہ کیسے بنائیں، اور دونوں کے تاریخ وار حقائق۔
+- [Rumble Avenue سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/rumble-avenue): Rumble Avenue میں اکاؤنٹ نہیں چاہیے؛ Rent Party میں صرف آن لائن کھیل کے لیے چاہیے۔ میز کیسے شروع کریں، اور دونوں کھیلوں کے تاریخ وار حقائق۔
+- [Tabletop Simulator سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/tabletop-simulator): Tabletop Simulator کمپیوٹر کا سینڈ باکس ہے جسے ہر کھلاڑی خریدتا ہے۔ Rent Party براؤزر میں بنا بنایے قواعد کے ساتھ کھلتا ہے۔ کیا بدلتا ہے، کیسے شروع کریں، اور دونوں کے تاریخ وار حقائق۔
+- [Tabletopia سے Rent Party پر آنا](https://rentparty-docs.aoneahsan.com/ur/compare/tabletopia): Tabletopia میں گروہ مہرے چلاتا اور قواعد سنبھالتا ہے؛ Rent Party میں کھیل یہ کام کرتا ہے۔ کیا چھوڑیں گے، کیسے شروع کریں، اور دونوں کے تاریخ وار حقائق۔
+
+## وائٹ لیبل اور لائسنس
+
+- [Rent Party کا وائٹ لیبل](https://rentparty-docs.aoneahsan.com/ur/white-label): Rent Party کو اپنے نام، لوگو اور ڈومین پر ہماری میزبانی میں چلائیں، یا اس کا سورس کوڈ مکمل خریدیں۔ لائسنس میں کیا شامل ہے اور مکمل خریداری سے کیسے مختلف ہے۔
+- [ہر پلیٹ فارم پر کیا ملتا ہے](https://rentparty-docs.aoneahsan.com/ur/white-label/delivered): وائٹ لیبل Rent Party کے ویب، Android اور iOS پلیٹ فارمز میں کیا شامل ہے، اور اصل Rent Party جیسا کیا رہتا ہے۔
+- [اپنے Rent Party کی ترتیب](https://rentparty-docs.aoneahsan.com/ur/white-label/setup): وائٹ لیبل لائسنس کی ادائیگی سے لے کر آپ کے Rent Party کے لائیو ہونے تک کیا ہوتا ہے، مرحلہ وار۔
+- [اپ ڈیٹس اور تجدید](https://rentparty-docs.aoneahsan.com/ur/white-label/updates-and-renewals): وائٹ لیبل لائسنس یا مکمل خریداری کے ساتھ شامل اپ ڈیٹس، اپ ڈیٹ میں کیا آتا ہے، اور لائسنس کلید سے تجدید کیسے کریں۔
+- [لائسنس کی تصدیق کریں](https://rentparty-docs.aoneahsan.com/ur/white-label/verify-a-license): وائٹ لیبل Rent Party کا لائسنس کلید یا ڈومین سے کیسے جانچیں، اور ہر جواب کا مطلب کیا ہے۔
+- [وائٹ لیبل کے سوالات](https://rentparty-docs.aoneahsan.com/ur/white-label/faq): Rent Party کے وائٹ لیبل لائسنس اور سورس کوڈ کی مکمل خریداری سے متعلق سوالات: سورس کوڈ، خصوصی حق، iOS، تجارتی نشان اور ادائیگی۔
+
+## ڈیولپرز
+
+- [ڈیولپرز کے لیے Rent Party](https://rentparty-docs.aoneahsan.com/ur/developers/): اپنا Rent Party ریکارڈ دوسری جگہ لے جانے کے تین طریقے: رسائی ٹوکن کے ساتھ اسکرپٹ، MCP کے ذریعے AI اسسٹنٹ، یا ویب ہکس کے ذریعے اپنا سرور؛ اور وہ کام جو ان میں سے کوئی نہیں کر سکتا۔
+- [رسائی ٹوکن اور ایپ کا لاگ اِن](https://rentparty-docs.aoneahsan.com/ur/developers/authentication): آپ کا کوڈ اپنے Rent Party ریکارڈ کو پڑھنے کی اجازت کیسے ثابت کرتا ہے۔ رسائی ٹوکن اور اجازتیں، دوبارہ دکھانے کا 10 منٹ کا قاعدہ، مدت، ایپس کے لیے OAuth، درخواست کی حدیں اور خرابی کی ساخت۔
+- [Rent Party API](https://rentparty-docs.aoneahsan.com/ur/developers/api): Rent Party کی REST API، اس کا بنیادی پتہ، پڑھے جانے والے ریکارڈ، فہرست کے صفحات اور ہر راستے اور فیلڈ کی OpenAPI فائل۔
+- [AI اسسٹنٹ جوڑیں (MCP)](https://rentparty-docs.aoneahsan.com/ur/developers/mcp): Claude، ChatGPT، Claude Code یا Cursor کو MCP سرور سے اپنے Rent Party ریکارڈ سے جوڑیں۔ پتہ، اجازت کے صفحے کے سوالات، محفوظ کھیل ہٹانے کی تصدیق اور رابطہ منقطع کرنے کا طریقہ۔
+- [ویب ہکس](https://rentparty-docs.aoneahsan.com/ur/developers/webhooks): Rent Party ویب ہکس آپ کے سرور کو کھیل ختم ہونے، بیج ملنے، یا محفوظ کھیل کے بننے اور ہٹنے پر بتاتے ہیں۔ Standard Webhooks دستخط، ایک دن سے کچھ زیادہ کی دوبارہ کوششیں، اور Node، Python اور PHP میں جانچ کا کوڈ۔
+- [دو مرحلہ لاگ اِن](https://rentparty-docs.aoneahsan.com/ur/developers/two-step-sign-in): Rent Party اکاؤنٹ پر تصدیقی ایپ سے دو مرحلہ لاگ اِن چالو کریں، بحالی کے کوڈ محفوظ رکھیں، براؤزر کو 7 دن یاد رکھنے کا فیصلہ کریں، اور فون کھو جائے تو کیا کریں۔
+- [ڈیولپر تبدیلیوں کا ریکارڈ](https://rentparty-docs.aoneahsan.com/ur/developers/changelog): Rent Party API، MCP سرور اور ویب ہکس میں ہر تبدیلی، نئی پہلے۔
+
+## Zaions کی مزید چیزیں
+
+- [Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem): Rent Party کی میز سے دیکھیے، Zaions ٹیم کے دوسرے کھیل، ایپس اور ٹولز۔
+- [AchatAI · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/achat): کھیل کی راتوں کے درمیان اپنے پسندیدہ لوگوں سے رابطے میں رہیں، فون نمبر کے بغیر۔
+- [CallVault · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/callvault): جس کال کو سنبھال کر رکھنا چاہیں، اسے اپنے فون پر ڈھونڈیں اور دوبارہ سنیں۔
+- [Capacitor Auth Manager · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager): کھیل جہاں بھی کھلے، Google سے لاگ اِن کا ایک ہی طریقہ۔
+- [ClearHire · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/clearhire): نوکری کی تلاش کا صاف ریکارڈ رکھیں اور اسی سے ریزیومے بنائیں۔
+- [Eat This · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/eatthis): کھانا اس کی غذائیت یا دن کے وقت کے مطابق چنیں۔
+- [Empora · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/empora): دکان کا مالک اپنی ضرورت کے WooCommerce ماڈیول چنتا ہے۔
+- [HabitForge · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/habitforge): ہر اندراج کے ساتھ اپنی روزمرہ عادت کو رسی کی شکل لیتے دیکھیں۔
+- [LabFlow · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/labflow): تشخیصی نمونے کو آرڈر سے تصدیق شدہ نتیجے تک دیکھیں۔
+- [LifeWell · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/lifewell): نیند، پانی اور روزمرہ معمول کے باقی حصوں کا ریکارڈ رکھیں۔
+- [linux-cleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/linux-cleanup): Linux کی کوئی فائل ہٹنے سے پہلے صفائی کی فہرست دیکھیں۔
+- [macleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/macleanup): ذاتی فولڈرز محفوظ رکھتے ہوئے صفائی کا پیشگی جائزہ دیکھیں۔
+- [Native Update · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/native-update): اسٹور ریلیز کے انتظار کے دوران Capacitor بنڈل کی اپ ڈیٹ بھیجیں۔
+- [NetCage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/netcage): پورا فون آف لائن کیے بغیر Android کی ایک ایپ کا انٹرنیٹ بند کریں۔
+- [PregnancyPal · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/pregnancypal): اگلے معائنے کے لیے ہر ہفتے کے نوٹس ایک جگہ رکھیں۔
+- [SMS App · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/smsapp): اپنے زیرِ اختیار Android آلے سے طے شدہ پیغامات کا گروہ بھیجیں۔
+- [Strata Storage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/strata-storage): ویب اور native میں محفوظ کرنے کے لیے ایک اسٹوریج انٹرفیس۔
+- [Tilawah · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/tilawah): ریکارڈ شدہ اسباق اپنی رفتار سے پڑھیں، براہِ راست تلاوت بھی دستیاب ہے۔
+- [Trizlink · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/trizlink): ایک مختصر لنک بنائیں جو اپنی منزل تک لے جائے اور اس کے کلکس دکھائے۔
+- [Video Controls Plus · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/video-controls-plus): ویڈیو اپنی رفتار سے دیکھیں، چاہیں تو ایک ایک فریم آگے بڑھائیں۔
+- [Waylock · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/waylock): ڈرائیونگ کے راستے میں پسندیدہ اسٹاپ اپنی جگہ رکھیں، باقی ترتیب بدلیں۔
+- [windowsweep · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/windowsweep): Windows کی صفائی میں ہر راستہ پہلے نام سے دیکھیں، پھر فیصلہ کریں کیا ہٹانا ہے۔
+- [ZTools · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/ztools): براؤزر میں چلنے والا ٹول کھولیں، ان پٹ کہیں اور بھیجے بغیر۔
+
+## Rent Party کی رہنمائی میں نیا کیا ہے
+
+- [میز کے ریکارڈ، سکے، آن لائن دوست اور کمیونٹی](https://rentparty-docs.aoneahsan.com/ur/blog/table-records-coins-and-community): Rent Party کی رہنمائی میں پانچ نئے صفحات — میز کے ریکارڈ، آن لائن دوست اور مقابلے، درجہ اور سلسلہ، سکے اور کمیونٹی — نیز براہِ راست کھیل میں 2 منٹ آف لائن رہنے کا قاعدہ۔
+- [Rent Party کی رہنمائی آ گئی ہے](https://rentparty-docs.aoneahsan.com/ur/blog/rent-party-docs-are-here): Rent Party کے اصول، آن لائن کھیل، اکاؤنٹ، پلان اور مدد ایک جگہ؛ ہر صفحے پر تلاش بھی۔
+
+## llms-full.txt
+
+- [llms-full.txt](https://rentparty-docs.aoneahsan.com/ur/llms-full.txt)

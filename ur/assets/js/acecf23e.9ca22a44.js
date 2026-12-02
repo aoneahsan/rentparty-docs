@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrentparty_docs=self.webpackChunkrentparty_docs||[]).push([["3220"],{1912(t){t.exports=JSON.parse('{"blogBasePath":"/ur/blog","blogTitle":"Rent Party \u06A9\u06CC \u0631\u06C1\u0646\u0645\u0627\u0626\u06CC \u0645\u06CC\u06BA \u0646\u06CC\u0627 \u06A9\u06CC\u0627 \u06C1\u06D2","authorsListPath":"/ur/blog/authors"}')}}]);

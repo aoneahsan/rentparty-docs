@@ -1,0 +1,3381 @@
+# Rent Party docs
+
+## Primeros pasos con Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/](https://rentparty-docs.aoneahsan.com/es/)
+
+Qué es Rent Party, las tres formas de jugar y cómo empezar tu primera partida, con cuenta o sin ella.
+
+En esta página
+Primeros pasos con Rent Party
+Rent Party es un juego de mesa de compraventa de propiedades para amigos y familias. Juega en línea, pasa un celular alrededor de la mesa o enfréntate a personajes CPU sin crear una cuenta. Cualquier partida puede pausarse y retomarse días después.
+
+Consigue Rent Party: juega en tu navegador desde un celular, una tableta o una computadora · todas las aplicaciones
+
+Lanza dos dados, compra las calles libres donde caigas, intercambia para completar grupos de color y construye casas y hoteles para subir el alquiler. El juego lleva el banco. Gana quien quede en pie cuando las demás personas se hayan quedado sin fondos.
+
+Si tu grupo está eligiendo juego, las once guías comparativas explican qué cambia en cada mesa.
+
+### Tres formas de sentarse a jugar​
+
+- En línea. Jueguen en vivo esta noche o avancen un turno a la vez durante varios días. Para jugar en línea necesitas una cuenta: inicia sesión con Google para crear una sala o entrar en ella. Juego en línea explica las salas, invitaciones y plazos.
+
+- Pasando el celular. De 2 a 8 personas, un celular o una tableta y un sofá compartido. Cada vez que el dispositivo cambia de manos, una pantalla de entrega oculta tus intercambios y ofertas en subastas. Sin cuenta y sin miradas indiscretas.
+
+- Personajes CPU. Rivales con nombre, carácter y opiniones, en dificultad Fácil, Normal, Difícil o Experto. No necesitas cuenta y cada movimiento se guarda en tu dispositivo. Conoce a los rivales.
+
+### ¿Cómo empiezas una partida?​
+
+- Abre Iniciar una partida y elige cómo quieres jugar: en línea, pasando el celular o contra personajes CPU.
+
+- Participantes. ¿Quiénes se sientan a la mesa? De 2 a 8 personas, hasta 5 de ellas personajes CPU. Cada asiento recibe un nombre y una ficha.
+
+- Tablero. Kettleford viene incluido. Puedes conseguir los demás tableros de ciudades con monedas en la tienda. Todos siguen las mismas reglas.
+
+- Reglas de la casa. Elige un conjunto preparado o activa las reglas una por una. Reglas de la casa las explica todas.
+
+- A lanzar. Revisa el resumen y elige Iniciar partida. En una partida en línea, el último paso es Crear sala; tus amigos entran con una invitación de juego.
+
+¿Tienes un código de sala o un enlace de invitación? Escríbelo en Unirse a una sala en la página Iniciar una partida y ocupa tu asiento.
+
+### ¿Necesitas una cuenta?​
+
+No. Las partidas pasando el celular y contra CPU funcionan sin cuenta y se guardan en este dispositivo. Inicia sesión con Google para jugar en línea, guardar partidas en la nube y ganar monedas. Tu cuenta explica qué añade el inicio de sesión.
+
+### ¿Dónde funciona Rent Party?​
+
+Rent Party funciona en navegadores actuales de celulares, tabletas y computadoras, incluidos iPhone y iPad. Es la misma partida, cuenta y mesa en todos ellos. En Android también está en Google Play.
+
+Al iniciar sesión, tus partidas te acompañan de una pantalla a otra. En el navegador del celular, la página se presenta como una aplicación. En la computadora ves el tablero completo, con espacio para tus escrituras.
+
+Cuando la página Iniciar una partida ofrece Instalar Rent Party, esa opción añade el juego a tu pantalla de inicio. Para empezar una partida sigues necesitando conexión. En iPhone o iPad, toca Compartir y luego Agregar a inicio.
+
+### ¿Qué sigue?​
+
+- Las reglas, de principio a fin, antes de la noche de juego.
+
+- Juego en línea, para volver a reunir al grupo en una mesa.
+
+- Pausar una partida, para cuando la vida interrumpe.
+
+- Ayuda y preguntas frecuentes, si algo no parece estar bien.
+
+- La repetición de tu partida, para ver el turno que lo decidió todo.
+
+- Recorridos de página, para encontrar un control antes del primer lanzamiento.
+
+- Desarrollo, para llevar tus estadísticas y resultados a tu propio código o a un asistente.
+
+¿Prefieres aprender jugando? Practica contra un personaje CPU.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Recorridos por las páginas y guía del juego
+
+[https://rentparty-docs.aoneahsan.com/es/tours-and-walkthrough](https://rentparty-docs.aoneahsan.com/es/tours-and-walkthrough)
+
+Dos maneras de conocer Rent Party: recorrer la página actual con el botón del encabezado o ver seis pantallas sobre una noche de juego.
+
+En esta página
+Recorridos por las páginas y guía del juego
+¿Acabas de llegar? Rent Party te ofrece dos maneras de orientarte. El recorrido de una página te muestra dónde está cada cosa, y Cómo funciona Rent Party explica el juego entero en seis pantallas. Toma alrededor de un minuto y puedes salir en cualquier momento.
+
+### ¿Cómo inicio el recorrido de una página?​
+
+Pulsa Recorrer esta página en el encabezado. En el teléfono está en la barra superior. La primera vez que visitas una página con recorrido, una nota señala el botón: ¿Es tu primera vez aquí? Haz un recorrido rápido por esta página. Elige Muéstrame o Descartar. La nota aparece una sola vez por página.
+
+### ¿Qué páginas tienen recorrido?​
+
+PáginaQué muestra el recorridoInicioLas pausas, las formas de jugar, cómo transcurre una noche de juego y los rivales.JugarElige tu tipo de partida, juega por turnos en un dispositivo, únete a una sala e instala Rent Party.Tus partidasTodas tus partidas, ordenadas según cómo las jugaste.Jugar en líneaCrea una sala, entra con un código y busca salas públicas.TiendaFichas, tableros, dados y marcos que compras con las monedas ganadas jugando.ClasificaciónTu posición y cómo se calculan las clasificaciones.PerfilTu nombre en la mesa, tus accesorios y tus estadísticas.AjustesTu cuenta, alertas, apariencia del juego y datos.
+
+### ¿Puedo saltar pasos o salir?​
+
+Sí, en cualquier momento. Siguiente y Atrás avanzan un paso; Todos los pasos permite saltar a cualquiera. Omitir recorrido, Cerrar recorrido, Escape o un toque en el fondo oscurecido lo terminan. Con teclado, usa las flechas para desplazarte entre pasos. En el teléfono, cada paso aparece en una tarjeta al pie de la pantalla.
+
+### ¿Qué muestra Cómo funciona Rent Party?​
+
+Una explicación rápida en seis pantallas:
+
+- Elige tu noche de juego: juega en línea con amigos, por turnos en un teléfono o contra personajes CPU con nombre, personalidad y opiniones.
+
+- Tira, compra y construye: el juego aplica las reglas de compraventa de propiedades. Nadie tiene que encargarse del banco.
+
+- Negocia en la mesa: ofrece títulos, billetes o ambos a cualquiera.
+
+- Pausa cualquier partida: si surge algo, detén el juego y retómalo días después.
+
+- Reúne a tus amigos en línea: comparte un enlace, un código QR o el código de seis caracteres de la sala.
+
+- Viste tu partida: las monedas compran apariencias, nunca suerte.
+
+Ábrela desde Cómo funciona Rent Party en el pie del sitio o en el menú de tu cuenta. También aparece al terminar la introducción: ¿Es tu primera vez en Rent Party? Mira cómo funciona.
+
+¿Listo para jugar? Inicia una partida.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Aprende a jugar
+
+[https://rentparty-docs.aoneahsan.com/es/learn-the-game](https://rentparty-docs.aoneahsan.com/es/learn-the-game)
+
+Aprende a jugar en la pantalla real de Rent Party con una mesa de demostración: una guía de 16 pasos recorre cada control y te lleva a una partida de práctica contra un personaje CPU.
+
+En esta página
+Aprende a jugar
+Aprende a jugar usa la pantalla real de una partida de Rent Party, con una mesa de demostración. Una guía te muestra todos los controles en 16 pasos y luego te ayuda a preparar una partida de práctica. Ábrela en rentparty.aoneahsan.com/learn. Nada de lo que hagas en la mesa de demostración se guarda.
+
+### ¿Qué muestra Aprende a jugar?​
+
+Todos los controles de la pantalla, en el orden en que se usan durante un turno:
+
+- Esta es la mesa: una partida de demostración llamada Noche de domingo. Tú eres Noor, con la ficha de cohete.
+
+- Quién juega: una ficha por jugador, con sus billetes y el número de títulos que tiene.
+
+- Tirar los dados: los dobles te dan otro turno; tres seguidos te envían a la cárcel.
+
+- Comprar una calle: cómprala por el precio indicado o recházala para que vaya a subasta.
+
+- Pujar en una subasta: los turnos de puja recorren la mesa, incluido el tuyo. Cuando te toque, sube la oferta o pasa. Si pasas, no puedes volver a pujar.
+
+- Último movimiento: quién pagó a quién. Púlsalo para abrir el registro completo.
+
+- Tus títulos: pulsa cualquier calle del tablero para consultar su título.
+
+- Administrar tus propiedades: aquí construyes e hipotecas.
+
+- Casas y hoteles: necesitas todo el grupo de color y construir de forma equilibrada. El hotel se construye después de cuatro casas.
+
+- Hipotecar y pagar: el banco te da la mitad del precio indicado; recuperar la propiedad cuesta esa cantidad más el 10 %.
+
+- Intercambiar: ofrece títulos o billetes a cualquier persona de la mesa.
+
+- Registro de la partida: todos los movimientos hasta ahora, con el más reciente abajo.
+
+- Momentos: los sucesos destacados aparecen sobre la mesa y desaparecen solos.
+
+- Terminar tu turno: los dados pasan al siguiente jugador.
+
+- Pausar la partida: la pausa guarda tu puesto.
+
+- Ya estás listo: vuelve cuando quieras o juega una partida de práctica.
+
+### ¿Cómo abro Aprende a jugar?​
+
+Pulsa Aprende a jugar en el encabezado, en la sección Jugar del pie o en el menú de tu cuenta. Durante una partida, abre el menú de pausa y elige Cómo funciona la pantalla de juego.
+
+Esta guía solo cubre la pantalla de partida. Las demás páginas tienen su propio recorrido, disponible desde el botón del encabezado.
+
+Si no reconoces el nombre de una casilla o tarjeta, consulta Nombres de Rent Party, donde se explican los términos del tablero.
+
+La primera vez que abres una partida, una nota ofrece la guía: Tu primera tirada puede esperar. Aprende a usar la pantalla primero. Pulsa Muéstrame para empezar. La nota aparece una vez por navegador y una vez por cuenta, así que no volverá a aparecer en otro dispositivo.
+
+### ¿Puedo saltar pasos o salir?​
+
+Sí, en cualquier momento. Siguiente y Atrás avanzan un paso; Todos los pasos enumera los 16 para que vayas directamente a cualquiera. Omitir o Cerrar termina la guía y abre Cómo jugar. Escape hace lo mismo.
+
+Cada paso resalta un control con un anillo. La mesa sigue activa: puedes pulsar el control señalado y ver qué hace.
+
+### ¿Se guarda algo de la mesa de demostración?​
+
+No. Noche de domingo es una demostración con Noor, Maya, Sam y Pip, el personaje CPU. Nada de lo que hagas se guarda; tira y construye cuanto quieras.
+
+### ¿Qué sucede en el último paso?​
+
+Jugar una partida de práctica te lleva a preparar una partida contra un personaje CPU. En esa sí cuenta tu siguiente tirada.
+
+Cuando quieras, aprende a jugar.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Jugar en línea
+
+[https://rentparty-docs.aoneahsan.com/es/online-play](https://rentparty-docs.aoneahsan.com/es/online-play)
+
+Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz e intercambios.
+
+En esta página
+Jugar en línea
+Crea una sala para tus amigos o entra con un código. La misma mesa, desde cualquier lugar.
+
+Para jugar en línea necesitas una cuenta. Inicia sesión con Google para crear una sala o unirte a ella.
+
+Después del último turno, las repeticiones permiten volver a ver los movimientos públicos. Si juegas en un tablero físico, los registros de mesa guardan los títulos y billetes de una noche a otra.
+
+Las cifras de esta página
+Corresponden a la configuración actual. La página Cómo jugar dentro del juego siempre muestra la versión más reciente.
+
+### ¿En vivo o durante varios días?​
+
+ModoCómo se juegaEn vivoTodos juegan al mismo tiempo, con turnos de 90 segundos.Durante díasCada persona juega cuando puede, con 8, 12, 24 o 48 horas para cada turno.
+
+En una sala en vivo, todos están presentes a la vez. En una partida durante días, la sala establece el plazo y recibes un aviso al llegar tu turno. Puedes jugar en el autobús o antes de dormir. Sus subastas siempre usan pujas selladas.
+
+### ¿Cómo creas una sala?​
+
+En Jugar en línea, bajo Crear sala, elige En vivo o Durante días, quién puede encontrarla y después Nueva sala. Configura jugadores, tablero y reglas de la casa como en cualquier partida. El último paso es Crear sala.
+
+Quién puede encontrarlaSignificadoSolo con invitaciónSolo quienes tengan tu enlace o código.AmigosAparece para tus amigos. Los demás necesitan el enlace o código.CualquieraAparece entre las salas públicas.
+
+Una Mesa con clasificación en Iniciar una partida ofrece las mismas opciones. Si aparece para amigos o para cualquiera, cada persona debe aportar la entrada antes de ocupar su puesto.
+
+El anfitrión también configura los puestos, el plazo de cada turno en partidas durante días, si se admiten espectadores y si la partida cuenta para la clasificación. Solo él puede cambiar estos ajustes.
+
+Tu plan limita la cantidad de partidas en vivo y durante días en las que puedes participar a la vez. Si llegas al límite, termina una para empezar otra. Consulta Planes y precios.
+
+### ¿Cómo invitas a amigos?​
+
+Envía una invitación mediante enlace, código QR o código de sala de seis caracteres. Funciona mientras la sala espera jugadores, 24 horas por defecto.
+
+Quien tenga un código puede entrar desde Iniciar una partida → Unirse a sala. Allí se acepta el código de seis caracteres o el enlace completo de invitación o de observador. Jugar en línea también ofrece Unirse con código.
+
+Junto a Unirse, Escanear código abre la cámara: enfócala al QR de la página del anfitrión y se abrirá la sala. La imagen permanece en tu teléfono. En Android, la opción requiere la actualización que incorpora la cámara; hasta entonces, escribe el código.
+
+Bajo Unirse a sala, Mesas abiertas muestra las salas que esperan jugadores: las públicas y las que tus amigos compartieron con amigos. Cada una indica si es una Mesa con clasificación y su entrada, o una mesa Amistosa.
+
+Si un código falla, el juego explica el motivo:
+
+MensajeQué hacerNo hay ninguna sala con ese código.Compruébalo e inténtalo otra vez.La sala ya cerró su espera.Pide otra invitación.La sala está llena.Pregunta al anfitrión si hay un puesto.La partida ya empezó.Pide invitación para la siguiente o el enlace para observar esta.
+
+### ¿Qué sucede en la sala de espera?​
+
+Cada persona sentada pulsa Estoy listo. Para empezar se necesitan al menos dos puestos ocupados y que todos estén listos; entonces el anfitrión inicia la partida.
+
+El anfitrión puede retirar a una persona y dejar libre su puesto. Si se va, el papel de anfitrión pasa a la siguiente persona sentada. Si no hay nadie más, la sala se cancela y la invitación deja de funcionar.
+
+### ¿Qué pasa si pierdes un turno?​
+
+En ambos modos, el juego realiza movimientos seguros por ti y cuenta una falta. En una sala en vivo, tres faltas seguidas implican abandono. Durante días, bastan dos.
+
+Cada decisión tiene su propio límite de tiempo:
+
+Si se agota el tiempo paraQué sucedeTu turnoEl juego hace movimientos seguros por ti. Cuenta una falta.Comprar una calleEl título se subasta. Cuenta una falta.PujarPasas. Cuenta una falta.Elegir una opciónEl juego toma la opción segura. Cuenta una falta.Reunir el dinero que debesEl juego vende primero construcciones y después hipoteca títulos. Solo quedas en bancarrota si aún no alcanza. Agotar el tiempo cuenta una falta.Responder a un intercambioLa oferta se cierra. No cuenta una falta.
+
+Si se pierde la conexión, el reloj sigue corriendo: vuelve cuando puedas. En una partida en vivo tienes dos minutos. ¿Qué pasa si alguien se desconecta? da los detalles.
+
+### ¿Cómo funcionan las pujas selladas?​
+
+Nadie ve tu puja antes de revelarse, ni siquiera los espectadores. Permanece sellada hasta que todos pujen o se agote el tiempo. En ese momento se muestran las ofertas; si no pujaste, pasas y cuenta una falta.
+
+### ¿Cómo se pausa una partida en línea?​
+
+Cualquiera en la mesa puede pedirlo, pero todos deben aceptar. Pausar una partida explica la votación, cómo reanudar y la última convocatoria.
+
+### ¿Cómo funciona Terminar por acuerdo?​
+
+Cualquiera puede elegir Terminar por acuerdo para cerrar la partida en ese momento. Si todos aceptan antes de que termine la votación, gana quien tenga el mayor patrimonio neto. Si no hay acuerdo o se agota el tiempo, la partida continúa.
+
+Si contaba para la clasificación, el resultado sigue contando.
+
+### ¿Qué pasa si alguien se va?​
+
+Salir de una partida en línea cuenta como abandono, esté pausada o no. Sus títulos se subastan y el resto sigue jugando. Pausar una partida explica más.
+
+### ¿Qué pasa si alguien se desconecta?​
+
+En una partida en vivo, quien permanece dos minutos sin conexión sale de la partida. Esto no afecta a las partidas pausadas ni a las que duran días.
+
+Mientras corre el plazo, su puesto indica Sin conexión con una cuenta regresiva, y toda la mesa ve un aviso. Si regresa a tiempo, continúa. De lo contrario:
+
+Jugadores restantesQué sucedeDosGana el otro jugador.Más de dosLa partida continúa y sus títulos se subastan.
+
+Si la sala usa la regla de la casa Sin subastas, los títulos vuelven al banco. En una partida con clasificación cuenta como derrota, igual que cualquier abandono.
+
+El reloj empieza cuando comienza o se reanuda la partida. Nunca se aplica a personajes CPU y solo corre mientras otra persona de la mesa siga conectada. Si falla Rent Party, nadie pierde su puesto por ello.
+
+### ¿Pueden entrar espectadores?​
+
+Sí, si el anfitrión lo permite. Entran con el enlace para observar; tu plan limita cuántos pueden ver una partida que organizas. Ven el tablero, pero nunca las pujas selladas. El chat es solo para quienes juegan.
+
+### ¿Cómo funciona el chat?​
+
+Habla con la mesa mediante mensajes escritos, frases rápidas y gestos. Si el chat escrito está desactivado, las frases y los gestos siguen funcionando. Elige Reportar mensaje si uno incumple las reglas de chat de los Términos.
+
+Los mensajes escritos se conservan con la partida hasta que se elimine. Si el chat está cerrado, un contador en Chat de la partida indica cuántos mensajes nuevos hay; el más reciente aparece con Leer. Quienes ocupan un puesto pero no tienen la partida abierta reciben un aviso y, si lo activaron, una notificación push.
+
+### ¿Se puede hablar en la mesa?​
+
+Sí. Quienes juegan tienen dos botones junto al chat:
+
+BotónQué haceMicrófonoEmpieza apagado. Tócalo para hablar y otra vez para silenciarte.AltavozEmpieza encendido. Tócalo para dejar de escuchar y otra vez para escuchar.
+
+Al tocar Micrófono por primera vez, el navegador o Android pide permiso. Si la voz no funciona en ese momento, cualquiera de los botones vuelve a intentarlo. El sonido bloqueado por un navegador comienza cuando tocas de nuevo cualquier parte del juego. Los espectadores no participan en la voz. No oyes a personas que bloqueaste o te bloquearon. Lo que dices no se graba; Privacidad explica el funcionamiento.
+
+### ¿Puedes negociar fuera de tu turno?​
+
+Sí. Intercambiar funciona durante cualquier turno, salvo que la mesa haya activado intercambios solo por turno. Cierra una oferta incompleta para jugar tu turno: el botón pasa a Terminar oferta y la propuesta sigue allí al abrirla. Si mientras tanto cambió de dueño algún elemento, se quita de la oferta y recibirás un aviso.
+
+### ¿Cómo funcionan las partidas con clasificación?​
+
+Una partida puede contar para la clasificación cuando todos los puestos los ocupan personas y se usan las reglas Oficial o Torneo. Abandonar cuenta como derrota.
+
+Cada partida con clasificación terminada da puntos: 10 por ganar, 4 por quedar segundo, 2 por tercero y 1 por cualquier otro puesto. La clasificación ordena por puntos, luego victorias y después valoración. Apareces desde tu primera partida con clasificación, salvo que lo desactives en tu perfil. Tus partidas siguen sumando puntos y moviendo tu valoración aunque no aparezcas.
+
+### ¿Cómo termina una partida?​
+
+Una persona gana, aparece la tarjeta de resultados y puedes aceptar una revancha con un toque. Cuando el anfitrión la ofrece, elige Unirse a la revancha para recuperar tu puesto.
+
+### ¿Y si el juego en línea está ocupado?​
+
+Si Rent Party indica que el juego en línea está lleno, aún puedes jugar partidas locales. Si las partidas durante días están pausadas temporalmente, las salas en vivo siguen disponibles.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Jugadores en línea y partidas
+
+[https://rentparty-docs.aoneahsan.com/es/online-now](https://rentparty-docs.aoneahsan.com/es/online-now)
+
+Quién está jugando en Rent Party ahora, cómo ocultarte de la lista, desafiar a un amigo, invitar a una sala y encontrar un rival con un nivel de reputación parecido.
+
+En esta página
+Jugadores en línea y partidas
+En línea ahora muestra quién está disponible. Desafía a un amigo, invita a alguien a tu sala o deja que Rent Party busque una partida para ti.
+
+Necesitas iniciar sesión para usar esta página.
+
+### ¿Quién aparece?​
+
+Las personas que iniciaron sesión y están conectadas: primero tus amigos y después los demás. Si la lista es larga, se muestra solo una parte, siempre con los amigos primero.
+
+Cada tarjeta indica qué hace esa persona:
+
+EstadoSignificadoDisponibleEstá conectada y no juega una partida.En una partidaEstá jugando ahora.Buscando partidaEspera un rival.
+
+La tarjeta también muestra su nivel de reputación. Desde allí puedes Desafiar, Invitar a sala o Añadir amigo.
+
+### ¿Cómo te ocultas?​
+
+En Ajustes → Juego en línea y monedas, desactiva Mostrarme en En línea ahora.
+
+Así nadie te verá en la lista, aunque tú seguirás viendo a los demás. Si buscas partida, el emparejamiento aún puede encontrarte un rival.
+
+### ¿Cómo desafías a un amigo?​
+
+Selecciona Desafiar en su tarjeta y elige el tipo de partida:
+
+TipoQué esAmistosaSin monedas; solo el juego.Desafío con monedasAmbos aportan la misma entrada. Consulta Desafíos con monedas.
+
+Pulsa Enviar desafío. ¿Cambiaste de idea? Elige Retirar.
+
+Tu amigo recibirá el desafío y podrá Aceptar o elegir Ahora no. Si acepta, se abre tu sala.
+
+Solo puede haber un desafío activo entre ustedes dos y existe un límite por hora para los que envías.
+
+### ¿Cómo invitas a alguien a tu sala?​
+
+Selecciona Invitar a sala en su tarjeta. La invitación llega a su Bandeja de entrada y podrá entrar en tu sala de espera. Si aún no tienes una, elige Crear sala primero.
+
+### ¿Cómo funciona Buscar partida?​
+
+Rent Party te empareja con alguien de nivel de reputación parecido.
+
+- En Buscar partida, elige Amistosa o Mesa con monedas y su entrada.
+
+- Pulsa Buscar partida. Rent Party busca cerca de tu nivel y amplía el rango si no encuentra a nadie.
+
+- Cuando encuentra una partida, ves el nivel del rival y una cuenta regresiva. Selecciona Aceptar u Omitir.
+
+Dejar de buscar termina la búsqueda. Si se agota el tiempo para aceptar, no se descuenta nada. Puedes volver a buscar cuando quieras.
+
+Una mesa con monedas puede exigir un nivel de reputación y necesitas saldo suficiente para la entrada. En esa mesa, cada persona aporta su entrada al comenzar la partida.
+
+### ¿Qué pasa si no hay nadie en línea?​
+
+Crea una sala y comparte el enlace. Tus amigos reciben un aviso cuando abres una. Juego en línea explica salas e invitaciones.
+
+Para conversar entre partidas, las publicaciones de la comunidad ofrecen otro lugar donde hablar de la última mesa.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Reputación y rachas
+
+[https://rentparty-docs.aoneahsan.com/es/reputation](https://rentparty-docs.aoneahsan.com/es/reputation)
+
+Cómo funciona la reputación en Rent Party, qué mide la puntuación, los diez niveles, la etiqueta Nuevo y las insignias por rachas de 7 y 30 días.
+
+En esta página
+Reputación y rachas
+Tu reputación crece cuando terminas las partidas que empiezas, mantienes la conexión y vuelves día tras día. Empieza con tu primera partida en línea.
+
+### ¿Qué mide la puntuación?​
+
+La puntuación va de 0 a 100 y tiene cuatro partes:
+
+ParteQué mideTerminar partidasLas partidas que completas y las que abandonas antes de tiempo.Mantener la conexiónLa estabilidad de tu conexión en partidas en línea.Volver cada díaTu racha diaria.Tiempo en Rent PartyLa antigüedad de tu cuenta.
+
+Cada parte aporta una proporción de los 100 puntos. En tu perfil, Cómo se calcula tu puntuación muestra el desglose. Solo tú puedes verlo.
+
+### ¿Qué significan los niveles?​
+
+Tu puntuación determina tu nivel, del 1 al 10. Aparece en tu perfil, en tu página pública de jugador y en tu tarjeta de En línea ahora.
+
+Las demás personas pueden ver tu nivel y tu tarjeta de reputación: partidas terminadas, abandonos, conexión y rachas. Les sirve para saber si sueles terminar las partidas.
+
+El nivel importa en dos lugares:
+
+- Buscar una partida te empareja con alguien de nivel parecido.
+
+- Una mesa con monedas puede exigir un nivel determinado, indicado en su tarjeta.
+
+### ¿Qué significa «Nuevo»?​
+
+Has jugado menos de cinco partidas, así que tu nivel aún se está estableciendo. La etiqueta desaparece al completar cinco.
+
+### ¿Cómo funciona la racha diaria?​
+
+Cuenta los días consecutivos que vuelves a Rent Party con la sesión iniciada. Tu tarjeta de reputación muestra la racha actual y la más larga.
+
+Puedes ganar dos insignias:
+
+InsigniaCómo ganarlaUna semana de noches de juegoAbre Rent Party siete días seguidos.Un mes de noches de juegoAbre Rent Party 30 días seguidos.
+
+Encontrarás tus insignias en Logros.
+
+### ¿Qué perjudica mi reputación?​
+
+Abandonar partidas o perder la conexión. Una partida en vivo también termina para ti si pasas demasiado tiempo sin conexión: Juego en línea explica la regla de dos minutos.
+
+Las mesas con monedas cuentan para tu clasificación y reputación como cualquier otra partida en línea.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Registro de mesa
+
+[https://rentparty-docs.aoneahsan.com/es/table-records](https://rentparty-docs.aoneahsan.com/es/table-records)
+
+Conserva una partida de Rent Party con un tablero físico entre noches. Registra títulos, billetes y piezas, consulta el historial, comparte con amigos y continúa en línea.
+
+En esta página
+Registro de mesa
+¿Juegan con un tablero físico durante varias noches? Guarda los títulos, billetes y piezas en un registro de mesa para que nadie tenga que recordar qué pertenecía a quién.
+
+Abre Registros de mesa y elige Nuevo registro. Dale un nombre de 2 a 40 caracteres que todos reconozcan, como «Mesa de la cocina, viernes».
+
+### ¿Qué contiene un registro?​
+
+Cuatro pasos, en orden. Cada cambio se guarda y queda anotado.
+
+PasoQué ingresasJugadoresQuiénes están en la mesa: de 2 a 6 personas, porque un tablero físico tiene seis puestos. Cada una tiene nombre y ficha. Vincula a alguien con su cuenta para que vea el registro y ocupe su puesto en línea. Solo puedes vincular a tus amigos.TítulosMarca cada título que tenga una persona. Las construcciones e hipotecas se indican en la calle correspondiente.BilletesLos billetes de cada persona; también puedes dejar el campo vacío. Vacío significa «no ingresado».La cajaLas casas y hoteles que quedan en la caja. El registro calcula cuántas debería haber según los títulos, y Usar estas cantidades las ingresa.
+
+¿Tu tablero llama de otra forma a un grupo de color? Elige Cambiar nombre en ese grupo y escribe el que usen ustedes, de 1 a 24 caracteres. Usar nuestro nombre lo restaura.
+
+### ¿Qué comprueba el registro?​
+
+Antes de llevar una partida a internet, todo debe cuadrar. El registro muestra lo que haya que corregir y Ir allí te lleva al lugar indicado:
+
+- Cada título tiene una sola persona propietaria.
+
+- Para construir, una persona debe poseer todo el grupo de color.
+
+- Un grupo con construcciones no puede tener calles hipotecadas.
+
+- Las calles de un grupo pueden diferir como máximo en una construcción.
+
+- Los títulos no pueden tener más casas ni hoteles de los que caben en una caja completa.
+
+Cuando todo está correcto, aparece Todo cuadra.
+
+### ¿Qué muestra el historial?​
+
+Todas las entradas y modificaciones, de la más reciente a la más antigua: cuándo se hicieron, quién las hizo, qué cambió y los valores anteriores y nuevos. Nada del historial se puede modificar ni borrar. Usa Mostrar para ver las entradas de una persona.
+
+### ¿Se puede continuar otro día?​
+
+Sí. Elige Conservar como registro y retoma la partida en la próxima noche de juego.
+
+Cerrar este registro lo deja en modo de solo lectura para todos. Puedes reabrirlo más adelante; el historial se conserva.
+
+Sin iniciar sesión, los registros permanecen en este dispositivo. Inicia sesión para compartirlos con las personas de tu mesa.
+
+### ¿Cómo compartes un registro?​
+
+En Quién puede ver este registro, elige Añadir un amigo y luego Invitar. Los amigos que añadas podrán verlo y crear entradas; cada una quedará en el historial.
+
+Tu amigo lo encontrará en Compartidos contigo dentro de Registros de mesa y podrá elegir Aceptar o Ahora no. Puedes quitarle el acceso cuando quieras; dejará de ver el registro.
+
+### ¿Cómo llevas una partida a internet?​
+
+Elige Continuar en línea dentro del registro. Cada persona podrá seguir desde donde esté: el tablero empieza exactamente donde lo dejó la mesa.
+
+- Solo quien creó el registro puede llevar la partida a internet.
+
+- Cada puesto necesita una persona vinculada a su cuenta, y todas deben aceptar antes de empezar.
+
+- Elige quién tira primero y selecciona Iniciar partida en línea. Todos recuperan su puesto.
+
+Los títulos, construcciones, billetes y piezas de la caja se trasladan tal como se registraron. La pantalla inicial muestra qué datos pasarán al juego. Un puesto sin billetes ingresados empieza con la cantidad indicada allí; ambos mazos se barajan de nuevo.
+
+Es una partida entre amigos, sin clasificación. Nadie apuesta ni gana monedas. El resto de las reglas de juego en línea, incluidas pausas y votaciones, se aplican normalmente.
+
+Una vez en línea, el registro muestra Trasladado a internet y queda en modo de solo lectura.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Repeticiones
+
+[https://rentparty-docs.aoneahsan.com/es/replays](https://rentparty-docs.aoneahsan.com/es/replays)
+
+Todas las partidas terminadas de Rent Party tienen repetición. Dónde abrirla, qué muestra, cómo usar los controles y cuánto tiempo se conserva una repetición en línea.
+
+En esta página
+Repeticiones
+Tu partida acaba de terminar y la repetición ya está disponible: Ver repetición en la página de resultados o en Historial dentro de Partidas. Ábrela para volver a ver la partida desde el inicio hasta el último movimiento. Funciona en línea, al compartir un dispositivo y contra personajes CPU.
+
+### ¿Cómo abro una repetición?​
+
+En Historial, cada partida terminada tiene su propia fila y su botón Ver repetición. También aparece en resultados en cuanto termina la partida. La misma mesa, los mismos dados.
+
+### ¿Qué muestra una repetición?​
+
+El estado inicial de la mesa y cada movimiento público, paso a paso. Ves lo que vieron los jugadores; la información oculta de nadie aparece.
+
+La posición indica Evento número de total para que sepas cuánto falta.
+
+### ¿Cómo funcionan los controles?​
+
+Reproducir inicia la repetición y Pausar la detiene. Velocidad permite 1×, 2× o 4×. Paso atrás y Paso adelante avanzan un evento; Ir al inicio e Ir al final saltan a los extremos. La barra te lleva a cualquier punto intermedio.
+
+Vuelve a aquella subasta de la que todavía hablan todos.
+
+### ¿Quién puede ver la repetición de una partida en línea?​
+
+Quienes jugaron o la observaron. La repetición llega del servidor e incluye una línea sobre los dados justos cuando se comprueba que la semilla revelada coincide con el compromiso publicado al inicio: Dados justos: la semilla de esta partida coincide con el compromiso publicado al comenzar.
+
+### ¿Dónde está el resumen de una partida en línea?​
+
+Si participaste, aparece bajo Cómo fue en los resultados y en la repetición. Es un relato breve de la partida. Funciones de IA y voz explica más.
+
+### ¿Cuánto se conserva una repetición en línea?​
+
+Una repetición en línea sin guardar se conserva durante cierto número de días después de terminar la partida, igual en todos los planes. Después se muestra Esta repetición ha caducado. Los resultados siguen en Partidas.
+
+Para conservarla más tiempo, selecciona Guardar repetición. Permanecerá disponible durante el período que permita tu plan; consulta la fila Tiempo de conservación de repeticiones en Planes y precios. Verás Guardada. Se conservará hasta y la fecha. La fila Repeticiones guardadas indica cuántas puedes guardar a la vez; la página de precios muestra las cifras vigentes. Si no queda espacio, borra una antes de guardar otra.
+
+Al eliminar tu cuenta, tus repeticiones guardadas se borran inmediatamente. Tu cuenta enumera los demás datos afectados.
+
+### ¿Puedes repetir una partida local o contra la CPU?​
+
+Sí. Una partida jugada en un dispositivo se reconstruye allí a partir de su propio registro: la copia del dispositivo o la copia en la nube si la guardaste y tienes la sesión iniciada. La copia local funciona incluso sin iniciar sesión.
+
+Estas repeticiones no tienen Guardar repetición ni la línea de dados justos. Proceden de la copia del dispositivo y los dados se tiraron allí.
+
+¿Quieres otra partida para volver a verla? Practica contra un personaje CPU.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Monedas: paquetes, mesas y transferencias
+
+[https://rentparty-docs.aoneahsan.com/es/coins](https://rentparty-docs.aoneahsan.com/es/coins)
+
+Cómo se consiguen las monedas de Rent Party, paquetes disponibles en el sitio web, mesas con monedas, desafíos entre amigos y transferencias a otros jugadores.
+
+En esta página
+Monedas: paquetes, mesas y transferencias
+Las monedas solo se usan dentro de Rent Party. No tienen valor en efectivo ni se pueden cambiar por dinero.
+
+Las ganas jugando y también puedes comprar paquetes en el sitio web. Úsalas para apariencias en la tienda, para entrar en una mesa con monedas o para enviárselas a otra persona.
+
+Las cifras de esta página
+Corresponden a la configuración actual del juego. Las páginas del juego siempre muestran los datos vigentes: la tienda para paquetes y las páginas Mesas con monedas y Enviar monedas para esas funciones.
+
+### ¿Cómo se consiguen monedas?​
+
+Jugando: al terminar partidas en línea o contra la CPU con la sesión iniciada. También recibes monedas por insignias, el reto diario, la bienvenida y las invitaciones a amigos confirmadas. La lista Cómo ganar monedas de la tienda muestra cada opción.
+
+En el sitio web también puedes comprar un paquete de monedas. Todas las entradas y salidas aparecen en tu historial de monedas.
+
+### ¿Cómo funcionan los paquetes?​
+
+Solo se venden en el sitio web. Inicia sesión con Google, abre la tienda y selecciona Paquetes de monedas. La aplicación de Android no los ofrece.
+
+PaqueteMonedas$51000$102000$153000$204000$5010 000$10020 000
+
+También puedes elegir Tu propio importe: cualquier cantidad entera de dólares a partir de $21, a razón de 200 monedas por dólar. La tienda indica cuántas recibirás antes de continuar.
+
+El pago se hace en la página de nuestro socio de pagos. Cuando se procesa, las monedas aparecen poco después en tu historial.
+
+Los Términos explican las condiciones de los paquetes.
+
+### ¿Cómo funcionan las mesas con monedas?​
+
+Todos aportan la misma entrada. La última persona que queda en juego se lleva el total.
+
+Abre Mesas con monedas y elige una. Las entradas van de 50 a 1000 monedas. Cada tarjeta indica el costo, los puestos, cuántas personas buscan mesa, el total que reúne y el nivel de reputación exigido, si corresponde.
+
+- Selecciona Entrar por el importe de la tarjeta y luego Aportar para confirmar.
+
+- Las monedas salen de tu saldo cuando empieza la partida. Mientras esperas, no se retiene nada.
+
+- Si sales antes del inicio, no se descuentan monedas.
+
+Necesitas saldo suficiente para la entrada y solo puedes ocupar una mesa a la vez.
+
+Estas partidas cuentan para tu clasificación y reputación.
+
+### ¿Cómo se reparte el total?​
+
+Qué sucedeDestino de las entradasQueda una persona en juegoRecibe todas las entradas.La partida termina por mayor patrimonio neto, debido a un límite o acuerdoQuienes empatan con el patrimonio más alto se reparten el total. Las monedas sobrantes se entregan de una en una según el orden de llegada.Abandonas o pasas demasiado tiempo sin conexión después de la primera tiradaTu entrada permanece en la mesa.Se cancela la partida antes de la primera tiradaSe devuelve cada entrada.Nadie puede recibir el totalSe devuelve cada entrada.
+
+La regla de dos minutos sin conexión también se aplica a estas mesas.
+
+### ¿Cómo funcionan los desafíos con monedas?​
+
+Un desafío con monedas es una mesa para ti y tus amigos. Todos aportan la misma entrada y la última persona en juego se lleva el total.
+
+En Mesas con monedas, bajo Desafío con monedas:
+
+- Elige la entrada y a quién invitar. Puede reunir hasta ocho personas, incluida tú; verás cuántas monedas habrá en total.
+
+- Selecciona Enviar desafío. Cada amigo elige Aportar o Esta vez no.
+
+- Cuando todos respondan, selecciona Abrir mesa. Cada entrada se aporta al comenzar la partida.
+
+Antes de la primera tirada puedes Cancelar el desafío; se devuelve cada entrada a quien la aportó.
+
+También puedes desafiar a una persona desde En línea ahora o buscar allí una mesa con monedas.
+
+### ¿Cómo envías monedas?​
+
+Abre Enviar monedas. Puedes enviarlas a cualquier persona de Rent Party.
+
+- Escribe las tres primeras letras de su nombre o su código de invitación completo y selecciona Buscar.
+
+- Elige un importe en múltiplos de diez: 10, 20, 30 y así sucesivamente.
+
+- Selecciona Revisar, confirma y luego pulsa Enviar.
+
+ReglaQué significaComisiónEl 10 % de lo enviado. Si envías 100, la otra persona recibe 90.Límite diarioHasta 10 000 monedas enviadas y 10 000 recibidas por día. El recuento se reinicia a medianoche UTC.ConfirmaciónTu PIN de transferencias o un nuevo inicio de sesión si el último fue hace más de 15 minutos. Si acabas de iniciar sesión, no necesitas PIN esa vez.
+
+No puedes recuperar una transferencia enviada. Ambos la verán en su historial de monedas.
+
+No puedes enviar monedas a una persona que hayas bloqueado o te haya bloqueado, ni mientras tu cuenta esté suspendida.
+
+### ¿Cómo configuras el PIN de transferencias?​
+
+En Ajustes → Juego en línea y monedas, selecciona Configurar PIN. Usa entre cuatro y seis dígitos; evita tu fecha de nacimiento. Si no iniciaste sesión recientemente, tendrás que hacerlo primero.
+
+El PIN confirma las transferencias que envías. Tras demasiados intentos incorrectos se bloquea temporalmente, aunque todavía puedes iniciar sesión de nuevo para confirmar una transferencia. Puedes cambiarlo o quitarlo allí mismo. Si no tienes PIN, Rent Party te pide iniciar sesión otra vez.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Tableros de ciudades
+
+[https://rentparty-docs.aoneahsan.com/es/city-boards](https://rentparty-docs.aoneahsan.com/es/city-boards)
+
+Lleva tu mesa a otra ciudad. Sus calles y cartas tienen nombres locales; las reglas no cambian. Las monedas compran aspectos, nunca suerte.
+
+En esta página
+Tableros de ciudades
+Lleva tu mesa a otra ciudad. Sus calles y cartas tienen nombres locales; las reglas no cambian. Las monedas compran aspectos, nunca suerte.
+
+### ¿Qué incluye un conjunto de ciudad?​
+
+Cada ciudad tiene siete aspectos: nombres de calles, cartas de escrituras, dorsos de cartas, billetes, un avatar, dados y una ficha. Compra uno a la vez o completa el conjunto. Ninguno cambia las reglas ni la suerte.
+
+AspectoQué cambiaQuién lo veNombres de callesLas calles, estaciones y cartas usan nombres de la ciudad. El alquiler y las reglas no cambian.Toda la mesa cuando eres anfitriónCartas de escriturasTus escrituras llevan una banda como una señal de calle y un lugar emblemático de fondo.Tú, en tu pantallaDorsos de cartasEl dorso muestra un lugar emblemático de la ciudad. Solo cambia el dorso.Tú, en tu pantallaBilletesTus billetes de juego llevan el código y símbolo de la moneda del país y un lugar emblemático. Los importes no cambian.Tú, en tu pantallaAvatarTu imagen lleva un marco de la ciudad y su lugar emblemático en la insignia.Toda la mesaDadosDados con los colores de la ciudad y su lugar emblemático en la cara del uno. Cada lanzamiento sigue siendo justo.Toda la mesaFichaTu ficha en el tablero, marcada para esa ciudad.Toda la mesa
+
+Quien crea la sala elige la ciudad para toda la mesa en línea. Todos ven sus calles y cartas.
+
+Al completar el conjunto solo pagas por los aspectos que todavía te faltan.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Tu cuenta
+
+[https://rentparty-docs.aoneahsan.com/es/account](https://rentparty-docs.aoneahsan.com/es/account)
+
+Cómo iniciar sesión en Rent Party con Google, elegir nombre y ficha, consultar perfil y clasificación, recibir avisos, descargar datos, bloquear y reportar, o eliminar la cuenta.
+
+En esta página
+Tu cuenta
+Tu puesto te acompaña. Inicia sesión con Google para jugar en línea, guardar partidas en la nube y ganar monedas.
+
+Las partidas locales y contra la CPU funcionan sin iniciar sesión y se guardan en este dispositivo.
+
+### ¿Cómo inicias sesión?​
+
+Selecciona Iniciar sesión y elige tu cuenta de Google. Es la única forma de entrar, así que no hay una contraseña de Rent Party que puedas olvidar.
+
+Google se abre en su propia ventana. Si el navegador la bloquea, permite las ventanas emergentes de este sitio e inténtalo otra vez. Si entras desde otro dispositivo con la misma cuenta de Google, encontrarás tus partidas en línea, partidas en la nube, monedas y colección.
+
+### ¿Qué sucede la primera vez?​
+
+Después de iniciar sesión hay una configuración breve. Puedes omitir cualquier paso por ahora:
+
+- Tu nombre. ¿Cómo quieres que te llamen en la mesa? Aparece en el tablero, el chat y tu tarjeta pública.
+
+- Tu ficha. Recorre el tablero por ti. Encontrarás más fichas en la tienda, a cambio de monedas que ganas jugando.
+
+- Notificaciones. Actívalas para enterarte de cuándo te toca, cuándo te invitan y cuándo la mesa vota una pausa.
+
+- Un código de invitación. El código de un amigo cuenta si lo ingresas durante la primera hora después de crear la cuenta.
+
+### ¿Qué muestra tu perfil?​
+
+Tu nombre de pantalla, avatar, estadísticas e insignias; la ficha, el tablero, los dados y el marco que llevas; y un enlace a tu tarjeta pública. Todos pueden ver tu nombre de pantalla.
+
+La clasificación está activada salvo que la desactives. Muestra tu nombre, ficha, puntos, victorias, valoración, posición y número de partidas con clasificación a cualquiera, haya iniciado sesión o no. Tus partidas suman puntos en ambos casos.
+
+### ¿Dónde llegan los avisos?​
+
+Todos aparecen en tu Bandeja de entrada: turnos, invitaciones y novedades del plan. En Ajustes → Notificaciones, tres opciones determinan qué otros avisos recibes.
+
+OpciónQué haceNotificaciones pushAvisa de tu turno, invitaciones, votaciones de pausa y resultados en los dispositivos donde lo permitas.Horario de descansoLos avisos esperan hasta que termine. Los relojes de la partida no se detienen: el tiempo de tu turno sigue corriendo. El horario y las fechas usan tu zona horaria.Correo electrónicoLos avisos del juego no llegan por correo: están en la Bandeja y, si lo activaste, en las notificaciones push. Esta opción cubre las invitaciones Familiares y las noticias del equipo. Los correos de pagos, planes, ayuda y eliminación siempre llegan.
+
+Si las notificaciones están bloqueadas en el teléfono o navegador, permítelas allí para Rent Party y vuelve al juego. ¿Por qué no recibí un aviso? explica otros casos.
+
+### Amigos, bloqueos y reportes​
+
+Cuando un amigo abre una sala para amigos, aparece para ti en Jugar en línea.
+
+Bloquear a alguien termina la amistad. No verán el chat del otro, ninguno podrá entrar en una sala organizada por el otro ni enviarle una solicitud de amistad. Tampoco podrá observar las partidas en las que participes. Las partidas que ya comparten continúan.
+
+Reportar: puedes reportar un perfil, mensaje de chat o sala. Selecciona Reportar, elige un motivo y, si quieres, añade detalles. Los reportes son privados para ambas partes: la otra persona no sabrá quién la reportó y tú no verás el resultado.
+
+Las publicaciones de la comunidad tienen los mismos controles de bloqueo y reporte para cuando la conversación sale del tablero.
+
+### ¿Cómo envías un mensaje a un amigo?​
+
+Abre Amigos, pulsa Mensaje en la fila de esa persona y salúdala. Solo los amigos pueden enviarse mensajes. La conversación queda entre ustedes dos; si cualquiera bloquea al otro, se cierra.
+
+### ¿Puedes descargar tus datos?​
+
+Sí. En Ajustes → Tus datos, Descargar mis datos te entrega un archivo con todo lo vinculado a tu cuenta: perfil, ajustes, estadísticas, monedas, colección, insignias, historial de planes y pagos, amigos, bloqueos, partidas y mensajes al equipo.
+
+Rent Party cuenta el uso anónimo del juego para mejorarlo. Los detalles están en la Política de privacidad.
+
+Privacidad y términos en estas guías reúne las respuestas sobre la cuenta y los datos de juego.
+
+### ¿Cómo eliminas tu cuenta?​
+
+Desde Ajustes o la página Eliminar cuenta. Confirmas con Google; la cuenta se borra de inmediato y no se puede recuperar. Te enviamos un correo al terminar. Si quieres conservar tus datos, descárgalos primero.
+
+- Se borra de inmediato: perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de retos diarios, suscripciones push, grabaciones de voz y recuentos de uso de IA. Un plan pagado termina con la cuenta.
+
+- Permanece: en partidas en línea terminadas, tu puesto pasa a llamarse «Antiguo jugador». Los registros de pago se conservan solo durante el tiempo exigido por la legislación fiscal, sin datos de juego. Los reportes hechos por ti o sobre ti conservan un identificador anónimo. Un resumen que solicitaste permanece con la partida para el resto de la mesa, sin vincularte a ti.
+
+Si participas en una partida en línea activa o pausada, se considera que la abandonaste y el resto sigue jugando. Si eres titular de un plan Familiar, asigna antes la titularidad a otro miembro. De lo contrario, el plan termina con tu cuenta y sus integrantes vuelven a sus propios planes.
+
+La página Eliminar cuenta enumera todos los datos borrados y los que permanecen.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Comunidad
+
+[https://rentparty-docs.aoneahsan.com/es/community](https://rentparty-docs.aoneahsan.com/es/community)
+
+Publicaciones de la comunidad de Rent Party. Cómo escribir, elegir quién ve una publicación, reaccionar y comentar, reportar o bloquear, y qué hacer si una publicación no se envía.
+
+En esta página
+Comunidad
+La comunidad reúne historias de noches de juego, pedidos de revancha y algún consejo de construcción de las personas con quienes juegas.
+
+### ¿Cómo publicas algo?​
+
+En Escribir una publicación, cuenta cómo fue la partida. Puedes usar negritas, cursivas y listas, y enlazar una partida o un registro de mesa. Elige quién podrá verlo y luego toca Publicar.
+
+Hay un límite de caracteres; el cuadro los cuenta mientras escribes.
+
+### ¿Quién ve tu publicación?​
+
+Lo eliges en cada publicación:
+
+Quién la veQué significaAmigosTus amigos, en su pestaña Amigos.TodosTodas las personas de Rent Party, en la pestaña Todos.
+
+Cada publicación muestra a qué grupo se envió.
+
+### ¿Cómo funcionan los «Me gusta» y los comentarios?​
+
+Elige Me gusta en una publicación. Con Comentar puedes leer los comentarios y escribir el tuyo; después toca Responder.
+
+Puedes eliminar tus publicaciones y comentarios. Si borras una publicación, aparece Deshacer.
+
+### ¿Cómo reportas una publicación o bloqueas a alguien?​
+
+Abre el menú de la publicación con el botón Más y elige:
+
+- Reportar si una publicación o un comentario incumple las Condiciones. Elige un motivo y añade detalles si quieres.
+
+- Bloquear para impedir que aparezcan aquí las publicaciones de una persona. La opción muestra su nombre.
+
+Si el equipo oculta una de tus publicaciones, verás el motivo en ella y solo tú podrás verla.
+
+### ¿Por qué no se publicó tu mensaje?​
+
+El texto queda en el cuadro y debajo aparece el motivo:
+
+Lo que vesQué significaHas publicado mucho durante esta hora.Hay un límite por hora para publicaciones y comentarios. Vuelve a intentarlo más tarde.No se publicó. Prueba otras palabras.El texto contiene una palabra que Rent Party no admite.Las publicaciones y los comentarios están desactivados mientras tu chat esté silenciado.El silencio también cubre las publicaciones hasta la fecha indicada.No puedes publicar mientras tu cuenta esté suspendida.Una cuenta suspendida no puede publicar.Esa publicación ya no está aquí.Se eliminó mientras escribías.
+
+Amigos, bloqueos y reportes explica cómo bloquear y reportar en otras partes del juego.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Planes y precios
+
+[https://rentparty-docs.aoneahsan.com/es/plans-and-pricing](https://rentparty-docs.aoneahsan.com/es/plans-and-pricing)
+
+Rent Party se puede jugar gratis de principio a fin. Qué añaden Pro y Familiar, cómo comprar un plan, cuándo comienza y termina, y cómo ganar meses de Pro al invitar amigos.
+
+En esta página
+Planes y precios
+El plan Gratis incluye el juego completo: todos los modos y todas las reglas de la casa. Pro y Familiar aumentan los límites de los servicios que nos cuesta mantener, incluida la capacidad de IA. También elevan el nivel de las funciones de IA. Las diferencias entre planes son límites o niveles de IA; ninguna función del juego queda reservada a un plan.
+
+La página de precios muestra los importes y límites vigentes, con la fecha en que se establecieron.
+
+### ¿Rent Party es gratis?​
+
+Sí. Puedes jugar de principio a fin con el plan Gratis. Pro y Familiar aumentan límites, como la cantidad de partidas en línea simultáneas, y elevan el nivel de IA.
+
+### ¿Qué planes hay?​
+
+PlanPrecioEn pocas palabrasGratisSin costoTodo el juego, de principio a fin, con IA de nivel Spark.ProMensualLímites más altos para ti, con IA Pulse y después Surge.FamiliarMensual, por puestoLos límites más altos para todas las personas del plan, con IA Surge.
+
+Compara los planes para ver los precios actuales.
+
+### ¿Qué añaden Pro y Familiar?​
+
+Límites más altos y un nivel de IA superior. Puedes mantener más partidas en vivo y partidas de varios días a la vez, guardar más partidas en la nube, conservar más repeticiones durante más tiempo, admitir más espectadores en las partidas que organizas y usar más las funciones de IA. La página de precios compara estos límites:
+
+- Partidas en línea en vivo al mismo tiempo
+
+- Partidas de varios días al mismo tiempo
+
+- Espacios para guardar partidas en la nube
+
+- Repeticiones guardadas
+
+- Tiempo de conservación de las repeticiones
+
+- Espectadores por partida que organizas
+
+- Amigos
+
+- Nivel de IA
+
+- Preguntas diarias al asistente de ayuda
+
+- Resúmenes de partidas al mes
+
+- Análisis de intercambios al día
+
+- Frases nuevas en la mesa por partida (por día en partidas locales)
+
+- Grabaciones de voz al mes
+
+- Meses pagados consecutivos para alcanzar Surge
+
+Ningún plan incluye fichas, tableros, diseños de dados, marcos ni personajes CPU. En todos los planes, las apariencias se consiguen con monedas.
+
+### ¿Qué significan los niveles de IA?​
+
+El nivel determina cuánto análisis se dedica a las respuestas de ayuda, los resúmenes y la evaluación de intercambios. Gratis usa Spark. Pro usa Pulse y pasa a Surge después de cierta cantidad de meses pagados consecutivos, indicada en la página de precios. Familiar da Surge a todos sus integrantes.
+
+Funciones de IA y voz explica cada nivel y cómo Pro llega a Surge.
+
+### ¿Cómo funciona el plan Familiar?​
+
+Familiar se paga por puesto, incluido el tuyo. La página de precios indica cuántos puestos admite. Quien compra el plan envía invitaciones por correo a los demás miembros. Cada persona inicia sesión con su propia cuenta de Rent Party y recibe los límites de Familiar.
+
+### ¿Cómo compras un plan?​
+
+Desde la página de precios del sitio web de Rent Party. Hay dos formas de pagar y el proceso de compra indica cuáles tienes disponibles.
+
+- Con tarjeta. Elige Pagar con tarjeta. Pagas en la página de nuestro socio de pagos, que te envía una confirmación por correo. El plan empieza cuando se procesa el pago.
+
+- Con un pago que registras. Si se ofrece esta opción, haces el pago por otro medio y lo registras allí con su referencia. El equipo revisa manualmente el pago registrado. Tu plan empieza el día en que se confirma. Te enviamos un correo cuando entra en revisión y otro al confirmarlo.
+
+Los planes solo se venden en el sitio web de Rent Party. La aplicación de Android muestra tu plan, pero no vende planes. Una vez activado, funciona en todos los dispositivos donde inicies sesión, incluida la aplicación de Android.
+
+Los planes no se renuevan automáticamente. La sección «¿Cómo compras un plan?» de los Términos explica el proceso completo.
+
+### ¿Cuándo empieza un plan?​
+
+Cuando se procesa el pago con tarjeta. Si registras un pago, empieza cuando el equipo de Rent Party lo confirma manualmente. En ambos casos, el correo de confirmación indica la fecha de finalización: un mes por cada mes pagado. Si no se confirma un pago registrado, tu plan sigue igual y te enviamos un correo. Escríbenos desde Ayuda si no recibes ninguno.
+
+### ¿Qué ocurre cuando termina un plan?​
+
+Tu cuenta vuelve a Gratis y te avisamos antes por correo. No se borra nada al cambiar de plan. Las partidas en línea ya iniciadas pueden terminarse; los límites de Gratis solo impiden iniciar otras nuevas. Las partidas guardadas en la nube y las repeticiones que superen los espacios de Gratis quedan en modo de solo lectura hasta que un plan vuelva a cubrirlas. Cada repetición conserva la fecha de caducidad que ya tenía.
+
+### ¿Puedes conseguir Pro sin pagar?​
+
+Sí. Las invitaciones confirmadas a amigos te dan meses de Pro, hasta un máximo dentro de cualquier período de 365 días. La página de precios muestra los límites actuales. Cada invitación también da monedas y una insignia. Cuenta cuando tu amigo tiene una cuenta y confirma su correo. Si ya tienes Pro o Familiar, la recompensa prolonga tu plan.
+
+Empieza con Gratis y elige Pro cuando necesites más espacio. Compara los planes.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Funciones de IA y voz
+
+[https://rentparty-docs.aoneahsan.com/es/ai-features](https://rentparty-docs.aoneahsan.com/es/ai-features)
+
+Asistente de ayuda, resúmenes de partidas, análisis de intercambios, charlas en la mesa y grabaciones de voz en Rent Party: cómo funcionan, qué datos envían y cuáles son sus límites.
+
+En esta página
+Funciones de IA y voz
+¿Te atascaste con una regla en medio de un intercambio? ¿Te preguntas en qué momento se te escapó la partida de anoche? Las funciones de IA de Rent Party sirven para eso. Cada una funciona solo cuando pulsas su botón o la activas. El juego se juega igual sin ellas.
+
+Los personajes CPU siguen las reglas del juego independientemente de lo que configures. Las frases nuevas cambian lo que dicen, nunca cómo juegan.
+
+### ¿Cuáles son las funciones de IA?​
+
+Hay cinco: asistente de ayuda, resúmenes de partidas, análisis de intercambios, frases nuevas en la mesa y grabaciones de voz. Todas esperan a que tú las uses.
+
+FunciónDónde estáQué recibesAsistente de ayudaHacer una pregunta en Ayuda o en el menú de pausa de una partidaUna respuesta basada en estas guías y la página de Ayuda, con enlaces a las páginas consultadas.Resumen de partidaEscribir el resumen, bajo Cómo fue, en los resultados o la repetición de una partida en línea terminadaUn relato breve, igual para todos los participantes.Análisis de intercambioAnalizar este intercambio en la ventana de negociaciónQué cambia en los grupos de color, alquileres y billetes, con una recomendación.Frases nuevas en la mesaFrases nuevas para cada partida en AjustesFrases de los personajes CPU escritas para esa partida.Grabaciones de vozPreguntar por voz en Ayuda, el micrófono en el teléfono o Decir tu oferta en la ventana de negociaciónUna pregunta, un mensaje al equipo o una oferta de intercambio que revisas antes de enviar.
+
+### ¿Cómo funciona el asistente de ayuda?​
+
+Responde únicamente a partir de las guías de Rent Party y la página de Ayuda. Debajo de cada respuesta, De estas páginas indica qué páginas usó para que puedas comprobarlas. Una respuesta aún puede equivocarse; la página citada es la referencia.
+
+En Ayuda, selecciona Hacer una pregunta. Durante una partida, el menú de pausa tiene el mismo botón. Escribe tu pregunta o elige un ejemplo como «¿Cómo salgo de la cárcel?». Pregunta como lo harías a un amigo de la mesa.
+
+Si ninguna página responde, el asistente te lo dice y ofrece Escribir al equipo. Esa consulta no cuenta para tu límite diario. ¿Cómo contacto al equipo? explica qué información incluir.
+
+### ¿Cómo funcionan los resúmenes?​
+
+Un resumen cuenta brevemente una partida en línea terminada: quién ganó, cuántas rondas duró y lo reñida que estuvo. Si jugaste, encontrarás Cómo fue en los resultados y en la repetición, justo debajo de la primera tarjeta. Selecciona Escribir el resumen.
+
+Se escribe una sola vez a partir de los movimientos. Todos los que ocuparon un puesto leen el mismo texto. Solo a quien lo solicita se le descuenta uno de su límite mensual. Leer un resumen ya escrito no consume nada, así que nadie tiene que adelantarse a los demás y todos pueden volver a verlo antes de la revancha.
+
+Los resúmenes requieren una partida en línea. No se generan para partidas en un dispositivo ni para invitados. Permanecen con la partida.
+
+### ¿Cómo funciona el análisis de intercambios?​
+
+Prepara una oferta en la ventana de negociación y elige Analizar este intercambio. El juego calcula:
+
+- qué grupos de color completa o divide cada persona;
+
+- los alquileres de los títulos intercambiados;
+
+- cuántos billetes tendrá cada una después.
+
+Nuestro servicio de escritura convierte esos datos en una recomendación breve, por ejemplo: «Con esto, Maya completa un grupo y se duplica el alquiler de sus calles sin construir. Pide más billetes o conserva ese título».
+
+Es solo una recomendación. Tú decides la oferta, y puedes enviarla sin leer el análisis. Primero añade algo a uno de los lados: una oferta vacía no tiene nada que analizar.
+
+### ¿Cómo funcionan las charlas en la mesa?​
+
+Los personajes CPU hablan cuando sucede algo: una compra, un alquiler, un intercambio o una visita a la cárcel. Si caes en la calle de Bea, te lo hará saber: «¿Caíste en mi calle? Qué gusto».
+
+En Ajustes → Apariencia hay tres controles:
+
+ControlEstado inicialQué haceLos personajes CPU hablan en voz altaActivadoUna voz del navegador o teléfono lee sus frases; cada personaje tiene su tono y ritmo.Mostrar sus frasesActivadoMuestra un globo junto al puesto del personaje durante unos tres segundos.Frases nuevas para cada partidaDesactivadoNuestro servicio de escritura crea frases para esa partida. Si está desactivado, los personajes usan las frases guardadas en tu dispositivo.
+
+Desactiva los dos primeros si prefieres que jueguen en silencio. Durante una partida, Voces CPU en el menú de pausa apaga la voz sin que tengas que salir de la mesa. Si inicias sesión, tus ajustes se aplican en todos tus dispositivos. Si el navegador o teléfono no dispone de voz, verás los globos sin sonido.
+
+La primera vez que juegas contra personajes CPU en un dispositivo, una tarjeta junto a la mesa ofrece frases nuevas. Elige Activar o Ahora no; puedes cambiarlo en Ajustes. Las frases tienen un límite por partida, contado por día en las partidas locales y contra la CPU. Cuando se agotan, los personajes vuelven a sus frases guardadas.
+
+Conoce a los seis rivales en Personajes CPU.
+
+### ¿Cómo funcionan las grabaciones de voz?​
+
+Habla en lugar de escribir. En Ayuda, selecciona Preguntar por voz. En un teléfono, el botón redondo del micrófono aparece abajo a la derecha en Inicio, Partidas y Ayuda. En la ventana de negociación, elige Decir tu oferta.
+
+Pulsa Iniciar y habla durante un máximo de dos minutos. La primera vez, el navegador o teléfono pedirá permiso para usar el micrófono. Rent Party escucha únicamente mientras la pantalla muestra Grabando y deja de usar el micrófono cuando te detienes.
+
+Selecciona Detener y revisar. La grabación se convierte en una de estas opciones:
+
+- una pregunta para el asistente de ayuda;
+
+- un mensaje al equipo con su tema; si eres invitado, añades tu correo para que puedan responderte;
+
+- una oferta de intercambio que se abre para que puedas modificarla.
+
+Nada se envía hasta que pulses el botón correspondiente.
+
+¿Prefieres escribir? Si el micrófono está bloqueado o la grabación falla, Escribir en su lugar abre la versión escrita.
+
+### ¿Se conservan las grabaciones?​
+
+No por mucho tiempo. Bajo Lo que escuchamos, Borrar esta grabación la elimina de inmediato. Si no la borras, la grabación, el texto reconocido y el resultado se eliminan en un máximo de 24 horas. Los demás jugadores nunca la escuchan ni ven su texto. Consulta qué sucede con una grabación de voz en la página de privacidad.
+
+### ¿Qué datos envía cada función?​
+
+Solo los que necesita, y solo cuando la usas. Nuestro servidor envía las solicitudes; tu dispositivo no las envía directamente. Por eso no incluyen tu nombre, correo ni el identificador aleatorio de tu cuenta.
+
+- Asistente de ayuda: tu pregunta y el texto de las guías más cercanas al tema.
+
+- Resumen: resultados como puesto, patrimonio neto y alquileres pagados o cobrados. Los puestos se llaman «Jugador 1», «Jugador 2» o por el nombre del personaje CPU; nunca se envía un nombre de pantalla.
+
+- Análisis de intercambio: lo incluido en la oferta y los billetes de ambas partes antes y después. Nada de dados ni mazos.
+
+- Frases nuevas: nombres y descripciones breves de los personajes, y qué ocurrió y en qué puesto en cada momento. Sin cantidades ni nombres de jugadores.
+
+- Grabación de voz: el audio llega a nuestro servicio de transcripción. Después, lo que este reconoció, lo que reconoció el navegador y la página donde grabaste llegan al servicio de escritura. En el sitio web, donde las palabras aparecen mientras hablas, también escucha el servicio de voz del navegador. La aplicación de Android no utiliza ese servicio.
+
+Hasta que se borra, la grabación permanece como archivo privado en nuestro servicio de archivos y correo. Las frases leídas en voz alta usan una voz del dispositivo: no se envía nada para leerlas. Si no hay voz disponible, se muestran los globos sin sonido.
+
+No conservamos tu pregunta, la respuesta ni el análisis de un intercambio. El resumen permanece con la partida. La página de privacidad identifica los servicios y los datos enviados: ¿Qué datos envían las funciones de IA y adónde?. Privacidad y términos resume esa página.
+
+### ¿Cuáles son los niveles de IA?​
+
+Spark, Pulse y Surge son los tres niveles. Determinan cuánto análisis se dedica a respuestas de ayuda, resúmenes e intercambios. Spark es rápido; Pulse profundiza más; Surge, todavía más.
+
+PlanNivel de IAInvitado o GratisSparkProPulse; después Surge, tras cierta cantidad de meses pagados consecutivos, indicada en la página de precios.FamiliarSurge
+
+Con Pro, solo los meses pagados cuentan para llegar a Surge; los meses ganados por invitaciones no. Si dejas de pagar un mes, la cuenta vuelve a empezar, aunque una pausa breve entre meses pagados conserva la racha. La página de tu plan muestra tu situación.
+
+El nivel es el máximo disponible para tu plan. Si hay menos crédito de IA, las funciones pueden funcionar temporalmente en un nivel inferior. Planes y precios explica los planes.
+
+### ¿Cuánto puedes usar cada función?​
+
+Todos los planes incluyen cierta cantidad de usos; Pro y Familiar incluyen más. Consulta los números actuales en Precios y tu consumo en la página de tu plan.
+
+FunciónSe cuenta porPreguntas al asistenteDíaResúmenes de partidasMesAnálisis de intercambiosDíaFrases nuevas en la mesaPartida; por día en partidas locales y contra la CPUGrabaciones de vozMes
+
+Los días y meses se calculan en UTC; podrías recibir nuevas preguntas a una hora distinta de la medianoche local. La pantalla indica cuándo.
+
+Al agotarse un límite, esa función espera al próximo día, mes o partida. El resto sigue funcionando: puedes leer las guías, enviar tu oferta y escribir en lugar de grabar. Una pregunta que las guías no cubren no cuenta. Tampoco una solicitud que vuelve sin resultado.
+
+### ¿Pueden usarlas los invitados?​
+
+Sí, todas excepto los resúmenes, en nivel Spark. Sus límites se basan en el plan Gratis y se renuevan cada día. Cada pantalla muestra cuánto queda hoy.
+
+Antes de cada solicitud se hace una comprobación rápida para confirmar que eres una persona. La página de privacidad explica qué conserva Rent Party cuando un invitado usa estas funciones.
+
+### ¿Qué pasa cuando la IA descansa?​
+
+Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No se cobra nada mientras tanto y cada pantalla indica cuándo vuelve el crédito. El juego continúa:
+
+- el asistente te dirige a las guías y al equipo;
+
+- el resumen espera, porque se conservan los movimientos;
+
+- tu oferta de intercambio se envía sin análisis;
+
+- las grabaciones esperan, pero puedes escribir;
+
+- los personajes CPU usan sus frases guardadas.
+
+### ¿Cómo apagas las voces CPU?​
+
+Desactiva Los personajes CPU hablan en voz alta en Ajustes → Apariencia o Voces CPU en el menú de pausa. Los otros dos controles de charlas están junto al primero. El asistente, los resúmenes, los análisis y la voz no tienen interruptor: cada función se ejecuta solo cuando pulsas su botón.
+
+Para bloquear el micrófono, quita el permiso de Rent Party en los ajustes de tu teléfono o navegador. La página de permisos explica cuándo se utiliza.
+
+¿Tienes una pregunta ahora? Consulta al asistente de ayuda.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Hora de actualizar
+
+[https://rentparty-docs.aoneahsan.com/es/new-versions](https://rentparty-docs.aoneahsan.com/es/new-versions)
+
+Actualiza ahora o Rent Party te lo pedirá la próxima vez que lo abras. Tus partidas están guardadas y podrás seguir donde las dejaste.
+
+En esta página
+Hora de actualizar
+Actualiza ahora o Rent Party te lo pedirá la próxima vez que lo abras.
+
+### Actualizar Rent Party​
+
+Actualiza ahora o Rent Party te lo pedirá la próxima vez que lo abras.
+
+### Hora de una nueva versión​
+
+Ya necesitas la versión de la que te avisamos. Actualiza para seguir jugando.
+
+Esta actualización no puede esperar. Actualiza Rent Party para continuar.
+
+Tus partidas están guardadas. Podrás retomarlas donde las dejaste.
+
+### Abrir Google Play​
+
+La actualización no terminó. Vuelve a intentarlo o consigue la nueva versión desde la tienda.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Ayuda y preguntas frecuentes
+
+[https://rentparty-docs.aoneahsan.com/es/help](https://rentparty-docs.aoneahsan.com/es/help)
+
+Respuestas sobre inicio de sesión, partidas guardadas, cambio de dispositivo, pausas, compra de planes, avisos, eliminación de cuentas y reportes, y cómo contactar al equipo de Rent Party.
+
+En esta página
+Ayuda y preguntas frecuentes
+Respuestas rápidas a las preguntas más frecuentes. Si aún necesitas ayuda, consulta al asistente en la página Ayuda, por escrito o en voz alta, o escribe al equipo.
+
+Las cifras de esta página
+Corresponden a la configuración actual del juego. La página Ayuda del juego siempre muestra la versión más reciente.
+
+### ¿Cómo inicio sesión?​
+
+Selecciona Iniciar sesión y elige tu cuenta de Google. Es la única forma de entrar; no hay una contraseña de Rent Party que debas recordar.
+
+### ¿Dónde se guardan mis partidas?​
+
+Las partidas en línea permanecen en nuestro servidor y acompañan a tu cuenta. Las partidas locales y contra la CPU se guardan en tu dispositivo después de cada movimiento. Si inicias sesión, también puedes guardarlas en la nube. Al borrar los datos del sitio en el navegador o desinstalar la aplicación, se pierden las partidas guardadas únicamente en ese dispositivo. Las copias en la nube no se ven afectadas.
+
+### ¿Puedo cambiar de dispositivo?​
+
+Sí. Inicia sesión con la misma cuenta de Google y encontrarás tus partidas en línea, copias en la nube, monedas y colección. Una partida guardada solo en un dispositivo permanece allí.
+
+### La partida en línea está pausada. ¿Cómo seguimos?​
+
+Ábrela desde Partidas y pulsa Estoy listo. El juego se reanuda cuando toda la mesa esté lista. Tras 14 días de pausa, quienes estén listos pueden iniciar una última convocatoria de 48 horas; quien siga sin estar listo al terminar pierde por abandono. Si nadie inicia la convocatoria, la partida se cierra sin clasificación después de 21 días. Pausar una partida explica todos los detalles.
+
+### ¿Cómo compro Pro o Familiar?​
+
+Desde Precios en el sitio web. Un pago con tarjeta se aplica al procesarse. El equipo revisa manualmente los pagos que registras y el plan empieza cuando los confirma. Te enviamos un correo al entrar en revisión y otro al confirmarlo. Planes y precios explica ambas opciones.
+
+### ¿Por qué no recibí el aviso de mi turno?​
+
+Para recibir una notificación push, debes permitirla en el dispositivo y activarla en Ajustes. Si estás en horario de descanso, espera hasta que termine. Todos los avisos llegan igualmente a tu Bandeja de entrada: revísala primero. Los avisos de partidas no se envían por correo.
+
+### ¿Cómo elimino mi cuenta?​
+
+Desde Ajustes o la página Eliminar cuenta. Confirmas con Google; la cuenta se borra inmediatamente y no se puede recuperar. Te enviamos un correo al terminar. Esa página enumera los datos borrados y los que permanecen.
+
+### ¿Cómo reporto a alguien?​
+
+Puedes reportar un perfil, mensaje de chat o sala. Selecciona Reportar, elige un motivo y añade detalles si quieres. El reporte es privado para ambas partes: la otra persona no sabrá quién la reportó y tú no verás el resultado. También puedes bloquearla desde su perfil.
+
+### ¿Hay una aplicación?​
+
+Sí, para Android: Rent Party en Google Play. También funciona en navegadores actuales de teléfonos, tabletas y computadoras, incluidos iPhone y iPad. Es el mismo juego, la misma cuenta y la misma mesa en todas partes. La única diferencia es que los planes se compran en el sitio web y la aplicación muestra el que tienes.
+
+La página de aplicaciones reúne los enlaces del navegador y la tienda. Si Rent Party solicita una versión nueva, Nuevas versiones explica el aviso y el botón de actualización.
+
+### ¿Puedo hacerle una pregunta al juego?​
+
+Sí. En Ayuda, selecciona Hacer una pregunta. También está en el menú de pausa de una partida. El asistente responde solo a partir de estas guías y la página Ayuda, e indica qué páginas consultó para que puedas comprobarlas. Si prefieres hablar, elige Preguntar por voz, di tu pregunta y revisa el texto antes de enviarla. Funciones de IA y voz explica más.
+
+### ¿Cómo contacto al equipo?​
+
+Cuéntanos qué pasó o qué te gustaría ver. El formulario de Ayuda llega directamente al equipo de Rent Party. Elige un tema: Mi cuenta, Algo no funciona, Pregunta sobre el juego, Una idea, Planes y pagos u Otro asunto.
+
+También puedes hablar. En Ayuda, selecciona Preguntar por voz y cuéntanos tu mensaje. Revisarás el texto antes de enviar nada; la grabación se borra en un máximo de 24 horas.
+
+Si escribes por un pago o error, incluye la referencia del correo o la pantalla de error. Si iniciaste sesión, recibirás la respuesta en tu Bandeja de entrada y por correo.
+
+¿Encontraste un error en estas guías? Abre un issue en el repositorio de documentación.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Privacidad y términos
+
+[https://rentparty-docs.aoneahsan.com/es/privacy-and-terms](https://rentparty-docs.aoneahsan.com/es/privacy-and-terms)
+
+Qué cubren la política de privacidad, los términos, los permisos y la página de eliminación de cuenta de Rent Party, con enlaces a las páginas aplicables del juego.
+
+En esta página
+Privacidad y términos
+Estas son guías breves sobre las páginas legales del juego, no las páginas legales mismas. Las que se encuentran en rentparty.aoneahsan.com son las aplicables; cada una muestra su última fecha de actualización.
+
+### Privacidad​
+
+No vendemos tus datos personales. Puedes eliminar tu cuenta desde Ajustes cuando quieras. La página de privacidad explica qué datos conserva Rent Party, por qué, qué servicios ayudan a operar el juego, durante cuánto tiempo se guardan y cómo puedes cambiarlos.
+
+Algunas respuestas que encontrarás allí:
+
+- Rent Party no muestra anuncios de terceros. Un panel pequeño puede promocionar otras aplicaciones del equipo.
+
+- Las partidas locales y contra personajes CPU se guardan solo en tu dispositivo. El equipo nunca recibe esas partidas guardadas.
+
+- Rent Party es para personas de 13 años o más y el contenido del juego es apto para la familia.
+
+- Las grabaciones de voz y el texto reconocido se borran en un máximo de 24 horas, o de inmediato desde la pantalla de grabación. Los demás jugadores nunca las oyen.
+
+- Las publicaciones de la comunidad solo llegan a quienes las compartes. Una publicación o comentario que eliminas desaparece definitivamente 30 días después. En Ajustes decides si apareces en En línea ahora.
+
+- Las funciones de IA envían solo los datos que necesitan y solo cuando las usas. La página de privacidad detalla qué envía cada función y adónde; Funciones de IA y voz lo resume.
+
+Lee la política de privacidad.
+
+### Términos​
+
+Los términos son las reglas para usar Rent Party tanto en rentparty.aoneahsan.com como en la aplicación de Android. Al jugar, los aceptas. Explican:
+
+- quién puede usar Rent Party;
+
+- qué es gratis, qué añaden los planes y cómo se compran un plan y un plan Familiar;
+
+- qué sucede cuando termina un plan;
+
+- qué valor tienen los billetes y las monedas, y qué dan las invitaciones a amigos;
+
+- cómo funcionan las funciones de IA y qué incluye cada plan;
+
+- juego limpio, abandono de partidas y turnos perdidos;
+
+- qué se permite en nombres, salas, chat y publicaciones de la comunidad, y cómo funcionan los reportes y bloqueos;
+
+- qué sucede si alguien incumple las reglas;
+
+- quién es dueño del juego y si este puede cambiar o quedar fuera de servicio;
+
+- quién es responsable si algo sale mal y qué legislación se aplica;
+
+- cómo se te avisará de los cambios y cómo contactar al equipo.
+
+Lee los términos.
+
+### Permisos​
+
+Rent Party pide permiso para notificaciones, micrófono y cámara solo después de que eliges una función que lo requiere. Activa las alertas para que se soliciten las notificaciones. Pulsa Iniciar para grabar o Micrófono en la mesa para que se solicite el micrófono. Toca Escanear código al entrar a una sala para que se solicite la cámara; también puedes escribir el código. Al cerrar el escáner, la cámara se detiene.
+
+La página de permisos enumera los que usan la aplicación de Android y el sitio web, para qué sirven, cuándo se solicitan y qué pasa si los rechazas. Consulta los permisos.
+
+### Eliminar tu cuenta​
+
+Puedes borrar tu cuenta de Rent Party cuando quieras desde Ajustes, en el sitio web o en Android. La eliminación es inmediata e irreversible. La página Eliminar cuenta indica qué se borra de inmediato y qué permanece; Tu cuenta lo resume.
+
+Abre la página Eliminar cuenta.
+
+### ¿Cómo contactas al equipo?​
+
+Para solicitudes sobre privacidad o asuntos legales, escribe a la dirección indicada en la página de privacidad. Para todo lo demás, contáctanos desde Ayuda.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## ¿Quién creó Rent Party?
+
+[https://rentparty-docs.aoneahsan.com/es/about-developer](https://rentparty-docs.aoneahsan.com/es/about-developer)
+
+Ahsan Mahmood y el equipo de Zaions crearon Rent Party para las noches de juego en familia y con amigos.
+
+En esta página
+¿Quién creó Rent Party?
+
+Ahsan creó Rent Party para esas noches con familia y amigos que terminan entre risas. El equipo de Zaions preparó la mesa, las calles y el camino de vuelta a una partida sin terminar.
+
+Visita el portafolio de Ahsan · Conoce Zaions
+
+### ¿Por qué este juego?​
+
+Juega con amigos en una Mesa clasificatoria o amistosa, pasa un celular de mano en mano o enfréntate a un personaje CPU. Elige el aspecto de tu tablero, escrituras y avatar. Lo importante es la compañía alrededor de la mesa.
+
+### ¿Cómo nació?​
+
+- 6 de octubre de 2026: abrió el juego en la web.
+
+- 20 de noviembre de 2026: se verificó la ficha de Android en Google Play.
+
+Las mesas en línea, las ediciones de ciudades y las partidas guardadas crecieron alrededor de una misma promesa: una noche juntos puede esperar hasta el siguiente turno.
+
+### ¿Qué construyó el equipo?​
+
+Rent Party tiene tableros, escrituras, personajes y un ritmo de noche de juego propios. Una mesa puede jugarse en línea durante varios días o alrededor de un dispositivo en una sola sesión. Las reglas y las opciones de cuenta están en esta documentación para que consultes un detalle sin abandonar la partida.
+
+### ¿Dónde más puedes encontrar a Ahsan y Zaions?​
+
+Ver todos los productos de Zaions · Proyectos de Ahsan · GitHub · LinkedIn
+
+### ¿Necesitas ayuda en la mesa?​
+
+Pide ayuda al equipo de Rent Party.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Consigue Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/apps](https://rentparty-docs.aoneahsan.com/es/apps)
+
+Todos los lugares donde ya está Rent Party — el juego en el navegador, la aplicación Android en Google Play y esta documentación.
+
+Consigue Rent Party
+La noche de juego funciona en tu navegador o en la aplicación Android. Ten las reglas a una pestaña de distancia.
+
+Rent Party web app
+
+### In your browser
+Play online with friends, pass one phone around the couch, or take on the CPU characters. It installs to your home screen too.
+Start a game
+
+## Cómo jugar Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/how-to-play](https://rentparty-docs.aoneahsan.com/es/how-to-play)
+
+Las reglas del juego de compraventa de propiedades, aplicadas por ti: subastas, alquileres, construcciones, hipotecas, cárcel, bancarrota, reglas de la casa, personajes CPU y pausas para terminar días después.
+
+### 📄️Las reglas
+Cómo se juega una partida de Rent Party, paso a paso: turnos, compras, subastas, alquileres, cárcel, cartas, construcciones, intercambios, hipotecas, bancarrota y victoria.
+
+## Las reglas
+
+[https://rentparty-docs.aoneahsan.com/es/how-to-play/rules](https://rentparty-docs.aoneahsan.com/es/how-to-play/rules)
+
+Cómo se juega una partida de Rent Party, paso a paso: turnos, compras, subastas, alquileres, cárcel, cartas, construcciones, intercambios, hipotecas, bancarrota y victoria.
+
+En esta página
+Las reglas
+Tiras dos dados, compras las calles sin dueño donde caes, negocias para completar grupos de color y construyes casas y hoteles que aumentan el alquiler. El juego se encarga del banco y puedes pausar la partida para retomarla otra noche. Gana la última persona que no quede en bancarrota.
+
+Las cifras de esta página
+Corresponden a la configuración actual. La página Cómo jugar dentro del juego siempre muestra la versión más reciente.
+
+### ¿Rent Party usa las reglas clásicas?​
+
+Sí. Las compras, subastas, alquileres, construcciones, hipotecas, cárcel y bancarrota siguen las reglas clásicas del juego de compraventa de propiedades. Antes de empezar puedes activar reglas de la casa.
+
+Esta vez nadie tiene que encargarse del banco.
+
+Algunos nombres son propios del juego. Nombres de Rent Party los explica.
+
+### ¿Cómo preparas una partida?​
+
+Elige cómo jugar: en línea con amigos, alrededor de un teléfono o tableta, o contra personajes CPU. Activa las reglas de la casa que quieras antes de la primera tirada.
+
+Pueden jugar de 2 a 8 personas. Cada una empieza con 1500 billetes y elige una ficha. Alguien siempre tiene su favorita.
+
+### ¿Cómo funciona un turno?​
+
+Empieza tirando dos dados. Tu ficha avanza en sentido horario la suma obtenida y la casilla donde se detiene determina lo que sucede.
+
+Cada vez que pasas por Inicio o caes allí, el banco te paga 200 billetes de salario.
+
+Si sacas dobles, vuelves a tirar. Primero completa el movimiento, incluida la decisión de comprar o subastar. Si sacas dobles tres veces en el mismo turno, vas a la cárcel. Tanta suerte no dura.
+
+### ¿Qué sucede al caer en una calle sin dueño?​
+
+Puedes comprarla por el precio impreso en el título o rechazarla para que pase directamente a subasta. Lo mismo ocurre con estaciones y servicios.
+
+Rechazarla no te deja fuera: todavía puedes pujar y quizá comprarla por menos del precio indicado. O ver cómo Priya hace precisamente eso.
+
+### ¿Cómo funciona una subasta?​
+
+Si quien cae en una calle sin dueño no la compra, se subasta de inmediato. Las pujas recorren la mesa desde el siguiente jugador e incluyen a quien la rechazó. Cuando te toque, aumenta la oferta o pasa. Nadie puja dos veces seguidas. La oferta más alta gana cuando la ronda vuelve a quien la hizo.
+
+No puedes ofrecer más billetes de los que tienes. Pasa si el precio se dispara. Si nadie puja, la calle queda en el banco y la próxima persona que caiga allí podrá comprarla o volver a subastarla.
+
+En partidas durante días, las subastas siempre usan pujas selladas: cada persona hace una y gana la más alta. En vivo y en partidas locales, puedes activar las pujas selladas como regla de la casa.
+
+Una calle se ve más atractiva cuando otra persona empieza a pujar por ella.
+
+### ¿Cómo se paga el alquiler?​
+
+Si caes en una calle, estación o servicio de otra persona, le pagas alquiler.
+
+Donde caesQué pagasCalleEl importe del título. Si su dueño tiene todo el grupo de color, se duplica el alquiler de cada calle sin construcciones, aunque otras del grupo sí tengan casas. Las casas y hoteles lo elevan a las cantidades del título.Estación25 billetes si el dueño tiene una; 50 por dos; 100 por tres; 200 por las cuatro.ServicioCuatro veces tu tirada si el dueño tiene uno; diez veces si tiene ambos.Título hipotecadoNada.
+
+Si tiras un 8 y caes en un servicio cuyo dueño tiene los dos, pagas 80 billetes. ¿El dueño está en la cárcel? El alquiler sigue debiéndose.
+
+Maya acaba de caer en una de tus estaciones y tienes las cuatro. Son 200 billetes, Maya.
+
+### ¿Cómo funciona la cárcel?​
+
+Vas a la cárcel al caer en Ve a la cárcel, sacar una carta que te envíe allí o tirar dobles tres veces en un turno.
+
+Puedes salir de tres maneras: pagar 50 billetes, usar un pase de salida o sacar dobles. Si sales tirando dobles, avanzas esa cantidad sin tirada adicional. Tras tres intentos sin dobles, pagas 50 y avanzas. Si está activa la regla Tiempo cumplido, ese tercer fallo te permite salir gratis.
+
+La cárcel detiene tu ficha, pero no tus títulos: sigues cobrando alquileres, construyendo e intercambiando.
+
+Si caes en la cárcel con una tirada normal, solo estás de visita.
+
+### ¿Qué son Golpe de suerte y Correo del barrio?​
+
+Son dos mazos de 16 cartas cada uno. Al caer en sus casillas sacas una carta: puede desplazarte por el tablero, pagarte, cobrarte o exigirte reparaciones por cada casa y hotel que tengas.
+
+Puedes guardar un pase de salida de la cárcel hasta necesitarlo o intercambiarlo.
+
+Algunas cartas son un regalo. Si has construido mucho, la de reparaciones no suele serlo.
+
+### ¿Qué sucede en Plaza Central y las casillas de impuestos?​
+
+Plaza Central es la esquina de descanso: no sucede nada, salvo que esté activa la regla del bote. El Impuesto municipal cuesta 200 billetes y el Impuesto de fiesta, 100.
+
+### ¿Cómo construyes casas y hoteles?​
+
+Consigue todas las calles de un grupo de color y construye de forma equilibrada, una casa cada vez. Un hotel sustituye a cuatro casas.
+
+Compras cada casa al banco por el precio indicado en el título de la calle. Ninguna puede recibir su segunda casa antes de que todas las demás del grupo tengan la primera; lo mismo se aplica a cada casa adicional. Primero crece el vecindario de casas; después llegan los hoteles.
+
+Las estaciones y servicios nunca llevan construcciones.
+
+El banco dispone de 32 casas y 12 hoteles en total. Si se agotan, nadie puede construir. Mantener cuatro casas en cada calle de un grupo también impide que otros las utilicen.
+
+Vender funciona a la inversa: las construcciones vuelven al banco por la mitad de su precio y se retiran de manera equilibrada dentro del grupo.
+
+### ¿Cómo funcionan los intercambios?​
+
+Puedes intercambiar calles, estaciones, servicios, billetes y pases de salida con cualquier persona y en cualquier momento, salvo que esté activa la regla de negociar solo durante tu turno. Haz una oferta; la otra persona puede aceptarla o rechazarla.
+
+Mientras debes un pago, solo puedes negociar para reunir ese dinero.
+
+No puedes intercambiar una calle si alguna del mismo grupo tiene construcciones. Véndelas al banco primero. Los títulos hipotecados sí pueden cambiar de dueño; la sección de hipotecas explica el 10 % que debe pagar quien los recibe.
+
+Los mejores tratos empiezan con esa calle que alguien necesita para completar un grupo de color y con toda la mesa sabiendo cuánto la desea.
+
+### ¿Cómo funcionan las hipotecas?​
+
+Al hipotecar un título, el banco te paga la mitad de su precio impreso. Sigue siendo tuyo, pero no cobra alquiler hasta que lo recuperes. Solo está descansando.
+
+Para recuperarlo pagas la hipoteca más el 10 %: por cada 100 billetes recibidos, devuelves 110. Solo puedes hipotecar una calle si ninguna del grupo tiene construcciones; véndelas primero.
+
+Si se intercambia un título hipotecado, quien lo recibe paga el 10 % inmediatamente.
+
+### ¿Qué pasa si no puedes pagar?​
+
+Primero intentas reunir el dinero vendiendo construcciones al banco por la mitad de su precio o hipotecando títulos. Solo quedas en bancarrota si aun así no alcanza. Lo mismo vale para cualquier otra deuda.
+
+También puedes negociar. Quizá un amigo te dé billetes por un título. Cuenta tus casas antes de darte por vencido.
+
+Si le debes a otro jugador y sigues sin poder pagar, recibe todo lo que te queda. Si debes al banco, tus títulos se subastan. En ambos casos, termina tu participación y el resto sigue jugando.
+
+### ¿Cómo se gana?​
+
+Siendo la última persona que no quedó en bancarrota. Hasta entonces, quien va ganando sigue en juego.
+
+El modo Rápido funciona de otra manera: todos empiezan con dos títulos aleatorios y, tras 20 rondas, gana quien tiene más patrimonio neto. Este se calcula sumando tus billetes, los títulos sin hipotecar a su precio impreso y las construcciones a su costo; los títulos hipotecados cuentan por la mitad.
+
+### ¿Cuánto dura una partida?​
+
+Lo que quiera tu mesa. El modo Rápido termina después de cierta cantidad de rondas y gana la persona más rica. Una partida completa puede durar varias noches, con pausas entre ellas.
+
+Ya nadie tiene que quedarse despierto hasta la una de la madrugada para conocer al ganador. Pausar una partida explica cómo.
+
+¿Quieres saber qué reglas aplica otro juego por ti? Las guías comparativas muestran Rent Party junto a once mesas distintas.
+
+¿Prefieres aprender jugando? Practica contra un personaje CPU.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Reglas de la casa
+
+[https://rentparty-docs.aoneahsan.com/es/how-to-play/house-rules](https://rentparty-docs.aoneahsan.com/es/how-to-play/house-rules)
+
+Los cuatro ajustes predefinidos y todas las reglas que puedes activar antes de una partida de Rent Party, desde el bote en Plaza Central hasta las pujas selladas y el trato rápido.
+
+En esta página
+Reglas de la casa
+Antes de empezar, elige un ajuste predefinido o activa las reglas de la casa una por una. Se configuran en el paso Reglas de la casa al iniciar una partida.
+
+Las cifras de esta página
+Corresponden a la configuración actual del juego. La página Cómo jugar dentro del juego siempre muestra la versión más reciente.
+
+### ¿Qué ajustes predefinidos hay?​
+
+AjusteQué estableceOficialLas reglas clásicas, sin reglas de la casa.Familiar clásicoEl bote, la bonificación por caer en Inicio y los intercambios en cualquier momento.RápidoLa partida corta descrita en Cómo ganar.TorneoEl ajuste Oficial, con límites de tiempo obligatorios para turnos y decisiones.
+
+### ¿Qué reglas de la casa puedes activar?​
+
+ReglaQué haceBoteLos impuestos, las tarifas y todos los pagos de las cartas al banco, incluidas las reparaciones, van al bote. Quien cae en Plaza Central se lleva todo.Bonificación por caer en InicioRecibes 200 billetes adicionales si caes exactamente en Inicio.Intercambios por turnoSolo puedes negociar durante tu turno.Límite de duraciónDespués de cierta cantidad de rondas o minutos, gana quien tenga el mayor patrimonio neto.Sin subastasUna calle que nadie compra permanece en el banco.Dinero inicial y salarioElige tus propias cantidades.Elección de impuesto municipalAl caer en Impuesto municipal, eliges entre pagar 200 billetes o el 10 % de tu patrimonio neto. Debes decidir antes de hacer el cálculo.Pujas selladasPara partidas en vivo y locales, como explica la sección de subastas. Al compartir un dispositivo, cada persona escribe su puja en secreto antes de pasarlo.Trato rápidoTodos empiezan con dos títulos aleatorios del banco.Tiempo cumplidoSi no sacas dobles en tres intentos en la cárcel, sales gratis, sin multa.
+
+Si en tu familia siempre juntaban los impuestos en el centro del tablero y entregaban el dinero a quien caía en la esquina tranquila, el bote es esa regla.
+
+### ¿Qué reglas admite una partida con clasificación?​
+
+Solo las de Oficial o Torneo. Una partida en línea cuenta para tu clasificación cuando todos los puestos los ocupan personas. Juego en línea explica cómo funciona.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Pausar una partida
+
+[https://rentparty-docs.aoneahsan.com/es/how-to-play/pausing](https://rentparty-docs.aoneahsan.com/es/how-to-play/pausing)
+
+Cómo funciona la pausa en Rent Party. Las partidas locales y contra la CPU se detienen en cualquier momento; las partidas en línea requieren el acuerdo de toda la mesa.
+
+En esta página
+Pausar una partida
+Puedes pausar una partida local o contra la CPU cuando quieras y retomarla incluso después de cerrar la aplicación. En línea, la partida se pausa solo si toda la mesa está de acuerdo. Se reanuda cuando todos están listos.
+
+¿Ya sirvieron la cena? Pausa la partida.
+
+Las cifras de esta página
+Corresponden a la configuración actual del juego. La página Cómo jugar dentro del juego siempre muestra la versión más reciente.
+
+### ¿Qué pasa al reanudar?​
+
+Vuelves al mismo turno, a la misma mesa, con cada título en el lugar donde lo dejaste. Si iniciaste sesión, puedes continuar en otro dispositivo.
+
+### ¿Cómo se pausa una partida en línea?​
+
+Selecciona Pedir una pausa. El juego consulta a todas las personas de la mesa porque todas deben estar de acuerdo.
+
+Todos tienen que responder que sí antes de que termine la votación. Un solo Seguir jugando pone fin a la votación. Mientras se vota, la partida continúa. Si no hay acuerdo o se agota el tiempo, la partida sigue.
+
+Cuando todos aceptan, la partida se pausa y tu puesto queda guardado.
+
+### ¿Cómo vuelves a jugar?​
+
+Abre la partida desde Partidas y toca Estoy listo. La partida se reanuda en cuanto todos estén listos.
+
+### ¿Cuánto puede esperar una partida en línea?​
+
+Una partida en línea permanece pausada 14 días, con tu puesto guardado todo ese tiempo. Después, quienes estén listos pueden iniciar una última convocatoria de 48 horas.
+
+Quien siga sin estar listo al terminar ese plazo pierde por abandono; sus títulos se subastan y el resto continúa. Si todos los demás abandonan, ganas la partida.
+
+Si nadie inicia la última convocatoria, la partida se cierra sin clasificación después de 21 días.
+
+### ¿Qué pasa si un amigo sale de la partida?​
+
+Salir de una partida en línea cuenta como abandono, esté pausada o no: sus títulos vuelven al banco y se subastan; el resto de la mesa sigue jugando. Si abandona durante una pausa, sus títulos se subastan al reanudar.
+
+Si necesitas ausentarte, pide una pausa a la mesa. Si alguien simplemente deja de jugar sus turnos, se aplica la regla de turnos perdidos.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Personajes CPU
+
+[https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters](https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters)
+
+Los seis rivales controlados por la computadora en Rent Party, desde Sunny hasta Pip, sus niveles y cómo practicar sin una cuenta.
+
+En esta página
+Personajes CPU
+Son oponentes controlados por la computadora. Cada uno tiene nombre y personalidad, y puedes jugar contra ellos en nivel Fácil, Normal, Difícil o Experto. Empieza por Fácil y sube de nivel cuando quieras.
+
+### ¿Quiénes son tus rivales?​
+
+Todos responden en la mesa, y uno guarda rencor. También puedes escucharlos en voz alta: charlas en la mesa explica cómo activarlas.
+
+RivalCómo juegaNivel idealLo que diceSunnyCompra primero y planea después.Fácil«¿Esa está a la venta? Me la llevo».Captain MossColecciona estaciones como barcos en botellas.Normal«Todos a bordo. Esa estación es mía».LuluTe ofrece cualquier trato, incluso dos veces.Normal«¿Un servicio por tu calle? Última oferta. Creo».Auntie FernCuenta cada billete dos veces. A veces tres.Difícil«Con calma se compra la calle».BeaHornea galletas y construye hoteles.Difícil«¿Caíste en mi calle? Qué gusto».PipJamás olvida una subasta.Experto«Me superaste en la puja. Lo recordaré».
+
+### ¿Cómo juegas contra ellos?​
+
+Al iniciar una partida, elige personajes CPU en el paso Jugadores. Pueden participar hasta cinco, cada uno con la dificultad que elijas y su propia ficha.
+
+No necesitas una cuenta para jugar contra la CPU, pero sí conexión para abrir la partida. El juego guarda el avance en tu dispositivo después de cada movimiento. Si inicias sesión, también ganas monedas.
+
+Puedes pausar una partida contra la CPU en cualquier momento. La práctica esperará mientras consultas las reglas.
+
+Juega una ronda antes de la noche de juegos. Practica contra un personaje CPU.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Nombres de Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/how-to-play/names](https://rentparty-docs.aoneahsan.com/es/how-to-play/names)
+
+Qué significan los términos de Rent Party, desde calles, títulos y estaciones hasta Plaza Central, Golpe de suerte, Correo del barrio, billetes, monedas y los tres tipos de invitación.
+
+En esta página
+Nombres de Rent Party
+Todos los nombres propios del juego, en un solo lugar.
+
+### En el tablero​
+
+Término de Rent PartyQué significacalleUna propiedad de un grupo de color. Aquí se construyen casas y hoteles.títuloLa tarjeta que demuestra que una calle, estación o servicio es tuyo.estación · servicioLas cuatro estaciones y los dos servicios que puedes poseer.InicioLa primera esquina, donde cobras tu salario.Cárcel · de visitaLa segunda esquina; estás de visita cuando caes allí con una tirada normal.Plaza CentralLa esquina de descanso, donde se acumula el bote si activas esa regla de la casa.Ve a la cárcelLa cuarta esquina. Te envía a la cárcel.Impuesto municipal · Impuesto de fiestaLas dos casillas de impuestos.Golpe de suerte · Correo del barrioLos dos mazos de cartas.Pase de salida de la cárcelLa carta que te permite salir de la cárcel. Puedes guardarla o intercambiarla.billetesEl dinero de juego que se usa en cada partida.monedasSe ganan en partidas en línea y contra la CPU, o se obtienen en un paquete comprado en el sitio web. Sirven para fichas, tableros y diseños de dados, para entrar a mesas con monedas o para enviarlas a otra persona. Solo tienen uso dentro de la aplicación, no tienen valor en efectivo y son distintas de los billetes. Consulta Monedas.KettlefordEl tablero incluido con el juego.
+
+### Fuera del tablero​
+
+Término de Rent PartyQué significaPersonajes CPULos oponentes controlados por la computadora; cada uno tiene nombre y personalidad. Conócelos.Invitación a una partidaUna invitación a una sala mediante enlace, código QR o código de seis caracteres.Invitación familiarUna invitación por correo a un puesto en un plan Familiar.Invitación a un amigoUna invitación para unirse a Rent Party. Las invitaciones confirmadas dan monedas, una insignia y meses de Pro.
+
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Venir a Rent Party desde otro juego
+
+[https://rentparty-docs.aoneahsan.com/es/compare](https://rentparty-docs.aoneahsan.com/es/compare)
+
+Cómo se diferencia Rent Party de otros once juegos, qué se queda en el anterior y cómo sentar a tu grupo en la mesa. Cada precio y dato tiene fuente y fecha.
+
+En esta página
+Venir a Rent Party desde otro juego
+No hay nada que trasladar. Un juego de mesa no guarda documentos que debas importar: venir a Rent Party significa reunir a tu gente en una mesa. Cada guía explica cómo hacerlo y a quién le conviene seguir con el otro juego.
+
+Cada precio y característica se comprobó en las páginas del otro juego. Última revisión: 27 de noviembre de 2026. Para ver los datos de ambos juegos lado a lado, abre la comparación en el sitio de Rent Party.
+
+### ¿Desde qué juego vienes?​
+
+- Rento: en celulares, computadoras y consolas
+
+- Richup.io: otra mesa en el navegador
+
+- Rumble Avenue: una mesa en el navegador sin cuenta
+
+- Business Tour: en Steam e iPhone, con editor de mapas
+
+- Quadropoly: juego individual en Android, con ocho niveles de IA
+
+- Get Rent (Landlord GO): edificios reales en un mapa real
+
+- Board Game Arena: cientos de juegos con licencia
+
+- Tabletopia: mesa virtual con editor
+
+- Tabletop Simulator: entorno 3D abierto para PC
+
+- The Jackbox Party Packs: rondas rápidas en una pantalla compartida
+
+- Ludo King: una carrera familiar de diez minutos
+
+### ¿Qué nos falta por ahora?​
+
+Queremos decirlo claramente. No hay editor de tableros ni aplicación para iOS; en iPhone juegas desde el navegador. Rent Party está en Google Play para Android. No hay anuncios de terceros, aunque algunas páginas muestran un pequeño panel con otras aplicaciones nuestras.
+
+Cuando quieras, inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Board Game Arena a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/board-game-arena](https://rentparty-docs.aoneahsan.com/es/compare/board-game-arena)
+
+Board Game Arena tiene cientos de juegos y Rent Party se centra en uno. Cuándo elegirlo, cómo empezar una partida por días y los datos fechados de ambos.
+
+En esta página
+De Board Game Arena a Rent Party
+Nadie tiene que dejar Board Game Arena. Allí hay cientos de juegos; Rent Party tiene uno. Ven para una noche de compraventa de propiedades y conserva tu cuenta allí para todo lo demás.
+
+Aquí no necesitas un plan para abrir una mesa. También puedes pasar el celular entre jugadores, enfrentarte a personajes CPU y crear salas en línea.
+
+### Tu Premium y tu historial​
+
+Ambos se quedan en Board Game Arena.
+
+### Jugar por turnos, como ya juega tu grupo​
+
+- Inicia sesión con Google en Iniciar una partida y elige En línea.
+
+- Elige Por días y un plazo de 8, 12, 24 o 48 horas por turno.
+
+- Envía la invitación. Tu plan no decide si puedes abrir una mesa; sus límites determinan cuántas puedes tener a la vez.
+
+### ¿Un juego diferente cada semana?​
+
+Entonces Board Game Arena te ofrece más opciones: ya tiene mesas en vivo y por turnos para cientos de juegos.
+
+### Los datos de ambos​
+
+Board Game Arena describe un modo Premium para jugar en un solo dispositivo. Sus páginas no decían si tiene jugadores de computadora, pausas, aspectos para coleccionar, editor de tableros, aplicaciones para Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Board Game Arena yourself. If their page says something different now, believe their page.
+
+#### Board Game Arena’s prices
+PlanPriceTheir noteRead onFree$0Free accounts; only Premium members can create tables for Premium gamesNovember 27, 2026Premium monthly$5 a month$5 or 5€ a month in the 2025-07-01 price update; the Premium page showed 5 € a month on 2026-11-27November 27, 2026Premium annual$42 a year$42 or 42€ a year from 2025-07-01; the Premium page showed 42 € billed upfront on 2026-11-27November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyBoard Game ArenaWhere we read itFriendly games with friends in a private roomYesYesTheir pageRanked gamesYesYesTheir pagePass and play on one deviceYesPartlyTheir pageTurns over days, nobody has to be online togetherYesYesTheir pagePlays in the browser, nothing to installYesYesTheir page
+
+Si hoy quieres una partida de propiedades, abre la mesa.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Business Tour a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/business-tour](https://rentparty-docs.aoneahsan.com/es/compare/business-tour)
+
+Business Tour tiene editor de mapas y Rent Party todavía no. Qué dejas atrás, cómo jugar desde un navegador y los datos fechados de ambos.
+
+En esta página
+De Business Tour a Rent Party
+Compara los mapas primero. Business Tour te deja dibujar los tuyos; Rent Party todavía no tiene editor de tableros. Nuestros tableros vienen con el juego o con sus ediciones de ciudades. A cambio, puedes jugar desde el navegador sin descargar nada, esperar días entre turnos, reunir hasta 8 personas en una mesa y conservar tu asiento durante una pausa.
+
+### Mapas, oro y torneos​
+
+Todo eso se queda en Business Tour. Rent Party no puede importarlo.
+
+### Tu primera partida en el navegador​
+
+- Abre Iniciar una partida. No necesitas descargar nada.
+
+- Elige un tablero y las reglas de la casa. Todos los tableros siguen las mismas reglas.
+
+- ¿La partida durará más de una noche? Inicia sesión, elige Por días y el juego esperará cada turno.
+
+### A quién le conviene seguir con Business Tour​
+
+A quien crea mapas, quiere repetir una partida con la misma secuencia de dados o compite en torneos diarios desde Steam o un iPhone.
+
+### Datos fechados de ambos​
+
+Last checked November 27, 2026. Check Business Tour yourself. If their page says something different now, believe their page.
+
+#### Business Tour’s prices
+PlanPriceTheir noteRead onFree To Play$0Free to play with in-app purchasesNovember 27, 2026Club$1.99In-app purchase on iOS; the listing shows no intervalNovember 27, 2026Rare lootbox$0.99In-app purchase on iOS; gold packs run $0.99 to $9.99November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyBusiness TourWhere we read itFriendly games with friends in a private roomYesYesTheir pageRanked gamesYesPartlyTheir pagePass and play on one deviceYesYesTheir pageCPU opponentsYesYesTheir pageTurns over days, nobody has to be online togetherYesNot stated on the pages we checkedPause a game and finish it laterYesNot stated on the pages we checkedBoard, deed, token and avatar looks to collectYesYesTheir pageMake your own boardNoYesTheir pagePlays in the browser, nothing to installYesNot stated on the pages we checkedAndroid app on Google PlayYesNot stated on the pages we checkediOS app on the App StoreNoYesTheir pageNo third-party adsPartlyNot stated on the pages we checked
+
+Sin descarga y a un lanzamiento de distancia: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Get Rent a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/get-rent](https://rentparty-docs.aoneahsan.com/es/compare/get-rent)
+
+El tablero de Get Rent es el mundo real; Rent Party reúne a amigos en una mesa. Qué cambia, cómo empezar y los datos fechados de ambos juegos.
+
+En esta página
+De Get Rent a Rent Party
+Get Rent (Landlord GO) te propone comprar la cafetería real de tu calle y competir con tu ciudad. Rent Party reúne a tus amigos en una mesa: dos dados que todos ven y sin anuncios de terceros. Son juegos distintos; puedes conservar ambos si te gustan.
+
+### ¿Quién juega esta noche?​
+
+- Varios amigos, un celular. Elige Pasar el celular en Iniciar una partida y pásalo por la mesa.
+
+- No hay nadie cerca. Los personajes CPU ocupan los demás asientos.
+
+- Todos están en ciudades distintas. Inicia sesión y envía una invitación.
+
+### Tus edificios y clasificaciones​
+
+Se quedan en Get Rent; aquí nada los modifica.
+
+### Por qué podrías seguir con Get Rent​
+
+Para tener lugares reales en un mapa real y competir con tu ciudad desde un iPhone, a tu ritmo. Rent Party no ofrece eso.
+
+### Datos con fecha​
+
+Las páginas de Get Rent no decían si tiene salas privadas para amigos, juego pasando el celular, jugadores de computadora, turnos durante días, pausas, aspectos para coleccionar, editor de tableros, juego en el navegador o aplicación Android. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Get Rent (Landlord GO) yourself. If their page says something different now, believe their page.
+
+#### Get Rent (Landlord GO)’s prices
+PlanPriceTheir noteRead onFree$0Free with in-app purchases, loot boxes and advertisingNovember 27, 2026Small Pack$1.99In-app purchaseNovember 27, 2026Normal Pack$4.99In-app purchaseNovember 27, 2026Assistant$5.99In-app purchase; the largest listed item is Buffett Pack $19.99November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyGet Rent (Landlord GO)Where we read itRanked gamesYesPartlyTheir pageiOS app on the App StoreNoYesTheir pageNo third-party adsPartlyNoTheir page
+
+Prueba una noche en la misma mesa: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Jackbox Party Packs a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/jackbox-party-packs](https://rentparty-docs.aoneahsan.com/es/compare/jackbox-party-packs)
+
+Jackbox reúne rondas rápidas frente a una pantalla; Rent Party es una partida larga. Conserva ambos para noches distintas y consulta los datos fechados.
+
+En esta página
+De Jackbox Party Packs a Rent Party
+Conserva tus paquetes. Una noche de Jackbox son rondas rápidas de dibujo y preguntas, una pantalla y el celular de cada persona como control. Una noche de Rent Party es una partida larga de calles, tratos y alquileres. Se juega solo con celulares, todos pueden sentarse sin pagar y la partida puede detenerse y continuar otro día.
+
+### Dos maneras de montar la mesa​
+
+- Todos en una sala. Pasen un celular con Pasar el celular. Sin televisor ni cuentas.
+
+- Cada quien en su celular. Inicien sesión con Google en Iniciar una partida y compartan el código de sala.
+
+¿Se hizo tarde? Pausen la partida y sigan otra noche.
+
+### Los paquetes que compraste​
+
+Siguen siendo tuyos. No hay nada que trasladar de un juego al otro.
+
+### Noches más propias de Jackbox​
+
+Un grupo grande que quiere rondas breves en un televisor, donde alguien pueda entrar diez minutos y marcharse. Una partida de Rent Party pide más tiempo.
+
+### Datos con fecha​
+
+Las páginas de Jackbox no decían si sus paquetes tienen partidas clasificatorias, juego pasando un celular, personajes de computadora, turnos durante días, pausas, aspectos para coleccionar, editor de tableros, aplicaciones Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check The Jackbox Party Packs yourself. If their page says something different now, believe their page.
+
+#### The Jackbox Party Packs’s prices
+PlanPriceTheir noteRead onThe Jackbox Party Pack 12$29.99List price; Packs 5 to 12 list at $29.99 and Packs 1 to 4 at $24.99. The shop showed a sale price of $22.49 on 2026-11-27November 27, 2026The Jackbox Party Pack$24.99The first pack, list price; the shop showed a sale price of $9.99 on 2026-11-27November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyThe Jackbox Party PacksWhere we read itFriendly games with friends in a private roomYesYesTheir pagePlays in the browser, nothing to installYesPartlyTheir page
+
+Una noche más larga con el mismo grupo: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Ludo King a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/ludo-king](https://rentparty-docs.aoneahsan.com/es/compare/ludo-king)
+
+Ludo King es una carrera breve con anuncios; Rent Party ocupa una noche más larga de escrituras. Cómo enseñar a tu familia y los datos fechados de ambos.
+
+En esta página
+De Ludo King a Rent Party
+Tu familia ya sabe jugar Ludo. Rent Party tiene más que aprender —calles, escrituras, alquileres y subastas— y llena una noche más larga. A cambio, no hay anuncios de terceros en la mesa, puedes jugar partidas clasificatorias cuando quieras y la partida espera días si la cena se alarga.
+
+### Enseñar a la familia​
+
+- Muéstrales Aprende el juego. Recorre una mesa de prueba paso a paso.
+
+- Abre Iniciar una partida, elige Pasar el celular y ve entregándolo. No hace falta una cuenta.
+
+- ¿Se acabó la noche? La partida se guarda en el dispositivo para que puedan seguir otro día.
+
+### Tus monedas de Ludo King​
+
+Se quedan en Ludo King.
+
+### Cuando el plan es una carrera de diez minutos​
+
+Ludo King funciona mejor para eso: amigos a un toque de distancia en Android o iPhone y un juego que todos ya conocen.
+
+### Datos con fecha​
+
+Last checked November 27, 2026. Check Ludo King yourself. If their page says something different now, believe their page.
+
+#### Ludo King’s prices
+PlanPriceTheir noteRead onFree$0Install button; contains ads and in-app purchasesNovember 27, 2026In-app purchasesNo price shownQuote only; the listing shows no amountsNovember 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyLudo KingWhere we read itFriendly games with friends in a private roomYesYesTheir pageRanked gamesYesNot stated on the pages we checkedPass and play on one deviceYesYesTheir pageCPU opponentsYesYesTheir pageTurns over days, nobody has to be online togetherYesNot stated on the pages we checkedPause a game and finish it laterYesYesTheir pageBoard, deed, token and avatar looks to collectYesPartlyTheir pageMake your own boardNoNot stated on the pages we checkedPlays in the browser, nothing to installYesPartlyTheir pageAndroid app on Google PlayYesYesTheir pageiOS app on the App StoreNoYesTheir pageNo third-party adsPartlyNoTheir page
+
+Para una noche más larga, inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Quadropoly a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/quadropoly](https://rentparty-docs.aoneahsan.com/es/compare/quadropoly)
+
+Quadropoly se centra en el juego individual con ocho niveles de IA. Qué ofrecen los personajes CPU de Rent Party y cómo traer amigos a la mesa.
+
+En esta página
+De Quadropoly a Rent Party
+Quadropoly se centra en jugar a solas en Android, con ocho niveles de oponentes entrenados con IA. Rent Party tiene cuatro niveles, de Fácil a Experto, con personajes CPU que tienen nombre, carácter y opiniones. El cambio mayor es que también pueden sentarse tus amigos, en una sala privada o alrededor de un celular.
+
+Rent Party funciona en Android desde el navegador y Google Play.
+
+### Tu progreso en Quadropoly​
+
+Se queda allí. No podemos leerlo.
+
+### Empieza a solas y luego trae a un amigo​
+
+- Abre Iniciar una partida y elige personajes CPU. Necesitas conexión para abrir el juego, pero no una cuenta.
+
+- Elige a quién te enfrentas: Fácil, Normal, Difícil o Experto.
+
+- ¿Prefieres ganarle a un amigo? Crea una sala y envíale la invitación.
+
+### Quédate con Quadropoly si juegas solo​
+
+Si buscas ocho niveles de IA, cientos de reglas de la casa y repeticiones de los mejores jugadores para aprender, Quadropoly puede convenirte más.
+
+### Las cifras, con fecha​
+
+Las páginas de Quadropoly no decían si tiene juego pasando el celular, turnos durante días, pausas, aspectos para coleccionar, editor de tableros, juego en el navegador o aplicación iOS. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Quadropoly yourself. If their page says something different now, believe their page.
+
+#### Quadropoly’s prices
+PlanPriceTheir noteRead onFree$0Install button; contains ads and in-app purchasesNovember 27, 2026In-app purchasesNo price shownQuote only; the listing shows no amountsNovember 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyQuadropolyWhere we read itFriendly games with friends in a private roomYesYesTheir pageRanked gamesYesPartlyTheir pageCPU opponentsYesYesTheir pageAndroid app on Google PlayYesYesTheir pageNo third-party adsPartlyNoTheir page
+
+Elige un rival con nombre: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Rento a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/rento](https://rentparty-docs.aoneahsan.com/es/compare/rento)
+
+Tus cosas de Rento se quedan allí. Cómo reunir a tu grupo en una mesa de Rent Party desde el navegador, con datos fechados de ambos juegos.
+
+En esta página
+De Rento a Rent Party
+En Rento, el grupo juega en celulares, computadoras y consolas, con hasta 8 personas en una mesa en vivo. Rent Party se abre en el navegador o en su aplicación Android. Una partida puede esperar varios días al siguiente lanzamiento y no hay anuncios de terceros en la mesa.
+
+### Tus monedas y tableros de Rento​
+
+Se quedan en Rento; no podemos leerlos. Aquí empiezas con una cuenta nueva y el banco completo.
+
+### Cómo sentar al grupo de Rento​
+
+- Inicia sesión con Google en Iniciar una partida. Solo necesitas la cuenta para jugar en línea.
+
+- Elige En línea. En vivo sirve para esta noche; Por días, para cuando nadie coincide a la misma hora.
+
+- Envía la invitación de juego. Tus amigos la abren en su navegador y ocupan un asiento.
+
+Las mesas en vivo de Rento admiten 8 personas. Una sala de Rent Party abre con 6 asientos y quien la creó puede ampliarla a 8.
+
+### Si el grupo juega en Xbox o Switch​
+
+Sigue con Rento. Rent Party no tiene versión para consolas ni aplicación iOS; en iPhone juegas en el navegador.
+
+### Rento y Rent Party, con fecha​
+
+Last checked November 27, 2026. Check Rento yourself. If their page says something different now, believe their page.
+
+#### Rento’s prices
+PlanPriceTheir noteRead onFree$0Free with in-app purchases and advertisingNovember 27, 2026NO ADS Subscription$1.99Subscription; the listing shows the price without its intervalNovember 27, 2026Rento Deep Board$1.99In-app purchase; coin packs run 10 Coins $0.99 to 160 Coins $8.99November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyRentoWhere we read itFriendly games with friends in a private roomYesYesTheir pageRanked gamesYesPartlyTheir pagePass and play on one deviceYesYesTheir pageCPU opponentsYesYesTheir pageTurns over days, nobody has to be online togetherYesNot stated on the pages we checkedPause a game and finish it laterYesNot stated on the pages we checkedBoard, deed, token and avatar looks to collectYesYesTheir pageMake your own boardNoNot stated on the pages we checkedPlays in the browser, nothing to installYesNot stated on the pages we checkedAndroid app on Google PlayYesNot stated on the pages we checkediOS app on the App StoreNoYesTheir pageNo third-party adsPartlyNoTheir page
+
+La mesa estará lista cuando lo esté tu grupo: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Richup.io a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/richup-io](https://rentparty-docs.aoneahsan.com/es/compare/richup-io)
+
+Ambos juegos se abren en un navegador. Qué se queda en Richup.io, cómo crear una sala para amigos y los datos fechados de ambas mesas.
+
+En esta página
+De Richup.io a Rent Party
+Richup.io y Rent Party se abren en el navegador, así que basta un enlace para probar otra mesa. Lo que cambia es quién se sienta contigo. Richup.io funciona bien si quieres jugar ahora mismo en una mesa pública con desconocidos. Rent Party añade un celular que pasa por el sofá, personajes CPU para cuando estás solo, partidas clasificatorias y asientos guardados mientras la mesa hace una pausa de varios días.
+
+### Lo que se queda en Richup.io​
+
+Sus monedas y mapas de la tienda. Rent Party tiene tienda y monedas propias; no puede leer las de Richup.io.
+
+### Tres formas de entrar​
+
+- Por tu cuenta. Abre Iniciar una partida y elige un personaje CPU en Fácil, Normal, Difícil o Experto. Sin cuenta.
+
+- En el mismo sofá. Pasen el celular de mano en mano, también sin cuenta.
+
+- Con amigos lejos. Inicia sesión con Google y crea una sala. Tú decides quién puede encontrarla: solo invitados, amigos o cualquiera.
+
+### Si buscas una mesa de desconocidos​
+
+Quédate en Richup.io si quieres una mesa pública inmediata o una tienda de mapas. Nuestras salas públicas dependen de quién esté conectado.
+
+### Ambas mesas, con fecha​
+
+Las páginas de Richup.io no decían si tiene partidas clasificatorias, juego pasando un solo celular, personajes controlados por computadora, turnos durante varios días, pausas, editor de tableros o aplicaciones para Android e iOS. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Richup.io yourself. If their page says something different now, believe their page.
+
+#### Richup.io’s prices
+PlanPriceTheir noteRead onFree$0Free online board game; a coin store sells looks, board maps, 7-8 player tables and Remove AdsNovember 27, 2026Pile of coins$3.99100 coinsNovember 27, 2026Sack of coins$9.99250 coins + 25 bonusNovember 27, 2026Wallet of coins$19.99500 coins + 80 bonus; bigger packs run up to Bank of coins at $99.99November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyRichup.ioWhere we read itFriendly games with friends in a private roomYesYesTheir pageBoard, deed, token and avatar looks to collectYesYesTheir pagePlays in the browser, nothing to installYesYesTheir pageNo third-party adsPartlyNoTheir page
+
+Prueba la otra mesa: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Rumble Avenue a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/rumble-avenue](https://rentparty-docs.aoneahsan.com/es/compare/rumble-avenue)
+
+Rumble Avenue no pide cuenta; Rent Party solo la necesita para jugar en línea. Cómo montar una mesa y los datos fechados de ambos juegos.
+
+En esta página
+De Rumble Avenue a Rent Party
+Rumble Avenue no pregunta quién eres. Rent Party solo lo hace cuando juegas en línea. Pasar el celular y jugar contra personajes CPU no requiere cuenta; para una sala en línea necesitas iniciar sesión con Google, y así tu asiento sigue siendo tuyo durante varios días. También tienes partidas clasificatorias, aspectos para coleccionar y una partida que puedes pausar y retomar después.
+
+### Sin cuenta, como antes​
+
+Abre Iniciar una partida y elige personajes CPU o Pasar el celular. Ninguna opción te pide iniciar sesión.
+
+### Cuando tus amigos están lejos​
+
+- Inicia sesión con Google y crea una sala.
+
+- ¿No pueden sentarse todos a la vez? Elige Por días y la partida esperará al siguiente turno.
+
+### ¿Hay algo que trasladar?​
+
+No. No hay datos de Rumble Avenue que podamos leer; empiezas de nuevo.
+
+### ¿Prefieres no iniciar sesión nunca?​
+
+Entonces Rumble Avenue quizá te convenga más: amigos o jugadores de computadora en una mesa del navegador, siempre sin cuenta.
+
+### Los datos de ambos​
+
+Rumble Avenue vende aspectos para tableros y fichas. Sus preguntas frecuentes dicen que todavía no tiene versión en tiendas de aplicaciones. Sus páginas no decían si tiene partidas clasificatorias, juego pasando el celular, turnos durante varios días, pausas, editor de tableros o anuncios de terceros. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Rumble Avenue yourself. If their page says something different now, believe their page.
+
+#### Rumble Avenue’s prices
+PlanPriceTheir noteRead onFree$0Free to play in the browser; a store linked from the home page sells board and token packsNovember 27, 2026Board pack$8.99Two themed boards, $8.99 each, in the catalogue the store page loadsNovember 27, 2026Token pack$3.99Token packs run $3.99 to $5.49November 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyRumble AvenueWhere we read itFriendly games with friends in a private roomYesYesTheir pageCPU opponentsYesYesTheir pageBoard, deed, token and avatar looks to collectYesYesTheir pagePlays in the browser, nothing to installYesYesTheir pageAndroid app on Google PlayYesNoTheir pageiOS app on the App StoreNoNoTheir page
+
+Tu asiento espera: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Tabletop Simulator a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/tabletop-simulator](https://rentparty-docs.aoneahsan.com/es/compare/tabletop-simulator)
+
+Tabletop Simulator es un entorno abierto para PC que cada jugador compra; Rent Party abre en el navegador y aplica las reglas. Qué cambia y los datos fechados.
+
+En esta página
+De Tabletop Simulator a Rent Party
+Tabletop Simulator pide que cada jugador compre una copia y use una computadora. Para Rent Party basta el navegador del celular. El juego también aplica las reglas, así que una discusión por el alquiler no detiene la mesa.
+
+### Modificaciones y mesas guardadas​
+
+Las modificaciones del Workshop y las mesas guardadas se quedan en Tabletop Simulator. Como todavía no hay editor de tableros aquí, una mesa que construiste no puede venir contigo.
+
+### Envía un enlace al grupo​
+
+- Comparte Iniciar una partida. Nadie necesita comprar nada para sentarse.
+
+- Quien crea la sala inicia sesión con Google y abre una sala. Las demás personas que juegan en línea también inician sesión.
+
+- ¿Faltan personas? Los personajes CPU ocupan los asientos libres.
+
+### Para los grupos de PC que construyen​
+
+Sigue con Tabletop Simulator si quieres reunir en una mesa 3D cualquier juego de mesa que imagines, y te gusta construir y compartir los tuyos.
+
+### Datos con fecha​
+
+Las páginas de Tabletop Simulator no decían si tiene partidas clasificatorias, jugadores de computadora, turnos durante días, aspectos para coleccionar, juego en el navegador, aplicaciones Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Tabletop Simulator yourself. If their page says something different now, believe their page.
+
+#### Tabletop Simulator’s prices
+PlanPriceTheir noteRead onTabletop Simulator$19.99One purchase per player; only the host needs a DLC for everyone at the tableNovember 27, 2026Tabletop Simulator 4-pack$59.99Four copiesNovember 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyTabletop SimulatorWhere we read itFriendly games with friends in a private roomYesYesTheir pagePass and play on one deviceYesYesTheir pagePause a game and finish it laterYesYesTheir pageMake your own boardNoYesTheir page
+
+Sin comprar una copia: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## De Tabletopia a Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/compare/tabletopia](https://rentparty-docs.aoneahsan.com/es/compare/tabletopia)
+
+En Tabletopia el grupo mueve las piezas y aplica las reglas. En Rent Party lo hace el juego. Qué dejas atrás, cómo empezar y los datos fechados.
+
+En esta página
+De Tabletopia a Rent Party
+En una mesa virtual, alguien debe conocer las reglas y vigilar que se cumplan. Rent Party lleva el banco, cobra los alquileres y dirige la subasta. También trae personajes CPU, partidas clasificatorias y turnos que pueden esperar días. A cambio, dejas la libertad de un entorno abierto y su editor: aquí todavía no hay editor de tableros.
+
+### Tus juegos creados en Tabletopia​
+
+Se quedan allí. No podemos cargarlos.
+
+### Aprende y siéntate a jugar​
+
+- Echa un vistazo a las reglas o juega una mesa de prueba paso a paso en Aprende el juego.
+
+- Abre Iniciar una partida. Para pasar el celular o jugar contra CPU no necesitas cuenta.
+
+- Para jugar con amigos lejos, inicia sesión y crea una sala.
+
+### Una estantería llena de juegos​
+
+Tabletopia te conviene si buscas juegos con licencia en una sola mesa o quieres construir y probar tu propio juego.
+
+### Datos con fecha​
+
+Tabletopia describe el juego pasando un dispositivo móvil y un plazo de devolución de 30 días para planes pagados. Sus páginas no decían si tiene partidas clasificatorias, jugadores de computadora, turnos durante días, aspectos para coleccionar ni anuncios de terceros. Por eso no incluimos esas filas.
+
+Last checked November 27, 2026. Check Tabletopia yourself. If their page says something different now, believe their page.
+
+#### Tabletopia’s prices
+PlanPriceTheir noteRead onFree To Play$0Free to play, on a free Bronze plan; creating your own game is free for one game with two setupsNovember 27, 2026Silver planNo price shownQuote only; a paid monthly plan for premium games, with no price on the pages we readNovember 27, 2026Gold planNo price shownQuote only; a paid monthly plan that also lets you invite free players to premium games, with no price on the pages we readNovember 27, 2026
+
+Our own prices and limits are on the Pricing page, with the date they were set.
+
+#### Side by side
+At the tableRent PartyTabletopiaWhere we read itFriendly games with friends in a private roomYesYesTheir pagePass and play on one deviceYesPartlyTheir pagePause a game and finish it laterYesPartlyTheir pageMake your own boardNoYesTheir pagePlays in the browser, nothing to installYesYesTheir pageAndroid app on Google PlayYesYesTheir pageiOS app on the App StoreNoPartlyTheir page
+
+Deja que el juego aplique las reglas: inicia una partida.
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Rent Party con marca blanca
+
+[https://rentparty-docs.aoneahsan.com/es/white-label](https://rentparty-docs.aoneahsan.com/es/white-label)
+
+Ofrece Rent Party con tu nombre, logotipo y dominio, alojado por nuestro equipo, o compra su código fuente. Qué incluye una licencia y cómo se diferencia de la compra.
+
+En esta página
+Rent Party con marca blanca
+Una licencia de marca blanca pone tu nombre en Rent Party. Nosotros alojamos el juego, lo publicamos, conectamos tu dominio y aplicamos tu nombre, logotipo y colores; tú lo ofreces a tus jugadores. Ellos reciben el juego completo: mesas en vivo, partidas que duran días, turnos en un dispositivo y personajes CPU.
+
+Los precios actuales y el total de las plataformas que elijas están en la página de precios de marca blanca. Esta guía explica qué recibes; esa página contiene los importes vigentes.
+
+Antes de comprar, lee las preguntas sobre la licencia y los pasos de configuración. Así tendrás listos el dominio y los archivos de marca cuando se emita la licencia.
+
+### ¿En qué se diferencian una licencia y una compra del código?​
+
+Con una licencia, nosotros alojamos el juego. No se entrega el código fuente y otras personas también pueden obtener licencias hasta que alguien compre el juego completo.
+
+La compra del código te entrega el código fuente de todos los repositorios necesarios para crear las aplicaciones web y Android. Después dejamos de vender Rent Party a otras personas; las licencias anteriores conservan sus condiciones. También pagas una regalía del 7 % de los ingresos brutos que genere Rent Party, cada trimestre y mientras genere ingresos. La página de compra del código explica los detalles y el precio.
+
+### ¿Qué plataformas puedo licenciar?​
+
+La aplicación web, la aplicación móvil o ambas. La plataforma móvil abarca Android e iOS; entregamos iOS cuando nos proporcionas o financias una cuenta de desarrollador de Apple. Qué incluye cada plataforma detalla cada entrega.
+
+### ¿Puedo usar mi nombre y mi arte?​
+
+Sí, siempre que tengas derecho a usarlos. La licencia no cubre nombres, marcas registradas ni arte de juegos de otras empresas, y no los aplicaremos.
+
+### ¿Pueden cambiar el juego para mis jugadores?​
+
+Sí. Una regla propia, un tablero de tu ciudad o una función exclusiva son trabajo a medida, con presupuesto y pago aparte. Solicítalo en la página de trabajo a medida.
+
+### ¿Dónde están las condiciones completas?​
+
+La licencia en palabras sencillas es la versión breve; los Términos del servicio son el acuerdo completo.
+
+Actualizaciones y renovaciones explica qué sucede al terminar el período de actualizaciones incluido.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Qué incluye cada plataforma
+
+[https://rentparty-docs.aoneahsan.com/es/white-label/delivered](https://rentparty-docs.aoneahsan.com/es/white-label/delivered)
+
+Qué incluye una versión de Rent Party con marca blanca para web, Android e iOS, y qué conserva del juego original.
+
+En esta página
+Qué incluye cada plataforma
+Cada plataforma con licencia ofrece el mismo juego que Rent Party bajo tu nombre. Las reglas, el motor del tablero y los modos de juego son los que hoy están en rentparty.aoneahsan.com.
+
+Consulta la guía de marca blanca para elegir una licencia o la compra del código fuente. La guía de configuración explica cómo preparar dominio, logotipo y colores después de comprar.
+
+### ¿Qué incluye la aplicación web?​
+
+El juego completo en cualquier navegador, desde el dominio que elijas: mesas en línea en vivo, partidas con turnos repartidos durante días, partidas por turnos en un dispositivo y personajes CPU como rivales. Puedes pausar una partida y terminarla después; todos los puestos se guardan. Nosotros la alojamos y publicamos cada actualización.
+
+### ¿Qué incluye la aplicación móvil?​
+
+La aplicación de Android, creada con tu nombre y el mismo juego que la versión web. La plataforma móvil también abarca iOS: entregamos la aplicación para iOS cuando nos proporcionas o financias una cuenta de desarrollador de Apple. Las cuentas de tiendas que decidas abrir, como tu cuenta de desarrollador de Google Play, te pertenecen.
+
+### ¿Qué cambia con mi marca?​
+
+Tu nombre, logotipo y colores aparecen donde hoy están los de Rent Party, y tu dominio sustituye al nuestro. Otros cambios, como una regla nueva o un tablero propio, son trabajo a medida.
+
+### ¿Queda algo fuera?​
+
+La licencia no incluye el código fuente. Este se entrega solo con una compra del código. Tu dominio y los servicios de pago que decidas añadir corren por tu cuenta.
+
+Actualizaciones y renovaciones explica los seis meses incluidos con cualquiera de las dos compras y lo que sucede después.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Configurar tu Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/white-label/setup](https://rentparty-docs.aoneahsan.com/es/white-label/setup)
+
+Qué sucede, paso a paso, desde el pago de una licencia de marca blanca hasta la publicación de tu versión de Rent Party.
+
+En esta página
+Configurar tu Rent Party
+La configuración sigue el orden que aparece a continuación. En cada paso te diremos qué necesitamos.
+
+La guía de marca blanca explica qué cubre la licencia. La página de preguntas aclara los puntos sobre código fuente, exclusividad y pagos antes de comenzar.
+
+Qué incluye cada plataforma muestra las partes del juego y las aplicaciones a las que pondremos tu marca antes de que envíes dominio o logotipo.
+
+### ¿Qué ocurre justo después del pago?​
+
+Pagas mediante transferencia Wise desde nuestra página de pago y nos envías la referencia. Una vez confirmada la transferencia, enviamos por correo tu clave de licencia y el certificado a la dirección usada en la compra.
+
+### ¿Qué necesitan de mí?​
+
+- Tu dominio, por ejemplo, play.yourbrand.com. Añades el registro DNS que te indiquemos.
+
+- Tu nombre y logotipo, en archivos que podamos usar en la esquina del tablero y el ícono de la aplicación.
+
+- Tus colores, si quieres usar los de tu marca.
+
+### ¿Cuándo estará disponible?​
+
+Cuando tu dominio responda y hayamos aplicado tu marca, publicamos el juego y te avisamos. Tu versión lleva su clave y un archivo de licencia que cualquiera puede comprobar.
+
+### ¿Y si quiero cambios durante la configuración?​
+
+Los cambios hechos exclusivamente para ti son trabajo a medida y se presupuestan aparte. Envíanoslos desde la página de trabajo a medida y responderemos por correo.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Actualizaciones y renovaciones
+
+[https://rentparty-docs.aoneahsan.com/es/white-label/updates-and-renewals](https://rentparty-docs.aoneahsan.com/es/white-label/updates-and-renewals)
+
+Qué actualizaciones incluye una licencia de marca blanca o una compra del código fuente, qué se considera una actualización y cómo renovar con tu clave de licencia.
+
+En esta página
+Actualizaciones y renovaciones
+Todas las licencias y compras del código fuente incluyen seis meses de actualizaciones desde el día de la compra. Una renovación amplía ese período.
+
+### ¿Qué se considera una actualización?​
+
+Todo lo que publiquemos para Rent Party: correcciones, mejoras de reglas y del motor, funciones nuevas y nuevos tableros de ciudades. Los cambios hechos exclusivamente para ti son trabajo a medida.
+
+### ¿Qué pasa cuando terminan mis actualizaciones?​
+
+Tu versión de Rent Party sigue funcionando. Conservas la última versión recibida; no se desactiva nada.
+
+### ¿Cómo renuevo?​
+
+Elige un plan en la página de actualizaciones. Ingresa tu clave de licencia y el correo usado al comprarla. Puedes añadir 3, 6 o 12 meses; esa página muestra el precio vigente de cada opción.
+
+### ¿Cuándo empieza una renovación?​
+
+En la fecha que sea posterior: hoy o el día en que terminen tus actualizaciones actuales. Renovar antes de tiempo nunca acorta el período que ya tienes.
+Editar esta página
+Última actualización en 13 nov 2026
+
+## Verificar una licencia
+
+[https://rentparty-docs.aoneahsan.com/es/white-label/verify-a-license](https://rentparty-docs.aoneahsan.com/es/white-label/verify-a-license)
+
+Cómo comprobar si una versión de Rent Party con marca blanca tiene licencia, mediante su clave o su dominio, y qué significa cada respuesta.
+
+En esta página
+Verificar una licencia
+Cualquier persona puede comprobar una versión de Rent Party con marca blanca en la página Verificar una licencia. La comprobación la realiza nuestro servicio de licencias.
+
+### ¿Cómo compruebo una clave?​
+
+Ingresa la clave de licencia. Las claves empiezan por RENTPARTY-WL-. La respuesta indica si la licencia está activa, en proceso de configuración o revocada. También muestra sus datos públicos: titular, dominios, plataformas y fecha en que terminan las actualizaciones. Nunca muestra el correo ni el precio.
+
+### ¿Cómo compruebo un dominio?​
+
+Ingresa el dominio, por ejemplo, play.yourbrand.com. Cada implementación con licencia publica un archivo en /.well-known/rentparty-white-label-license.json. La comprobación lee ese archivo y la licencia que indica.
+
+### ¿Qué significa cada respuesta?​
+
+RespuestaSignificadoActivaLa licencia es válida.En configuraciónLa licencia ya se emitió, pero la implementación aún no está disponible.RevocadaLa licencia terminó por un uso contrario a sus condiciones.Dominio no incluidoEl dominio tiene un archivo de licencia, pero esa licencia no lo cubre.Sin archivo de licenciaEl dominio no publica un archivo de licencia de Rent Party.
+
+Editar esta página
+Última actualización en 13 nov 2026
+
+## Preguntas sobre marca blanca
+
+[https://rentparty-docs.aoneahsan.com/es/white-label/faq](https://rentparty-docs.aoneahsan.com/es/white-label/faq)
+
+Respuestas sobre licencias de marca blanca de Rent Party y compra del código fuente: exclusividad, iOS, marcas registradas y pagos.
+
+En esta página
+Preguntas sobre marca blanca
+Empieza por la guía de marca blanca si aún decides entre una licencia alojada y comprar el código fuente. Una vez elegido, la guía de configuración explica cómo preparar el dominio y los archivos de marca.
+
+### ¿Recibo el código fuente con una licencia?​
+
+No. Con la licencia, nosotros alojamos y operamos Rent Party bajo tu marca. El código fuente solo se entrega mediante una compra del código.
+
+### ¿Puede otra persona obtener una licencia?​
+
+Sí, hasta que alguien compre el juego completo. Después dejamos de venderlo; las licencias concedidas antes conservan sus condiciones.
+
+### ¿Hay que pagar algo después de comprar el código?​
+
+Sí. Se paga una regalía del 7 % de los ingresos brutos que genere Rent Party, sin contar los impuestos sobre ventas o el IVA que cobres. Debes pagarla cada trimestre junto con una declaración de ingresos mientras Rent Party genere ingresos. La obligación continúa si lo vendes a otra persona.
+
+### ¿Hay aplicación para iPhone?​
+
+La plataforma móvil abarca Android e iOS. Entregamos la aplicación para iOS cuando nos proporcionas o financias una cuenta de desarrollador de Apple.
+
+### ¿Cuestan menos varias plataformas juntas?​
+
+Sí. Dos o más plataformas tienen un descuento de conjunto. La página de precios muestra el total según las plataformas que elijas.
+
+### ¿Puedo usar el nombre de otro juego?​
+
+No. Debes tener derecho a usar el nombre, logotipo y arte que nos entregues. Ni una licencia ni una compra del código incluyen marcas registradas, nombres de juegos o arte de otra empresa.
+
+### ¿Cómo saben mis jugadores que tengo licencia?​
+
+Tu versión incluye su clave de licencia y cualquiera puede comprobarla.
+
+### ¿Dónde están las condiciones de pago?​
+
+Las licencias, renovaciones y compras del código se pagan mediante transferencia Wise. La licencia se emite cuando confirmamos la transferencia. Consulta las condiciones completas en los Términos del servicio y la Política de privacidad.
+Editar esta página
+Última actualización en 28 nov 2026
+
+## Rent Party para desarrolladores
+
+[https://rentparty-docs.aoneahsan.com/es/developers/](https://rentparty-docs.aoneahsan.com/es/developers/)
+
+Tres formas de consultar tus datos de Rent Party desde otro lugar, mediante la API, un asistente de IA con MCP o webhooks, y los límites de cada una.
+
+En esta página
+Rent Party para desarrolladores
+Tus partidas dejan un rastro: victorias, clasificación, insignias y partidas guardadas que aún no terminas. Esta sección explica cómo llevar esos datos a otro lugar. Una hoja de cálculo con tus noches de juego. Un bot del chat que anuncia quién ganó. Un asistente de IA que resume tus últimas diez partidas.
+
+Hay tres formas de hacerlo y tú activas cada una en Ajustes → Otras aplicaciones.
+
+### ¿Cuál necesitas?​
+
+QuieresUsaPuedeEmpieza aquíLeer tus estadísticas y resultados desde tu códigoUn token de acceso y la APILeer lo que permitan los ámbitos del tokenTokens de acceso y después la APIPreguntar a Claude, ChatGPT, Claude Code o Cursor por tus partidasEl servidor MCPLeer lo que autorices en la página de consentimientoAsistentes de IASaberlo en cuanto termine una partidaWebhooksRecibir eventos y nada másWebhooks
+
+### ¿A qué datos puede acceder?​
+
+A tus propios datos, y solo a ellos:
+
+- tu perfil y estadísticas;
+
+- resultados de partidas terminadas;
+
+- tus insignias y la evolución de tu clasificación;
+
+- tus partidas guardadas, que puedes consultar y también eliminar.
+
+Esa es la lista completa. Ninguna de estas opciones puede tirar los dados, pujar ni intervenir en una partida en curso. Solo el juego mueve las piezas.
+
+### ¿Qué reglas se mantienen en todos los casos?​
+
+- Nada queda abierto hasta que tú lo activas. Una cuenta nueva no tiene tokens, aplicaciones conectadas ni webhooks.
+
+- Eliminar requiere un permiso aparte. Leer es un permiso. Eliminar una partida guardada es otro, desactivado hasta que lo marques. Un asistente de IA tampoco puede eliminar nada hasta que lo confirmes dentro de Rent Party.
+
+- Solo acceden a tu puesto. Cada solicitud se atiende en tu nombre y sigue las mismas reglas del juego. Los datos privados de otro jugador y todo lo que no haya hecho público quedan fuera de alcance.
+
+- Puedes revisar todos los accesos. Ajustes → Otras aplicaciones muestra los tokens, aplicaciones conectadas y webhooks, con la fecha de su último uso.
+
+La verificación en dos pasos protege estos accesos: al volver a mostrar un token o aprobar una conexión nueva, se pedirá un código.
+
+### ¿Qué ha cambiado recientemente?​
+
+Los cambios de la API, el servidor MCP y los webhooks se publican en el registro de cambios para desarrolladores.
+Editar esta página
+Última actualización en 19 nov 2026
+
+## Tokens de acceso e inicio de sesión de aplicaciones
+
+[https://rentparty-docs.aoneahsan.com/es/developers/authentication](https://rentparty-docs.aoneahsan.com/es/developers/authentication)
+
+Cómo autorizar a tu código para consultar tus datos de Rent Party. Tokens y permisos, plazo de diez minutos para volver a mostrarlos, caducidad, OAuth, límites y errores.
+
+En esta página
+Tokens de acceso e inicio de sesión de aplicaciones
+Un token de acceso es una clave secreta larga que tu código envía en cada solicitud como Authorization: Bearer <token>. Lo creas en Ajustes → Otras aplicaciones, eliges qué puede leer y cuándo caduca, y puedes revocarlo cuando quieras. Una aplicación que se conecta en tu nombre usa OAuth; así no tienes que entregarle un token.
+
+### ¿Cómo creas un token?​
+
+- Abre Ajustes → Otras aplicaciones → Tokens de acceso y selecciona Nuevo token.
+
+- Ponle un nombre que reconozcas dentro de un mes. Hoja de partidas del viernes dice más que token 1.
+
+- Elige sus permisos y su duración.
+
+- El token se muestra una vez, con un botón para copiarlo. Guárdalo en un lugar seguro antes de cerrar el panel.
+
+La lista muestra el nombre y los permisos de cada token, sus primeros caracteres, cuándo se creó y cuándo se usó por última vez. Nunca muestra el token completo. Recibes un correo cada vez que se crea uno para que puedas detectar uno que no hayas creado.
+
+### ¿Puedes volver a ver un token?​
+
+Sí, dentro de los 10 minutos posteriores al inicio de sesión. Selecciona Mostrar en su fila:
+
+CuándoQué sucedeIniciaste sesión hace menos de 10 minutosSe muestra el token.Iniciaste sesión hace más tiempoRent Party te avisa y ofrece Iniciar sesión de nuevo, que te devuelve a la misma fila.Tienes verificación en dos pasosTambién debes ingresar un código de tu aplicación de autenticación, incluso dentro de esos diez minutos.
+
+¿Por qué? Mantener una sesión abierta durante semanas es cómodo, pero un teléfono prestado se ve igual. Un inicio de sesión reciente confirma que eres tú quien lo pide. Puedes mostrar un token hasta diez veces por hora; cada consulta queda registrada en tu cuenta y el token nunca se envía por correo.
+
+### ¿Qué significan los permisos?​
+
+Cada parte de tus datos tiene un permiso de lectura. Las partidas guardadas tienen uno adicional:
+
+PermisoPermite al token<part>:readLeer tu perfil y estadísticas, resultados de partidas terminadas, insignias e historial de clasificación, o partidas guardadas.saved_games:deleteEliminar una de tus partidas guardadas.
+
+Ningún permiso permite modificar una partida, un perfil o un resultado. Los nombres exactos están en el archivo OpenAPI.
+
+Eliminar requiere un permiso aparte. Leer partidas guardadas no permite borrarlas. La casilla de eliminación aparece separada y desmarcada. Los permisos de un token nunca aumentan después de crearlo: si necesitas otros, crea uno nuevo y revoca el anterior. Ningún token puede tener permisos de equipo.
+
+### ¿Cuánto dura un token?​
+
+Eliges 30, 90 o 365 días. Rent Party te envía un correo siete días antes de que caduque. Después de esa fecha, todas las solicitudes hechas con él reciben 401.
+
+### ¿Cómo sustituyes o revocas un token?​
+
+- Rotar crea un token nuevo. El anterior sigue funcionando durante 24 horas mientras lo cambias en tu código; después se revoca. Ambos aparecen en la lista hasta entonces.
+
+- Revocar desactiva el token inmediatamente. La siguiente solicitud recibe 401. Púlsalo dos veces para confirmar; no aparece ningún diálogo.
+
+Al eliminar tu cuenta de Rent Party, también se revocan todos tus tokens, aplicaciones conectadas y webhooks.
+
+### ¿Cómo se conecta una aplicación sin token?​
+
+Mediante OAuth 2.1, el mismo inicio de sesión que usa un asistente de IA. La aplicación te envía a la página de consentimiento de Rent Party, https://rentparty.aoneahsan.com/oauth/consent, donde ves:
+
+- el nombre de la aplicación y la dirección a la que volverás;
+
+- la cuenta de Rent Party a la que solicita acceso;
+
+- lo que solicita, explicado claramente, con lectura y eliminación separadas en casillas propias y eliminación desmarcada;
+
+- Aprobar y Denegar, uno junto al otro.
+
+Si tienes verificación en dos pasos, al aprobar se pide un código. La aplicación aparece después en Ajustes → Otras aplicaciones → Aplicaciones conectadas, donde puedes cambiarle el nombre o revocarla. La revocación surte efecto en su próxima solicitud. Consulta también Asistentes de IA.
+
+### ¿Cuántas solicitudes puedes hacer?​
+
+Cada token y aplicación conectada admite 120 solicitudes por minuto. Además, hay un total diario para toda tu cuenta según tu plan. Todos tus tokens y aplicaciones lo comparten: crear más tokens no aumenta el límite. Ajustes → Otras aplicaciones muestra el total de tu plan junto al uso de hoy.
+
+Cada respuesta incluye tres encabezados:
+
+EncabezadoSignificadoRateLimit-LimitSolicitudes permitidas durante este intervalo.RateLimit-RemainingSolicitudes que quedan.RateLimit-ResetSegundos hasta que se reinicie el intervalo.
+
+Si superas el límite, recibes 429 con un encabezado Retry-After. Espera esa cantidad de segundos antes de intentarlo otra vez.
+
+Si envías muchas solicitudes a la vez, la plataforma de alojamiento puede responder 546 antes de que Rent Party las reciba. Envíalas una tras otra, o en grupos pequeños, y reintenta un 546 después de un segundo.
+
+### ¿Cómo es un error?​
+
+Todos los errores, en todas las rutas, siguen la misma estructura:
+
+{
+
+"error": {
+
+"code": "reauth_required",
+
+"message": "Sign in again to see this token.",
+
+"details": { "max_age_seconds": 600 },
+
+"correlation_id": "…"
+
+}
+
+}
+
+Programa según code. message está pensado para las personas y su redacción puede cambiar. Si nos escribes por una solicitud fallida, incluye el correlation_id: nos permite encontrar esa solicitud sin más datos.
+
+EstadoSuele significar401Falta el token, es incorrecto o está revocado o caducado.403Le falta un permiso al token (details lo indica), o necesitas iniciar sesión otra vez.404No existe ese identificador en tus datos; también cubre los datos de otras personas.429Llegaste al límite. Consulta Retry-After.
+
+La lista completa de códigos está en el archivo OpenAPI.
+Editar esta página
+Última actualización en 19 nov 2026
+
+## La API de Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/developers/api](https://rentparty-docs.aoneahsan.com/es/developers/api)
+
+Dirección base de la API REST de Rent Party, datos que permite leer, paginación con cursor de 20 filas por defecto y 50 como máximo, y archivo OpenAPI de referencia.
+
+En esta página
+La API de Rent Party
+La API de Rent Party es una API REST con una sola dirección base. Permite leer tus datos y eliminar una partida guardada cuando lo hayas autorizado. Un archivo OpenAPI describe todas las rutas y campos: esa es la referencia completa. Aquí encontrarás dónde está y cómo funcionan las listas.
+
+### ¿Cuál es la dirección base?​
+
+https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
+
+El v1 final indica la versión. Cada solicitud necesita un token o una aplicación conectada. Consulta Tokens de acceso.
+
+curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
+
+https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.json
+
+### ¿Qué puedes leer?​
+
+Parte de tus datosLeerEliminarPerfil y estadísticasSíNoResultados de partidas terminadasSíNoInsignias e historial de clasificaciónSíNoPartidas guardadasSíSí, con el permiso de eliminación
+
+La API no incluye partidas en curso. Tampoco permite cambiar movimientos, resultados ni clasificaciones. Los resultados muestran lo que vio la mesa al terminar, nunca los datos privados de otro jugador.
+
+### ¿Dónde está la referencia completa?​
+
+ArchivoDirecciónCon qué abrirloOpenAPI 3.1, JSON/v1/openapi.jsonUna herramienta OpenAPI: Swagger UI, Redocly, Postman, Insomnia o un generador de clientes.El mismo contenido en Markdown/v1/openapi.mdUn navegador, editor de texto o asistente de IA al que se lo pegues.
+
+Ambos se generan desde la misma fuente que la API: no pueden enumerar una ruta inexistente ni omitir una que sí existe.
+
+El registro de cambios para desarrolladores indica cuándo se añadieron la API, MCP y los webhooks. Para los detalles de cada ruta, consulta OpenAPI.
+
+Si tu código necesita un aviso cuando termina una partida en vez de volver a consultar la API, los webhooks explican las entregas firmadas y los reintentos.
+
+Cuatro partes del archivo responden la mayoría de las preguntas:
+
+- paths: todas las rutas, sus métodos y los permisos necesarios.
+
+- components.schemas: los campos que puede contener una respuesta y sus tipos. Un campo ausente no se envía.
+
+- components.securitySchemes: las dos formas de autenticación, token bearer y OAuth.
+
+- Respuestas de error: todos los valores de code posibles en la estructura de errores, por ruta.
+
+### ¿Cómo funciona la paginación?​
+
+Todas las listas se entregan por páginas:
+
+- 20 filas por página por defecto; 50 como máximo.
+
+- Si hay más resultados, la respuesta incluye next_cursor. Envía ese valor para pedir la página siguiente.
+
+- Si no hay next_cursor, llegaste a la última página.
+
+Un cursor es un marcador, no un número de página. Si termina una partida mientras tu programa recorre los resultados, las filas no se desplazan una posición. Cada ruta de lista indica sus parámetros de tamaño y cursor en el archivo OpenAPI.
+
+### ¿Y los límites y errores?​
+
+Son los mismos en todas las rutas. Consulta Tokens de acceso.
+Editar esta página
+Última actualización en 19 nov 2026
+
+## Conectar un asistente de IA (MCP)
+
+[https://rentparty-docs.aoneahsan.com/es/developers/mcp](https://rentparty-docs.aoneahsan.com/es/developers/mcp)
+
+Conecta Claude, ChatGPT, Claude Code o Cursor con tus datos de Rent Party mediante MCP. Dirección, consentimiento, confirmación para eliminar partidas guardadas y desconexión.
+
+En esta página
+Conectar un asistente de IA (MCP)
+El servidor MCP de Rent Party permite que un asistente de IA consulte tus datos cuando se lo pides. «¿Cuántas de mis últimas diez partidas gané?» «¿Qué partidas guardadas no he tocado en un mes?» Dale al asistente una dirección, inicia sesión en Rent Party y elige en la página de consentimiento lo que podrá ver. Funciona con Claude, ChatGPT, Claude Code, Cursor y otros asistentes compatibles con MCP.
+
+### ¿Cuál es la dirección?​
+
+https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/mcp
+
+También aparece en Ajustes → Otras aplicaciones → Conectar un asistente de IA, con un botón para copiarla. Nunca pegues un token en el asistente. A partir de esta dirección, encontrará el inicio de sesión de Rent Party y te llevará allí.
+
+### ¿Cómo conectas cada asistente?​
+
+Estas aplicaciones cambian de menú entre versiones. Si un paso no coincide con tu pantalla, busca Conectores en sus ajustes.
+
+#### Claude​
+
+- En Claude, abre Ajustes → Conectores y añade un conector personalizado.
+
+- Pega la dirección anterior.
+
+- Inicia sesión en Rent Party cuando se te pida y aprueba la conexión en la página de consentimiento.
+
+#### ChatGPT​
+
+- En ChatGPT, abre Ajustes → Conectores. Algunas cuentas requieren activar antes el modo de desarrollador.
+
+- Añade un conector con la dirección anterior.
+
+- Inicia sesión en Rent Party y aprueba la conexión en la página de consentimiento.
+
+#### Claude Code​
+
+claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/mcp
+
+Después, ejecuta /mcp dentro de Claude Code, selecciona rentparty e inicia sesión en la ventana del navegador que se abre.
+
+#### Cursor​
+
+Añade Rent Party a tu archivo mcp.json:
+
+{
+
+"mcpServers": {
+
+"rentparty": {
+
+"url": "https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/mcp"
+
+}
+
+}
+
+}
+
+Cursor te pedirá iniciar sesión la primera vez que lo use.
+
+### ¿Qué pregunta la página de consentimiento?​
+
+Antes de que el asistente vea nada, Rent Party muestra en https://rentparty.aoneahsan.com/oauth/consent:
+
+- qué aplicación solicita acceso y la dirección a la que volverás;
+
+- a qué cuenta de Rent Party accederá, algo que conviene comprobar si tienes varias cuentas de Google;
+
+- qué puede hacer, explicado sin jerga: lectura y eliminación aparecen separadas, cada una con su propia casilla. El permiso de eliminación empieza desmarcado;
+
+- Aprobar y Denegar, uno junto al otro.
+
+Si tienes verificación en dos pasos, al aprobar se pide un código. Nadie aprueba una conexión por ti. Cada conexión nueva pasa por esta página.
+
+El asistente solo recibe las herramientas que permiten las casillas marcadas. Si autorizas únicamente la lectura, no podrá eliminar nada.
+
+### ¿Cómo se elimina una partida guardada?​
+
+Un asistente puede preparar la eliminación. Solo tú puedes confirmarla. Si le pides borrar una partida antigua, te mostrará cuál sería y un enlace a Rent Party. Confírmala allí en un plazo de diez minutos; de lo contrario, se conservará.
+
+Por eso una frase escondida en una página web o pegada en un mensaje no puede hacer que el asistente borre tus partidas: no puede confirmar su propia solicitud.
+
+Sin el permiso de eliminación marcado en la página de consentimiento, ni siquiera puede prepararla.
+
+### ¿Cómo desconectas un asistente?​
+
+Abre Ajustes → Otras aplicaciones → Aplicaciones conectadas y selecciona Revocar en su fila. El acceso termina en la próxima solicitud. La lista muestra los permisos, la fecha de conexión y el último uso de cada aplicación. La nueva conexión aparece en cuanto la apruebas. Rent Party también te envía un correo cada vez que se conecta una aplicación.
+
+### ¿Por qué no funciona?​
+
+Lo que vesQué hacerEl asistente pide iniciar sesión otra vezLa sesión caducó. Vuelve a iniciar sesión en Rent Party desde el asistente.Dice que le falta un permisoNo se le concedió. Desconéctalo, vuelve a conectarlo y marca ese permiso en la página de consentimiento.Rent Party desapareció de sus herramientas o fallan todas las solicitudesSe revocó el acceso. Comprueba Aplicaciones conectadas y vuelve a conectarlo si quieres.La partida que dijo que borraría sigue allíNo confirmaste la eliminación en Rent Party dentro de los diez minutos. Vuelve a pedirla.Quieres saber cuándo lo usóAplicaciones conectadas muestra el último uso de cada aplicación.
+
+Editar esta página
+Última actualización en 19 nov 2026
+
+## Webhooks
+
+[https://rentparty-docs.aoneahsan.com/es/developers/webhooks](https://rentparty-docs.aoneahsan.com/es/developers/webhooks)
+
+Los webhooks de Rent Party avisan a tu servidor al terminar una partida, ganar una insignia o crear o borrar una partida guardada. Firma, reintentos y ejemplos de verificación.
+
+En esta página
+Webhooks
+Un webhook es una solicitud POST firmada que Rent Party envía a una dirección tuya cuando sucede algo en tu cuenta. Termina una partida y tu servidor se entera de quién ganó. Añade la dirección en Ajustes → Otras aplicaciones → Webhooks, elige los eventos y comprueba la firma de cada solicitud para confirmar que procede de Rent Party.
+
+### ¿Qué eventos hay?​
+
+EventoCuándo se envíagame.finishedTermina una partida en la que participaste.achievement.earnedGanas una insignia.saved_game.createdSe guarda una partida en tu cuenta.saved_game.deletedSe elimina una de tus partidas guardadas.webhook.testPulsas Enviar evento de prueba.
+
+El contenido completo de cada evento está en el archivo OpenAPI. No lo duplicamos aquí para que esta página no quede desactualizada.
+
+### ¿Qué direcciones se admiten?​
+
+- Solo https:// en el puerto 443 u 8443, sin nombre de usuario ni contraseña en la dirección.
+
+- Nunca una dirección privada o local: localhost, 127.0.0.1, 10.x.x.x, 192.168.x.x, direcciones de enlace local ni nombres que apunten a ellas. Se comprueba al guardar la dirección y antes de cada envío. También se rechazan las redirecciones a direcciones privadas.
+
+- Tu servidor tiene diez segundos para responder.
+
+### ¿Qué lleva una solicitud?​
+
+Rent Party sigue la especificación de Standard Webhooks. Cada solicitud lleva tres encabezados:
+
+EncabezadoContenidowebhook-idIdentificador del evento. No cambia entre reintentos; úsalo para ignorar duplicados.webhook-timestampHora de envío en segundos desde 1970.webhook-signaturev1, seguido de una firma HMAC-SHA256 en base64. Puede haber varias, separadas por espacios.
+
+El secreto de firma empieza con whsec_. Puedes volver a verlo bajo la misma regla de diez minutos que se aplica a un token. Rotar crea un secreto nuevo y firma con ambos durante 24 horas. Así puedes cambiarlo en el receptor sin interrumpir los envíos.
+
+### ¿Cómo verificas una solicitud?​
+
+Comprueba primero la firma y después interpreta el contenido. Usa los bytes exactos recibidos: analizar el JSON y volver a escribirlo cambia la firma.
+
+Los ejemplos usan las bibliotecas de Standard Webhooks: standardwebhooks 1.3.0 en npm y PyPI y standard-webhooks/standard-webhooks 1.3.0 en Packagist, comprobadas el 19 de noviembre de 2026.
+
+#### Node​
+
+import { Webhook } from 'standardwebhooks';
+
+const wh = new Webhook(process.env.RENTPARTY_WEBHOOK_SECRET); // the whsec_… value
+
+app.post('/hooks/rentparty', express.raw({ type: 'application/json' }), (req, res) => {
+
+let event;
+
+try {
+
+event = wh.verify(req.body, req.headers); // throws on a bad signature or a stale timestamp
+
+} catch {
+
+return res.sendStatus(400);
+
+}
+
+if (seenBefore(req.headers['webhook-id'])) return res.sendStatus(200);
+
+queue.add(event); // answer quickly, do the work afterwards
+
+res.sendStatus(200);
+
+});
+
+#### Python​
+
+from standardwebhooks.webhooks import Webhook
+
+wh = Webhook(os.environ["RENTPARTY_WEBHOOK_SECRET"])
+
+payload = wh.verify(request.get_data(), dict(request.headers))
+
+#### PHP​
+
+$wh = new \StandardWebhooks\Webhook(getenv('RENTPARTY_WEBHOOK_SECRET'));
+
+$payload = $wh->verify(file_get_contents('php://input'), getallheaders());
+
+#### Cualquier lenguaje​
+
+- secret = base64decode(the whsec value without its "whsec_" prefix).
+
+- signed = webhook-id + "." + webhook-timestamp + "." + raw body (los bytes exactos recibidos).
+
+- expected = base64(HMAC_SHA256(secret, signed)).
+
+- Compara expected con cada valor v1, de webhook-signature en tiempo constante. Cualquier coincidencia es válida.
+
+- Rechaza la solicitud cuando |now − webhook-timestamp| > 300.
+
+### ¿Qué ocurre si tu servidor no responde?​
+
+Cualquier respuesta 2xx cuenta como entrega. Otro estado, un tiempo de espera agotado o una conexión rechazada cuentan como intento fallido. Rent Party vuelve a intentarlo:
+
+IntentoEnvío1Inmediatamente.2Cinco segundos después.3Cinco minutos después.4Treinta minutos después.5Dos horas después.6Cinco horas después.7Diez horas después.8Diez horas después.
+
+Una dirección se desactiva en tres casos:
+
+- Responde 410 Gone: se desactiva inmediatamente. Úsalo si has retirado la dirección deliberadamente.
+
+- Fallan los ocho intentos de un mismo evento.
+
+- Se acumulan cinco días de entregas fallidas en esa dirección.
+
+Al desactivarse, Rent Party te envía un correo con el último error y un enlace para reactivarla.
+
+### ¿Cómo pruebas y repites envíos?​
+
+- Enviar evento de prueba envía webhook.test a la dirección de inmediato.
+
+- El registro de entregas de cada dirección muestra cada intento: estado, número de intento, código de respuesta, duración y hora del próximo reintento. Se actualiza sin recargar la página.
+
+- Repetir vuelve a enviar una entrega con el mismo webhook-id. Después de una interrupción, puedes repetir las entregas fallidas desde la hora que elijas, hasta 1000 a la vez.
+
+- Pausar detiene los envíos a una dirección hasta que los reanudes.
+
+Editar esta página
+Última actualización en 19 nov 2026
+
+## Verificación en dos pasos
+
+[https://rentparty-docs.aoneahsan.com/es/developers/two-step-sign-in](https://rentparty-docs.aoneahsan.com/es/developers/two-step-sign-in)
+
+Activa la verificación en dos pasos de Rent Party con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar este navegador durante siete días.
+
+En esta página
+Verificación en dos pasos
+La verificación en dos pasos pide un código de seis dígitos de una aplicación de autenticación después de iniciar sesión con Google. Si alguien entra en tu cuenta de Google, aún necesita tu teléfono para acceder a tu puesto, tus monedas y tus partidas guardadas. Activarla en tu cuenta es decisión tuya. Para las cuentas de administración de Rent Party es obligatoria.
+
+### ¿Cómo se activa?​
+
+- Abre Ajustes → Seguridad → Verificación en dos pasos.
+
+- Escanea el código QR con una aplicación de autenticación, como Google Authenticator, Microsoft Authenticator, 1Password o Bitwarden, o cualquier otra que genere códigos de seis dígitos. Si no puedes escanearlo, escribe la clave que aparece debajo.
+
+- Ingresa el código de la aplicación. En cuanto Rent Party lo acepte, la verificación quedará activada.
+
+### ¿Para qué sirven los códigos de recuperación?​
+
+Al activarla, aparecen 10 códigos de recuperación una sola vez. Son una llave de reserva si pierdes el teléfono. Descárgalos o cópialos en un lugar que no sea ese teléfono.
+
+- Cada código te permite iniciar sesión una vez en lugar de usar el código de la aplicación.
+
+- La verificación en dos pasos sigue activa después de utilizar uno. El siguiente inicio de sesión vuelve a pedir un código.
+
+- Crear códigos nuevos sustituye todo el conjunto y deja sin validez los anteriores. Primero se solicita un código vigente.
+
+### ¿Qué hace «Recordar este navegador»?​
+
+Tras ingresar el código, la pantalla ofrece Recordar este navegador durante 7 días. La casilla empieza desmarcada y solo se activa si tú la marcas.
+
+Si la dejasEn el siguiente inicio de sesiónDesmarcadaRent Party volverá a pedir un código.MarcadaEste navegador en este dispositivo no lo pedirá durante siete días. Los demás navegadores y dispositivos sí.
+
+Al cerrar sesión, el recuerdo termina para ese navegador. Ajustes → Seguridad → Navegadores de confianza muestra los navegadores recordados, cuándo se añadieron y cuándo vence el plazo. Olvidar elimina uno; Olvidar todos, todos. Si desactivas la verificación, también se olvidan todos.
+
+Incluso en un navegador recordado se pide un código para mostrar un token de acceso o el secreto de un webhook, cambiar la verificación en dos pasos o abrir las pantallas de administración.
+
+### ¿En qué otros casos se pide un código?​
+
+- Al volver a mostrar un token o secreto. Consulta Tokens de acceso.
+
+- Al aprobar una aplicación o asistente de IA nuevos en la página de consentimiento. Consulta Asistentes de IA.
+
+- Al desactivar la verificación en dos pasos. Necesitas un código vigente.
+
+### ¿Perdiste el teléfono y los códigos?​
+
+Escríbenos desde Ayuda. Antes de desactivar la verificación de una cuenta, el equipo comprueba que realmente sea tuya. Ese proceso tarda más que usar un código de recuperación a propósito: una persona desconocida tendría que superar la misma comprobación.
+
+### ¿Los administradores deben usarla?​
+
+Sí. Nadie puede abrir las pantallas de administración sin ingresar un código durante esa sesión. Un navegador recordado no sustituye ese requisito.
+Editar esta página
+Última actualización en 19 nov 2026
+
+## Registro de cambios para desarrolladores
+
+[https://rentparty-docs.aoneahsan.com/es/developers/changelog](https://rentparty-docs.aoneahsan.com/es/developers/changelog)
+
+Los cambios de la API, el servidor MCP y los webhooks de Rent Party, del más reciente al más antiguo.
+
+En esta página
+Registro de cambios para desarrolladores
+Aquí aparecen los cambios de la API, el servidor MCP y los webhooks, empezando por el más reciente. La versión de la API forma parte de su dirección, /v1, y el archivo OpenAPI siempre describe la versión bajo la que se publica.
+
+Los cambios de la documentación se publican en Novedades.
+
+### 19 de noviembre de 2026​
+
+- Se añadieron tokens de acceso en Ajustes → Otras aplicaciones; la API /v1 y su archivo OpenAPI; el servidor MCP para asistentes de IA; webhooks para partidas terminadas, insignias y partidas guardadas; y la verificación en dos pasos en Ajustes → Seguridad.
+
+Editar esta página
+Última actualización en 19 nov 2026
+
+## Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem](https://rentparty-docs.aoneahsan.com/es/ecosystem)
+
+Los otros juegos, aplicaciones y herramientas del equipo de Zaions, vistos desde la mesa de Rent Party.
+
+En esta página
+Más de Zaions
+
+Rent Party es una mesa en una sala mucho más grande. Mira lo que han creado los equipos de Zaions y elige qué quieres visitar.
+
+### ¿Qué más ha creado el equipo de Zaions?​
+
+Elige la vista en cuadrícula, lista o tabla. Cada producto tiene un enlace para visitarlo y una página breve con los datos detrás de su tarjeta.
+
+GridListTable
+Web app
+
+#### AchatAI
+Keep the people you choose close between game nights, without a phone numberVisit AchatAI (opens in a new tab)Details
+
+## AchatAI · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/achat](https://rentparty-docs.aoneahsan.com/es/ecosystem/achat)
+
+Mantén cerca a las personas que eliges entre noches de juego, sin dar tu número de teléfono.
+
+En esta página
+AchatAI · Más de Zaions
+
+Mantén cerca a las personas que eliges entre noches de juego, sin dar tu número de teléfono.
+
+### ¿Qué hace AchatAI?​
+
+AChat es una aplicación de mensajería para la web y Android, pensada para hablar con las personas que eliges.
+
+### ¿Qué más puede hacer AchatAI?​
+
+Puedes encontrar a alguien por su nombre de usuario, un enlace de invitación o un código QR, sin pedirle su número.
+
+Visitar AchatAI · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## CallVault · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault](https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault)
+
+La llamada que quieres conservar queda a mano para buscarla y volver a escucharla en tu teléfono.
+
+En esta página
+CallVault · Más de Zaions
+
+La llamada que quieres conservar queda a mano para buscarla y volver a escucharla en tu teléfono.
+
+### ¿Qué hace CallVault?​
+
+CallVault graba llamadas en Android mediante la fuente de audio disponible en el teléfono.
+
+### ¿Qué más puede hacer CallVault?​
+
+En su biblioteca puedes reproducir las llamadas, buscarlas, añadir notas y exportarlas.
+
+Visitar CallVault · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Capacitor Auth Manager · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager](https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager)
+
+Una misma forma de iniciar sesión con Google en las pantallas por las que pasa tu juego.
+
+En esta página
+Capacitor Auth Manager · Más de Zaions
+
+Una misma forma de iniciar sesión con Google en las pantallas por las que pasa tu juego.
+
+### ¿Qué hace Capacitor Auth Manager?​
+
+Capacitor Auth Manager ofrece una sola llamada para iniciar sesión con Google en la web, Android e iOS.
+
+### ¿Qué más puede hacer Capacitor Auth Manager?​
+
+No exige Firebase como dependencia.
+
+Visitar Capacitor Auth Manager · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## ClearHire · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire](https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire)
+
+Dale a tu búsqueda de empleo un registro claro y un currículum construido a partir de él.
+
+En esta página
+ClearHire · Más de Zaions
+
+Dale a tu búsqueda de empleo un registro claro y un currículum construido a partir de él.
+
+### ¿Qué hace ClearHire?​
+
+Crea un currículum más claro y deja que puedan encontrarte.
+
+### ¿Qué más puede hacer ClearHire?​
+
+Incluye un generador de currículums compatible con filtros ATS y perfiles estructurados.
+
+Visitar ClearHire · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Eat This · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis](https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis)
+
+Elige qué comer según lo que te aporta o según la hora del día.
+
+En esta página
+Eat This · Más de Zaions
+
+Elige qué comer según lo que te aporta o según la hora del día.
+
+### ¿Qué hace Eat This?​
+
+Eat This te deja buscar alimentos por nutriente, por cómo te sientes o por momento del día.
+
+### ¿Qué más puede hacer Eat This?​
+
+También muestra cuánto aporta una porción de cada nutriente.
+
+Visitar Eat This · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Empora · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/empora](https://rentparty-docs.aoneahsan.com/es/ecosystem/empora)
+
+Quien lleva una tienda elige los módulos de WooCommerce que necesita.
+
+En esta página
+Empora · Más de Zaions
+
+Quien lleva una tienda elige los módulos de WooCommerce que necesita.
+
+### ¿Qué hace Empora?​
+
+Empora reúne módulos para tiendas WooCommerce en un solo complemento de WordPress.
+
+### ¿Qué más puede hacer Empora?​
+
+Cada comerciante decide qué módulos activar.
+
+Visitar Empora · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## HabitForge · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge](https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge)
+
+Mira cómo una rutina toma forma de cuerda, registro tras registro.
+
+En esta página
+HabitForge · Más de Zaions
+
+Mira cómo una rutina toma forma de cuerda, registro tras registro.
+
+### ¿Qué hace HabitForge?​
+
+Convierte la constancia en una cuerda que puedes ver.
+
+### ¿Qué más puede hacer HabitForge?​
+
+La cuerda se hace más gruesa con cada registro y se deshilacha donde dejaste de seguir.
+
+Visitar HabitForge · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## LabFlow · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow](https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow)
+
+Sigue una muestra de diagnóstico desde la orden hasta el resultado validado.
+
+En esta página
+LabFlow · Más de Zaions
+
+Sigue una muestra de diagnóstico desde la orden hasta el resultado validado.
+
+### ¿Qué hace LabFlow?​
+
+LabFlow organiza el trabajo de un laboratorio de diagnóstico de principio a fin.
+
+### ¿Qué más puede hacer LabFlow?​
+
+Pacientes, órdenes, muestras y resultados quedan en un mismo sistema.
+
+Visitar LabFlow · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## LifeWell · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/lifewell](https://rentparty-docs.aoneahsan.com/es/ecosystem/lifewell)
+
+Lleva un registro del sueño, el agua y el resto de tu rutina diaria.
+
+En esta página
+LifeWell · Más de Zaions
+
+Lleva un registro del sueño, el agua y el resto de tu rutina diaria.
+
+### ¿Qué hace LifeWell?​
+
+LifeWell te ayuda a registrar tu salud a tu manera.
+
+### ¿Qué más puede hacer LifeWell?​
+
+Signos vitales, agua, medicamentos, sueño y alimentación en una sola aplicación.
+
+Visitar LifeWell · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## linux-cleanup · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup](https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup)
+
+Revisa qué se limpiará antes de borrar cualquier archivo de Linux.
+
+En esta página
+linux-cleanup · Más de Zaions
+
+Revisa qué se limpiará antes de borrar cualquier archivo de Linux.
+
+### ¿Qué hace linux-cleanup?​
+
+Mira qué se quedará antes de eliminar nada.
+
+### ¿Qué más puede hacer linux-cleanup?​
+
+Puedes revisar las rutas de caché, comprobar los límites y hacer una simulación antes de borrar archivos.
+
+Visitar linux-cleanup · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## macleanup · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup](https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup)
+
+Revisa la simulación mientras tus carpetas personales siguen protegidas.
+
+En esta página
+macleanup · Más de Zaions
+
+Revisa la simulación mientras tus carpetas personales siguen protegidas.
+
+### ¿Qué hace macleanup?​
+
+Limpieza y mantenimiento de macOS con opciones seguras desde el inicio.
+
+### ¿Qué más puede hacer macleanup?​
+
+El mismo catálogo de secciones, adaptado a macOS.
+
+Visitar macleanup · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Native Update · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/native-update](https://rentparty-docs.aoneahsan.com/es/ecosystem/native-update)
+
+Envía una actualización del paquete de Capacitor mientras la publicación en la tienda sigue su curso.
+
+En esta página
+Native Update · Más de Zaions
+
+Envía una actualización del paquete de Capacitor mientras la publicación en la tienda sigue su curso.
+
+### ¿Qué hace Native Update?​
+
+Native Update distribuye actualizaciones de aplicaciones Capacitor sin esperar a la tienda.
+
+### ¿Qué más puede hacer Native Update?​
+
+Actualiza el paquete de la aplicación de forma inalámbrica.
+
+Visitar Native Update · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## NetCage · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/netcage](https://rentparty-docs.aoneahsan.com/es/ecosystem/netcage)
+
+Deja una aplicación Android sin conexión mientras el resto del teléfono sigue en línea.
+
+En esta página
+NetCage · Más de Zaions
+
+Deja una aplicación Android sin conexión mientras el resto del teléfono sigue en línea.
+
+### ¿Qué hace NetCage?​
+
+NetCage puede bloquear Wi-Fi y datos móviles para una aplicación Android concreta sin desconectar el resto del teléfono.
+
+### ¿Qué más puede hacer NetCage?​
+
+Una regla puede afectar a Wi-Fi, a los datos móviles o a ambos.
+
+Visitar NetCage · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## PregnancyPal · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/pregnancypal](https://rentparty-docs.aoneahsan.com/es/ecosystem/pregnancypal)
+
+Guarda tus notas semana a semana para tenerlas juntas en la próxima cita.
+
+En esta página
+PregnancyPal · Más de Zaions
+
+Guarda tus notas semana a semana para tenerlas juntas en la próxima cita.
+
+### ¿Qué hace PregnancyPal?​
+
+PregnancyPal acompaña con calma cada semana del embarazo.
+
+### ¿Qué más puede hacer PregnancyPal?​
+
+Ofrece seguimiento semanal de la alimentación y el ejercicio.
+
+Visitar PregnancyPal · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## SMS App · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/smsapp](https://rentparty-docs.aoneahsan.com/es/ecosystem/smsapp)
+
+Envía un lote programado desde el dispositivo Android que controlas.
+
+En esta página
+SMS App · Más de Zaions
+
+Envía un lote programado desde el dispositivo Android que controlas.
+
+### ¿Qué hace SMS App?​
+
+SMS App envía mensajes SMS a escala desde tu propio dispositivo Android.
+
+### ¿Qué más puede hacer SMS App?​
+
+Admite mensajes individuales, por lotes y programados.
+
+Visitar SMS App · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Strata Storage · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/strata-storage](https://rentparty-docs.aoneahsan.com/es/ecosystem/strata-storage)
+
+Usa una sola interfaz de almacenamiento para las partidas guardadas en la web y en dispositivos nativos.
+
+En esta página
+Strata Storage · Más de Zaions
+
+Usa una sola interfaz de almacenamiento para las partidas guardadas en la web y en dispositivos nativos.
+
+### ¿Qué hace Strata Storage?​
+
+Strata Storage ofrece una API para localStorage, IndexedDB, cookies y almacenamiento nativo.
+
+### ¿Qué más puede hacer Strata Storage?​
+
+No tiene dependencias y funciona en la web, iOS y Android.
+
+Visitar Strata Storage · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Tilawah · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah](https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah)
+
+Avanza por las lecciones grabadas a tu ritmo, con recitación en vivo cuando la necesites.
+
+En esta página
+Tilawah · Más de Zaions
+
+Avanza por las lecciones grabadas a tu ritmo, con recitación en vivo cuando la necesites.
+
+### ¿Qué hace Tilawah?​
+
+Tilawah ofrece lecciones grabadas de Tajweed y Tafseer.
+
+### ¿Qué más puede hacer Tilawah?​
+
+Quienes aprenden pueden seguir su progreso en lecciones a su propio ritmo.
+
+Visitar Tilawah · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Trizlink · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink](https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink)
+
+Dale a un enlace corto un destino y una forma de consultar sus clics.
+
+En esta página
+Trizlink · Más de Zaions
+
+Dale a un enlace corto un destino y una forma de consultar sus clics.
+
+### ¿Qué hace Trizlink?​
+
+Trizlink reúne enlaces cortos, páginas de enlaces personales y estadísticas de clics.
+
+### ¿Qué más puede hacer Trizlink?​
+
+También crea enlaces de marca con rutas personalizadas.
+
+Visitar Trizlink · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Video Controls Plus · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus](https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus)
+
+Mira un video a tu ritmo, incluso fotograma a fotograma.
+
+En esta página
+Video Controls Plus · Más de Zaions
+
+Mira un video a tu ritmo, incluso fotograma a fotograma.
+
+### ¿Qué hace Video Controls Plus?​
+
+Video Controls Plus te da controles adicionales para cualquier video HTML5.
+
+### ¿Qué más puede hacer Video Controls Plus?​
+
+Permite velocidades de 0.1× a 16×, repetición A–B y avance fotograma a fotograma.
+
+Visitar Video Controls Plus · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Waylock · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock](https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock)
+
+Fija las paradas que elijas mientras cambia el resto de tu ruta.
+
+En esta página
+Waylock · Más de Zaions
+
+Fija las paradas que elijas mientras cambia el resto de tu ruta.
+
+### ¿Qué hace Waylock?​
+
+Waylock añade a Google Maps una capa de planificación para conductores y repartidores en Android.
+
+### ¿Qué más puede hacer Waylock?​
+
+Puedes fijar algunas paradas y ordenar el resto alrededor de ellas.
+
+Visitar Waylock · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## windowsweep · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep](https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep)
+
+Conoce cada ruta de limpieza de Windows antes de decidir qué borrar.
+
+En esta página
+windowsweep · Más de Zaions
+
+Conoce cada ruta de limpieza de Windows antes de decidir qué borrar.
+
+### ¿Qué hace windowsweep?​
+
+windowsweep es una herramienta de línea de comandos para limpiar Windows: primero simula, te deja elegir cada archivo personal y se ejecuta con npx sin instalación.
+
+### ¿Qué más puede hacer windowsweep?​
+
+Nombra cada ruta antes de tocarla.
+
+Visitar windowsweep · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## ZTools · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools](https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools)
+
+Abre una herramienta en tu navegador sin enviar lo que escribes a otro lugar.
+
+En esta página
+ZTools · Más de Zaions
+
+Abre una herramienta en tu navegador sin enviar lo que escribes a otro lugar.
+
+### ¿Qué hace ZTools?​
+
+ZTools reúne herramientas para desarrollo y creación a un clic.
+
+### ¿Qué más puede hacer ZTools?​
+
+Formateadores, conversores, codificadores y generadores en un mismo lugar.
+
+Visitar ZTools · Volver a todos los productos
+Editar esta página
+Última actualización en 27 nov 2026
+
+## Novedades de la documentación de Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/blog](https://rentparty-docs.aoneahsan.com/es/blog)
+
+Cambios en la documentación de Rent Party, de la más reciente a la más antigua.
+
+### Registros de mesa, monedas, jugadores en línea y comunidad
+26 de octubre de 2026
+El equipo de Rent Party
+
+Cinco páginas nuevas explican lo que llegó a Rent Party: registros de mesa, jugadores en línea y partidas, reputación y rachas, monedas y publicaciones de la comunidad.
+Leer más
+
+## Registros de mesa, monedas, jugadores en línea y comunidad
+
+[https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community](https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community)
+
+Cinco guías nuevas de Rent Party sobre registros de mesa, partidas y jugadores en línea, reputación, monedas y comunidad, más la regla de dos minutos sin conexión.
+
+Registros de mesa, monedas, jugadores en línea y comunidad
+26 de octubre de 2026
+El equipo de Rent Party
+
+Cinco páginas nuevas explican lo que llegó a Rent Party: registros de mesa, jugadores en línea y partidas, reputación y rachas, monedas y publicaciones de la comunidad.
+
+- Registros de mesa: conserva títulos, billetes y piezas de una partida con tablero físico entre noches, compártela con amigos y continúen en línea.
+
+- Jugadores en línea y partidas: mira quién está disponible, ocúltate de la lista, desafía a un amigo o busca rival de nivel parecido.
+
+- Reputación y rachas: qué mide tu puntuación, los diez niveles, la etiqueta «Nuevo» y las insignias por volver varios días seguidos.
+
+- Monedas: paquetes en el sitio web, mesas y desafíos con monedas, y transferencias. Las monedas solo se usan en el juego y no tienen valor en efectivo.
+
+- Comunidad: publicaciones, quién puede verlas, reacciones, comentarios, reportes y bloqueos.
+
+Juego en línea también explica la regla de dos minutos sin conexión en partidas en vivo.
+
+## Ya están aquí las guías de Rent Party
+
+[https://rentparty-docs.aoneahsan.com/es/blog/rent-party-docs-are-here](https://rentparty-docs.aoneahsan.com/es/blog/rent-party-docs-are-here)
+
+Reglas, juego en línea, tu cuenta, planes y ayuda de Rent Party en un solo lugar, con búsqueda en todas las páginas.
+
+Ya están aquí las guías de Rent Party
+10 de octubre de 2026
+El equipo de Rent Party
+
+Las reglas, el juego en línea, tu cuenta, los planes y la ayuda de Rent Party ya están reunidos en un solo lugar. Puedes buscar desde cualquier página.
+
+El contenido procede del propio juego: las reglas coinciden con su página Cómo jugar, y Ayuda y preguntas frecuentes con la sección Ayuda. Aquí está ordenado por tema para que encuentres rápidamente la regla que necesitas.
+
+¿Acabas de llegar? Empieza por Primeros pasos. ¿Prefieres aprender jugando? Practica contra un personaje CPU.
