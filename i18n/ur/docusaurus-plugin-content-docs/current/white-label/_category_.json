@@ -1,8 +1,8 @@
 {
-  "label": "White-label & licensing",
+  "label": "وائٹ لیبل اور لائسنس",
   "position": 6.5,
   "collapsible": true,
   "collapsed": true,
   "link": { "type": "doc", "id": "white-label/index" },
-  "description": "Run Rent Party under your own brand with a white-label license, or buy its source code outright."
+  "description": "وائٹ لیبل لائسنس کے ساتھ Rent Party اپنے برانڈ کے نام سے چلائیں، یا اس کا سورس کوڈ مکمل خرید لیں۔"
 }

@@ -8,6 +8,8 @@ last_update:
   date: 2026-11-13
 ---
 
+Comece pela [visão geral da marca própria](./index.md) se você ainda está decidindo entre uma licença hospedada e a compra integral do código-fonte. Depois da escolha, o [guia de configuração](./setup.md) trata do domínio e dos arquivos da marca.
+
 ## Recebo o código-fonte com a licença? {#source-code}
 
 Não. Com a licença, hospedamos e operamos o Rent Party com sua marca. O código-fonte só é transferido em uma [compra integral](https://rentparty.aoneahsan.com/white-label/buyout).

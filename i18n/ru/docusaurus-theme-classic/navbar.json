@@ -8,7 +8,7 @@
     "description": "The alt text of navbar logo"
   },
   "item.label.How to play": {
-    "message": "Как играть",
+    "message": "Правила игры",
     "description": "Navbar item with label How to play"
   },
   "item.label.Online play": {

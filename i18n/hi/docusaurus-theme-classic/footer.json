@@ -36,7 +36,7 @@
     "description": "The label of footer link with label=Getting started linking to /"
   },
   "link.item.label.How to play": {
-    "message": "कैसे खेलें",
+    "message": "खेलने का तरीका",
     "description": "The label of footer link with label=How to play linking to https://rentparty.aoneahsan.com/how-to-play"
   },
   "link.item.label.Online play": {
@@ -44,11 +44,11 @@
     "description": "The label of footer link with label=Online play linking to /online-play"
   },
   "link.item.label.Coins": {
-    "message": "कॉइन",
+    "message": "सिक्के",
     "description": "The label of footer link with label=Coins linking to /coins"
   },
   "link.item.label.Your account": {
-    "message": "आपका अकाउंट",
+    "message": "आपका खाता",
     "description": "The label of footer link with label=Your account linking to /account"
   },
   "link.item.label.Plans and pricing": {
@@ -88,7 +88,7 @@
     "description": "The label of footer link with label=Permissions linking to https://rentparty.aoneahsan.com/permissions"
   },
   "link.item.label.Delete account": {
-    "message": "अकाउंट हटाएँ",
+    "message": "खाता हटाएँ",
     "description": "The label of footer link with label=Delete account linking to https://rentparty.aoneahsan.com/delete-account"
   },
   "link.item.label.More from Zaions": {

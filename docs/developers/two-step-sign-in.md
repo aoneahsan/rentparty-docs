@@ -1,10 +1,10 @@
 ---
 title: Two-step sign-in
 sidebar_position: 6
-description: Turn on two-step sign-in for your Rent Party account with an authenticator app, keep your recovery codes safe, choose whether to remember a browser for 7 days, and what to do if you lose your phone.
+description: Turn on two-step sign-in for your Rent Party account with an authenticator app, keep your recovery codes safe, choose whether to trust a browser for 7 days, and what to do if you lose your phone.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Two-step sign-in asks for a six-digit code from an authenticator app after you sign in with Google. If someone gets into your Google account, they still can’t take your seat, your coins or your saves without your phone. It’s your choice for your own account. The Rent Party team doesn’t get that choice: two-step is required on every admin account.
@@ -23,22 +23,22 @@ Turning it on shows **10 recovery codes**, once. They’re your spare key for th
 - Two-step stays on after you use one. The next sign-in asks for a code again.
 - **Make new codes** replaces the whole set, and the old ones stop working. It asks for a current code first.
 
-## What does “Remember this browser” do? {#remember-browser}
+## What does “Trust this browser” do? {#remember-browser}
 
-After you enter a code, the sign-in screen offers **Remember this browser for 7 days**. It starts unticked, and it stays that way unless you tick it.
+After you enter a code, the sign-in screen offers **Trust this browser for 7 days**. It starts unticked, and it stays that way unless you tick it.
 
 | You leave it | Next time you sign in |
 |---|---|
 | Unticked | Rent Party asks for a code again. |
 | Ticked | This browser on this device skips the code for 7 days. Any other browser or device still asks. |
 
-Signing out ends it for that browser. **Settings → Security → Trusted browsers** lists every remembered browser, when it was remembered and when that runs out. **Forget** ends one, **Forget all** ends every one, and turning two-step off forgets them all.
+Signing out ends it for that browser. **Settings → Security → Trusted browsers** lists every trusted browser, when it was trusted and when that runs out. **Forget** ends one, **Forget all** ends every one, and turning two-step off forgets them all.
 
-A remembered browser still asks for a code to show an access token or a webhook secret, to change two-step sign-in itself, and to open the admin screens.
+A trusted browser still asks for a code to show an access key or a webhook secret, to change two-step sign-in itself, and to open the admin screens.
 
 ## Where else does it ask for a code? {#other-codes}
 
-- **Showing a token or a secret again.** See [Access tokens](./authentication.md#reveal).
+- **Showing a key or a secret again.** See [Access keys](./authentication.md#reveal).
 - **Approving a new app or AI assistant** on the consent page. See [AI assistants](./mcp.md#consent).
 - **Turning two-step off.** It takes a current code to remove it.
 
@@ -48,4 +48,4 @@ Write to us from [Help](https://rentparty.aoneahsan.com/help). Before switching 
 
 ## Do admins have to use it? {#admins}
 
-Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a remembered browser doesn’t count there.
+Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a trusted browser doesn’t count there.

@@ -1,11 +1,17 @@
 import React, { type ReactNode } from 'react';
+import Translate, { translate } from '@docusaurus/Translate';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import facts from '@site/src/data/compare-facts.json';
+import { INTL_TAGS } from '@site/src/data/intl-tags';
 import styles from './styles.module.css';
 
 /**
  * The dated fact table on a "Moving to Rent Party" page. Its data is `src/data/compare-facts.json`, a copy of the game
  * repository's competitor file without its internal evidence; the game's contract test holds the two equal. Every link
  * to another product is `nofollow`: it is there so a reader can check us.
+ *
+ * Words come from `i18n/<locale>/code.json`, where the game's own translations of the same facts and headings sit under
+ * `docs.compare.*` (the game's compare contract test holds them equal), so a page reads as the game's page does.
  */
 
 type Row = { readonly status: string; readonly source?: string };
@@ -28,31 +34,72 @@ type Rival = {
 
 const RIVALS = facts.competitors as unknown as readonly Rival[];
 const OURS = facts.ours as Readonly<Record<string, Row>>;
+const GAME = 'https://rentparty.aoneahsan.com';
+
+/** A fact in the page's language; English, the data file's own words, when a language has none. */
+function factWord(id: string, english: string): string {
+  return translate({ id: `docs.compare.data.${id}`, message: english });
+}
 
 /** A rival's silence is never printed as a no. */
-const CALLS: Readonly<Record<string, string>> = {
-  yes: 'Yes',
-  no: 'No',
-  partial: 'Partly',
-  'not-stated': 'Not stated on the pages we checked',
-};
+function call(status: string): string {
+  switch (status) {
+    case 'yes':
+      return translate({ id: 'docs.compare.call.yes', message: 'Yes' });
+    case 'partial':
+      return translate({ id: 'docs.compare.call.partial', message: 'Partly' });
+    case 'not-stated':
+      return translate({
+        id: 'docs.compare.call.not_stated',
+        message: 'Not stated on the pages we checked',
+      });
+    default:
+      return translate({ id: 'docs.compare.call.no', message: 'No' });
+  }
+}
+
+/** The page's `Intl` tag: the game's conventions for its language, digits 0-9. */
+function useIntlTag(): string {
+  const { i18n } = useDocusaurusContext();
+  return INTL_TAGS[i18n.currentLocale] ?? 'en-US-u-nu-latn';
+}
+
+/** The game's address for a page in the reader's language. */
+function useGamePage(path: string): string {
+  const { i18n } = useDocusaurusContext();
+  return i18n.currentLocale === i18n.defaultLocale
+    ? `${GAME}${path}`
+    : `${GAME}/${i18n.currentLocale}${path}`;
+}
 
 /** A day as the page prints it. */
-const printed = (day: string): string =>
-  new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(
+function printed(tag: string, day: string): string {
+  return new Intl.DateTimeFormat(tag, { dateStyle: 'long', timeZone: 'UTC' }).format(
     new Date(`${day}T00:00:00Z`)
   );
+}
 
 /** A price as their page states it. */
-function amount({ amount: value, period }: Price): string {
-  if (value === null) return 'No price shown';
-  const money = new Intl.NumberFormat('en-US', {
+function amount(tag: string, { amount: value, period }: Price): string {
+  if (value === null)
+    return translate({ id: 'docs.compare.price.none', message: 'No price shown' });
+  const money = new Intl.NumberFormat(tag, {
     style: 'currency',
     currency: 'USD',
     minimumFractionDigits: Number.isInteger(value) ? 0 : 2,
   }).format(value);
-  if (period === 'month') return `${money} a month`;
-  if (period === 'year') return `${money} a year`;
+  if (period === 'month') {
+    return translate(
+      { id: 'docs.compare.price.month', message: '{amount} a month' },
+      { amount: money }
+    );
+  }
+  if (period === 'year') {
+    return translate(
+      { id: 'docs.compare.price.year', message: '{amount} a year' },
+      { amount: money }
+    );
+  }
   return money;
 }
 
@@ -76,34 +123,63 @@ export default function RivalFacts({
   slug: string;
   hideNotStated?: boolean;
 }): ReactNode {
+  const tag = useIntlTag();
+  const pricing = useGamePage('/pricing');
   const rival = RIVALS.find((candidate) => candidate.slug === slug);
   if (rival === undefined) throw new Error(`No rival named ${slug} in compare-facts.json.`);
+  const { name } = rival;
   return (
     <div className={styles.facts}>
       <p>
-        Last checked <time dateTime={rival.lastChecked}>{printed(rival.lastChecked)}</time>.{' '}
-        <Out href={rival.officialUrl}>Check {rival.name} yourself</Out>. If their page says
-        something different now, believe their page.
+        <Translate
+          id="docs.compare.intro"
+          values={{
+            date: <time dateTime={rival.lastChecked}>{printed(tag, rival.lastChecked)}</time>,
+            link: (
+              <Out href={rival.officialUrl}>
+                <Translate id="docs.compare.check" values={{ name }}>
+                  {'Check {name} yourself'}
+                </Translate>
+              </Out>
+            ),
+          }}
+        >
+          {
+            'Last checked {date}. {link}. If their page says something different now, believe their page.'
+          }
+        </Translate>
       </p>
-      <h3 id="their-prices">{rival.name}’s prices</h3>
+      <h3 id="their-prices">
+        <Translate id="docs.compare.prices" values={{ name }}>
+          {'{name}’s prices'}
+        </Translate>
+      </h3>
       <div className={styles.scroll}>
         <table>
           <thead>
             <tr>
-              <th scope="col">Plan</th>
-              <th scope="col">Price</th>
-              <th scope="col">Their note</th>
-              <th scope="col">Read on</th>
+              <th scope="col">
+                <Translate id="docs.compare.col.plan">Plan</Translate>
+              </th>
+              <th scope="col">
+                <Translate id="docs.compare.col.price">Price</Translate>
+              </th>
+              <th scope="col">
+                <Translate id="docs.compare.col.note">Their note</Translate>
+              </th>
+              <th scope="col">
+                <Translate id="docs.compare.col.read">Read on</Translate>
+              </th>
             </tr>
           </thead>
           <tbody>
             {rival.prices.map((price) => (
               <tr key={price.plan}>
                 <th scope="row">{price.plan}</th>
-                <td>{amount(price)}</td>
-                <td>{price.note}</td>
+                <td>{amount(tag, price)}</td>
+                <td>{factWord(`${slug}.note.${price.plan}`, price.note)}</td>
                 <td>
-                  <Out href={price.source}>{printed(price.checkedOn)}</Out>
+                  <Out href={price.source}>{printed(tag, price.checkedOn)}</Out>
                 </td>
               </tr>
             ))}
@@ -111,19 +187,34 @@ export default function RivalFacts({
         </table>
       </div>
       <p>
-        Our own prices and limits are on the{' '}
-        <a href="https://rentparty.aoneahsan.com/pricing">Pricing page</a>, with the date they were
-        set.
+        <Translate
+          id="docs.compare.ours"
+          values={{
+            pricing: (
+              <a href={pricing}>
+                <Translate id="docs.compare.ours.link">Pricing page</Translate>
+              </a>
+            ),
+          }}
+        >
+          {'Our own prices and limits are on the {pricing}, with the date they were set.'}
+        </Translate>
       </p>
-      <h3 id="side-by-side">Side by side</h3>
+      <h3 id="side-by-side">
+        <Translate id="docs.compare.rows.title">Side by side</Translate>
+      </h3>
       <div className={styles.scroll}>
         <table>
           <thead>
             <tr>
-              <th scope="col">At the table</th>
+              <th scope="col">
+                <Translate id="docs.compare.rows.at_the_table">At the table</Translate>
+              </th>
               <th scope="col">Rent Party</th>
-              <th scope="col">{rival.name}</th>
-              <th scope="col">Where we read it</th>
+              <th scope="col">{name}</th>
+              <th scope="col">
+                <Translate id="docs.compare.rows.where">Where we read it</Translate>
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -132,10 +223,16 @@ export default function RivalFacts({
               if (hideNotStated && theirs.status === 'not-stated') return null;
               return (
                 <tr key={key}>
-                  <th scope="row">{label}</th>
-                  <td>{CALLS[OURS[key]?.status ?? 'no']}</td>
-                  <td>{CALLS[theirs.status]}</td>
-                  <td>{theirs.source === undefined ? null : <Out href={theirs.source}>Their page</Out>}</td>
+                  <th scope="row">{factWord(`feature.${key}`, label)}</th>
+                  <td>{call(OURS[key]?.status ?? 'no')}</td>
+                  <td>{call(theirs.status)}</td>
+                  <td>
+                    {theirs.source === undefined ? null : (
+                      <Out href={theirs.source}>
+                        <Translate id="docs.compare.rows.their_page">Their page</Translate>
+                      </Out>
+                    )}
+                  </td>
                 </tr>
               );
             })}

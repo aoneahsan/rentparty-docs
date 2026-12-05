@@ -8,7 +8,10 @@
  *   404s the slashed form (SA-P26).
  * - Every page: one `<title>`, one description, one self-canonical in the slashed form, no `noindex` except
  *   the 404 page and `/search`; every JSON-LD block parses (SA-P24, P29, P30).
+ * - The 404 page, which GitHub Pages serves for every unknown address: one `noindex`, and no canonical, `og:url` or
+ *   language alternate, which would point search engines at `/404.html/` (F-DISC-03).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
+ * - Every own link in `llms.txt` is slashed (or names a file) and exists in the output, so none answers 301 (F-DISC-07).
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
@@ -30,6 +33,27 @@ const count = (html: string, pattern: RegExp): number => html.match(pattern)?.le
 const isRedirectPage = (html: string): boolean => /http-equiv=["']?refresh/i.test(html);
 
 /**
+ * Checks the not-found page against its own rule (F-DISC-03).
+ *
+ * @param html - the built `404.html`
+ * @returns the problems found, empty when it carries one `noindex` and no canonical, `og:url` or alternate
+ */
+export function notFoundProblems(html: string): string[] {
+  const problems: string[] = [];
+  const noindex = count(html, /<meta[^>]+name=["']?robots["']?[^>]+noindex/gi);
+  if (noindex !== 1) problems.push(`${noindex} robots noindex tags, not 1`);
+  for (const [name, pattern] of [
+    ['canonical', /<link[^>]+rel=["']?canonical["']?/gi],
+    ['og:url', /<meta[^>]+property=["']?og:url["']?/gi],
+    ['language alternate', /<link[^>]+hreflang=/gi],
+  ] as const) {
+    const found = count(html, pattern);
+    if (found > 0) problems.push(`${found} ${name} tag(s)`);
+  }
+  return problems.map((problem) => `404.html: ${problem}`);
+}
+
+/**
  * Checks one built page against the contract.
  *
  * @param html - the page's HTML
@@ -39,6 +63,7 @@ const isRedirectPage = (html: string): boolean => /http-equiv=["']?refresh/i.tes
  * @returns the problems found, empty when the page passes
  */
 export function pageProblems(html: string, file: string, siteUrl: string): string[] {
+  if (file === '404.html') return notFoundProblems(html);
   if (PAGE_EXCEPTIONS.has(file) || isRedirectPage(html)) return [];
   const problems: string[] = [];
   const titles = count(html, /<title[\s>]/g);
@@ -102,6 +127,19 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
   const full = path.join(outDir, 'llms-full.txt');
   if (existsSync(full) && !readFileSync(full, 'utf8').includes('\n## ')) {
     problems.push('llms-full.txt has no guide pages');
+  }
+  const llms = path.join(outDir, 'llms.txt');
+  if (existsSync(llms)) {
+    for (const [, href = ''] of readFileSync(llms, 'utf8').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)) {
+      if (!href.startsWith(siteUrl)) continue;
+      const route = new URL(href).pathname;
+      const own = route === prefix || route.startsWith(`${prefix}/`) ? route.slice(prefix.length) : null;
+      if (own === null) continue;
+      if (/\.[a-z]+$/.test(own)) {
+        if (!existsSync(path.join(outDir, own))) problems.push(`llms.txt: ${href} names a file the output lacks`);
+      } else if (!own.endsWith('/')) problems.push(`llms.txt: ${href} is not in the slashed form, so it answers 301`);
+      else if (!existsSync(servedFile(outDir, own))) problems.push(`llms.txt: ${href} has no page in the output`);
+    }
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {

@@ -40,4 +40,4 @@ Tu versión incluye su clave de licencia y cualquiera puede [comprobarla](./veri
 
 ## ¿Dónde están las condiciones de pago? {#payments}
 
-Las licencias, renovaciones y compras del código se pagan mediante transferencia Wise. La licencia se emite cuando confirmamos la transferencia. Consulta las condiciones completas en los [Términos del servicio](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) y la [Política de privacidad](https://rentparty.aoneahsan.com/privacy#white-label-buyers).
+Las licencias, renovaciones y compras del código se pagan mediante transferencia Wise. La licencia se emite cuando confirmamos la transferencia. Consulta las condiciones completas en los [Términos de servicio](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) y la [Política de privacidad](https://rentparty.aoneahsan.com/privacy#white-label-buyers).

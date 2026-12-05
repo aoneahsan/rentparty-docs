@@ -5,11 +5,11 @@ sidebar_position: 3
 topics: [online]
 ---
 
-Crea una sala para tus amigos o entra con un código. La misma mesa, desde cualquier lugar.
+Abre una sala para tus amigos o entra con un código. La misma mesa, desde cualquier lugar.
 
-Para jugar en línea necesitas una cuenta. Inicia sesión con Google para crear una sala o unirte a ella.
+Para jugar en línea necesitas una cuenta. Inicia sesión con Google para abrir una sala o entrar en una.
 
-Después del último turno, las [repeticiones](./replays.md) permiten volver a ver los movimientos públicos. Si juegas en un tablero físico, los [registros de mesa](./table-records.md) guardan los títulos y billetes de una noche a otra.
+Después del último turno, las [repeticiones](./replays.md) permiten a quienes estuvieron en la mesa volver a ver sus movimientos públicos. Si juegas en un tablero físico, lejos de la pantalla, los [registros de mesa](./table-records.md) guardan las escrituras y los billetes de una noche a otra.
 
 :::note[Las cifras de esta página]
 
@@ -17,141 +17,141 @@ Corresponden a la configuración actual. La página [Cómo jugar](https://rentpa
 
 :::
 
-## ¿En vivo o durante varios días? {#modes}
+## ¿Sala en vivo o partida durante días? {#modes}
 
 | Modo | Cómo se juega |
 |---|---|
 | En vivo | Todos juegan al mismo tiempo, con turnos de 90 segundos. |
 | Durante días | Cada persona juega cuando puede, con 8, 12, 24 o 48 horas para cada turno. |
 
-En una sala en vivo, todos están presentes a la vez. En una partida durante días, la sala establece el plazo y recibes un aviso al llegar tu turno. Puedes jugar en el autobús o antes de dormir. Sus subastas siempre usan [pujas selladas](#sealed-bids).
+En una sala en vivo, todos están conectados a la vez, como los viernes de antes. En una partida durante días, la sala elige el plazo y recibes un aviso cuando te toca. Juega tu turno en el autobús o justo antes de dormir. Sus subastas siempre usan [pujas selladas](#sealed-bids).
 
-## ¿Cómo creas una sala? {#start-a-room}
+## ¿Cómo abres una sala? {#start-a-room}
 
-En [Jugar en línea](https://rentparty.aoneahsan.com/online), bajo Crear sala, elige En vivo o Durante días, quién puede encontrarla y después **Nueva sala**. Configura jugadores, tablero y reglas de la casa como en cualquier partida. El último paso es **Crear sala**.
+En [Jugar en línea](https://rentparty.aoneahsan.com/online), en **Abre una sala**, elige En vivo o Durante días y quién puede encontrarla, y después **Sala nueva**. Configura los jugadores, el tablero y las reglas de la casa como en cualquier partida. El último paso es **Crear sala**.
 
 | Quién puede encontrarla | Significado |
 |---|---|
-| Solo con invitación | Solo quienes tengan tu enlace o código. |
-| Amigos | Aparece para tus amigos. Los demás necesitan el enlace o código. |
-| Cualquiera | Aparece entre las salas públicas. |
+| Solo con invitación | Solo quienes tienen tu enlace o código. |
+| Amigos | Aparece para tus amigos. Los demás necesitan tu enlace o código. |
+| Cualquiera | Aparece entre las salas públicas para que cualquiera pueda entrar. |
 
-Una Mesa con clasificación en [Iniciar una partida](https://rentparty.aoneahsan.com/play) ofrece las mismas opciones. Si aparece para amigos o para cualquiera, cada persona debe aportar la entrada antes de ocupar su puesto.
+Una Mesa clasificatoria en [Empezar una partida](https://rentparty.aoneahsan.com/play) tiene las mismas tres opciones. Aunque aparezca para tus amigos o para cualquiera, cada persona paga la cuota de mesa antes de ocupar su asiento.
 
-El anfitrión también configura los puestos, el plazo de cada turno en partidas durante días, si se admiten espectadores y si la partida [cuenta para la clasificación](#rated-games). Solo él puede cambiar estos ajustes.
+El anfitrión también configura los asientos, el plazo de cada turno en una partida durante días, si se admiten espectadores y si la partida es [clasificatoria](#rated-games). Solo el anfitrión puede cambiarlos.
 
-Tu plan limita la cantidad de partidas en vivo y durante días en las que puedes participar a la vez. Si llegas al límite, termina una para empezar otra. Consulta [Planes y precios](./plans-and-pricing.md).
+Tu plan limita cuántas partidas en vivo y durante días puedes tener a la vez. Si llegas al límite, termina una para empezar otra. [Planes y precios](./plans-and-pricing.md) explica los límites.
 
-## ¿Cómo invitas a amigos? {#invites}
+## ¿Cómo invitas a tus amigos? {#invites}
 
-Envía una invitación mediante enlace, código QR o código de sala de seis caracteres. Funciona mientras la sala espera jugadores, 24 horas por defecto.
+Envía a cada amigo una invitación a la partida: un enlace, un código QR o el código de sala de 6 caracteres. La invitación funciona mientras la sala está en espera, 24 horas por defecto.
 
-Quien tenga un código puede entrar desde [Iniciar una partida](https://rentparty.aoneahsan.com/play) → **Unirse a sala**. Allí se acepta el código de seis caracteres o el enlace completo de invitación o de observador. Jugar en línea también ofrece **Unirse con código**.
+Quien tenga un código entra desde [Empezar una partida](https://rentparty.aoneahsan.com/play), en **Unirse a una sala**, que acepta el código de 6 caracteres o el enlace completo de invitación o para ver la partida. Jugar en línea también tiene **Entrar con un código**.
 
-Junto a Unirse, **Escanear código** abre la cámara: enfócala al QR de la página del anfitrión y se abrirá la sala. La imagen permanece en tu teléfono. En Android, la opción requiere la actualización que incorpora la cámara; hasta entonces, escribe el código.
+Junto a Entrar, **Escanear código** abre la cámara: apúntala al código QR de la página de sala del anfitrión y la sala se abre. La imagen se queda en tu teléfono. En la aplicación Android, Escanear código necesita la actualización que incorpora la cámara; mientras tanto, escribe el código.
 
-Bajo Unirse a sala, **Mesas abiertas** muestra las salas que esperan jugadores: las públicas y las que tus amigos compartieron con amigos. Cada una indica si es una Mesa con clasificación y su entrada, o una mesa Amistosa.
+En Unirse a una sala, **Mesas abiertas** muestra las salas que esperan jugadores ahora mismo: todas las que aparecen para cualquiera y las que tus amigos abrieron para sus amigos. Cada una indica si es una Mesa clasificatoria, con su cuota, o una Mesa amistosa.
 
-Si un código falla, el juego explica el motivo:
+Si un código no funciona, el juego te dice por qué:
 
 | Mensaje | Qué hacer |
 |---|---|
-| No hay ninguna sala con ese código. | Compruébalo e inténtalo otra vez. |
-| La sala ya cerró su espera. | Pide otra invitación. |
-| La sala está llena. | Pregunta al anfitrión si hay un puesto. |
-| La partida ya empezó. | Pide invitación para la siguiente o el enlace para observar esta. |
+| No hay ninguna sala con ese código. | Revísalo e inténtalo de nuevo. |
+| La sala de espera se cerró. | Pide otra invitación. |
+| Esa sala está llena. | Pide un asiento a quien la organiza. |
+| Esa partida ya empezó. | Pide una invitación para la próxima o, para seguirla, el enlace para ver la partida. |
 
-## ¿Qué sucede en la sala de espera? {#lobby}
+## ¿Qué pasa en la sala de espera? {#lobby}
 
-Cada persona sentada pulsa **Estoy listo**. Para empezar se necesitan al menos dos puestos ocupados y que todos estén listos; entonces el anfitrión inicia la partida.
+Cada persona sentada toca **Ya puedo jugar**. La partida puede empezar cuando todos los asientos ocupados estén listos, con un mínimo de 2; entonces el anfitrión la empieza.
 
-El anfitrión puede retirar a una persona y dejar libre su puesto. Si se va, el papel de anfitrión pasa a la siguiente persona sentada. Si no hay nadie más, la sala se cancela y la invitación deja de funcionar.
+El anfitrión puede quitar a alguien de la sala, y su asiento queda libre. Si el anfitrión se va, ese papel pasa a la siguiente persona sentada. Si no hay nadie más sentado, al irse se cancela la sala y la invitación deja de funcionar.
 
 ## ¿Qué pasa si pierdes un turno? {#missed-turns}
 
-En ambos modos, el juego realiza movimientos seguros por ti y cuenta una falta. En una sala en vivo, tres faltas seguidas implican abandono. Durante días, bastan dos.
+En cualquiera de los dos modos, el juego lo juega por ti con movimientos seguros. Eso cuenta como falta. En una sala en vivo, con 3 faltas seguidas quedas fuera de la partida. Durante días, bastan 2 seguidas.
 
-Cada decisión tiene su propio límite de tiempo:
+Cada decisión tiene su propio reloj. Cuando se acaba:
 
-| Si se agota el tiempo para | Qué sucede |
+| Se acaba el tiempo para | Qué pasa |
 |---|---|
-| Tu turno | El juego hace movimientos seguros por ti. Cuenta una falta. |
-| Comprar una calle | El título se subasta. Cuenta una falta. |
-| Pujar | Pasas. Cuenta una falta. |
-| Elegir una opción | El juego toma la opción segura. Cuenta una falta. |
-| Reunir el dinero que debes | El juego vende primero construcciones y después hipoteca títulos. Solo quedas en bancarrota si aún no alcanza. Agotar el tiempo cuenta una falta. |
-| Responder a un intercambio | La oferta se cierra. No cuenta una falta. |
+| Tu turno | El juego juega tu turno con movimientos seguros. Cuenta como falta. |
+| Comprar una calle | La escritura sale a subasta. Cuenta como falta. |
+| Una puja | Pasas. Cuenta como falta. |
+| Una elección | El juego elige la opción segura por ti. Cuenta como falta. |
+| Reunir los billetes que debes | El juego los reúne por ti: primero vende edificios y después hipoteca escrituras. Solo quedas en quiebra si aun así no alcanza. Quedarte sin tiempo cuenta como falta. |
+| Una oferta de intercambio | La oferta se cierra. Eso no cuenta como falta. |
 
-Si se pierde la conexión, el reloj sigue corriendo: vuelve cuando puedas. En una partida en vivo tienes dos minutos. [¿Qué pasa si alguien se desconecta?](#offline) da los detalles.
+¿Se cortó la conexión? Tu reloj sigue corriendo, así que vuelve a conectarte cuando puedas. En una partida en vivo tienes 2 minutos para volver: [¿Qué pasa si alguien se desconecta?](#offline) lo explica.
 
 ## ¿Cómo funcionan las pujas selladas? {#sealed-bids}
 
-Nadie ve tu puja antes de revelarse, ni siquiera los espectadores. Permanece sellada hasta que todos pujen o se agote el tiempo. En ese momento se muestran las ofertas; si no pujaste, pasas y cuenta una falta.
+Nadie ve tu puja antes de que se revele, ni siquiera los espectadores. Tu puja queda sellada hasta que todos pujen o se acabe el tiempo. Las pujas se revelan al cumplirse el plazo y, si para entonces no pujaste, pasas, y eso cuenta como falta.
 
 ## ¿Cómo se pausa una partida en línea? {#pausing}
 
-Cualquiera en la mesa puede pedirlo, pero todos deben aceptar. [Pausar una partida](./how-to-play/pausing.md) explica la votación, cómo reanudar y la última convocatoria.
+Cualquiera en la mesa puede pedirlo, y todos tienen que aceptar. [Pausar una partida](./how-to-play/pausing.md) explica la votación, cómo volver a empezar y el aviso final.
 
 ## ¿Cómo funciona Terminar por acuerdo? {#end-by-agreement}
 
-Cualquiera puede elegir **Terminar por acuerdo** para cerrar la partida en ese momento. Si todos aceptan antes de que termine la votación, gana quien tenga el mayor patrimonio neto. Si no hay acuerdo o se agota el tiempo, la partida continúa.
+Cualquiera en la mesa puede elegir **Terminar por acuerdo** para terminar la partida en ese momento. Si todos aceptan antes de que se acabe el tiempo de la votación, gana quien tenga el mayor patrimonio neto. Si no todos aceptan, o se acaba el tiempo de la votación, la partida sigue.
 
-Si contaba para la clasificación, el resultado sigue contando.
+Una partida clasificatoria sigue contando para la puntuación si termina así.
 
 ## ¿Qué pasa si alguien se va? {#leaving}
 
-Salir de una partida en línea cuenta como abandono, esté pausada o no. Sus títulos se subastan y el resto sigue jugando. [Pausar una partida](./how-to-play/pausing.md#leaving) explica más.
+Salir de una partida en línea cuenta como renuncia, esté pausada o no. Sus escrituras salen a subasta y el resto de la mesa sigue jugando. [Pausar una partida](./how-to-play/pausing.md#leaving) tiene los detalles.
 
 ## ¿Qué pasa si alguien se desconecta? {#offline}
 
-En una partida en vivo, quien permanece dos minutos sin conexión sale de la partida. Esto no afecta a las partidas pausadas ni a las que duran días.
+En una partida en vivo, quien pasa 2 minutos sin conexión sale de la partida. Esto no afecta a las partidas pausadas ni a las partidas durante días.
 
-Mientras corre el plazo, su puesto indica **Sin conexión** con una cuenta regresiva, y toda la mesa ve un aviso. Si regresa a tiempo, continúa. De lo contrario:
+Mientras corre el reloj, su asiento muestra **Sin conexión** con una cuenta regresiva, y un aviso se lo dice a la mesa. Si vuelve a tiempo, sigue jugando. Si no:
 
-| Jugadores restantes | Qué sucede |
+| Jugadores que quedan | Qué pasa |
 |---|---|
-| Dos | Gana el otro jugador. |
-| Más de dos | La partida continúa y sus títulos se subastan. |
+| 2 | Gana el otro jugador. |
+| Más de 2 | La partida sigue y sus escrituras salen a subasta. |
 
-Si la sala usa la regla de la casa [Sin subastas](./how-to-play/house-rules.md#house-rules), los títulos vuelven al banco. En una partida con clasificación cuenta como derrota, igual que cualquier abandono.
+Si la sala usa la regla de la casa [Sin subastas](./how-to-play/house-rules.md#house-rules), las escrituras vuelven al banco, como dice esa regla. En una partida clasificatoria cuenta como derrota, igual que cualquier otra forma de quedar fuera.
 
-El reloj empieza cuando comienza o se reanuda la partida. Nunca se aplica a personajes CPU y solo corre mientras otra persona de la mesa siga conectada. Si falla Rent Party, nadie pierde su puesto por ello.
+Para que sea justo, el reloj empieza cuando la partida empieza o se reanuda, nunca corre para un personaje CPU y solo corre mientras alguien más en la mesa siga conectado. Si el propio Rent Party se cae, nadie pierde su asiento por eso.
 
-## ¿Pueden entrar espectadores? {#watching}
+## ¿Puede mirar otra gente? {#watching}
 
-Sí, si el anfitrión lo permite. Entran con el enlace para observar; tu plan limita cuántos pueden ver una partida que organizas. Ven el tablero, pero nunca las pujas selladas. El chat es solo para quienes juegan.
+Sí, cuando el anfitrión lo permite. Los espectadores entran con el enlace para ver la partida, y tu plan define cuántos pueden mirar una partida que organizas. Los espectadores ven el tablero, nunca las pujas selladas de nadie, y el chat es para quienes juegan.
 
 ## ¿Cómo funciona el chat? {#chat}
 
-Habla con la mesa mediante mensajes escritos, frases rápidas y gestos. Si el chat escrito está desactivado, las frases y los gestos siguen funcionando. Elige **Reportar mensaje** si uno incumple las reglas de chat de los [Términos](https://rentparty.aoneahsan.com/terms).
+Habla con la mesa con mensajes escritos, chat rápido y reacciones. Si el chat escrito está desactivado, el chat rápido y las reacciones siguen funcionando. Elige **Reportar mensaje** en cualquier mensaje que incumpla las reglas de chat de los [Términos](https://rentparty.aoneahsan.com/terms).
 
-Los mensajes escritos se conservan con la partida hasta que se elimine. Si el chat está cerrado, un contador en **Chat de la partida** indica cuántos mensajes nuevos hay; el más reciente aparece con **Leer**. Quienes ocupan un puesto pero no tienen la partida abierta reciben un aviso y, si lo activaron, una notificación push.
+Los mensajes escritos se conservan con la partida hasta que se elimine. Mientras el chat está cerrado, un contador en el botón **Chat de la partida** muestra cuántos mensajes nuevos te esperan, y el más reciente aparece con **Leer**. Quien está sentado a la mesa pero no tiene la partida abierta recibe una alerta, y una notificación push donde las alertas están activadas, para que nadie se pierda lo que se dice en la mesa.
 
 ## ¿Se puede hablar en la mesa? {#voice}
 
 Sí. Quienes juegan tienen dos botones junto al chat:
 
-| Botón | Qué hace |
+| Botón | Qué hace un toque |
 |---|---|
-| **Micrófono** | Empieza apagado. Tócalo para hablar y otra vez para silenciarte. |
-| **Altavoz** | Empieza encendido. Tócalo para dejar de escuchar y otra vez para escuchar. |
+| **Micrófono** | Empieza apagado. Tócalo para hablarle a la mesa; tócalo otra vez para callarte. |
+| **Altavoz** | Empieza encendido. Tócalo para dejar de escuchar; tócalo otra vez para oír a la mesa. |
 
-Al tocar Micrófono por primera vez, el navegador o Android pide permiso. Si la voz no funciona en ese momento, cualquiera de los botones vuelve a intentarlo. El sonido bloqueado por un navegador comienza cuando tocas de nuevo cualquier parte del juego. Los espectadores no participan en la voz. No oyes a personas que bloqueaste o te bloquearon. Lo que dices no se graba; [Privacidad](https://rentparty.aoneahsan.com/privacy) explica el funcionamiento.
+El primer toque en Micrófono es cuando tu navegador, o Android, pide permiso para usar el micrófono. Si la voz no está disponible en ese momento, cualquiera de los dos botones vuelve a intentarlo. El sonido que un navegador retiene empieza con tu siguiente toque en cualquier parte del juego. Los espectadores no entran en la voz, y nunca oyes a alguien que bloqueaste o que te bloqueó. Nada de lo que dices se graba; [Privacidad](https://rentparty.aoneahsan.com/privacy) explica qué pasa cuando hablas en la mesa.
 
-## ¿Puedes negociar fuera de tu turno? {#trading-off-turn}
+## ¿Puedes intercambiar mientras esperas? {#trading-off-turn}
 
-Sí. **Intercambiar** funciona durante cualquier turno, salvo que la mesa haya activado intercambios solo por turno. Cierra una oferta incompleta para jugar tu turno: el botón pasa a **Terminar oferta** y la propuesta sigue allí al abrirla. Si mientras tanto cambió de dueño algún elemento, se quita de la oferta y recibirás un aviso.
+Sí. **Intercambiar** funciona en el turno de cualquiera, salvo que la mesa haya activado la regla de la casa Intercambios solo en tu turno. Cierra una oferta a medio hacer para jugar tu turno: **Intercambiar** pasa a ser **Terminar oferta**, y el trato sigue ahí cuando lo vuelves a abrir. Si algo de la oferta cambió de dueño mientras tanto, sale de ella, y la oferta te lo dice.
 
-## ¿Cómo funcionan las partidas con clasificación? {#rated-games}
+## ¿Cómo funcionan las partidas clasificatorias? {#rated-games}
 
-Una partida puede contar para la clasificación cuando todos los puestos los ocupan personas y se usan las reglas Oficial o Torneo. Abandonar cuenta como derrota.
+Una partida puede ser clasificatoria cuando todos los asientos los ocupan personas y usa las reglas Oficial o Torneo. En una partida clasificatoria, renunciar o quedar fuera cuenta como una derrota que afecta tu puntuación.
 
-Cada partida con clasificación terminada da puntos: 10 por ganar, 4 por quedar segundo, 2 por tercero y 1 por cualquier otro puesto. La [clasificación](https://rentparty.aoneahsan.com/leaderboard) ordena por puntos, luego victorias y después valoración. Apareces desde tu primera partida con clasificación, salvo que lo desactives en [tu perfil](./account.md#profile). Tus partidas siguen sumando puntos y moviendo tu valoración aunque no aparezcas.
+Cada partida clasificatoria que termines da puntos en la tabla de posiciones: 10 por ganar, 4 por el segundo lugar, 2 por el tercero y 1 por cualquier otro lugar. La [tabla de posiciones](https://rentparty.aoneahsan.com/leaderboard) ordena por puntos, luego por victorias y después por puntuación. Apareces en ella desde tu primera partida clasificatoria, salvo que la desactives en [tu perfil](./account.md#profile); tus partidas clasificatorias suman puntos y cambian tu puntuación en ambos casos.
 
 ## ¿Cómo termina una partida? {#results}
 
-Una persona gana, aparece la tarjeta de resultados y puedes aceptar una revancha con un toque. Cuando el anfitrión la ofrece, elige **Unirse a la revancha** para recuperar tu puesto.
+Una sola victoria, una tarjeta de resultados y un toque para la revancha. Cuando el anfitrión ofrece la revancha, elige **Unirme a la revancha** para volver a tu asiento.
 
-## ¿Y si el juego en línea está ocupado? {#busy}
+## ¿Y si el juego en línea está lleno? {#busy}
 
-Si Rent Party indica que el juego en línea está lleno, aún puedes jugar partidas locales. Si las partidas durante días están pausadas temporalmente, las salas en vivo siguen disponibles.
+Si Rent Party dice que el juego en línea está lleno en este momento, tus partidas locales siguen funcionando. Si dice que las partidas durante días están en pausa por ahora, las salas en vivo siguen funcionando.

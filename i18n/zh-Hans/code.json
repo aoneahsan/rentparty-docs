@@ -48,7 +48,7 @@
     "message": "网站地图"
   },
   "docs.sitemap.meta.description": {
-    "message": "Rent Party文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、套餐、帮助与更新。"
+    "message": "Rent Party文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、方案、帮助与更新。"
   },
   "docs.sitemap.intro": {
     "message": "Rent Party文档的全部页面，按主题分组并可搜索。"
@@ -112,6 +112,294 @@
   },
   "docs.sitemap.empty.action": {
     "message": "清除搜索"
+  },
+  "docs.compare.intro": {
+    "message": "最后核查：{date}。{link}。如果他们的页面现在与这里不同，请以他们的页面为准。"
+  },
+  "docs.compare.check": {
+    "message": "自己查看 {name}"
+  },
+  "docs.compare.price.none": {
+    "message": "未标明价格"
+  },
+  "docs.compare.price.month": {
+    "message": "每月 {amount}"
+  },
+  "docs.compare.price.year": {
+    "message": "每年 {amount}"
+  },
+  "docs.compare.rows.title": {
+    "message": "并排看一看"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "桌上玩法"
+  },
+  "docs.compare.rows.where": {
+    "message": "资料来源"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "对方页面"
+  },
+  "docs.compare.call.yes": {
+    "message": "有"
+  },
+  "docs.compare.call.no": {
+    "message": "没有"
+  },
+  "docs.compare.call.partial": {
+    "message": "部分支持"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "所查页面未说明"
+  },
+  "docs.compare.prices": {
+    "message": "{name}的价格"
+  },
+  "docs.compare.col.plan": {
+    "message": "方案"
+  },
+  "docs.compare.col.price": {
+    "message": "价格"
+  },
+  "docs.compare.col.note": {
+    "message": "他们的说明"
+  },
+  "docs.compare.col.read": {
+    "message": "查阅日期"
+  },
+  "docs.compare.ours": {
+    "message": "我们自己的价格和额度见{pricing}，并标有设置日期。"
+  },
+  "docs.compare.ours.link": {
+    "message": "价格页面"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "私人房间里的好友局"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "排位对局"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "在一部设备上轮流传机"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "电脑对手"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "跨日回合，不必大家同时在线"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "暂停游戏，以后再玩完"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "可收集的棋盘、地契、棋子和头像外观"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "自制棋盘"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "在浏览器中玩，无需安装"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "Google Play 上的 Android 应用"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "App Store 上的 iOS 应用"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "没有第三方广告"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "LAN Games 出品的骰子与地契桌游，可以线上玩、离线对战 AI，或在一部手机上传着玩，支持手机、电脑和游戏主机。"
+  },
+  "docs.compare.data.rento.there": {
+    "message": "如果你们一伙人在 Xbox、Switch 或 iPhone 上玩，想要最多 8 人同桌实时对局，就选 Rento。"
+  },
+  "docs.compare.data.rento.here": {
+    "message": "如果你宁愿打开浏览器，也不想安装任何东西，想要一局能为下一次掷骰等上几天的游戏，还希望桌上没有第三方广告，就选 Rent Party。"
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "免费，含应用内购买和广告"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "订阅；商店页面只显示价格，没有标明周期"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "应用内购买；游戏币包从 10 Coins（US$0.99）到 160 Coins（US$8.99）不等"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "一张免费的浏览器棋桌：掷骰、买街道、建旅馆，尽量别破产；另有游戏币商店出售外观和附加内容。"
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "如果你想现在就在浏览器里和陌生人坐上一张公开棋桌，还想从商店里挑选棋盘地图，就选 Richup.io。"
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "如果你想用一部手机轮流传机、和电脑角色练手、玩排位对局，还希望棋桌暂停几天时座位依然为你保留，就选 Rent Party。"
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "免费线上桌游；游戏币商店出售外观、棋盘地图、7-8 人棋桌和去广告（Remove Ads）"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100 游戏币"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250 游戏币 + 赠送 25"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500 游戏币 + 赠送 80；更大的包最高到 Bank of coins，售价 US$99.99"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "一款在浏览器中运行的免费地产交易桌游，有私人房间和电脑对手，不用注册账号，还有出售棋盘包和棋子包的商店。"
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "如果你想和朋友或电脑玩家坐上浏览器棋桌，而且完全不想注册账号，就选 Rumble Avenue。"
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "如果你想玩排位对局、在一部设备上轮流传机、使用 Android 应用，还想让游戏暂停后过几天再接着玩，就选 Rent Party。"
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "可在浏览器中免费玩；主页链接的商店出售棋盘包和棋子包"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "两张主题棋盘，每张 US$8.99，见商店页面载入的商品目录"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "棋子包售价 US$3.99 到 US$5.49 不等"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "8Floor 出品的免费桌游，围绕街道、租金和交易展开，供 2 到 4 人玩，有地图编辑器、每日锦标赛和机器人对手，支持 PC、Mac 和 iOS。"
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "如果你想自己绘制地图、用同一个骰子种子重玩一局，还想在 Steam 或 iPhone 上冲每日锦标赛，就选 Business Tour。"
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "如果你想在浏览器里玩、不用下载，回合可以等上几天，一桌最多 8 人，游戏暂停时座位也会保留，就选 Rent Party。"
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "免费玩，含应用内购买"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "iOS 应用内购买；商店页面没有标明周期"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "iOS 应用内购买；金币包售价 US$0.99 到 US$9.99 不等"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "Clever Mind Games 出品的 Android 3D 地产桌游，核心是八个等级、经过训练的 AI 对手，可线上或离线玩。"
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "如果你主要在 Android 上独自玩，想要八个 AI 等级、数百条自定规则，还想看顶尖玩家的回放来学习，就选 Quadropoly。"
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "如果你想在任何浏览器里和自己的朋友开私人房间、用一部手机轮流传机，还想让游戏暂停几天也不会让任何人失去座位，就选 Rent Party。"
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "提供安装按钮；含广告和应用内购买"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "未标明价格；商店页面没有列出金额"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "Reality Games 出品的大亨类应用，棋盘就是真实地图：买下你身边的真实建筑，在城市和国家排行榜上往上爬。"
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "如果对你来说，乐趣在于拥有街角那家真实的咖啡馆、和同城玩家比排名，还能在 iPhone 上按自己的节奏玩，就选 Get Rent。"
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "如果你想要一张桌子、一群自己的朋友、大家都看得见的骰子，能用一部手机轮流传机，而且没有第三方广告，就选 Rent Party。"
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "免费，含应用内购买、战利品箱和广告"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "应用内购买"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "应用内购买"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "应用内购买；列出的最大一项是 Buffett Pack（US$19.99）"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "一个大型线上桌游俱乐部：数百款获授权的游戏，实时或回合制棋桌可以持续好几天；免费加入，另有 Premium 等级。"
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "如果你们想在几天里玩数百款不同的桌游，并且想要现成的实时和回合制棋桌，就选 Board Game Arena。"
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "如果你要的就是地产交易之夜本身：能陪你练手的电脑角色、用一部手机轮流传机，还有可以收集的棋盘、棋子和骰子，就选 Rent Party。"
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "免费账号；只有 Premium 会员才能为 Premium 游戏开桌"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "按 2025 年 7 月 1 日的价格调整，每月 US$5 或 5€；2026 年 11 月 27 日，Premium 页面显示为每月 5 €"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "自 2025 年 7 月 1 日起，每年 US$42 或 42€；2026 年 11 月 27 日，Premium 页面显示为 42 €，需预先一次付清"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "浏览器中的授权桌游沙盒，游戏摆在虚拟桌面上，可以免费玩，还能用它的编辑器制作自己的游戏。"
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "如果你想在一张虚拟桌面上玩满满一架子的授权桌游，或者想制作并试玩自己的游戏，就选 Tabletopia。"
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "如果你想让游戏替你执行规则，还想要电脑角色和排位对局，而且全在手机浏览器里、无需安装，就选 Rent Party。"
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "免费玩，使用免费的 Bronze 方案；自制游戏免费，限一款游戏、两种设置"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "未标明价格；面向高级游戏的付费月度方案，我们查阅的页面上没有标价"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "未标明价格；付费月度方案，还能邀请免费玩家加入高级游戏，我们查阅的页面上没有标价"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "Berserk Games 出品的 PC 物理沙盒：一张最多 10 人的 3D 桌面，任何桌游都能搬上来或自己制作，玩到一半可以存档，还能在 Workshop 上分享。"
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "如果你们在 PC 上玩，想把能想到的任何桌游都搬上一张 3D 桌面，还喜欢自己制作和分享，就选 Tabletop Simulator。"
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "如果谁都不想买一份游戏，希望规则自动执行，而且棋桌就在手机浏览器里，还有电脑角色和排位对局，就选 Rent Party。"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "每位玩家各买一份；DLC 只需房主购买，全桌都能用"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "四份"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "成套的派对游戏：由一块屏幕主持，大家用房间码从自己的手机加入，可以在同一个房间，也可以通过直播。"
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "如果今晚想在电视上玩快节奏的绘画和知识问答，每个人的手机都当控制器，就选一款 Jackbox Party Pack。"
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "如果你想玩一场围绕街道和租金的长局，每个座位都免费，只用手机就能玩，还能暂停后改天继续，就选 Rent Party。"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "这是标价；第 5 到 12 包标价 US$29.99，第 1 到 4 包标价 US$24.99。2026 年 11 月 27 日，商店显示的促销价为 US$22.49"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "第一包的标价；2026 年 11 月 27 日，商店显示的促销价为 US$9.99"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "Gametion 出品的家庭应用，可以玩 Ludo 和蛇梯棋：和朋友开线上房间、2 到 6 人轮流传机，或对战电脑；有广告。"
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "如果一家人想玩一局大家早就会的十分钟竞速游戏，在 Android 或 iPhone 上点一下就能找到朋友，就选 Ludo King。"
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "如果你想要一个更长的夜晚，有地契、讨价还价和旅馆，还有排位对局、没有第三方广告，回合还能为下一次掷骰等上几天，就选 Rent Party。"
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "提供安装按钮；含广告和应用内购买"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "未标明价格；商店页面没有列出金额"
   },
   "theme.ErrorPageContent.title": {
     "message": "页面已崩溃。",

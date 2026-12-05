@@ -1,29 +1,29 @@
 ---
 title: Planes y precios
-description: Rent Party se puede jugar gratis de principio a fin. Qué añaden Pro y Familiar, cómo comprar un plan, cuándo comienza y termina, y cómo ganar meses de Pro al invitar amigos.
+description: Rent Party se puede jugar gratis de principio a fin. Qué añaden Pro y Family, cómo comprar un plan, cuándo comienza y termina, y cómo ganar meses de Pro al invitar amigos.
 sidebar_position: 5
 topics: [plans]
 ---
 
-El plan Gratis incluye el juego completo: todos los modos y todas las reglas de la casa. Pro y Familiar aumentan los límites de los servicios que nos cuesta mantener, incluida la capacidad de IA. También elevan el nivel de las funciones de IA. Las diferencias entre planes son límites o niveles de IA; ninguna función del juego queda reservada a un plan.
+El plan Free incluye el juego completo: todos los modos y todas las reglas de la casa. Pro y Family aumentan los límites de los servicios que nos cuesta mantener, incluida la capacidad de IA. También elevan el nivel de las funciones de IA. Las diferencias entre planes son límites o niveles de IA; ninguna función del juego queda reservada a un plan.
 
-La [página de precios](https://rentparty.aoneahsan.com/pricing) muestra los importes y límites vigentes, con la fecha en que se establecieron.
+La página [Precios](https://rentparty.aoneahsan.com/pricing) muestra los importes y límites vigentes, con la fecha en que se establecieron.
 
 ## ¿Rent Party es gratis? {#free}
 
-Sí. Puedes jugar de principio a fin con el plan Gratis. Pro y Familiar aumentan límites, como la cantidad de partidas en línea simultáneas, y elevan el nivel de IA.
+Sí. Puedes jugar de principio a fin con el plan Free. Pro y Family aumentan límites, como la cantidad de partidas en línea simultáneas, y elevan el nivel de IA.
 
 ## ¿Qué planes hay? {#plans}
 
 | Plan | Precio | En pocas palabras |
 |---|---|---|
-| Gratis | Sin costo | Todo el juego, de principio a fin, con IA de nivel Spark. |
+| Free | Sin costo | Todo el juego, de principio a fin, con IA de nivel Spark. |
 | Pro | Mensual | Límites más altos para ti, con IA Pulse y después Surge. |
-| Familiar | Mensual, por puesto | Los límites más altos para todas las personas del plan, con IA Surge. |
+| Family | Mensual, por lugar | Los límites más altos para todas las personas del plan, con IA Surge. |
 
-[Compara los planes](https://rentparty.aoneahsan.com/pricing) para ver los precios actuales.
+[Comparar planes](https://rentparty.aoneahsan.com/pricing) muestra los precios actuales.
 
-## ¿Qué añaden Pro y Familiar? {#limits}
+## ¿Qué añaden Pro y Family? {#limits}
 
 Límites más altos y un nivel de IA superior. Puedes mantener más partidas en vivo y partidas de varios días a la vez, guardar más partidas en la nube, conservar más repeticiones durante más tiempo, admitir más espectadores en las partidas que organizas y usar más las funciones de IA. La página de precios compara estos límites:
 
@@ -37,22 +37,22 @@ Límites más altos y un nivel de IA superior. Puedes mantener más partidas en 
 - Nivel de IA
 - Preguntas diarias al asistente de ayuda
 - Resúmenes de partidas al mes
-- Análisis de intercambios al día
+- Análisis de ofertas al día
 - Frases nuevas en la mesa por partida (por día en partidas locales)
 - Grabaciones de voz al mes
 - Meses pagados consecutivos para alcanzar Surge
 
-Ningún plan incluye fichas, tableros, diseños de dados, marcos ni personajes CPU. En todos los planes, las apariencias se consiguen con monedas.
+Ningún plan incluye fichas, tableros, diseños de dados, marcos ni personajes CPU. En todos los planes, los estilos se consiguen con monedas.
 
 ## ¿Qué significan los niveles de IA? {#ai-level}
 
-El nivel determina cuánto análisis se dedica a las respuestas de ayuda, los resúmenes y la evaluación de intercambios. Gratis usa Spark. Pro usa Pulse y pasa a Surge después de cierta cantidad de meses pagados consecutivos, indicada en la página de precios. Familiar da Surge a todos sus integrantes.
+El nivel determina cuánto análisis se dedica a las respuestas de ayuda, los resúmenes y la evaluación de intercambios. Free usa Spark. Pro usa Pulse y pasa a Surge después de cierta cantidad de meses pagados consecutivos, indicada en la página de precios. Family da Surge a todos sus integrantes.
 
 [Funciones de IA y voz](./ai-features.md#levels) explica cada nivel y cómo Pro llega a Surge.
 
-## ¿Cómo funciona el plan Familiar? {#family}
+## ¿Cómo funciona el plan Family? {#family}
 
-Familiar se paga por puesto, incluido el tuyo. La página de precios indica cuántos puestos admite. Quien compra el plan envía invitaciones por correo a los demás miembros. Cada persona inicia sesión con su propia cuenta de Rent Party y recibe los límites de Familiar.
+Family se paga por lugar, incluido el tuyo. La página de precios indica cuántos lugares admite. Quien compra el plan envía invitaciones por correo a los demás miembros. Cada persona inicia sesión con su propia cuenta de Rent Party y recibe los límites de Family.
 
 ## ¿Cómo compras un plan? {#buying}
 
@@ -71,10 +71,10 @@ Cuando se procesa el pago con tarjeta. Si registras un pago, empieza cuando el e
 
 ## ¿Qué ocurre cuando termina un plan? {#plan-end}
 
-Tu cuenta vuelve a Gratis y te avisamos antes por correo. No se borra nada al cambiar de plan. Las partidas en línea ya iniciadas pueden terminarse; los límites de Gratis solo impiden iniciar otras nuevas. Las partidas guardadas en la nube y las repeticiones que superen los espacios de Gratis quedan en modo de solo lectura hasta que un plan vuelva a cubrirlas. Cada repetición conserva la fecha de caducidad que ya tenía.
+Tu cuenta vuelve a Free y te avisamos antes por correo. No se borra nada al cambiar de plan. Las partidas en línea ya iniciadas pueden terminarse; los límites de Free solo impiden iniciar otras nuevas. Las partidas guardadas en la nube y las repeticiones que superen los espacios de Free quedan en modo de solo lectura hasta que un plan vuelva a cubrirlas. Cada repetición conserva la fecha de caducidad que ya tenía.
 
 ## ¿Puedes conseguir Pro sin pagar? {#friend-invites}
 
-Sí. Las invitaciones confirmadas a amigos te dan meses de Pro, hasta un máximo dentro de cualquier período de 365 días. La página de precios muestra los límites actuales. Cada invitación también da monedas y una insignia. Cuenta cuando tu amigo tiene una cuenta y confirma su correo. Si ya tienes Pro o Familiar, la recompensa prolonga tu plan.
+Sí. Las invitaciones confirmadas a amigos te dan meses de Pro, hasta un máximo dentro de cualquier período de 365 días. La página de precios muestra los límites actuales. Cada invitación también da monedas y una insignia. Cuenta cuando tu amigo tiene una cuenta y confirma su correo. Si ya tienes Pro o Family, la recompensa prolonga tu plan.
 
-Empieza con Gratis y elige Pro cuando necesites más espacio. [Compara los planes](https://rentparty.aoneahsan.com/pricing).
+Empieza con Free y elige Pro cuando necesites más espacio. [Comparar planes](https://rentparty.aoneahsan.com/pricing).

@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Rent Party REST API का पता, पढ़े जा सकने वाले रिकॉर्ड, डिफ़ॉल्ट 20 और अधिकतम 50 पंक्तियों वाला कर्सर पेजिनेशन, और हर रूट व फ़ील्ड बताने वाली OpenAPI फ़ाइल।
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Rent Party API एक पते पर उपलब्ध REST API है। यह आपके अपने रिकॉर्ड पढ़ता है और आपकी अनुमति होने पर सेव किया खेल हटा सकता है। हर रूट और फ़ील्ड OpenAPI फ़ाइल में दर्ज है; वही पूरा संदर्भ है। यह पेज उसका पता और सभी सूचियों के नियम बताता है।
@@ -16,16 +16,16 @@ Rent Party API एक पते पर उपलब्ध REST API है। य
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-आखिर का `v1` API का संस्करण है। हर अनुरोध के लिए टोकन या जुड़ा ऐप चाहिए। [एक्सेस टोकन](./authentication.md) देखें।
+आखिर का `v1` API का संस्करण है। हर अनुरोध के लिए पहुँच कुंजी या जुड़ा हुआ ऐप चाहिए। [पहुँच कुंजियाँ](./authentication.md) देखें।
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
   https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.json
 ```
 
-## आप क्या पढ़ सकते हैं? {#resources}
+## API से क्या-क्या पढ़ने को मिलता है? {#resources}
 
-| आपके रिकॉर्ड का हिस्सा | पढ़ सकते हैं | हटा सकते हैं |
+| आपके रिकॉर्ड का हिस्सा | पढ़ने की अनुमति | हटाने की अनुमति |
 |---|---|---|
 | प्रोफ़ाइल और आँकड़े | हाँ | नहीं |
 | पूरे हो चुके खेलों के नतीजे | हाँ | नहीं |
@@ -51,7 +51,7 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 - **`paths`**: हर रूट, उसका मेथड और ज़रूरी अनुमति।
 - **`components.schemas`**: जवाब में आने वाला हर फ़ील्ड और उसका प्रकार। जो फ़ील्ड मौजूद नहीं है, वह भेजा नहीं जाता।
-- **`components.securitySchemes`**: प्रवेश के दो तरीके, बेयरर टोकन और OAuth।
+- **`components.securitySchemes`**: प्रवेश के दो तरीके: bearer token के रूप में भेजी जाने वाली पहुँच कुंजी, और OAuth।
 - **त्रुटि जवाब**: हर रूट के लिए [त्रुटि प्रारूप](./authentication.md#errors) में आने वाला हर `code`।
 
 ## पेजिनेशन कैसे काम करता है? {#pagination}
@@ -66,4 +66,4 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 ## सीमाएँ और त्रुटियाँ कहाँ मिलेंगी? {#limits-and-errors}
 
-वे हर रूट पर एक जैसी हैं और [एक्सेस टोकन](./authentication.md#rate-limits) पेज पर दी गई हैं।
+वे हर रूट पर एक जैसी हैं और [पहुँच कुंजियाँ](./authentication.md#rate-limits) पेज पर दी गई हैं।

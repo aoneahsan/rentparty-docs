@@ -21,32 +21,32 @@ Sim. Você joga a partida inteira gratuitamente. Pro e Family aumentam limites, 
 | Pro | Mensal | Limites maiores para você, com IA no nível Pulse e, depois, Surge. |
 | Family | Por vaga, mensal | Os limites mais altos para todos no plano, com IA no nível Surge. |
 
-[Compare os planos](https://rentparty.aoneahsan.com/pricing) para conferir os preços atuais.
+[Comparar planos](https://rentparty.aoneahsan.com/pricing) mostra os preços atuais.
 
 ## O que Pro e Family acrescentam? {#limits}
 
-Limites maiores e um nível de IA mais alto. Você pode manter mais partidas ao vivo e ao longo de dias simultaneamente, salvar mais partidas na nuvem, guardar mais replays por mais tempo, permitir mais espectadores nas partidas que cria e usar mais os recursos de IA. A página de Preços compara os planos nestes pontos:
+Limites maiores e um nível de IA mais alto. Você pode manter mais partidas ao vivo e ao longo de dias simultaneamente, salvar mais partidas na nuvem, guardar mais gravações de partidas por mais tempo, permitir mais espectadores nas partidas que cria e usar mais os recursos de IA. A página de Preços compara os planos nestes pontos:
 
 - Partidas online ao vivo simultâneas
 - Partidas ao longo de dias simultâneas
 - Espaços para partidas salvas na nuvem
-- Replays salvos
-- Período de guarda dos replays
+- Gravações salvas
+- Gravações guardadas por
 - Espectadores por partida criada por você
 - Amigos
 - Nível de IA
 - Perguntas diárias ao assistente de ajuda
 - Resumos mensais de partidas
-- Análises diárias de negociações
+- Análises de troca por dia
 - Novas falas por partida (ou por dia em partidas locais)
 - Gravações de voz mensais
 - Meses pagos consecutivos para chegar ao Surge
 
-Nenhuma peça, tabuleiro, visual de dados, moldura ou personagem da CPU vem com um plano. Em todos os planos, você obtém visuais com moedas.
+Nenhuma peça, tabuleiro, visual de dados, moldura ou personagem CPU vem com um plano. Em todos os planos, você obtém visuais com moedas.
 
 ## O que significam os níveis de IA? {#ai-level}
 
-O nível de IA define quanto processamento é dedicado às respostas de ajuda, aos resumos e às análises de negociação. Free usa Spark. Pro usa Pulse e passa a Surge depois do número de meses pagos consecutivos mostrado na página de Preços. Family usa Surge para todos os membros.
+O nível de IA define quanto processamento é dedicado às respostas de ajuda, aos resumos e às análises de troca. Free usa Spark. Pro usa Pulse e passa a Surge depois do número de meses pagos consecutivos mostrado na página de Preços. Family usa Surge para todos os membros.
 
 [Recursos de IA e voz](./ai-features.md#levels) explica os níveis e como Pro chega ao Surge.
 
@@ -71,10 +71,10 @@ Assim que o pagamento com cartão é concluído. Um pagamento informado por voc�
 
 ## O que acontece quando um plano termina? {#plan-end}
 
-Sua conta volta ao Free, e enviamos um e-mail antes disso. Nada é excluído na mudança. Partidas online em andamento continuam até o fim; os limites do Free só impedem o início de novas partidas. Partidas salvas na nuvem e replays acima dos espaços do Free ficam somente leitura até que outro plano os cubra. Cada replay mantém a data de expiração que já tinha.
+Sua conta volta ao Free, e enviamos um e-mail antes disso. Nada é excluído na mudança. Partidas online em andamento continuam até o fim; os limites do Free só impedem o início de novas partidas. Partidas salvas na nuvem e gravações de partidas acima dos espaços do Free ficam somente leitura até que outro plano as cubra. Cada gravação mantém a data de expiração que já tinha.
 
 ## É possível obter Pro sem pagar? {#friend-invites}
 
-Sim. Convites de amigos confirmados rendem meses de Pro, até um limite dentro de cada período de 365 dias. A página de Preços mostra os números atuais. Cada convite também rende moedas e uma conquista. Ele conta quando seu amigo cria uma conta e confirma o endereço de e-mail. Se você já está no Pro ou Family, a recompensa prolonga seu plano.
+Sim. Convites de amigos confirmados rendem meses de Pro, até um limite dentro de cada período de 365 dias. A página de Preços mostra os números atuais. Cada convite também rende moedas e uma medalha. Ele conta quando seu amigo cria uma conta e confirma o endereço de e-mail. Se você já está no Pro ou Family, a recompensa prolonga seu plano.
 
-Comece no Free e escolha Pro quando precisar de mais espaço. [Compare os planos](https://rentparty.aoneahsan.com/pricing).
+Comece no Free e escolha Pro quando precisar de mais espaço. [Comparar planos](https://rentparty.aoneahsan.com/pricing).

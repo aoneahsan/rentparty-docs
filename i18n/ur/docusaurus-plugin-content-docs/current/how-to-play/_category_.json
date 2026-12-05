@@ -1,13 +1,13 @@
 {
-  "label": "How to play",
+  "label": "کھیلنے کا طریقہ",
   "position": 2,
   "collapsible": true,
   "collapsed": false,
   "link": {
     "type": "generated-index",
     "slug": "/how-to-play",
-    "title": "How to play Rent Party",
-    "description": "The classic property-trading rules, applied for you. Auctions, rent, building, mortgages, Jail, bankruptcy, house rules, the CPU characters, and pausing a game to finish it over days.",
-    "keywords": ["rules", "how to play", "house rules", "pausing"]
+    "title": "Rent Party کیسے کھیلیں",
+    "description": "جائیداد کے کھیل کے اصول، جن کا حساب گیم خود رکھتا ہے: نیلامی، کرایہ، تعمیر، رہن، جیل، دیوالیہ پن، میز کے اصول، CPU کردار اور کھیل روک کر بعد میں مکمل کرنا۔",
+    "keywords": ["قواعد", "کیسے کھیلیں", "میز کے اصول", "کھیل روکنا"]
   }
 }

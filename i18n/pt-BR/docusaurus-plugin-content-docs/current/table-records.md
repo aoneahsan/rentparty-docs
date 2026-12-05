@@ -18,13 +18,13 @@ Quatro etapas, nesta ordem. Toda alteração é salva e entra no histórico.
 | Jogadores | Quem está à mesa: de duas a seis pessoas, porque o tabuleiro físico tem seis lugares. Cada uma recebe nome e peça. Vincule alguém à própria conta para que veja o registro e ocupe seu lugar online. Só amigos podem ser vinculados. |
 | Escrituras | Marque cada escritura de cada pessoa. Construções e hipotecas são registradas na própria rua. |
 | Dinheiro do jogo | Informe o valor de cada pessoa ou deixe em branco. Em branco significa “não informado”. |
-| A caixa | Quantas casas e hotéis ainda estão na caixa. O registro calcula quantos deveriam sobrar de acordo com as escrituras; **Usar esses números** preenche os campos. |
+| A caixa | Quantas casas e hotéis ainda estão na caixa. O registro calcula quantos deveriam sobrar de acordo com as escrituras; **Usar estes números** preenche os campos. |
 
 No seu tabuleiro, um grupo de cor tem outro nome? Escolha **Renomear** no grupo e use o nome do seu tabuleiro, de 1 a 24 caracteres. **Usar nosso nome** restaura o original.
 
 ## O que o registro verifica? {#checks}
 
-Antes de levar uma partida para o jogo online, todas as contas precisam fechar. O registro lista o que corrigir, e **Ir até lá** leva você ao campo:
+Antes de levar uma partida para o jogo online, todas as contas precisam fechar. O registro lista o que corrigir, e **Ir até o item** leva você ao campo:
 
 - Cada escritura tem um único dono.
 - Para construir, uma pessoa precisa possuir todo o grupo de cor.
@@ -58,10 +58,10 @@ Escolha **Levar para online** no registro. Continue a partida de onde cada pesso
 
 - Só a pessoa que criou o registro pode levá-lo para online.
 - Cada lugar precisa ter uma pessoa vinculada à sua conta, e todas precisam aceitar antes do início.
-- Escolha quem joga primeiro e toque em **Iniciar partida online**. Todos retomam seus lugares.
+- Escolha quem joga primeiro e toque em **Começar partida online**. Todos retomam seus lugares.
 
 Escrituras, construções, dinheiro do jogo e peças da caixa entram no jogo online conforme o registro. A tela inicial mostra tudo o que será transferido. Um jogador sem dinheiro informado começa com o valor indicado nessa tela, e ambos os baralhos são embaralhados novamente.
 
 É uma partida entre amigos, sem classificação. Nenhuma moeda é colocada ou distribuída. O restante das regras do [jogo online](./online-play.md), inclusive pausas e votações, funciona normalmente.
 
-Depois da transferência, o registro mostra **Movido para online** e fica somente leitura.
+Depois da transferência, o registro mostra **Levado para online** e fica somente leitura.

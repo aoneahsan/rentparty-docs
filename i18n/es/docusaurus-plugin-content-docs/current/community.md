@@ -34,7 +34,7 @@ Puedes eliminar tus publicaciones y comentarios. Si borras una publicación, apa
 
 Abre el menú de la publicación con el botón **Más** y elige:
 
-- **Reportar** si una publicación o un comentario incumple las [Condiciones](https://rentparty.aoneahsan.com/terms). Elige un motivo y añade detalles si quieres.
+- **Reportar** si una publicación o un comentario incumple los [Términos](https://rentparty.aoneahsan.com/terms). Elige un motivo y añade detalles si quieres.
 - **Bloquear** para impedir que aparezcan aquí las publicaciones de una persona. La opción muestra su nombre.
 
 Si el equipo oculta una de tus publicaciones, verás el motivo en ella y solo tú podrás verla.

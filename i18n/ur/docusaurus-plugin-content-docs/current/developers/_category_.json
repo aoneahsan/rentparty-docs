@@ -1,8 +1,8 @@
 {
-  "label": "Developers",
+  "label": "ڈیولپرز",
   "position": 6.8,
   "collapsible": true,
   "collapsed": true,
   "link": { "type": "doc", "id": "developers/index" },
-  "description": "Read your own Rent Party records and results from your code or an AI assistant, get a webhook when a game ends, and turn on two-step sign-in."
+  "description": "اپنے کوڈ یا AI معاون سے Rent Party کے اپنے ریکارڈ اور نتائج پڑھیں، کھیل ختم ہونے پر ویب ہک پائیں، اور دو مرحلوں والا سائن اِن چالو کریں۔"
 }

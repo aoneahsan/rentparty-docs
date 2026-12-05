@@ -1,6 +1,6 @@
 ---
 title: 帮助与常见问题
-description: 解答登录、存档位置、切换设备、暂停游戏、购买套餐、轮次提醒、删除账号与举报等问题，并介绍如何联系Rent Party团队。
+description: 解答登录、存档位置、切换设备、暂停游戏、购买方案、回合提醒、删除账号与举报等问题，并介绍如何联系Rent Party团队。
 sidebar_position: 6
 topics: [help]
 ---
@@ -9,7 +9,7 @@ topics: [help]
 
 :::note[本页数值]
 
-这里的数值对应游戏的当前设置。请以游戏内[帮助页面](https://rentparty.aoneahsan.com/help)显示的最新信息为准。
+这里的数值对应游戏的当前设置。请以游戏内[帮助](https://rentparty.aoneahsan.com/help)页面显示的最新信息为准。
 
 :::
 
@@ -19,7 +19,7 @@ topics: [help]
 
 ## 我的游戏保存在哪里？ {#saves}
 
-在线游戏保存在我们的服务器上，会跟随你的账号。同设备轮流玩和电脑对局每走一步都会保存在设备上。登录后，也可以把它们保存到云端。清除浏览器网站数据或卸载应用，会删除只保存在这台设备上的游戏；云端存档不受影响。
+在线游戏保存在我们的服务器上，会跟随你的账号。轮流传机和电脑对局每走一步都会保存在设备上。登录后，也可以把它们保存到云端。清除浏览器网站数据或卸载应用，会删除只保存在这台设备上的游戏；云端存档不受影响。
 
 ## 可以换设备吗？ {#devices}
 
@@ -31,9 +31,9 @@ topics: [help]
 
 ## 怎样购买Pro或Family？ {#buy-a-plan}
 
-在Rent Party网站的[价格页面](https://rentparty.aoneahsan.com/pricing)购买。银行卡付款成功后立即生效。你申报的其他付款方式由团队人工核对，在确认当天生效。申报进入审核和最终确认时，我们都会发邮件通知。[套餐与价格](./plans-and-pricing.md#buying)介绍了两种付款方式。
+在Rent Party网站的[价格](https://rentparty.aoneahsan.com/pricing)页面购买。银行卡付款成功后立即生效。你申报的其他付款方式由团队人工核对，在确认当天生效。申报进入审核和最终确认时，我们都会发邮件通知。[方案与价格](./plans-and-pricing.md#buying)介绍了两种付款方式。
 
-## 为什么没有收到轮次提醒？ {#alerts}
+## 为什么没有收到回合提醒？ {#alerts}
 
 设备需要允许通知，而且游戏“设置”中也要开启推送。免打扰时段结束前，提醒会先等一等。所有提醒仍会进入收件箱，所以先去那里看看。游戏提醒不会通过邮件发送。
 
@@ -47,17 +47,19 @@ topics: [help]
 
 ## 有应用吗？ {#app}
 
-有Android应用：[Google Play上的Rent Party](https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty)。Rent Party也能在手机、平板和电脑的现代浏览器中运行，包括iPhone和iPad。无论在哪玩，都是同一款游戏、同一个账号、同一张棋桌。唯一的区别是：套餐在网站购买，应用会显示你已有的套餐。
+有Android应用：[Google Play上的Rent Party](https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty)。Rent Party也能在手机、平板和电脑的现代浏览器中运行，包括iPhone和iPad。无论在哪玩，都是同一款游戏、同一个账号、同一张棋桌。唯一的区别是：方案在网站购买，应用会显示你已有的方案。
+
+[应用页面](./apps.mdx)把浏览器和应用商店的链接放在一起。如果Rent Party提示需要更新到新版本，[新版本](./new-versions.md)会解释这条提示和更新按钮。
 
 ## 可以向游戏提问吗？ {#help-assistant}
 
-可以。在游戏的[帮助页面](https://rentparty.aoneahsan.com/help)选择**提问**；游戏中则从暂停菜单打开。帮助助手只根据这份文档和帮助页面回答，并列出所依据的页面，方便你核对。想直接说出来？选择**语音提问**，说完先核对识别出的文字，再发送问题。[AI功能与语音](./ai-features.md#help-assistant)有详细说明。
+可以。在游戏的[帮助页面](https://rentparty.aoneahsan.com/help)选择**提出问题**；游戏中则从暂停菜单打开。帮助助手只根据这份文档和帮助页面回答，并列出所依据的页面，方便你核对。想直接说出来？选择**用语音提问**，说完先核对识别出的文字，再发送问题。[AI功能与语音](./ai-features.md#help-assistant)有详细说明。
 
 ## 怎样联系团队？ {#write-to-the-team}
 
-告诉我们发生了什么，或你希望增加什么。游戏[帮助页面](https://rentparty.aoneahsan.com/help)上的表单会直接送到Rent Party团队。请选择问题类型：我的账号、功能故障、游戏问题、建议、套餐与付款，或其他。
+告诉我们发生了什么，或你希望增加什么。游戏[帮助页面](https://rentparty.aoneahsan.com/help)上的表单会直接送到Rent Party团队。请选择问题类型：我的账号、功能故障、游戏问题、建议、方案与付款，或其他。
 
-也可以说出来。在帮助页面选择**语音提问**，告诉我们你想对团队说什么。发送前你会核对消息；录音会在24小时内删除。
+也可以说出来。在帮助页面选择**用语音提问**，告诉我们你想对团队说什么。发送前你会核对留言；录音会在24小时内删除。
 
 如果咨询付款或报错，请附上邮件或错误画面中的参考号。登录后，回复会送到你的收件箱和邮箱。
 

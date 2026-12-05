@@ -8,9 +8,11 @@ last_update:
   date: 2026-11-13
 ---
 
-Uma licença de marca própria coloca sua marca no Rent Party. Nós hospedamos e publicamos o jogo, conectamos seu domínio e aplicamos seu nome, logotipo e cores. Você o oferece aos seus jogadores. Eles recebem o jogo inteiro: mesas ao vivo, partidas que duram dias, modo Passe o celular e personagens da CPU.
+Uma licença de marca própria coloca sua marca no Rent Party. Nós hospedamos e publicamos o jogo, conectamos seu domínio e aplicamos seu nome, logotipo e cores. Você o oferece aos seus jogadores. Eles recebem o jogo inteiro: mesas ao vivo, partidas que duram dias, partidas no mesmo aparelho e personagens CPU.
 
 Os preços atuais e o total das plataformas escolhidas estão na [página de preços da marca própria](https://rentparty.aoneahsan.com/white-label/pricing). Esta seção explica o que você recebe; consulte essa página para obter o valor vigente.
+
+Antes de comprar, leia as [perguntas sobre a licença](./faq.md) e as [etapas de configuração](./setup.md). Assim, o domínio e os arquivos da marca estarão prontos quando a licença for emitida.
 
 ## Qual é a diferença entre licença e compra integral? {#license-or-buyout}
 
@@ -33,3 +35,5 @@ Sim. Uma regra da casa exclusiva, um tabuleiro para sua cidade ou um recurso que
 ## Onde estão os termos completos? {#terms}
 
 A [licença em linguagem simples](https://rentparty.aoneahsan.com/white-label/license-terms) é a versão resumida. Os [Termos de Serviço](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) contêm o acordo completo.
+
+[Atualizações e renovações](./updates-and-renewals.md) explica o que acontece depois do período de atualizações incluído.

@@ -1,11 +1,11 @@
 ---
 title: Tu cuenta
-description: Cómo iniciar sesión en Rent Party con Google, elegir nombre y ficha, consultar perfil y clasificación, recibir avisos, descargar datos, bloquear y reportar, o eliminar la cuenta.
+description: Cómo iniciar sesión en Rent Party con Google, elegir nombre y ficha, consultar tu perfil y la tabla de posiciones, recibir avisos, descargar datos, bloquear y reportar, o eliminar la cuenta.
 sidebar_position: 4
 topics: [account]
 ---
 
-Tu puesto te acompaña. Inicia sesión con Google para jugar en línea, guardar partidas en la nube y ganar monedas.
+Tu asiento te acompaña. Inicia sesión con Google para jugar en línea, guardar partidas en la nube y ganar monedas.
 
 Las partidas locales y contra la CPU funcionan sin iniciar sesión y se guardan en este dispositivo.
 
@@ -28,7 +28,7 @@ Después de iniciar sesión hay una configuración breve. Puedes omitir cualquie
 
 Tu nombre de pantalla, avatar, estadísticas e insignias; la ficha, el tablero, los dados y el marco que llevas; y un enlace a tu tarjeta pública. Todos pueden ver tu nombre de pantalla.
 
-**La clasificación** está activada salvo que la desactives. Muestra tu nombre, ficha, puntos, victorias, valoración, posición y número de partidas con clasificación a cualquiera, haya iniciado sesión o no. Tus partidas suman puntos en ambos casos.
+**La tabla de posiciones** está activada salvo que la desactives. Muestra tu nombre visible, ficha, puntos, victorias, puntuación, lugar y número de partidas clasificatorias a cualquiera, con o sin sesión iniciada. Tus partidas suman puntos de todos modos.
 
 ## ¿Dónde llegan los avisos? {#inbox-and-notifications}
 
@@ -68,9 +68,9 @@ Rent Party cuenta el uso anónimo del juego para mejorarlo. Los detalles están 
 
 Desde Ajustes o la [página Eliminar cuenta](https://rentparty.aoneahsan.com/delete-account). Confirmas con Google; la cuenta se borra de inmediato y no se puede recuperar. Te enviamos un correo al terminar. Si quieres conservar tus datos, descárgalos primero.
 
-- **Se borra de inmediato:** perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de retos diarios, suscripciones push, grabaciones de voz y recuentos de uso de IA. Un plan pagado termina con la cuenta.
-- **Permanece:** en partidas en línea terminadas, tu puesto pasa a llamarse «Antiguo jugador». Los registros de pago se conservan solo durante el tiempo exigido por la legislación fiscal, sin datos de juego. Los reportes hechos por ti o sobre ti conservan un identificador anónimo. Un resumen que solicitaste permanece con la partida para el resto de la mesa, sin vincularte a ti.
+- **Se borra de inmediato:** perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de desafíos diarios, suscripciones push, grabaciones de voz y recuentos de uso de IA. Un plan pagado termina con la cuenta.
+- **Permanece:** las partidas en línea terminadas conservan tu lugar como «Exjugador». Los registros de pago se conservan solo durante el tiempo exigido por la legislación fiscal, sin datos de juego. Los reportes hechos por ti o sobre ti conservan un identificador anónimo. Un resumen que solicitaste permanece con la partida para el resto de la mesa, sin vincularte a ti.
 
-Si participas en una partida en línea activa o pausada, se considera que la abandonaste y el resto sigue jugando. Si eres titular de un plan Familiar, asigna antes la titularidad a otro miembro. De lo contrario, el plan termina con tu cuenta y sus integrantes vuelven a sus propios planes.
+Las partidas en línea en curso o pausadas cuentan como una renuncia tuya, y el resto de la mesa sigue jugando. Si eres titular de un plan Family, asigna antes la titularidad a otro miembro. De lo contrario, el plan termina con tu cuenta y sus integrantes vuelven a sus propios planes.
 
 La página Eliminar cuenta enumera todos los datos borrados y los que permanecen.

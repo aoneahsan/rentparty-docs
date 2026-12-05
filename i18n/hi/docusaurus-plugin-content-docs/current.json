@@ -4,15 +4,15 @@
     "description": "The label for version current"
   },
   "sidebar.docs.category.How to play": {
-    "message": "कैसे खेलें",
+    "message": "खेलने का तरीका",
     "description": "The label for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.How to play.link.generated-index.title": {
-    "message": "Rent Party कैसे खेलें",
+    "message": "Rent Party खेलने का तरीका",
     "description": "The generated-index page title for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.How to play.link.generated-index.description": {
-    "message": "संपत्ति के सौदों के नियम, जो खेल खुद लागू करता है: नीलामी, किराया, निर्माण, गिरवी, जेल, दिवालिया होना, घर के नियम, CPU पात्र और कई दिनों बाद खेल पूरा करने के लिए उसे रोकना।",
+    "message": "संपत्ति के सौदों के नियम, जो खेल खुद लागू करता है: नीलामी, किराया, निर्माण, गिरवी, जेल, दिवालिया होना, घरेलू नियम, CPU किरदार और कई दिनों बाद खेल पूरा करने के लिए उसे रोकना।",
     "description": "The generated-index page description for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.Moving to Rent Party": {

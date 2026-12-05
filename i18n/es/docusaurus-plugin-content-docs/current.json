@@ -12,7 +12,7 @@
     "description": "The generated-index page title for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.How to play.link.generated-index.description": {
-    "message": "Las reglas del juego de compraventa de propiedades, aplicadas por ti: subastas, alquileres, construcciones, hipotecas, cárcel, bancarrota, reglas de la casa, personajes CPU y pausas para terminar días después.",
+    "message": "Las reglas del juego de compraventa de propiedades, aplicadas por ti: subastas, alquileres, construcciones, hipotecas, Cárcel, quiebra, reglas de la casa, personajes CPU y pausas para terminar días después.",
     "description": "The generated-index page description for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.Moving to Rent Party": {

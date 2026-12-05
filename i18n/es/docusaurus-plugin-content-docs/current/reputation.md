@@ -1,30 +1,30 @@
 ---
 title: Reputación y rachas
-description: Cómo funciona la reputación en Rent Party, qué mide la puntuación, los diez niveles, la etiqueta Nuevo y las insignias por rachas de 7 y 30 días.
+description: Cómo funciona la reputación en Rent Party, qué mide la puntuación de reputación, los diez niveles, la etiqueta Nuevo y las insignias por rachas de 7 y 30 días.
 sidebar_position: 3.4
 topics: [online, account]
 ---
 
 Tu reputación crece cuando terminas las partidas que empiezas, mantienes la conexión y vuelves día tras día. Empieza con tu primera partida en línea.
 
-## ¿Qué mide la puntuación? {#score}
+## ¿Qué mide la puntuación de reputación? {#score}
 
-La puntuación va de 0 a 100 y tiene cuatro partes:
+Tu puntuación de reputación va de 0 a 100 y tiene cuatro partes:
 
 | Parte | Qué mide |
 |---|---|
-| Terminar partidas | Las partidas que completas y las que abandonas antes de tiempo. |
+| Terminar partidas | Las partidas que juegas hasta el final y tus salidas anticipadas. |
 | Mantener la conexión | La estabilidad de tu conexión en partidas en línea. |
 | Volver cada día | Tu racha diaria. |
 | Tiempo en Rent Party | La antigüedad de tu cuenta. |
 
-Cada parte aporta una proporción de los 100 puntos. En tu [perfil](https://rentparty.aoneahsan.com/profile), **Cómo se calcula tu puntuación** muestra el desglose. Solo tú puedes verlo.
+Cada parte aporta una proporción de los 100 puntos. En tu [perfil](https://rentparty.aoneahsan.com/profile), **Cómo se calcula tu puntuación de reputación** muestra el desglose. Solo tú puedes verlo.
 
 ## ¿Qué significan los niveles? {#levels}
 
-Tu puntuación determina tu nivel, del 1 al 10. Aparece en tu perfil, en tu página pública de jugador y en tu tarjeta de [En línea ahora](./online-now.md).
+Tu puntuación de reputación determina tu nivel, del 1 al 10. Aparece en tu perfil, en tu página pública de jugador y en tu tarjeta de [En línea ahora](./online-now.md).
 
-Las demás personas pueden ver tu nivel y tu tarjeta de reputación: partidas terminadas, abandonos, conexión y rachas. Les sirve para saber si sueles terminar las partidas.
+Las demás personas pueden ver tu nivel y tu tarjeta de reputación: partidas terminadas, salidas anticipadas, conexión y rachas. Les sirve para saber si sueles terminar las partidas.
 
 El nivel importa en dos lugares:
 
@@ -50,6 +50,6 @@ Encontrarás tus insignias en [Logros](https://rentparty.aoneahsan.com/achieveme
 
 ## ¿Qué perjudica mi reputación? {#left-early}
 
-Abandonar partidas o perder la conexión. Una partida en vivo también termina para ti si pasas demasiado tiempo sin conexión: [Juego en línea](./online-play.md#offline) explica la regla de dos minutos.
+Salir de las partidas antes de tiempo o quedar fuera de ellas. Una partida en vivo también termina para ti si pasas demasiado tiempo sin conexión: [Jugar en línea](./online-play.md#offline) explica la regla de dos minutos.
 
-Las mesas con monedas cuentan para tu clasificación y reputación como cualquier otra partida en línea.
+Las mesas con monedas cuentan para tu puntuación y reputación como cualquier otra partida en línea.

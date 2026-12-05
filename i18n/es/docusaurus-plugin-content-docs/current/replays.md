@@ -6,7 +6,7 @@ sidebar_position: 3.7
 topics: [basics, online]
 ---
 
-Tu partida acaba de terminar y la repetición ya está disponible: **Ver repetición** en la página de resultados o en **Historial** dentro de [Partidas](https://rentparty.aoneahsan.com/games). Ábrela para volver a ver la partida desde el inicio hasta el último movimiento. Funciona en línea, al compartir un dispositivo y contra personajes CPU.
+Tu partida acaba de terminar y la repetición ya está disponible: **Ver repetición** en la página de resultados o en **Historial** dentro de [Partidas](https://rentparty.aoneahsan.com/games). Ábrela para volver a ver la partida desde el inicio hasta el último movimiento. Funciona en línea, en pasar y jugar y contra personajes CPU.
 
 ## ¿Cómo abro una repetición? {#open}
 
@@ -20,7 +20,7 @@ La posición indica Evento *número* de *total* para que sepas cuánto falta.
 
 ## ¿Cómo funcionan los controles? {#controls}
 
-**Reproducir** inicia la repetición y **Pausar** la detiene. **Velocidad** permite 1×, 2× o 4×. **Paso atrás** y **Paso adelante** avanzan un evento; **Ir al inicio** e **Ir al final** saltan a los extremos. La barra te lleva a cualquier punto intermedio.
+**Reproducir** inicia la repetición y **Pausar** la detiene. **Velocidad** permite 1×, 2× o 4×. **Retroceder un paso** y **Avanzar un paso** se mueven un evento; **Ir al inicio** e **Ir al final** saltan a los extremos. La barra te lleva a cualquier punto intermedio.
 
 Vuelve a aquella subasta de la que todavía hablan todos.
 
@@ -30,20 +30,20 @@ Quienes jugaron o la observaron. La repetición llega del servidor e incluye una
 
 ## ¿Dónde está el resumen de una partida en línea? {#recap}
 
-Si participaste, aparece bajo **Cómo fue** en los resultados y en la repetición. Es un relato breve de la partida. [Funciones de IA y voz](./ai-features.md#recaps) explica más.
+Si participaste, aparece bajo **Así terminó** en los resultados y en la repetición. Es un relato breve de la partida. [Funciones de IA y voz](./ai-features.md#recaps) explica más.
 
 ## ¿Cuánto se conserva una repetición en línea? {#kept}
 
 Una repetición en línea sin guardar se conserva durante cierto número de días después de terminar la partida, igual en todos los planes. Después se muestra *Esta repetición ha caducado. Los resultados siguen en Partidas.*
 
-Para conservarla más tiempo, selecciona **Guardar repetición**. Permanecerá disponible durante el período que permita tu plan; consulta la fila **Tiempo de conservación de repeticiones** en [Planes y precios](./plans-and-pricing.md#limits). Verás *Guardada. Se conservará hasta* y la fecha. La fila **Repeticiones guardadas** indica cuántas puedes guardar a la vez; la [página de precios](https://rentparty.aoneahsan.com/pricing) muestra las cifras vigentes. Si no queda espacio, borra una antes de guardar otra.
+Para conservarla más tiempo, selecciona **Guardar repetición**. Permanecerá disponible durante el período que permita tu plan; consulta la fila **Tiempo que se conservan las repeticiones** en [Planes y precios](./plans-and-pricing.md#limits). Verás *Guardada. Se conservará hasta* y la fecha. La fila **Repeticiones guardadas** indica cuántas puedes guardar a la vez; la [página de precios](https://rentparty.aoneahsan.com/pricing) muestra las cifras vigentes. Si no queda espacio, borra una antes de guardar otra.
 
 Al eliminar tu cuenta, tus repeticiones guardadas se borran inmediatamente. [Tu cuenta](./account.md#delete-account) enumera los demás datos afectados.
 
-## ¿Puedes repetir una partida local o contra la CPU? {#device-games}
+## ¿Puedes ver la repetición de una partida de pasar y jugar o contra la CPU? {#device-games}
 
 Sí. Una partida jugada en un dispositivo se reconstruye allí a partir de su propio registro: la copia del dispositivo o la copia en la nube si la guardaste y tienes la sesión iniciada. La copia local funciona incluso sin iniciar sesión.
 
 Estas repeticiones no tienen **Guardar repetición** ni la línea de dados justos. Proceden de la copia del dispositivo y los dados se tiraron allí.
 
-¿Quieres otra partida para volver a verla? [Practica contra un personaje CPU](https://rentparty.aoneahsan.com/play).
+¿Quieres otra partida para volver a verla? [Practicar contra un personaje CPU](https://rentparty.aoneahsan.com/play).

@@ -1,67 +1,59 @@
 ---
-title: Jugadores en línea y partidas
+title: En línea ahora y búsqueda de partidas
 description: Quién está jugando en Rent Party ahora, cómo ocultarte de la lista, desafiar a un amigo, invitar a una sala y encontrar un rival con un nivel de reputación parecido.
 sidebar_position: 3.2
 topics: [online]
 ---
 
-[En línea ahora](https://rentparty.aoneahsan.com/online-now) muestra quién está disponible. Desafía a un amigo, invita a alguien a tu sala o deja que Rent Party busque una partida para ti.
+[En línea ahora](https://rentparty.aoneahsan.com/online-now) muestra quién está por aquí ahora mismo. Reta a un amigo, invita a alguien a tu sala o deja que Rent Party busque una partida para ti.
 
-Necesitas iniciar sesión para usar esta página.
+Necesitas iniciar sesión para usar En línea ahora.
 
 ## ¿Quién aparece? {#list}
 
-Las personas que iniciaron sesión y están conectadas: primero tus amigos y después los demás. Si la lista es larga, se muestra solo una parte, siempre con los amigos primero.
+Las personas que iniciaron sesión y están conectadas: primero tus amigos y después los demás. Si la lista es larga, muestra solo la primera parte, siempre con tus amigos primero.
 
-Cada tarjeta indica qué hace esa persona:
-
-| Estado | Significado |
-|---|---|
-| Disponible | Está conectada y no juega una partida. |
-| En una partida | Está jugando ahora. |
-| Buscando partida | Espera [un rival](#find-a-match). |
-
-La tarjeta también muestra su [nivel de reputación](./reputation.md). Desde allí puedes **Desafiar**, **Invitar a sala** o **Añadir amigo**.
+Cada tarjeta muestra la ficha de la persona, su [nivel de reputación](./reputation.md) y su nombre, que abre su perfil. Desde una tarjeta puedes **Retar** o **Agregar amigo**.
 
 ## ¿Cómo te ocultas? {#hide}
 
-En [Ajustes](https://rentparty.aoneahsan.com/settings) → **Juego en línea y monedas**, desactiva **Mostrarme en En línea ahora**.
+En [Ajustes](https://rentparty.aoneahsan.com/settings), dentro de **En línea y monedas**, desactiva **Mostrarme en la lista En línea ahora**.
 
 Así nadie te verá en la lista, aunque tú seguirás viendo a los demás. Si buscas partida, el emparejamiento aún puede encontrarte un rival.
 
-## ¿Cómo desafías a un amigo? {#challenge}
+## ¿Cómo retas a un amigo? {#challenge}
 
-Selecciona **Desafiar** en su tarjeta y elige el tipo de partida:
+Selecciona **Retar** en su tarjeta y elige el tipo de partida:
 
 | Tipo | Qué es |
 |---|---|
-| Amistosa | Sin monedas; solo el juego. |
-| Desafío con monedas | Ambos aportan la misma entrada. Consulta [Desafíos con monedas](./coins.md#coin-challenges). |
+| Amistosa | Sin monedas. Solo el juego. |
+| Reto con monedas | Ambos pagan la misma cuota de mesa. [Retos con monedas](./coins.md#coin-challenges) tiene los detalles. |
 
-Pulsa **Enviar desafío**. ¿Cambiaste de idea? Elige **Retirar**.
+Pulsa **Enviar reto**. ¿Cambiaste de idea? Elige **Retirar reto**.
 
-Tu amigo recibirá el desafío y podrá **Aceptar** o elegir **Ahora no**. Si acepta, se abre tu sala.
+Tu amigo recibirá el reto y podrá elegir **Aceptar** o **Ahora no**. Si acepta, se abre tu sala.
 
-Solo puede haber un desafío activo entre ustedes dos y existe un límite por hora para los que envías.
+Solo puede haber un reto activo entre ustedes dos, y hay un límite por hora para los que envías.
 
 ## ¿Cómo invitas a alguien a tu sala? {#invite}
 
-Selecciona **Invitar a sala** en su tarjeta. La invitación llega a su Bandeja de entrada y podrá entrar en tu sala de espera. Si aún no tienes una, elige **Crear sala** primero.
+Abre una sala y envíale la invitación a la partida: un enlace, un código QR o el código de sala de 6 caracteres. La guía [Jugar en línea](./online-play.md#invites) explica las invitaciones y cuánto duran.
 
-## ¿Cómo funciona Buscar partida? {#find-a-match}
+## ¿Cómo funciona Buscar una partida? {#find-a-match}
 
-Rent Party te empareja con alguien de nivel de reputación parecido.
+Rent Party te empareja con alguien de un nivel de reputación parecido.
 
-1. En **Buscar partida**, elige **Amistosa** o **Mesa con monedas** y su entrada.
-2. Pulsa **Buscar partida**. Rent Party busca cerca de tu nivel y amplía el rango si no encuentra a nadie.
-3. Cuando encuentra una partida, ves el nivel del rival y una cuenta regresiva. Selecciona **Aceptar** u **Omitir**.
+1. En **Buscar una partida**, elige **Amistosa**, o **Mesa con monedas** y una cuota de mesa.
+2. Pulsa **Buscar una partida**. Rent Party busca a alguien cerca de tu nivel y, si sigue buscando, amplía el rango de niveles.
+3. Cuando encuentra a alguien, ves su nivel y una cuenta regresiva. Elige **Aceptar** u **Omitir**.
 
-**Dejar de buscar** termina la búsqueda. Si se agota el tiempo para aceptar, no se descuenta nada. Puedes volver a buscar cuando quieras.
+**Dejar de buscar** termina la búsqueda. Si se acaba el tiempo para aceptar, no se descuenta nada y puedes volver a buscar cuando quieras.
 
-Una mesa con monedas puede exigir un nivel de reputación y necesitas saldo suficiente para la entrada. En esa mesa, cada persona aporta su entrada al comenzar la partida.
+Una mesa con monedas puede abrirse solo desde cierto nivel de reputación, y necesitas monedas suficientes para su cuota. En una mesa con monedas, cada persona paga la cuota cuando empieza la partida.
 
 ## ¿Qué pasa si no hay nadie en línea? {#empty}
 
-Crea una sala y comparte el enlace. Tus amigos reciben un aviso cuando abres una. [Juego en línea](./online-play.md#start-a-room) explica salas e invitaciones.
+Abre una sala y comparte el enlace. La guía [Jugar en línea](./online-play.md#start-a-room) explica las salas y las invitaciones.
 
 Para conversar entre partidas, las [publicaciones de la comunidad](./community.md) ofrecen otro lugar donde hablar de la última mesa.

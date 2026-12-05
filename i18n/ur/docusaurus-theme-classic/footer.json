@@ -60,7 +60,7 @@
     "description": "The label of footer link with label=Help and FAQ linking to /help"
   },
   "link.item.label.Start a game": {
-    "message": "Start a game",
+    "message": "کھیل شروع کریں",
     "description": "The label of footer link with label=Start a game linking to https://rentparty.aoneahsan.com/play"
   },
   "link.item.label.Play online": {

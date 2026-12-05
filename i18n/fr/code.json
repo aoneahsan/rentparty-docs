@@ -15,7 +15,7 @@
     "message": "Suivre par RSS"
   },
   "docs.feed.rss.body": {
-    "message": "Un flux RSS réunit les nouveaux articles dans une liste que votre lecteur consulte pour vous. Copiez le lien ci-dessous dans votre application : les articles y apparaîtront automatiquement."
+    "message": "Un flux RSS réunit les nouveaux articles dans une liste que votre lecteur consulte pour vous. Copiez le lien ci-dessous dans votre application : les articles y apparaîtront automatiquement."
   },
   "docs.feed.rss.link_label": {
     "message": "Lien RSS"
@@ -48,7 +48,7 @@
     "message": "Plan du site"
   },
   "docs.sitemap.meta.description": {
-    "message": "Toutes les pages de la documentation Rent Party, regroupées et consultables : règles, jeu en ligne, compte, formules, aide et nouveautés."
+    "message": "Toutes les pages de la documentation Rent Party, regroupées et consultables : règles, jeu en ligne, compte, abonnements, aide et nouveautés."
   },
   "docs.sitemap.intro": {
     "message": "Toutes les pages de la documentation Rent Party, regroupées et consultables."
@@ -90,13 +90,13 @@
     "message": "Rechercher une page"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Essayez « pause » ou « aide »"
+    "message": "Essayez « pause » ou « aide »"
   },
   "docs.sitemap.search.count": {
     "message": "1 page|{count} pages"
   },
   "docs.sitemap.search.count_query": {
-    "message": "1 page correspond à « {query} »|{count} pages correspondent à « {query} »"
+    "message": "1 page correspond à « {query} »|{count} pages correspondent à « {query} »"
   },
   "docs.sitemap.group.docs": {
     "message": "Documentation"
@@ -105,13 +105,301 @@
     "message": "Nouveautés"
   },
   "docs.sitemap.empty.title": {
-    "message": "Aucune page ne correspond à « {query} »"
+    "message": "Aucune page ne correspond à « {query} »"
   },
   "docs.sitemap.empty.body": {
     "message": "Essayez un mot plus court ou effacez la recherche pour revoir toutes les pages."
   },
   "docs.sitemap.empty.action": {
     "message": "Effacer la recherche"
+  },
+  "docs.compare.intro": {
+    "message": "Dernière vérification le {date}. {link}. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page."
+  },
+  "docs.compare.check": {
+    "message": "Vérifiez {name} par vous-même"
+  },
+  "docs.compare.price.none": {
+    "message": "Aucun tarif indiqué"
+  },
+  "docs.compare.price.month": {
+    "message": "{amount} par mois"
+  },
+  "docs.compare.price.year": {
+    "message": "{amount} par an"
+  },
+  "docs.compare.rows.title": {
+    "message": "Côte à côte"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "À la table"
+  },
+  "docs.compare.rows.where": {
+    "message": "Notre source"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "Leur page"
+  },
+  "docs.compare.call.yes": {
+    "message": "Oui"
+  },
+  "docs.compare.call.no": {
+    "message": "Non"
+  },
+  "docs.compare.call.partial": {
+    "message": "En partie"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "Non indiqué sur les pages consultées"
+  },
+  "docs.compare.prices": {
+    "message": "Les tarifs de {name}"
+  },
+  "docs.compare.col.plan": {
+    "message": "Abonnement"
+  },
+  "docs.compare.col.price": {
+    "message": "Prix"
+  },
+  "docs.compare.col.note": {
+    "message": "Leur note"
+  },
+  "docs.compare.col.read": {
+    "message": "Consulté"
+  },
+  "docs.compare.ours": {
+    "message": "Nos prix et nos limites figurent sur la page {pricing}, avec la date à laquelle nous les avons fixés."
+  },
+  "docs.compare.ours.link": {
+    "message": "Tarifs"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "Parties amicales entre amis dans un salon privé"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "Parties classées"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "À tour de rôle sur un seul appareil"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "Adversaires CPU"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "Des tours étalés sur plusieurs jours, sans que personne doive être en ligne en même temps"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "Mettre une partie en pause et la finir plus tard"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "Apparences de plateau, de titres, de pions et d’avatar à collectionner"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "Créer son propre plateau"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "Se joue dans le navigateur, rien à installer"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "Application Android sur Google Play"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "Application iOS sur l’App Store"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "Aucune publicité tierce"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "Un jeu de plateau de dés et de titres signé LAN Games, qui se joue en ligne, hors ligne contre l’IA ou en se passant un téléphone, sur téléphone, PC et console."
+  },
+  "docs.compare.data.rento.there": {
+    "message": "Choisissez Rento si votre groupe joue sur Xbox, Switch ou iPhone et veut des tables jusqu’à 8 en temps réel."
+  },
+  "docs.compare.data.rento.here": {
+    "message": "Choisissez Rent Party si vous préférez ouvrir un navigateur plutôt qu’installer quoi que ce soit, voulez une partie qui peut attendre plusieurs jours le prochain lancer et ne voulez aucune publicité tierce à la table."
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "Gratuit, avec achats intégrés et publicité"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "Abonnement ; la fiche affiche le prix sans sa période"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "Achat intégré ; les packs de pièces vont de 10 Coins à 0,99 $US jusqu’à 160 Coins à 8,99 $US"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "Une table gratuite dans le navigateur où l’on lance les dés, achète des rues, construit des hôtels et tente de ne pas faire faillite, avec une boutique à pièces pour les apparences et les extras."
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "Choisissez Richup.io si vous voulez une table publique immédiate avec des inconnus, dans un navigateur, avec une boutique de cartes de plateau au choix."
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "Choisissez Rent Party si vous voulez le jeu à tour de rôle sur un seul téléphone, des personnages CPU pour vous entraîner, des parties classées et une place gardée quand la table fait une pause de plusieurs jours."
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "Jeu de plateau en ligne gratuit ; une boutique à pièces vend des apparences, des cartes de plateau, des tables de 7 à 8 joueurs et Remove Ads"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100 pièces"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250 pièces + 25 en bonus"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500 pièces + 80 en bonus ; les plus gros packs vont jusqu’à Bank of coins à 99,99 $US"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "Un jeu de plateau gratuit d’échange de propriétés qui tourne dans le navigateur, avec salons privés, adversaires gérés par l’ordinateur, aucun compte à créer et une boutique de packs de plateaux et de pions."
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "Choisissez Rumble Avenue si vous voulez vous asseoir à une table dans le navigateur avec des amis ou des joueurs gérés par l’ordinateur, sans créer de compte du tout."
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "Choisissez Rent Party si vous voulez des parties classées, le jeu à tour de rôle sur un seul appareil, une application Android et une partie qui se met en pause et reprend des jours plus tard."
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "Gratuit dans le navigateur ; une boutique accessible depuis la page d’accueil vend des packs de plateaux et de pions"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "Deux plateaux thématiques, 8,99 $US chacun, dans le catalogue que charge la page de la boutique"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "Les packs de pions vont de 3,99 $US à 5,49 $US"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "Le jeu de plateau gratuit de 8Floor, fait de rues, de loyers et d’affaires pour 2 à 4 joueurs, avec éditeur de cartes, tournois quotidiens et bots, sur PC, Mac et iOS."
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "Choisissez Business Tour si vous voulez dessiner votre propre carte, rejouer un match avec la même graine de dés et viser les tournois quotidiens sur Steam ou iPhone."
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "Choisissez Rent Party si vous voulez le jeu dans un navigateur sans téléchargement, des tours qui peuvent attendre plusieurs jours, jusqu’à 8 à une même table et une place gardée pendant la pause."
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "Gratuit, avec achats intégrés"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "Achat intégré sur iOS ; la fiche n’indique pas de période"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "Achat intégré sur iOS ; les packs d’or vont de 0,99 $US à 9,99 $US"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "Le jeu de plateau immobilier en 3D de Clever Mind Games pour Android, construit autour de huit niveaux d’adversaires IA entraînés, en ligne ou hors ligne."
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "Choisissez Quadropoly si vous jouez surtout en solo sur Android et voulez huit niveaux d’IA, des centaines de règles maison et des rediffusions des meilleurs joueurs pour apprendre."
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "Choisissez Rent Party si vous voulez un salon privé avec vos propres amis dans n’importe quel navigateur, le jeu à tour de rôle sur un seul téléphone et une partie qui peut faire une pause de plusieurs jours sans que personne perde sa place."
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "Bouton Installer ; contient des publicités et des achats intégrés"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "Mention seule ; la fiche n’indique aucun montant"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "L’application de magnat de Reality Games où le plateau est une vraie carte : achetez de vrais bâtiments près de chez vous et grimpez dans les classements de votre ville et de votre pays."
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "Choisissez Get Rent si, pour vous, le plaisir est de posséder le vrai café au bout de votre rue et de vous classer dans votre ville, à votre rythme, sur un iPhone."
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "Choisissez Rent Party si vous voulez une seule table, vos propres amis, des dés que tout le monde voit, le jeu à tour de rôle sur un seul téléphone et aucune publicité tierce."
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "Gratuit, avec achats intégrés, coffres à butin et publicité"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "Achat intégré"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "Achat intégré"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "Achat intégré ; l’article le plus cher de la liste est Buffett Pack à 19,99 $US"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "Un immense club de jeux de société en ligne : des centaines de jeux sous licence, des tables en temps réel ou au tour par tour qui peuvent durer des jours, une inscription gratuite et un abonnement Premium."
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "Choisissez Board Game Arena si votre groupe veut des centaines de jeux de société différents sur plusieurs jours, avec des tables en temps réel et au tour par tour déjà prévues pour ça."
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "Choisissez Rent Party si ce que vous voulez, c’est la soirée d’échange de propriétés elle-même : des personnages CPU pour vous entraîner, le jeu à tour de rôle sur un seul téléphone, et des plateaux, des pions et des dés à collectionner."
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "Comptes gratuits ; seuls les membres Premium peuvent créer des tables pour les jeux Premium"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "5 $US ou 5 € par mois dans la mise à jour des prix du 2025-07-01 ; la page Premium affichait 5 € par mois le 2026-11-27"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "42 $US ou 42 € par an depuis le 2025-07-01 ; la page Premium affichait 42 € payés d’avance le 2026-11-27"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "Un bac à sable dans le navigateur avec des jeux de société sous licence sur des tables virtuelles, gratuit, où vous pouvez aussi créer votre propre jeu avec son éditeur."
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "Choisissez Tabletopia si vous voulez toute une étagère de jeux de société sous licence sur une seule table virtuelle, ou créer et tester un jeu à vous."
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "Choisissez Rent Party si vous voulez que le jeu applique les règles pour vous, des personnages CPU et des parties classées, le tout dans le navigateur d’un téléphone, sans rien installer."
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "Gratuit, avec l’abonnement Bronze gratuit ; créer son propre jeu est gratuit pour un jeu avec deux configurations"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "Mention seule ; un abonnement mensuel payant pour les jeux premium, sans prix sur les pages que nous avons lues"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "Mention seule ; un abonnement mensuel payant qui permet aussi d’inviter des joueurs gratuits à des jeux premium, sans prix sur les pages que nous avons lues"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "Le bac à sable physique de Berserk Games pour PC : une table en 3D pour jusqu’à 10 joueurs où vous apportez ou créez n’importe quel jeu de société, le sauvegardez en pleine partie et le partagez sur le Workshop."
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "Choisissez Tabletop Simulator si votre groupe joue sur PC, veut n’importe quel jeu de société imaginable sur une seule table en 3D et aime créer et partager les siens."
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "Choisissez Rent Party si personne ne veut acheter de copie, si les règles doivent s’appliquer toutes seules et si la table vit dans le navigateur d’un téléphone, avec des personnages CPU et des parties classées."
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "Un achat par joueur ; seul l’hôte a besoin d’un DLC pour toute la table"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "Quatre copies"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "Des boîtes de jeux de soirée où un écran sert d’hôte et chacun rejoint depuis son téléphone avec un code de salon, dans la même pièce ou en stream."
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "Choisissez un Jackbox Party Pack si la soirée tourne autour de manches rapides de dessin et de quiz sur une télé, avec le téléphone de chacun comme manette."
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "Choisissez Rent Party si vous voulez une longue partie de rues et de loyers, gratuite pour chaque place, jouable sur téléphones seuls, qu’on peut mettre en pause et reprendre un autre jour."
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "Prix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. La boutique affichait un prix soldé de 22,49 $US le 2026-11-27"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "Le premier pack, prix catalogue ; la boutique affichait un prix soldé de 9,99 $US le 2026-11-27"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "L’application de Ludo et de Serpents et échelles de Gametion pour les familles : salons en ligne entre amis, jeu à tour de rôle de 2 à 6, ou contre l’ordinateur, avec des publicités."
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "Choisissez Ludo King si la famille veut une course de dix minutes que tout le monde connaît déjà, sur Android ou iPhone, avec les amis à portée de doigt."
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "Choisissez Rent Party si vous voulez une soirée plus longue de titres, de marchandages et d’hôtels, des parties classées, aucune publicité tierce et des tours qui peuvent attendre plusieurs jours le prochain lancer."
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "Bouton Installer ; contient des publicités et des achats intégrés"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "Mention seule ; la fiche n’indique aucun montant"
   },
   "theme.ErrorPageContent.title": {
     "message": "Cette page a planté.",
@@ -245,7 +533,7 @@
     "description": "The title of the 404 page"
   },
   "theme.tags.tagsListLabel": {
-    "message": "Tags :",
+    "message": "Tags :",
     "description": "The label alongside a tag list"
   },
   "theme.admonition.caution": {
@@ -305,7 +593,7 @@
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
-    "message": "Veuillez contacter le propriétaire du site qui vous a lié à l'URL d'origine et leur faire savoir que leur lien est cassé.",
+    "message": "Si vous avez suivi un lien pour arriver ici, prévenez le site qui le publie : ce lien est cassé.",
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
@@ -424,7 +712,7 @@
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "{nPosts} tagués avec « {tagName} »",
+    "message": "{nPosts} tagués avec « {tagName} »",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {

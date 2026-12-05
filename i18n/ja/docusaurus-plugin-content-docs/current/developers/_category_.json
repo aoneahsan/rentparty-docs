@@ -7,5 +7,5 @@
     "type": "doc",
     "id": "developers/index"
   },
-  "description": "自分のRent Partyの記録や結果をコードやAIアシスタントから読み、ゲーム終了時にWebhookを受け取り、2段階認証を有効にする方法。"
+  "description": "自分のRent Partyの記録や結果をコードやAIアシスタントから読み、ゲーム終了時にWebhookを受け取り、2段階ログインを有効にする方法。"
 }

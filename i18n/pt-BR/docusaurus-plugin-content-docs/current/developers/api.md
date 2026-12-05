@@ -5,7 +5,7 @@ sidebar_position: 3
 description: "A API REST do Rent Party: endereço base, dados disponíveis, paginação por cursor com 20 linhas por padrão e 50 no máximo, e o arquivo OpenAPI que descreve todas as rotas e campos."
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 A API do Rent Party é uma API REST com um único endereço. Ela lê seus próprios registros e pode remover uma partida salva quando você autorizar essa ação. Todas as rotas e campos estão descritos em um arquivo OpenAPI, que serve como referência. Esta página mostra onde encontrá-lo e as regras seguidas por todas as listas.
@@ -16,7 +16,7 @@ A API do Rent Party é uma API REST com um único endereço. Ela lê seus própr
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-O `v1` no final é a versão da API. Toda solicitação precisa de um token ou aplicativo conectado. Veja [Tokens de acesso](./authentication.md).
+O `v1` no final é a versão da API. Toda solicitação precisa de uma chave de acesso ou de um aplicativo conectado. Veja [Chaves de acesso](./authentication.md).
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -29,10 +29,10 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 |---|---|---|
 | Perfil e estatísticas | Sim | Não |
 | Resultados de partidas concluídas | Sim | Não |
-| Conquistas e histórico de avaliação | Sim | Não |
+| Conquistas e histórico de pontuação | Sim | Não |
 | Partidas salvas | Sim | Sim, com o escopo de remoção |
 
-Uma partida em andamento não aparece na API, que não pode alterar jogadas, resultados ou avaliações. Os resultados mostram o que a mesa viu ao fim da partida, nunca os dados privados de outro jogador.
+Uma partida em andamento não aparece na API, que não pode alterar jogadas, resultados ou pontuações. Os resultados mostram o que a mesa viu ao fim da partida, nunca os dados privados de outro jogador.
 
 ## Onde está a referência completa? {#reference}
 
@@ -43,11 +43,15 @@ Uma partida em andamento não aparece na API, que não pode alterar jogadas, res
 
 Ambos são gerados da mesma fonte da API, portanto não podem listar uma rota inexistente nem deixar de fora uma rota existente.
 
+O [histórico de alterações para desenvolvedores](./changelog.md) mostra em que data a API, o MCP e os webhooks atuais chegaram; o arquivo OpenAPI continua sendo a referência rota por rota.
+
+Se o seu código precisa saber quando uma partida termina sem fazer outra leitura na API, os [webhooks](./webhooks.md) explicam as entregas assinadas e as novas tentativas.
+
 Quatro partes do arquivo respondem à maioria das perguntas:
 
 - **`paths`**: cada rota, seu método e o escopo necessário.
 - **`components.schemas`**: cada campo que uma resposta pode trazer, com seu tipo. Um campo ausente não é enviado.
-- **`components.securitySchemes`**: as duas formas de acesso, token bearer e OAuth.
+- **`components.securitySchemes`**: as duas formas de acesso: uma chave de acesso enviada como bearer token e OAuth.
 - **Respostas de erro**: cada `code` que o [formato de erro](./authentication.md#errors) pode trazer, rota por rota.
 
 ## Como funciona a paginação? {#pagination}
@@ -62,4 +66,4 @@ Um cursor é um marcador de posição, não um número de página. Se uma partid
 
 ## E os limites e erros? {#limits-and-errors}
 
-São iguais em todas as rotas e estão na página [Tokens de acesso](./authentication.md#rate-limits).
+São iguais em todas as rotas e estão na página [Chaves de acesso](./authentication.md#rate-limits).

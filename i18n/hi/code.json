@@ -3,7 +3,7 @@
     "message": "प्रकाशित: {published_date}"
   },
   "docs.feed.title": {
-    "message": "Feed"
+    "message": "फ़ीड"
   },
   "docs.feed.meta.description": {
     "message": "Rent Party गाइड में नया क्या है, सबसे नया पहले; अपने फ़ीड रीडर के लिए RSS और Atom लिंक भी हैं।"
@@ -24,7 +24,7 @@
     "message": "लिंक कॉपी करें"
   },
   "docs.feed.copied": {
-    "message": "Copied"
+    "message": "कॉपी हो गया"
   },
   "docs.feed.copy_failed": {
     "message": "कॉपी नहीं हुआ। लिंक चुनकर खुद कॉपी करें।"
@@ -45,16 +45,16 @@
     "message": "पहली पोस्ट प्रकाशित होने पर यहाँ और आपके फ़ीड रीडर में दिखेगी।"
   },
   "docs.sitemap.title": {
-    "message": "Sitemap"
+    "message": "साइट के पेज"
   },
   "docs.sitemap.meta.description": {
-    "message": "Rent Party की सभी गाइड एक जगह, विषयों में बँटी और खोजी जा सकने वाली: नियम, ऑनलाइन खेल, अकाउंट, प्लान, मदद और नई बातें।"
+    "message": "Rent Party की सभी गाइड एक जगह, विषयों में बँटी और खोजी जा सकने वाली: नियम, ऑनलाइन खेल, खाता, प्लान, मदद और नई बातें।"
   },
   "docs.sitemap.intro": {
     "message": "Rent Party की हर गाइड, विषयों में बँटी और खोजी जा सकने वाली।"
   },
   "docs.sitemap.files.label": {
-    "message": "Files"
+    "message": "फ़ाइलें"
   },
   "docs.sitemap.file.sitemap_xml.label": {
     "message": "sitemap.xml"
@@ -99,7 +99,7 @@
     "message": "“{query}” से 1 पेज मिला|“{query}” से {count} पेज मिले"
   },
   "docs.sitemap.group.docs": {
-    "message": "Docs"
+    "message": "मदद की किताब"
   },
   "docs.sitemap.group.posts": {
     "message": "नई बातें"
@@ -113,6 +113,294 @@
   "docs.sitemap.empty.action": {
     "message": "खोज साफ़ करें"
   },
+  "docs.compare.intro": {
+    "message": "आखिरी बार {date} को जाँचा गया। {link}। अगर उनके पेज पर अब कुछ अलग लिखा हो, तो उनके पेज को ही सही मानें।"
+  },
+  "docs.compare.check": {
+    "message": "{name} खुद जाँचें"
+  },
+  "docs.compare.price.none": {
+    "message": "कीमत नहीं बताई गई"
+  },
+  "docs.compare.price.month": {
+    "message": "{amount} प्रति महीना"
+  },
+  "docs.compare.price.year": {
+    "message": "{amount} प्रति वर्ष"
+  },
+  "docs.compare.rows.title": {
+    "message": "साथ-साथ तुलना"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "खेल की मेज़ पर"
+  },
+  "docs.compare.rows.where": {
+    "message": "हमने कहाँ पढ़ा"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "उनका पेज"
+  },
+  "docs.compare.call.yes": {
+    "message": "हाँ"
+  },
+  "docs.compare.call.no": {
+    "message": "नहीं"
+  },
+  "docs.compare.call.partial": {
+    "message": "कुछ हद तक"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "जाँचे गए पेजों पर नहीं बताया गया"
+  },
+  "docs.compare.prices": {
+    "message": "{name} की कीमतें"
+  },
+  "docs.compare.col.plan": {
+    "message": "प्लान"
+  },
+  "docs.compare.col.price": {
+    "message": "कीमत"
+  },
+  "docs.compare.col.note": {
+    "message": "उनकी टिप्पणी"
+  },
+  "docs.compare.col.read": {
+    "message": "कब पढ़ा"
+  },
+  "docs.compare.ours": {
+    "message": "हमारी अपनी कीमतें और सीमाएँ, उनके तय होने की तारीख के साथ, {pricing} पर हैं।"
+  },
+  "docs.compare.ours.link": {
+    "message": "कीमतों के पेज"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "निजी कमरे में दोस्तों वाले खेल"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "रैंक वाले खेल"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "एक ही डिवाइस पर बारी-बारी से खेलना"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "CPU प्रतिद्वंद्वी"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "कई दिनों में चलने वाली बारियाँ, सबका एक साथ ऑनलाइन होना ज़रूरी नहीं"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "खेल रोककर बाद में पूरा करना"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "जमा करने लायक बोर्ड, मालिकाना कार्ड, गोटी और अवतार के रूप"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "अपना बोर्ड बनाना"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "ब्राउज़र में चलता है, कुछ इंस्टॉल नहीं करना पड़ता"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "Google Play पर Android ऐप"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "App Store पर iOS ऐप"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "तीसरे पक्ष के विज्ञापन नहीं"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "LAN Games का पासों और मालिकाना कार्डों वाला बोर्ड खेल, जो फ़ोन, PC और कंसोल पर चलता है। इसे ऑनलाइन, ऑफ़लाइन AI के विरुद्ध या एक ही फ़ोन आपस में आगे बढ़ाते हुए खेला जा सकता है।"
+  },
+  "docs.compare.data.rento.there": {
+    "message": "Rento चुनें, अगर आपके दोस्त Xbox, Switch या iPhone पर खेलते हैं और उन्हें 8 लोगों तक की लाइव मेज़ें चाहिए।"
+  },
+  "docs.compare.data.rento.here": {
+    "message": "Rent Party चुनें, अगर आपको कुछ इंस्टॉल करने के बजाय ब्राउज़र खोलना पसंद है, ऐसा खेल चाहिए जो अगले पासे के लिए कई दिन रुक सके, और मेज़ पर तीसरे पक्ष के विज्ञापन नहीं चाहिए।"
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "मुफ़्त; ऐप में खरीदारी और विज्ञापन हैं"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "सदस्यता; सूची में कीमत दिखती है, पर उसकी अवधि नहीं"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "ऐप में खरीदारी; सिक्कों के पैक 10 सिक्कों के $0.99 से 160 सिक्कों के $8.99 तक हैं"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "ब्राउज़र की एक मुफ़्त मेज़, जहाँ पासे फेंककर सड़कें खरीदी जाती हैं, होटल बनाए जाते हैं और दिवालिया होने से बचना होता है। रूप और अतिरिक्त चीज़ों के लिए सिक्कों की दुकान भी है।"
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "Richup.io चुनें, अगर आपको अभी, ब्राउज़र में ही, अजनबियों के साथ तुरंत सार्वजनिक मेज़ चाहिए, और चुनने के लिए बोर्ड नक्शों की दुकान भी।"
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "Rent Party चुनें, अगर आपको एक फ़ोन पर “बारी-बारी से खेलें”, अभ्यास के लिए CPU किरदार, रैंक वाले खेल, और ऐसी सीट चाहिए जो मेज़ के कई दिन रुके रहने पर भी आपकी बनी रहे।"
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "मुफ़्त ऑनलाइन बोर्ड खेल; सिक्कों की दुकान रूप, बोर्ड नक्शे, 7-8 खिलाड़ियों वाली मेज़ें और Remove Ads बेचती है"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100 सिक्के"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250 सिक्के + 25 बोनस"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500 सिक्के + 80 बोनस; बड़े पैक $99.99 वाले Bank of coins तक जाते हैं"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "ब्राउज़र में चलने वाला मुफ़्त बोर्ड खेल, जिसमें संपत्ति के सौदे होते हैं। इसमें निजी कमरे और कंप्यूटर प्रतिद्वंद्वी हैं, कोई खाता नहीं बनाना पड़ता, और बोर्ड व गोटियों के पैक की दुकान है।"
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "Rumble Avenue चुनें, अगर आपको कोई भी खाता बनाए बिना, ब्राउज़र की मेज़ पर दोस्तों या कंप्यूटर खिलाड़ियों के साथ बैठना है।"
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "Rent Party चुनें, अगर आपको रैंक वाले खेल, एक डिवाइस पर “बारी-बारी से खेलें”, Android ऐप, और ऐसा खेल चाहिए जो रुककर कई दिन बाद फिर वहीं से चले।"
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "ब्राउज़र में खेलना मुफ़्त; होम पेज से लिंक की गई दुकान बोर्ड और गोटियों के पैक बेचती है"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "दुकान का पेज जो सूची लोड करता है, उसमें थीम वाले दो बोर्ड, हर एक $8.99 का"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "गोटियों के पैक $3.99 से $5.49 तक के हैं"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "8Floor का मुफ़्त खेला जाने वाला बोर्ड खेल: सड़कें, किराया और सौदे, 2 से 4 खिलाड़ियों के लिए। नक्शा बनाने का औज़ार, रोज़ की प्रतियोगिताएँ और बॉट भी हैं; PC, Mac और iOS पर।"
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "Business Tour चुनें, अगर आपको अपना नक्शा खुद बनाना है, पासों के उसी सीड से कोई मैच दोबारा खेलना है, और Steam या iPhone पर रोज़ की प्रतियोगिताओं में हिस्सा लेना है।"
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "Rent Party चुनें, अगर आपको बिना डाउनलोड के ब्राउज़र में खेल चाहिए, ऐसी बारियाँ जो कई दिन रुक सकें, एक मेज़ पर 8 लोगों तक की जगह, और खेल रुका हो तब भी आपकी सीट बची रहे।"
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "खेलना मुफ़्त; ऐप में खरीदारी है"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "iOS पर ऐप में खरीदारी; सूची में अवधि नहीं दिखती"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "iOS पर ऐप में खरीदारी; गोल्ड के पैक $0.99 से $9.99 तक के हैं"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "Clever Mind Games का Android के लिए बना 3D संपत्ति बोर्ड खेल। इसके केंद्र में प्रशिक्षित AI प्रतिद्वंद्वियों के आठ स्तर हैं, ऑनलाइन या ऑफ़लाइन।"
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "Quadropoly चुनें, अगर आपका ज़्यादातर खेल Android पर अकेले होता है और आपको AI के आठ स्तर, सैकड़ों घरेलू नियम और सीखने के लिए शीर्ष खिलाड़ियों के खेलों की रिकॉर्डिंग चाहिए।"
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "Rent Party चुनें, अगर आपको किसी भी ब्राउज़र में अपने ही दोस्तों के साथ निजी कमरा, एक फ़ोन पर “बारी-बारी से खेलें”, और ऐसा खेल चाहिए जो कई दिन रुक सके और किसी की सीट न जाए।"
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "इंस्टॉल बटन; इसमें विज्ञापन हैं और ऐप में खरीदारी की सुविधा है"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "कीमत सार्वजनिक नहीं; सूची में कोई रकम नहीं दिखती"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "Reality Games का टाइकून ऐप, जिसमें बोर्ड एक असली नक्शा है: अपने आसपास की असली इमारतें खरीदें और शहर व देश की रैंकिंग में ऊपर चढ़ें।"
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "Get Rent चुनें, अगर आपके लिए मज़ा अपनी गली के असली कैफ़े का मालिक बनने और रैंकिंग में अपने शहर वालों से मुकाबला करने में है, अपनी फ़ुरसत से, iPhone पर।"
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "Rent Party चुनें, अगर आपको एक मेज़, अपने ही दोस्त, सबको दिखने वाले पासे और एक फ़ोन पर “बारी-बारी से खेलें” चाहिए, और तीसरे पक्ष के विज्ञापन नहीं।"
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "मुफ़्त; ऐप में खरीदारी, लूट बॉक्स और विज्ञापन हैं"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "ऐप में खरीदारी"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "ऐप में खरीदारी"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "ऐप में खरीदारी; सूची की सबसे बड़ी चीज़ $19.99 का Buffett Pack है"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "बोर्ड खेलों का एक बहुत बड़ा ऑनलाइन क्लब: सैकड़ों लाइसेंस वाले खेल, लाइव या बारी पर आधारित मेज़ें जो कई दिन चल सकती हैं, जुड़ना मुफ़्त और एक Premium स्तर भी।"
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "Board Game Arena चुनें, अगर आपके समूह को कई दिनों तक सैकड़ों अलग-अलग बोर्ड खेल चाहिए, और उसके लिए पहले से बनी लाइव और बारी पर आधारित मेज़ें भी।"
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "Rent Party चुनें, अगर आपको संपत्ति के सौदों वाली खेल की रात ही चाहिए: अभ्यास के लिए CPU किरदार, एक फ़ोन पर “बारी-बारी से खेलें”, और जमा करने के लिए बोर्ड, गोटियाँ और पासे।"
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "मुफ़्त खाता; Premium खेलों के लिए मेज़ सिर्फ़ Premium सदस्य बना सकते हैं"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "2025-07-01 के कीमत बदलाव में $5 या 5€ प्रति महीना; 2026-11-27 को Premium पेज पर 5 € प्रति महीना दिखा"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "2025-07-01 से $42 या 42€ प्रति वर्ष; 2026-11-27 को Premium पेज पर 42 € दिखा, जो पहले ही एक साथ लिया जाता है"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "लाइसेंस वाले बोर्ड खेलों का ब्राउज़र सैंडबॉक्स, वर्चुअल मेज़ों पर, और खेलना मुफ़्त। इसके अपने औज़ार से अपना खेल भी बनाया जा सकता है।"
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "Tabletopia चुनें, अगर आपको एक ही वर्चुअल मेज़ पर लाइसेंस वाले बोर्ड खेलों की पूरी अलमारी चाहिए, या अपना खेल बनाकर उसे परखना है।"
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "Rent Party चुनें, अगर आपको चाहिए कि नियमों का ध्यान खेल खुद रखे, साथ में CPU किरदार और रैंक वाले खेल हों, और सब कुछ फ़ोन के ब्राउज़र में, बिना कुछ इंस्टॉल किए।"
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "मुफ़्त Bronze प्लान पर खेलना मुफ़्त; अपना खेल बनाना एक खेल और दो सेटअप तक मुफ़्त है"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "कीमत सार्वजनिक नहीं; प्रीमियम खेलों के लिए भुगतान वाला मासिक प्लान, जिसकी कीमत हमारे पढ़े पेजों पर नहीं थी"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "कीमत सार्वजनिक नहीं; भुगतान वाला मासिक प्लान, जिससे मुफ़्त खिलाड़ियों को भी प्रीमियम खेलों में बुलाया जा सकता है; हमारे पढ़े पेजों पर इसकी कीमत नहीं थी"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "Berserk Games का PC के लिए फ़िज़िक्स सैंडबॉक्स: 10 लोगों तक की 3D मेज़, जिस पर कोई भी बोर्ड खेल लाया या बनाया जा सकता है, बीच खेल में सहेजा जा सकता है और Workshop पर साझा किया जा सकता है।"
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "Tabletop Simulator चुनें, अगर आपका समूह PC पर खेलता है, उसे एक ही 3D मेज़ पर मन में आने वाला कोई भी बोर्ड खेल चाहिए, और अपने खेल बनाकर साझा करना उसे पसंद है।"
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "Rent Party चुनें, अगर किसी का कॉपी खरीदने का मन नहीं, नियम अपने आप चलें और मेज़ फ़ोन के ब्राउज़र में हो, CPU किरदारों और रैंक वाले खेलों के साथ।"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "हर खिलाड़ी के लिए एक बार की खरीद; मेज़ पर सबके लिए DLC सिर्फ़ होस्ट को चाहिए"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "चार कॉपी"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "पार्टी खेलों के पैक, जिनमें एक स्क्रीन होस्ट करती है और सब लोग कमरे के कोड से अपने फ़ोन पर जुड़ते हैं, एक ही कमरे में या स्ट्रीम पर।"
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "कोई Jackbox Party Pack चुनें, अगर रात टीवी पर झटपट चित्र बनाने और सवाल-जवाब के राउंड की है, और हर किसी का फ़ोन कंट्रोलर बनता है।"
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "Rent Party चुनें, अगर आपको सड़कों और किराए का एक लंबा खेल चाहिए, जो हर सीट के लिए मुफ़्त हो, सिर्फ़ फ़ोन पर चले, और रुककर किसी और दिन आगे बढ़ सके।"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "तय कीमत; पैक 5 से 12 की तय कीमत $29.99 और पैक 1 से 4 की $24.99 है। 2026-11-27 को दुकान पर सेल में $22.49 की कीमत दिखी"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "पहला पैक, तय कीमत; 2026-11-27 को दुकान पर सेल में $9.99 की कीमत दिखी"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "Gametion का परिवारों के लिए लूडो और साँप-सीढ़ी वाला ऐप: दोस्तों के साथ ऑनलाइन कमरे, एक ही डिवाइस पर 2 से 6 लोगों का बारी-बारी से खेलना, या कंप्यूटर के साथ खेल; विज्ञापनों सहित।"
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "Ludo King चुनें, अगर परिवार को दस मिनट का ऐसा दौड़ वाला खेल चाहिए जिसे सब पहले से जानते हैं, Android या iPhone पर, और दोस्त बस एक टैप की दूरी पर।"
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "Rent Party चुनें, अगर आपको मालिकाना कार्डों, मोल-भाव और होटलों वाली एक लंबी रात चाहिए, साथ में रैंक वाले खेल, तीसरे पक्ष के विज्ञापन नहीं, और ऐसी बारियाँ जो अगले पासे के लिए कई दिन रुक सकें।"
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "इंस्टॉल बटन; इसमें विज्ञापन हैं और ऐप में खरीदारी की सुविधा है"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "कीमत सार्वजनिक नहीं; सूची में कोई रकम नहीं दिखती"
+  },
   "theme.ErrorPageContent.title": {
     "message": "यह पेज नहीं खुल सका।",
     "description": "The title of the fallback page when the page crashed"
@@ -122,11 +410,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "Archive",
+    "message": "पोस्ट संग्रह",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "Archive",
+    "message": "ब्लॉग की सभी पोस्ट",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -174,7 +462,7 @@
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "Breadcrumbs",
+    "message": "पेज का रास्ता",
     "description": "The ARIA label for the breadcrumbs"
   },
   "theme.docs.paginator.navAriaLabel": {
@@ -237,7 +525,7 @@
     "description": "The sentence used to display when a page has been last updated, and by who"
   },
   "theme.navbar.mobileVersionsDropdown.label": {
-    "message": "Versions",
+    "message": "संस्करण",
     "description": "The label for the navbar versions dropdown on mobile view"
   },
   "theme.NotFound.title": {
@@ -249,27 +537,27 @@
     "description": "The label alongside a tag list"
   },
   "theme.admonition.caution": {
-    "message": "caution",
+    "message": "सावधानी",
     "description": "The default label used for the Caution admonition (:::caution)"
   },
   "theme.admonition.danger": {
-    "message": "danger",
+    "message": "खतरा",
     "description": "The default label used for the Danger admonition (:::danger)"
   },
   "theme.admonition.info": {
-    "message": "info",
+    "message": "जानकारी",
     "description": "The default label used for the Info admonition (:::info)"
   },
   "theme.admonition.note": {
-    "message": "note",
+    "message": "ध्यान दें",
     "description": "The default label used for the Note admonition (:::note)"
   },
   "theme.admonition.tip": {
-    "message": "tip",
+    "message": "सुझाव",
     "description": "The default label used for the Tip admonition (:::tip)"
   },
   "theme.admonition.warning": {
-    "message": "warning",
+    "message": "चेतावनी",
     "description": "The default label used for the Warning admonition (:::warning)"
   },
   "theme.AnnouncementBar.closeButtonAriaLabel": {
@@ -293,11 +581,11 @@
     "description": "The ARIA label for the external link icon"
   },
   "theme.NavBar.navAriaLabel": {
-    "message": "Main",
+    "message": "मुख्य",
     "description": "The ARIA label for the main navigation"
   },
   "theme.navbar.mobileLanguageDropdown.label": {
-    "message": "Languages",
+    "message": "भाषाएँ",
     "description": "The label for the mobile language switcher dropdown"
   },
   "theme.NotFound.p1": {
@@ -385,7 +673,7 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "No results"
+    "message": "कुछ नहीं मिला"
   },
   "theme.SearchBar.seeAllOutsideContext": {
     "message": "“{context}” के बाहर सभी नतीजे देखें"
@@ -397,7 +685,7 @@
     "message": "सभी नतीजे देखें"
   },
   "theme.SearchBar.label": {
-    "message": "Search",
+    "message": "खोजें",
     "description": "The ARIA label and placeholder for search button"
   },
   "theme.SearchPage.existingResultsTitle": {
@@ -409,7 +697,7 @@
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "Everywhere"
+    "message": "हर जगह"
   },
   "theme.SearchPage.documentsFound.plurals": {
     "message": "1 गाइड मिली|{count} गाइड मिलीं",
@@ -432,7 +720,7 @@
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
-    "message": "Authors",
+    "message": "लेखक",
     "description": "The title of the authors page"
   },
   "theme.blog.authorsList.viewAll": {

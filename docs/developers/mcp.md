@@ -5,7 +5,7 @@ sidebar_position: 4
 description: Connect Claude, ChatGPT, Claude Code or Cursor to your Rent Party records through the MCP server. The address, what the consent page asks, how removing a saved game is confirmed, and how to disconnect.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 The Rent Party MCP server lets an AI assistant read your records when you ask. *“How many of my last ten games did I win?”* *“Which saved games haven’t I touched in a month?”* Give the assistant one address, sign in to Rent Party, and choose on the consent page what it may see. It works with Claude, ChatGPT, Claude Code, Cursor and any other assistant that speaks MCP.
@@ -16,7 +16,7 @@ The Rent Party MCP server lets an AI assistant read your records when you ask. *
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/mcp
 ```
 
-It’s also under **Settings → Other apps → Connect an AI assistant**, with a copy button. You never paste a token into an assistant. It finds Rent Party’s sign-in from this address and sends you there.
+It’s also under **Settings → Other apps → Connect an AI assistant**, with a copy button. You never paste a key into an assistant. It finds Rent Party’s sign-in from this address and sends you there.
 
 ## How do you connect each assistant? {#connect}
 
@@ -81,7 +81,7 @@ Without the remove permission ticked on the consent page, the assistant can’t 
 
 ## How do you disconnect an assistant? {#disconnect}
 
-Open **Settings → Other apps → Connected apps** and choose **Revoke** on its row. Its access ends on the next request it makes. The list shows each app’s permissions, when it connected and when it was last used, and a new one appears the moment you approve it. Rent Party also emails you whenever an app connects.
+Open **Settings → Other apps → Connected apps** and choose **Remove** on its row. Its access ends on the next request it makes. The list shows each app’s permissions, when it connected and when it was last used, and a new one appears the moment you approve it. Rent Party also emails you whenever an app connects.
 
 ## Why isn’t it working? {#troubleshooting}
 
@@ -89,6 +89,6 @@ Open **Settings → Other apps → Connected apps** and choose **Revoke** on its
 |---|---|
 | The assistant wants you to sign in again | Its sign-in ran out. Sign in to Rent Party again from the assistant. |
 | It says it’s missing a permission | It wasn’t given that one. Disconnect, reconnect, and tick it on the consent page. |
-| Rent Party is gone from its tools, or every call fails | It was revoked. Check **Connected apps**, then reconnect if you want it back. |
+| Rent Party is gone from its tools, or every call fails | It was removed. Check **Connected apps**, then reconnect if you want it back. |
 | A saved game it said it would clear is still there | It wasn’t confirmed in Rent Party within 10 minutes. Ask again. |
 | You want to know what it’s been up to | **Connected apps** shows when each app was last used. |

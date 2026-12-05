@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Rent Party REST API的基本地址、可读取的数据、默认每页20条且最多50条的游标分页，以及描述全部路由和字段的OpenAPI文件。
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Rent Party API是一个统一地址的REST API。它可以读取你自己的记录，并在你授权时删除已保存的游戏。OpenAPI文件描述了每条路由和每个字段，是完整的参考资料。本页介绍文件地址和所有列表共用的规则。
@@ -16,7 +16,7 @@ Rent Party API是一个统一地址的REST API。它可以读取你自己的记�
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-末尾的`v1`是API版本。每次请求都需要令牌或已连接应用。见[访问令牌](./authentication.md)。
+末尾的`v1`是API版本。每次请求都需要访问密钥或已连接的应用。见[访问密钥](./authentication.md)。
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -43,11 +43,15 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 两份文件与API使用同一数据来源，因此不会列出不存在的路由，也不会漏掉现有路由。
 
+当前的API、MCP和Webhook各自是哪天加入的，请看[开发者更新记录](./changelog.md)；逐条路由的参考仍以OpenAPI文件为准。
+
+如果你的代码需要在一局游戏结束时收到事件，而不是再读一次API，[Webhook](./webhooks.md)介绍了签名投递和重试。
+
 文件的四个部分能解答多数问题：
 
 - **`paths`：**各路由、请求方法及所需权限范围。
 - **`components.schemas`：**响应可能包含的字段及类型。未列出的字段不会发送。
-- **`components.securitySchemes`：**两种认证方式：Bearer令牌和OAuth。
+- **`components.securitySchemes`：**两种接入方式：以Bearer令牌形式发送的访问密钥，以及OAuth。
 - **错误响应：**按路由列出[错误格式](./authentication.md#errors)可能返回的`code`。
 
 ## 分页怎样运作？ {#pagination}
@@ -62,4 +66,4 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 ## 请求上限和错误呢？ {#limits-and-errors}
 
-所有路由使用相同规则，详见[访问令牌](./authentication.md#rate-limits)页面。
+所有路由使用相同规则，详见[访问密钥](./authentication.md#rate-limits)页面。

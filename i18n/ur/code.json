@@ -113,6 +113,294 @@
   "docs.sitemap.empty.action": {
     "message": "تلاش صاف کریں"
   },
+  "docs.compare.intro": {
+    "message": "آخری جانچ {date} کو ہوئی۔ {link}۔ اگر ان کے صفحے پر اب کچھ اور لکھا ہو تو ان کا صفحہ ہی درست سمجھیں۔"
+  },
+  "docs.compare.check": {
+    "message": "{name} کو خود جانچیں"
+  },
+  "docs.compare.price.none": {
+    "message": "قیمت درج نہیں"
+  },
+  "docs.compare.price.month": {
+    "message": "{amount} ماہانہ"
+  },
+  "docs.compare.price.year": {
+    "message": "{amount} سالانہ"
+  },
+  "docs.compare.rows.title": {
+    "message": "ساتھ ساتھ موازنہ"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "میز پر"
+  },
+  "docs.compare.rows.where": {
+    "message": "یہ بات کہاں پڑھی"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "ان کا صفحہ"
+  },
+  "docs.compare.call.yes": {
+    "message": "ہاں"
+  },
+  "docs.compare.call.no": {
+    "message": "نہیں"
+  },
+  "docs.compare.call.partial": {
+    "message": "کچھ حد تک"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "جانچے گئے صفحات پر درج نہیں"
+  },
+  "docs.compare.prices": {
+    "message": "{name} کی قیمتیں"
+  },
+  "docs.compare.col.plan": {
+    "message": "پلان"
+  },
+  "docs.compare.col.price": {
+    "message": "قیمت"
+  },
+  "docs.compare.col.note": {
+    "message": "تفصیل"
+  },
+  "docs.compare.col.read": {
+    "message": "جانچ کی تاریخ"
+  },
+  "docs.compare.ours": {
+    "message": "{pricing} ہماری اپنی قیمتیں اور حدیں دکھاتا ہے، ساتھ وہ تاریخ بھی جب یہ طے ہوئیں۔"
+  },
+  "docs.compare.ours.link": {
+    "message": "قیمتوں کا صفحہ"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "نجی کمرے میں دوستوں کے ساتھ دوستانہ کھیل"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "درجہ بند کھیل"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "ایک آلے پر باری باری کھیل"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "CPU حریف"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "کئی دنوں پر پھیلی باریاں؛ سب کا ایک ساتھ آن لائن ہونا ضروری نہیں"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "کھیل روکیں اور بعد میں مکمل کریں"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "بورڈ، جائیداد کے کارڈ، مہرے اور اوتار کے انداز جمع کرنا"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "اپنا بورڈ خود بنائیں"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "براؤزر میں چلتا ہے، کچھ انسٹال نہیں کرنا پڑتا"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "Google Play پر Android ایپ"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "App Store پر iOS ایپ"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "دوسری کمپنیوں کے اشتہار نہیں"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "LAN Games کا ڈائس اور جائیدادوں والا بورڈ گیم، جو فون، کمپیوٹر اور کنسول پر چلتا ہے اور آن لائن، آف لائن AI کے خلاف، یا ایک ہی فون ہاتھوں ہاتھ گھما کر کھیلا جاتا ہے۔"
+  },
+  "docs.compare.data.rento.there": {
+    "message": "اگر آپ کے دوست Xbox، Switch یا iPhone پر کھیلتے ہیں اور 8 کھلاڑیوں تک کی براہِ راست میزیں چاہتے ہیں تو Rento چنیں۔"
+  },
+  "docs.compare.data.rento.here": {
+    "message": "اگر آپ کچھ انسٹال کرنے کے بجائے براؤزر کھولنا پسند کرتے ہیں، ایسا کھیل چاہتے ہیں جو اگلے ڈائس کے لیے کئی دن انتظار کر سکے، اور میز پر دوسری کمپنیوں کے اشتہار نہیں چاہتے، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "مفت، ایپ کے اندر خریداری اور اشتہارات کے ساتھ"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "سبسکرپشن؛ اسٹور کے صفحے پر قیمت ہے مگر اس کی مدت درج نہیں"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "ایپ کے اندر خریداری؛ سکوں کے پیک 10 سکے $0.99 سے 160 سکے $8.99 تک ہیں"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "براؤزر میں ایک مفت میز جہاں آپ ڈائس پھینکتے ہیں، گلیاں خریدتے ہیں، ہوٹل بناتے ہیں اور دیوالیہ ہونے سے بچتے ہیں، ساتھ میں انداز اور اضافی چیزوں کے لیے سکوں کی دکان۔"
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "اگر آپ ابھی براؤزر میں اجنبیوں کے ساتھ فوراً ایک عوامی میز چاہتے ہیں، اور چننے کے لیے بورڈ نقشوں کی دکان بھی، تو Richup.io چنیں۔"
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "اگر آپ ایک آلے پر باری باری کھیل، مشق کے لیے CPU کردار، درجہ بند کھیل، اور ایسی نشست چاہتے ہیں جو میز کے کئی دن رکنے پر بھی محفوظ رہے، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "مفت آن لائن بورڈ گیم؛ سکوں کی دکان انداز، بورڈ نقشے، 7 سے 8 کھلاڑیوں کی میزیں اور Remove Ads بیچتی ہے"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100 سکے"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250 سکے + 25 بونس"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500 سکے + 80 بونس؛ بڑے پیک Bank of coins تک جاتے ہیں، جو $99.99 کا ہے"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "براؤزر میں چلنے والا جائیداد کی خرید و فروخت کا ایک مفت بورڈ گیم، جس میں نجی کمرے اور کمپیوٹر حریف ہیں، اکاؤنٹ بنانے کی ضرورت نہیں، اور بورڈ اور مہروں کے پیک کی دکان ہے۔"
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "اگر آپ اکاؤنٹ بنائے بغیر ہی دوستوں یا کمپیوٹر کھلاڑیوں کے ساتھ براؤزر کی میز پر بیٹھنا چاہتے ہیں تو Rumble Avenue چنیں۔"
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "اگر آپ درجہ بند کھیل، ایک آلے پر باری باری کھیل، Android ایپ، اور ایسا کھیل چاہتے ہیں جو رک کر کئی دن بعد وہیں سے شروع ہو، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "براؤزر میں مفت کھیلیں؛ ہوم پیج سے منسلک دکان بورڈ اور مہروں کے پیک بیچتی ہے"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "تھیم والے دو بورڈ، ہر ایک $8.99، دکان کے صفحے پر کھلنے والی فہرست میں"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "مہروں کے پیک $3.99 سے $5.49 تک کے ہیں"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "8Floor کا گلیوں، کرائے اور سودوں والا مفت بورڈ گیم، 2 سے 4 کھلاڑیوں کے لیے؛ اس میں نقشہ بنانے کا ایڈیٹر، روزانہ ٹورنامنٹ اور بوٹس ہیں، اور یہ PC، Mac اور iOS پر چلتا ہے۔"
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "اگر آپ اپنا نقشہ خود بنانا، ڈائس کی اسی ابتدائی قدر سے میچ دوبارہ کھیلنا، اور Steam یا iPhone پر روزانہ ٹورنامنٹ کھیلنا چاہتے ہیں تو Business Tour چنیں۔"
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "اگر آپ بغیر ڈاؤن لوڈ براؤزر میں کھیل، کئی دن انتظار کر سکنے والی باریاں، ایک میز پر 8 تک کھلاڑی، اور کھیل رکنے کے دوران محفوظ نشست چاہتے ہیں تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "مفت کھیلیں، ایپ کے اندر خریداری کے ساتھ"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "iOS پر ایپ کے اندر خریداری؛ اسٹور کے صفحے پر مدت درج نہیں"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "iOS پر ایپ کے اندر خریداری؛ سونے کے پیک $0.99 سے $9.99 تک ہیں"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "Clever Mind Games کا Android کے لیے 3D جائیداد بورڈ گیم، جو تربیت یافتہ AI حریفوں کے آٹھ درجوں کے گرد بنا ہے، آن لائن یا آف لائن۔"
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "اگر آپ زیادہ تر Android پر اکیلے کھیلتے ہیں اور AI کے آٹھ درجے، میز کے سیکڑوں اصول اور سیکھنے کے لیے بہترین کھلاڑیوں کے ری پلے چاہتے ہیں تو Quadropoly چنیں۔"
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "اگر آپ کسی بھی براؤزر میں اپنے دوستوں کے ساتھ نجی کمرہ، ایک آلے پر باری باری کھیل، اور ایسا کھیل چاہتے ہیں جو کسی کی نشست کھوئے بغیر کئی دن رک سکے، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "انسٹال کا بٹن؛ اشتہارات اور ایپ کے اندر خریداری شامل ہیں"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "اسٹور کا صفحہ ایپ میں خریداری کا ذکر کرتا ہے مگر کوئی رقم نہیں بتاتا"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "Reality Games کی کاروباری ایپ جس میں بورڈ ایک حقیقی نقشہ ہے: اپنے آس پاس کی حقیقی عمارتیں خریدیں اور شہر اور ملک کی درجہ بندی میں اوپر جائیں۔"
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "اگر آپ کو اپنی گلی کے اصل کیفے کا مالک بننے اور اپنے شہر کی درجہ بندی میں اوپر جانے میں مزہ آتا ہے، اپنے وقت پر اور iPhone پر، تو Get Rent چنیں۔"
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "اگر آپ ایک میز، اپنے دوست، سب کے سامنے ڈائس، ایک آلے پر باری باری کھیل، اور دوسری کمپنیوں کے اشتہاروں کے بغیر کھیل چاہتے ہیں تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "مفت، ایپ کے اندر خریداری، لوٹ باکس اور اشتہارات کے ساتھ"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "ایپ کے اندر خریداری"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "ایپ کے اندر خریداری"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "ایپ کے اندر خریداری؛ فہرست کی سب سے بڑی چیز Buffett Pack ہے، $19.99 کی"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "بورڈ گیمز کا ایک بڑا آن لائن کلب: سیکڑوں لائسنس یافتہ کھیل، براہِ راست یا باری باری والی میزیں جو کئی دن چل سکتی ہیں؛ شامل ہونا مفت ہے اور ایک Premium درجہ بھی ہے۔"
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "اگر آپ کا گروپ کئی دنوں میں سیکڑوں مختلف بورڈ گیم کھیلنا چاہتا ہے، اور اس کے لیے براہِ راست اور باری باری والی میزیں پہلے سے تیار چاہتا ہے، تو Board Game Arena چنیں۔"
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "اگر آپ کو بس جائیداد کی خرید و فروخت والی رات چاہیے: مشق کے لیے CPU کردار، ایک آلے پر باری باری کھیل، اور جمع کرنے کو بورڈ، مہرے اور ڈائس، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "مفت اکاؤنٹ؛ Premium کھیلوں کی میزیں صرف Premium ارکان بنا سکتے ہیں"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "2025-07-01 کی قیمتوں کی تبدیلی میں $5 یا 5€ ماہانہ؛ 2026-11-27 کو Premium صفحے پر 5 € ماہانہ درج تھا"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "2025-07-01 سے $42 یا 42€ سالانہ؛ 2026-11-27 کو Premium صفحے پر 42 € درج تھا، جو پیشگی یک مشت ادا ہوتا ہے"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "مجازی میزوں پر لائسنس یافتہ بورڈ گیمز کا براؤزر سینڈ باکس، کھیلنا مفت ہے، اور اس کے ایڈیٹر سے آپ اپنا کھیل بھی بنا سکتے ہیں۔"
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "اگر آپ ایک مجازی میز پر لائسنس یافتہ بورڈ گیمز کی پوری الماری چاہتے ہیں، یا اپنا کھیل بنا کر آزمانا چاہتے ہیں، تو Tabletopia چنیں۔"
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "اگر آپ چاہتے ہیں کہ قواعد کا خیال کھیل خود رکھے، CPU کردار اور درجہ بند کھیل بھی ہوں، اور سب کچھ فون کے براؤزر میں بغیر کچھ انسٹال کیے چلے، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "Bronze پلان مفت ہے اور اس پر کھیلنے کا کوئی خرچ نہیں؛ اپنا کھیل بنانا ایک کھیل اور دو سیٹ اپ تک مفت ہے"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "پریمیم کھیلوں کے لیے ماہانہ ادائیگی والا پلان؛ قیمت پوچھنے پر بتائی جاتی ہے، جو صفحات ہم نے پڑھے ان پر درج نہیں"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "ماہانہ ادائیگی والا پلان، جس میں آپ مفت کھلاڑیوں کو بھی پریمیم کھیلوں میں بلا سکتے ہیں؛ قیمت پوچھنے پر بتائی جاتی ہے، جو صفحات ہم نے پڑھے ان پر درج نہیں"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "Berserk Games کا PC کے لیے فزکس سینڈ باکس: 10 کھلاڑیوں تک کی 3D میز، جس پر آپ کوئی بھی بورڈ گیم لا یا بنا سکتے ہیں، کھیل کے بیچ محفوظ کر سکتے ہیں، اور Workshop پر شیئر کر سکتے ہیں۔"
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "اگر آپ کا گروپ PC پر کھیلتا ہے، ایک 3D میز پر ہر وہ بورڈ گیم چاہتا ہے جس کا آپ تصور کر سکیں، اور اپنے کھیل بنا کر شیئر کرنا پسند کرتا ہے، تو Tabletop Simulator چنیں۔"
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "اگر کوئی کاپی خریدنا نہیں چاہتا، قواعد خود چلنے چاہییں، اور میز فون کے براؤزر میں CPU کرداروں اور درجہ بند کھیلوں کے ساتھ ہو، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "ہر کھلاڑی کی الگ خریداری؛ میز پر سب کے لیے DLC صرف میزبان کو چاہیے"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "چار کاپیاں"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "محفل کے کھیلوں کے پیک، جن میں ایک اسکرین میزبانی کرتی ہے اور سب کمرہ کوڈ سے اپنے فون پر شامل ہوتے ہیں، ایک ہی کمرے میں یا اسٹریم پر۔"
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "اگر رات ٹی وی پر ڈرائنگ اور معلوماتی سوالوں کے مختصر راؤنڈ کی ہے، اور سب کا فون کنٹرولر ہے، تو Jackbox Party Pack چنیں۔"
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "اگر آپ گلیوں اور کرائے کا ایک طویل کھیل چاہتے ہیں جو ہر نشست کے لیے مفت ہو، صرف فونوں پر چلے، اور روک کر کسی اور دن جاری ہو سکے، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "درج قیمت؛ پیک 5 سے 12 کی درج قیمت $29.99 اور پیک 1 سے 4 کی $24.99 ہے۔ 2026-11-27 کو دکان پر رعایتی قیمت $22.49 تھی"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "پہلا پیک، درج قیمت؛ 2026-11-27 کو دکان پر رعایتی قیمت $9.99 تھی"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "Gametion کی خاندانوں کے لیے لڈو اور سانپ اور سیڑھی ایپ: دوستوں کے ساتھ آن لائن کمرے، 2 سے 6 کھلاڑیوں کے لیے ایک آلے پر باری باری کھیل، یا کمپیوٹر کے خلاف، اشتہارات کے ساتھ۔"
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "اگر گھر والے دس منٹ کا ایسا دوڑ والا کھیل چاہتے ہیں جو سب پہلے سے جانتے ہیں، Android یا iPhone پر، اور دوست بس ایک ٹیپ کی دوری پر ہوں، تو Ludo King چنیں۔"
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "اگر آپ جائیدادوں، مول تول اور ہوٹلوں کی لمبی رات، درجہ بند کھیل، دوسری کمپنیوں کے اشتہاروں کے بغیر میز، اور ایسی باریاں چاہتے ہیں جو اگلے ڈائس کے لیے کئی دن انتظار کر سکیں، تو Rent Party چنیں۔"
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "انسٹال کا بٹن؛ اشتہارات اور ایپ کے اندر خریداری شامل ہیں"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "اسٹور کا صفحہ ایپ میں خریداری کا ذکر کرتا ہے مگر کوئی رقم نہیں بتاتا"
+  },
   "theme.ErrorPageContent.title": {
     "message": "یہ صفحہ کریش ہو گیا ہے۔",
     "description": "The title of the fallback page when the page crashed"

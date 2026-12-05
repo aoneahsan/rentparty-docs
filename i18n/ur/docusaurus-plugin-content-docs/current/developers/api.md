@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Rent Party کی REST API، اس کا بنیادی پتہ، پڑھے جانے والے ریکارڈ، فہرست کے صفحات اور ہر راستے اور فیلڈ کی OpenAPI فائل۔
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Rent Party API ایک REST API ہے جس کا ایک ہی بنیادی پتہ ہے۔ یہ آپ کے اپنے ریکارڈ پڑھتی ہے، اور آپ کی اجازت ہونے پر محفوظ شدہ کھیل ہٹا سکتی ہے۔ ہر راستے اور فیلڈ کی تفصیل OpenAPI فائل میں ہے؛ وہی مستند حوالہ ہے۔ اس صفحے میں پتہ اور فہرستوں کے مشترک اصول ہیں۔
@@ -16,7 +16,7 @@ Rent Party API ایک REST API ہے جس کا ایک ہی بنیادی پتہ ہ
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-آخر میں `v1` API کا ورژن ہے۔ ہر درخواست کے لیے ٹوکن یا منسلک ایپ چاہیے۔ [رسائی ٹوکن](./authentication.md) دیکھیں۔
+آخر میں `v1` API کا ورژن ہے۔ ہر درخواست کے لیے رسائی کی کلید یا منسلک ایپ چاہیے۔ [رسائی کی کلیدیں](./authentication.md) دیکھیں۔
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -39,7 +39,7 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 | فائل | پتہ | کس سے کھولیں |
 |---|---|---|
 | OpenAPI 3.1، JSON | [`/v1/openapi.json`](https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.json) | کوئی بھی OpenAPI ٹول: Swagger UI، Redocly، Postman، Insomnia یا کلائنٹ جنریٹر |
-| یہی فائل Markdown میں | [`/v1/openapi.md`](https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.md) | براؤزر، ٹیکسٹ ایڈیٹر یا ایسا AI اسسٹنٹ جس میں آپ اسے خود پیسٹ کریں |
+| یہی فائل Markdown میں | [`/v1/openapi.md`](https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.md) | براؤزر، ٹیکسٹ ایڈیٹر یا ایسا AI معاون جس میں آپ اسے خود پیسٹ کریں |
 
 دونوں فائلیں API کے اسی ماخذ سے بنتی ہیں؛ اس لیے کوئی غیر موجود راستہ درج نہیں ہوتا اور موجود راستہ چھوٹتا نہیں۔
 
@@ -51,7 +51,7 @@ API، MCP اور ویب ہکس کے موجودہ ورژن کی تاریخ [ڈی�
 
 - **`paths`:** ہر راستہ، اس کا طریقہ اور مطلوبہ اجازت۔
 - **`components.schemas`:** جواب میں آنے والی ہر فیلڈ اور اس کی قسم۔ جو فیلڈ یہاں نہیں، وہ بھیجی نہیں جاتی۔
-- **`components.securitySchemes`:** داخلے کے دو طریقے، bearer ٹوکن اور OAuth۔
+- **`components.securitySchemes`:** داخلے کے دو طریقے: bearer token کے طور پر بھیجی جانے والی رسائی کی کلید، اور OAuth۔
 - **خرابی کے جوابات:** ہر `code` جو [خرابی کی ساخت](./authentication.md#errors) میں آ سکتا ہے، راستہ بہ راستہ۔
 
 ## فہرست کے صفحات کیسے کام کرتے ہیں؟ {#pagination}
@@ -66,4 +66,4 @@ API، MCP اور ویب ہکس کے موجودہ ورژن کی تاریخ [ڈی�
 
 ## حدوں اور خرابیوں کا کیا ہوگا؟ {#limits-and-errors}
 
-یہ ہر راستے پر ایک جیسی ہیں اور [رسائی ٹوکن](./authentication.md#rate-limits) کے صفحے پر درج ہیں۔
+یہ ہر راستے پر ایک جیسی ہیں اور [رسائی کی کلیدیں](./authentication.md#rate-limits) کے صفحے پر درج ہیں۔

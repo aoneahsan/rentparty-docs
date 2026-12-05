@@ -13,15 +13,7 @@ Online now needs you to be signed in.
 
 Signed-in players who are online, with friends first and everyone else after. When the list is long, it shows the first part of it, friends always first.
 
-Each card shows what that person is doing:
-
-| Status | Means |
-|---|---|
-| Around | Online, not in a game. |
-| In a game | Playing now. |
-| Looking for a match | Waiting for [a match](#find-a-match). |
-
-Every card carries the person’s [reputation level](./reputation.md). From a card you can **Challenge**, **Invite to room** or **Add friend**.
+Each card shows the person’s token, their name, which opens their profile, and their [reputation level](./reputation.md). From a card you can **Challenge** or **Add friend**.
 
 ## How do you hide yourself? {#hide}
 
@@ -46,7 +38,7 @@ There’s one challenge between the two of you at a time, and an hourly limit on
 
 ## How do you invite someone to your room? {#invite}
 
-Choose **Invite to room** on their card. They get an invite in their inbox and join your waiting room. No waiting room yet? Choose **Start a room** first.
+Start a room, then send them its game invite: a link, a QR code or the 6-character room code. [Online play](./online-play.md#invites) covers invites and how long they last.
 
 ## How does Find a match work? {#find-a-match}
 
@@ -62,6 +54,6 @@ A coin table can open at a set reputation level, and you need enough coins for i
 
 ## What if nobody’s online? {#empty}
 
-Start a room and share the link. Friends get a nudge when you open one. [Online play](./online-play.md#start-a-room) covers rooms and invites.
+Start a room and share the link. [Online play](./online-play.md#start-a-room) covers rooms and invites.
 
 For a conversation between games, [Community posts](./community.md) give your group another place to talk about the last table.

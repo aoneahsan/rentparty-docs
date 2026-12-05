@@ -1,6 +1,6 @@
 # CLAUDE.md — Rent Party public docs
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-05
 
 | Context record | Value |
 |---|---|
@@ -43,7 +43,7 @@ A docs change is ready only when typecheck and build pass without errors, the ex
 
 - `static/CNAME` contains exactly `rentparty-docs.aoneahsan.com`; `docusaurus.config.ts` uses the same canonical URL and `/` base path.
 - GitHub Pages serves the `gh-pages` branch (`build_type` legacy, path `/`); there is no GitHub Actions workflow (owner, 2026-10-31). `static/CNAME` and `static/.nojekyll` must stay. Method: `aoneahsan-cccs-docusaurus` → `references/domains-and-deploy.md`. Do not add another host or deploy script.
-- `plugins/site-pages.ts` generates `/sitemap`, `/feed`, and `feed.xml`; it gives sitemap entries their last-modified date. `src/theme/BlogListPage` supplies the blog list's missing `<h1>` and must be checked after Docusaurus upgrades.
+- `plugins/site-pages.ts` generates `/sitemap`, `/feed`, and `feed.xml`; it gives sitemap entries their last-modified date. `src/theme/BlogListPage` supplies the blog list's missing `<h1>`, and `src/theme/SiteMetadata` gives the 404 page `noindex` and no canonical, `og:url` or language alternates (F-DISC-03, held by `plugins/seo-contract.mts`); both are ejected and must be checked after Docusaurus upgrades.
 - Analytics stays disabled while `.env.example` IDs are empty. Enabling analytics requires the approved first-visit notice in the same change.
 - Never commit an `.env`, key, token, password, product secret, private product source, or private operational record.
 - The owner maintains `main` directly. Other contributors use forks and pull requests. Never force-push or weaken branch protection.

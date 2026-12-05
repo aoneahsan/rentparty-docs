@@ -40,4 +40,4 @@ last_update:
 
 ## ادائیگی کی شرائط کہاں ہیں؟ {#payments}
 
-لائسنس، تجدید اور مکمل خریداری کی ادائیگی Wise کے ذریعے رقم منتقل کر کے ہوتی ہے، اور ہماری طرف سے ٹرانسفر کی تصدیق کے بعد لائسنس جاری ہوتا ہے۔ مکمل شرائط [خدمت کی شرائط](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) اور [رازداری کی پالیسی](https://rentparty.aoneahsan.com/privacy#white-label-buyers) میں ہیں۔
+لائسنس، تجدید اور مکمل خریداری کی ادائیگی Wise کے ذریعے رقم منتقل کر کے ہوتی ہے، اور ہماری طرف سے ٹرانسفر کی تصدیق کے بعد لائسنس جاری ہوتا ہے۔ مکمل شرائط [سروس کی شرائط](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) اور [رازداری کی پالیسی](https://rentparty.aoneahsan.com/privacy#white-label-buyers) میں ہیں۔

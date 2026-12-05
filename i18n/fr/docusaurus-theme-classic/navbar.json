@@ -16,7 +16,7 @@
     "description": "Navbar item with label Online play"
   },
   "item.label.Plans": {
-    "message": "Formules",
+    "message": "Abonnements",
     "description": "Navbar item with label Plans"
   },
   "item.label.Help": {

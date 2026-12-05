@@ -14,7 +14,7 @@ Cinco páginas novas explicam as novidades do Rent Party: registros de mesa, Onl
 
 - [Registros de mesa](/table-records): guarde as escrituras, o dinheiro do jogo e a caixa de uma partida no tabuleiro físico entre noites de jogos, compartilhe o registro com amigos e leve a partida para o jogo online.
 - [Online agora e partidas](/online-now): veja quem está por perto, oculte sua presença, desafie um amigo ou encontre uma partida com jogadores de nível semelhante.
-- [Reputação e sequências](/reputation): entenda o que conta para sua pontuação, os dez níveis, o status “Novo” e as conquistas de sequência diária.
+- [Reputação e sequências](/reputation): entenda o que conta para sua nota, os dez níveis, o status “Novo” e as conquistas de sequência diária.
 - [Moedas](/coins): pacotes de moedas no site, mesas com moedas, desafios e envio de moedas. Elas só têm uso no aplicativo e não têm valor em dinheiro real.
 - [Comunidade](/community): publicações, quem pode vê-las, curtidas, comentários, denúncias e bloqueios.
 

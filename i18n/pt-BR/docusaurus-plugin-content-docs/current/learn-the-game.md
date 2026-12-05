@@ -1,54 +1,56 @@
 ---
-title: Aprenda o jogo
-sidebar_label: Aprenda o jogo
-description: "O modo Aprenda o jogo do Rent Party: uma mesa de demonstração na tela real da partida, um guia pelos controles em 16 etapas e, depois, uma partida de treino contra a CPU."
+title: Aprender a jogar
+sidebar_label: Aprender a jogar
+description: "Aprender a jogar, do Rent Party: a tela real da partida numa mesa de demonstração, um guia por todos os controles em 16 etapas e, depois, uma partida de treino contra um personagem CPU."
 sidebar_position: 1.6
 topics: [help]
 ---
 
-Aprenda o jogo mostra a tela real de uma partida do Rent Party em uma mesa de demonstração. Um guia apresenta cada controle em 16 etapas e depois leva você à preparação de uma partida de treino. Abra em [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn). Nada do que você faz na mesa de demonstração é salvo.
+Aprender a jogar é a tela real de partida do Rent Party numa mesa de demonstração, com um guia que apresenta cada controle em 16 etapas e depois leva você a preparar uma partida de treino. Abra em [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn). Nada do que você faz na mesa de demonstração é salvo.
 
-## O que aparece em Aprenda o jogo? {#steps}
+## O que aparece em Aprender a jogar? {#steps}
 
-Todos os controles da tela, na ordem em que são usados durante um turno:
+Todos os controles da tela da partida, na ordem em que uma jogada os usa:
 
-1. **Esta é a mesa:** uma partida de demonstração chamada Domingo à noite. Você é Noor, a peça em forma de foguete.
-2. **Quem está jogando:** um marcador por jogador, mostrando o dinheiro do jogo e quantas escrituras cada um tem.
-3. **Role os dados:** números iguais dão outra jogada; três pares seguidos levam você à Prisão.
-4. **Compre uma rua:** pague o preço impresso ou recuse; nesse caso, a rua vai a leilão.
-5. **Faça uma oferta no leilão:** as ofertas circulam pela mesa, inclusive por você. Na sua vez, aumente o lance ou passe. Passar é definitivo.
-6. **Última jogada:** quem pagou a quem; toque para abrir todo o histórico da partida.
-7. **Suas escrituras:** toque em qualquer rua no tabuleiro para ler sua escritura.
-8. **Administre suas propriedades:** todas as construções e hipotecas são feitas aqui.
-9. **Casas e hotéis:** possua todo o conjunto de cor e construa por igual. O hotel vem depois de quatro casas.
-10. **Hipoteque e quite:** o banco paga metade do preço impresso; quitar custa esse valor mais 10%.
-11. **Negocie:** ofereça escrituras, dinheiro do jogo ou ambos a qualquer pessoa na mesa.
-12. **Histórico da partida:** todas as jogadas até agora, com as mais recentes no fim.
-13. **Momentos:** acontecimentos importantes aparecem na mesa e desaparecem sozinhos.
-14. **Encerre seu turno:** os dados passam para o próximo jogador.
-15. **Pause a partida:** a pausa guarda seu lugar.
-16. **Você está pronto:** volte quando quiser ou jogue uma partida de treino.
+1. **Esta é a mesa:** uma partida de demonstração chamada Domingo à noite. Você é Noor, com a peça do foguete.
+2. **Quem está jogando:** um marcador por pessoa, com o dinheiro do jogo e quantas escrituras cada uma tem.
+3. **Lance os dados:** dados iguais dão outra jogada, e três pares seguidos levam você à Prisão.
+4. **Comprar uma rua:** compre pelo preço impresso ou recuse; nesse caso, a rua vai a leilão.
+5. **Dar lance no leilão:** os lances passam por toda a mesa, incluindo você. Na sua vez, aumente o lance ou passe. Passar é definitivo.
+6. **Último movimento:** quem pagou a quem; toque nele para ver o histórico completo da partida.
+7. **Suas escrituras:** toque em qualquer rua do tabuleiro para ler a escritura dela.
+8. **Gerencie o que possui:** todas as construções e hipotecas acontecem aqui.
+9. **Casas e hotéis:** tenha o conjunto de cor completo e construa por igual. O hotel vem depois de 4 casas.
+10. **Hipotecar e quitar:** o banco paga metade do preço impresso, e quitar custa esse valor mais 10%.
+11. **Fazer trocas:** ofereça escrituras ou dinheiro do jogo a qualquer pessoa na mesa.
+12. **Histórico da partida:** todos os movimentos até agora, com o mais recente no fim.
+13. **Momentos:** os grandes momentos aparecem na mesa e desaparecem sozinhos.
+14. **Termine sua jogada:** os dados passam para a próxima pessoa.
+15. **Pausar a partida:** a pausa guarda seu lugar.
+16. **Tudo pronto:** volte quando quiser ou jogue uma partida de treino.
 
-## Como abrir Aprenda o jogo? {#open}
+## Como abrir Aprender a jogar? {#open}
 
-Toque em **Aprenda o jogo** no cabeçalho do site, no grupo Jogar do rodapé ou no menu da conta, conforme estiver mais perto. Durante uma partida, abra o menu de pausa e escolha **Como funciona a tela da partida**.
+Toque em **Aprender a jogar** no cabeçalho do site, no grupo Jogar do rodapé ou no menu da conta, o que estiver mais perto quando você quiser relembrar. Durante uma partida, abra o menu de pausa e escolha **Como funciona a tela da partida**.
 
-A apresentação cobre apenas a tela da partida. Todas as outras páginas têm [seu próprio tour](./tours-and-walkthrough.md#page-tour), iniciado pelo botão no cabeçalho.
+Aprender a jogar cobre apenas a tela da partida. Todas as outras páginas têm [seu próprio tour](./tours-and-walkthrough.md#page-tour), iniciado pelo botão no cabeçalho.
 
-Na primeira vez que você abrir uma partida, aparecerá um convite curto: *Sua primeira jogada pode esperar. Conheça a tela da partida antes.* Escolha **Mostrar** para começar. O convite aparece uma vez em cada navegador e uma vez na conta, portanto não volta em um segundo dispositivo.
+Se uma casa ou carta tiver um nome que você não reconhece, o [guia de nomes do Rent Party](./how-to-play/names.md) mostra as palavras do tabuleiro ao lado das regras.
+
+Na primeira vez que você abrir uma partida, um aviso curto oferece o guia: *Seu primeiro lançamento pode esperar. Conheça a tela da partida antes.* Escolha **Mostre-me** para começar. O aviso aparece uma vez em cada navegador e uma vez na sua conta, então um segundo dispositivo não o mostra de novo.
 
 ## Posso pular etapas ou sair? {#controls}
 
-Sim, a qualquer momento. **Próximo** e **Voltar** mudam uma etapa; **Todas as etapas** lista as 16 para você ir diretamente a uma delas. **Pular** ou **Fechar** encerra e leva à página [Como jogar](https://rentparty.aoneahsan.com/how-to-play). Escape faz o mesmo.
+Sim, em qualquer etapa. **Próximo** e **Voltar** mudam uma etapa, e **Todas as etapas** lista as 16 para você ir direto a uma delas. **Pular** ou **Fechar** encerra o guia e leva você à página [Como jogar](https://rentparty.aoneahsan.com/how-to-play). Escape faz o mesmo.
 
-Cada etapa destaca um controle. A mesa continua interativa, então você pode tocar no elemento indicado e ver o que acontece.
+Cada etapa destaca um controle, e a mesa continua funcionando: você pode tocar no que a etapa aponta e ver o que acontece.
 
 ## Algo na mesa de demonstração é salvo? {#saved}
 
-Não. Domingo à noite é uma demonstração com Noor, Maya, Sam e o personagem da CPU Pip à mesa. Nada do que você faz ali é salvo, então pode rolar os dados e construir à vontade.
+Não. Domingo à noite é uma demonstração com Noor, Maya, Sam e Pip, o personagem CPU, à mesa. Nada do que você faz ali é salvo, então lance os dados e construa à vontade.
 
 ## O que acontece na última etapa? {#done}
 
-**Jogar uma partida de treino** leva você à preparação de uma partida contra um personagem da CPU, em que a próxima jogada conta.
+**Jogar uma partida de treino** leva você a preparar uma partida de treino contra um personagem CPU, em que o próximo lançamento conta.
 
-Quando quiser, [aprenda o jogo](https://rentparty.aoneahsan.com/learn).
+Quando quiser, é só abrir: [Aprender a jogar](https://rentparty.aoneahsan.com/learn).

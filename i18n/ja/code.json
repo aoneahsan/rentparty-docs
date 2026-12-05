@@ -113,6 +113,294 @@
   "docs.sitemap.empty.action": {
     "message": "検索を消す"
   },
+  "docs.compare.intro": {
+    "message": "最終確認日：{date}。{link}。今、公式ページの内容がここと違っていたら、そちらを信じてください。"
+  },
+  "docs.compare.check": {
+    "message": "{name}の公式ページで確認する"
+  },
+  "docs.compare.price.none": {
+    "message": "料金の記載なし"
+  },
+  "docs.compare.price.month": {
+    "message": "月額{amount}"
+  },
+  "docs.compare.price.year": {
+    "message": "年額{amount}"
+  },
+  "docs.compare.rows.title": {
+    "message": "横に並べて比べる"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "テーブルでの違い"
+  },
+  "docs.compare.rows.where": {
+    "message": "確認したページ"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "相手のページ"
+  },
+  "docs.compare.call.yes": {
+    "message": "あり"
+  },
+  "docs.compare.call.no": {
+    "message": "なし"
+  },
+  "docs.compare.call.partial": {
+    "message": "一部あり"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "確認したページには記載なし"
+  },
+  "docs.compare.prices": {
+    "message": "{name}の料金"
+  },
+  "docs.compare.col.plan": {
+    "message": "プラン"
+  },
+  "docs.compare.col.price": {
+    "message": "料金"
+  },
+  "docs.compare.col.note": {
+    "message": "相手の注記"
+  },
+  "docs.compare.col.read": {
+    "message": "確認日"
+  },
+  "docs.compare.ours": {
+    "message": "Rent Party の料金と上限は、決めた日付とあわせて{pricing}に載せています。"
+  },
+  "docs.compare.ours.link": {
+    "message": "料金ページ"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "友達と非公開ルームで気軽に対戦"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "ランク戦"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "1台の端末で持ち回りプレイ"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "CPU の対戦相手"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "数日かける手番（全員が同時にオンラインでなくてよい）"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "ゲームを一時停止して、後で最後まで遊ぶ"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "集められるボード、権利書、コマ、アバターの見た目"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "自分のボードを作る"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "ブラウザーで遊べる、インストール不要"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "Google Play の Android アプリ"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "App Store の iOS アプリ"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "外部の広告なし"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "LAN Games のサイコロと権利書のボードゲームです。オンライン、オフラインでの AI 対戦、1台のスマートフォンを回す遊び方に対応し、スマートフォン、パソコン、ゲーム機で遊べます。"
+  },
+  "docs.compare.data.rento.there": {
+    "message": "仲間が Xbox、Switch、iPhone を使っていて、最大8人のテーブルでリアルタイムに対戦したいなら、Rento を選んでください。"
+  },
+  "docs.compare.data.rento.here": {
+    "message": "何もインストールせずブラウザーを開くだけで遊びたい、次のサイコロまで何日も待てるゲームがいい、テーブルに外部の広告はいらない。そんなときは Rent Party を選んでください。"
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "無料です。アプリ内課金と広告があります。"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "サブスクリプションです。掲載ページには料金だけがあり、支払いの間隔は書かれていません。"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "アプリ内課金です。コインパックは 10 Coins $0.99 から 160 Coins $8.99 までです。"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "サイコロを振り、通りを買い、ホテルを建て、破産しないよう粘る無料のブラウザーのテーブルです。見た目や追加要素を買えるコインストアがあります。"
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "今すぐブラウザーで知らない人と公開テーブルを囲みたい、ボードマップをストアから選びたいなら、Richup.io を選んでください。"
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "1台のスマートフォンでの持ち回りプレイ、練習相手になる CPU キャラクター、ランク戦、テーブルが何日も一時停止しても残る席がほしいなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "無料のオンラインボードゲームです。コインストアでは見た目、ボードマップ、7〜8人用のテーブル、Remove Ads を販売しています。"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100コイン"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250コイン + ボーナス25"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500コイン + ボーナス80。さらに大きいパックは Bank of coins の $99.99 まであります。"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "ブラウザーで動く無料の土地取引ボードゲームです。非公開ルームとコンピューターの対戦相手があり、アカウントを作る必要はなく、ボードとコマのパックを売るストアもあります。"
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "アカウントをまったく作らずに、友達やコンピューターとブラウザーのテーブルを囲みたいなら、Rumble Avenue を選んでください。"
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "ランク戦、1台の端末での持ち回りプレイ、Android アプリ、一時停止して数日後に続きを遊べるゲームがほしいなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "ブラウザーで無料で遊べます。ホームページからリンクされたストアで、ボードとコマのパックを販売しています。"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "ストアページが読み込むカタログでは、テーマのあるボード2種類が各 $8.99 です。"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "コマのパックは $3.99 から $5.49 までです。"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "8Floor の基本無料ゲームで、通り、家賃、取引を扱う2〜4人用のボードゲームです。マップエディター、毎日のトーナメント、ボットがあり、PC、Mac、iOS で遊べます。"
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "自分でマップを描きたい、同じサイコロのシードで対戦をもう一度遊びたい、Steam や iPhone で毎日のトーナメントに挑みたいなら、Business Tour を選んでください。"
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "ダウンロード不要のブラウザーで遊べ、手番は何日でも待てて、1つのテーブルに最大8人、一時停止中も席が残るゲームがほしいなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "基本無料で、アプリ内課金があります。"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "iOS のアプリ内課金です。掲載ページに期間の記載はありません。"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "iOS のアプリ内課金です。ゴールドのパックは $0.99 から $9.99 までです。"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "Clever Mind Games の Android 向け 3D 不動産ボードゲームです。学習済みの AI 対戦相手が8段階あり、オンラインでもオフラインでも遊べます。"
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "主に Android で一人で遊び、8段階の AI、数百のハウスルール、お手本になる上位プレイヤーのリプレイがほしいなら、Quadropoly を選んでください。"
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "どのブラウザーからでも自分の友達と非公開ルームで遊びたい、1台のスマートフォンで持ち回りプレイがしたい、誰の席も失わずに何日でも一時停止できるゲームがいい。そんなときは Rent Party を選んでください。"
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "掲載ページにはインストールボタンがあります。広告とアプリ内課金を含みます。"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "価格は非公開です。掲載ページに金額の記載はありません。"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "Reality Games の経営アプリで、ボードは実際の地図です。近くにある現実の建物を買い、街や国のランキングを上っていきます。"
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "近所の実在のカフェを自分のものにして、街の人たちと順位を競うのが楽しく、自分のペースで iPhone で遊びたいなら、Get Rent を選んでください。"
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "一つのテーブル、自分の友達、全員に見えるサイコロ、1台のスマートフォンでの持ち回りプレイがほしくて、外部の広告はいらないなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "無料で、アプリ内課金、ルートボックス、広告があります。"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "アプリ内課金"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "アプリ内課金"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "アプリ内課金です。掲載されている最も大きい品目は Buffett Pack の $19.99 です。"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "巨大なオンラインのボードゲームクラブです。数百のライセンス済みゲームと、何日も続けられるリアルタイムまたはターン制のテーブルがあり、無料で参加できて Premium プランもあります。"
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "仲間と数百種類のボードゲームを何日もかけて遊びたいなら、そのためのリアルタイムとターン制のテーブルがそろった Board Game Arena を選んでください。"
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "ほしいのが土地取引の夜そのもの、つまり練習相手になる CPU キャラクター、1台のスマートフォンでの持ち回りプレイ、集められるボード、コマ、サイコロなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "アカウントは無料です。Premium ゲームのテーブルを作れるのは Premium 会員だけです。"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "2025年7月1日の料金改定で月額 $5 または 5€。2026年11月27日には Premium ページに月額 5 € と表示されていました。"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "2025年7月1日から年額 $42 または 42€。2026年11月27日には Premium ページに 42 € の一括前払いと表示されていました。"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "仮想テーブルでライセンス済みのボードゲームを遊べるブラウザーのサンドボックスです。無料で遊べ、エディターで自分のゲームも作れます。"
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "ライセンス済みのボードゲームを棚ごと一つの仮想テーブルで遊びたい、または自分のゲームを作ってテストプレイしたいなら、Tabletopia を選んでください。"
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "ルールの管理はゲームに任せ、CPU キャラクターやランク戦を、インストール不要のスマートフォンのブラウザーで遊びたいなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "無料の Bronze プランで遊べます。自分のゲームは、1ゲームでセットアップ2つまで無料で作れます。"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "価格は非公開です。プレミアムゲーム向けの有料の月額プランで、確認したページに料金の記載はありません。"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "価格は非公開です。無料プレイヤーをプレミアムゲームに招待することもできる有料の月額プランで、確認したページに料金の記載はありません。"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "Berserk Games の PC 向け物理サンドボックスです。最大10人の 3D テーブルに好きなボードゲームを持ち込むか作り、途中で保存して、Workshop で共有できます。"
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "仲間が PC で遊び、思いつく限りのボードゲームを一つの 3D テーブルで遊びたくて、自分たちで作って共有するのも好きなら、Tabletop Simulator を選んでください。"
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "誰もソフトを買いたくない、ルールは自動で進んでほしい、テーブルは CPU キャラクターとランク戦のあるスマートフォンのブラウザーに置きたい。そんなときは Rent Party を選んでください。"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "プレイヤー1人につき1本の購入です。DLC はホストだけが持っていれば、テーブルの全員が使えます。"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "4本分"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "パーティーゲームを詰め合わせたパックです。1つの画面が進行役になり、全員が自分のスマートフォンからルームコードで参加します。同じ部屋でも、配信越しでも遊べます。"
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "テレビで手早いお絵かきやクイズのラウンドを楽しみ、全員のスマートフォンをコントローラーにする夜なら、Jackbox Party Pack を選んでください。"
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "どの席も無料で、スマートフォンだけで遊べて、一時停止して別の日に続けられる、通りと家賃の長い一戦がしたいなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "定価です。Pack 5〜12 は $29.99、Pack 1〜4 は $24.99 が定価です。2026年11月27日にはショップにセール価格 $22.49 が表示されていました。"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "最初のパックの定価です。2026年11月27日にはショップにセール価格 $9.99 が表示されていました。"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "Gametion の家族向け Ludo と Snakes and Ladders のアプリです。友達とのオンラインルーム、2〜6人の持ち回りプレイ、コンピューター対戦があり、広告が表示されます。"
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "家族みんなが知っている10分の競走ゲームを、友達もワンタップで誘える Android や iPhone で遊びたいなら、Ludo King を選んでください。"
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "権利書と駆け引きとホテルの長い夜、ランク戦、次のサイコロまで何日も待てる手番がほしくて、外部の広告はいらないなら、Rent Party を選んでください。"
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "掲載ページにはインストールボタンがあります。広告とアプリ内課金を含みます。"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "価格は非公開です。掲載ページに金額の記載はありません。"
+  },
   "theme.ErrorPageContent.title": {
     "message": "エラーが発生しました",
     "description": "The title of the fallback page when the page crashed"

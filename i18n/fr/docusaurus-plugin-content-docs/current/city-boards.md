@@ -1,16 +1,16 @@
 ---
 title: "Plateaux de ville"
 sidebar_label: "Plateaux de ville"
-description: "Emmenez votre table dans une autre ville. Rues et cartes portent des noms locaux ; les règles restent les mêmes. Les pièces changent l’apparence, jamais la chance."
+description: "Emmenez votre table dans une autre ville. Rues et cartes portent des noms locaux ; les règles restent les mêmes. Les pièces changent l’apparence, jamais la chance."
 sidebar_position: 3.9
 topics: [coins, online]
 ---
 
-Emmenez votre table dans une autre ville. Les rues et les cartes portent des noms locaux ; les règles restent les mêmes. Les pièces changent l’apparence, jamais la chance.
+Emmenez votre table dans une autre ville. Les rues et les cartes portent des noms locaux ; les règles restent les mêmes. Les pièces changent l’apparence, jamais la chance.
 
-## Que contient un ensemble de ville ? {#city-set}
+## Que contient un ensemble de ville ? {#city-set}
 
-Chaque ville propose sept apparences : noms de rues, titres de propriété, dos des cartes, billets, avatar, dés et pion. Achetez-les séparément ou complétez l’ensemble. Aucune ne change les règles ni la chance.
+Chaque ville propose sept apparences : noms de rues, titres de propriété, dos des cartes, billets, avatar, dés et pion. Achetez-les séparément ou complétez l’ensemble. Aucune ne change les règles ni la chance.
 
 | Apparence | Ce qu’elle change | Qui la voit |
 |---|---|---|

@@ -4,7 +4,7 @@ sidebar_position: 5
 description: Rent Party webhooks tell your own server when a game finishes, a badge is earned or a saved game comes and goes. Signed with Standard Webhooks, retried for just over a day, with checking code for Node, Python and PHP.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 A webhook is a signed `POST` from Rent Party to an address you own, sent the moment something happens on your account. The last bankruptcy lands, and your server hears who won. Add the address under **Settings → Other apps → Webhooks**, pick its events, and check the signature on every request so you know it really came from us.
@@ -17,7 +17,7 @@ A webhook is a signed `POST` from Rent Party to an address you own, sent the mom
 | `achievement.earned` | You earn a badge |
 | `saved_game.created` | A game is saved to your account |
 | `saved_game.deleted` | One of your saved games is removed |
-| `webhook.test` | You press **Send test event** |
+| `webhook.test` | You press **Send a test event** |
 
 Each event’s full payload is in the [OpenAPI file](./api.md#reference). This page doesn’t copy it, so it can’t fall behind.
 
@@ -37,7 +37,7 @@ Rent Party follows the [Standard Webhooks](https://www.standardwebhooks.com/) sp
 | `webhook-timestamp` | When it was sent, in seconds since 1970 |
 | `webhook-signature` | `v1,` and a base64 HMAC-SHA256 signature. There can be more than one, separated by spaces |
 
-The signing secret starts `whsec_`. You can see it again under the same [10-minute rule](./authentication.md#reveal) as a token. **Rotate** issues a new secret and signs with both for 24 hours, so a receiver that accepts either keeps working while you swap it in.
+The signing secret starts `whsec_`. You can see it again under the same [10-minute rule](./authentication.md#reveal) as an access key. **Replace the secret** issues a new one and signs with both for 24 hours, so a receiver that accepts either keeps working while you swap it in.
 
 ## How do you check a request? {#verify}
 
@@ -103,17 +103,16 @@ Any `2xx` counts as delivered. Anything else, whether another status, a timeout 
 | 7 | 10 hours later |
 | 8 | 10 hours later |
 
-Three things switch an address off:
+Two things switch an address off:
 
 - **`410 Gone`**, at once. Answer with it when you’ve retired the address on purpose.
-- **All eight attempts missing** for one event.
 - **5 days of missed deliveries** in a row on the address.
 
-When an address is switched off, Rent Party emails you its last error and a link to switch it back on.
+A delivery that misses all eight attempts shows **Gave up** in the log, and the address stays on. Nothing is sent to an address while it’s off, and events from that time aren’t kept for it. When an address is switched off, Rent Party emails you its last error and a link to turn it back on.
 
-## How do you test and replay? {#test-and-replay}
+## How do you test, send again and pause? {#test-and-replay}
 
-- **Send test event** sends `webhook.test` to the address now.
-- The **delivery log** on each address lists every attempt: status, attempt number, response code, how long it took and when the next retry is due. It updates as deliveries happen, no reload needed.
-- **Replay** sends one delivery again, with the same `webhook-id`. Back from an outage? Replay every missed delivery since a time you choose, up to 1,000 at once.
-- **Pause** holds sends to an address until you resume it.
+- **Send a test event** sends `webhook.test` to the address now, up to 10 times an hour.
+- **Recent calls** on each address lists its latest deliveries: the event, the result, which attempt it’s on, your server’s answer, how long it took, when it went out and when the next try is due. It updates as deliveries happen, no reload needed.
+- **Send again** sends one delivery again, with the same `webhook-id`, whether it was delivered, failed or gave up. It works 30 times an hour.
+- **Pause** stops sends to an address until you choose **Turn back on**. Events from while it’s paused aren’t kept for it. Deliveries that were already waiting go out when you turn it back on, unless they’re more than 30 days old.

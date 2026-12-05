@@ -5,7 +5,7 @@ sidebar_position: 3
 description: The Rent Party REST API. Its base address, what it reads, cursor pagination at 20 rows by default and 50 at most, and the OpenAPI file that describes every route and field.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 The Rent Party API is a REST API at one address. It reads your own records, and it can remove a saved game when you’ve allowed that. Every route and field is described in an OpenAPI file, and that file is the reference. This page tells you where it lives and the rules every list follows.
@@ -16,7 +16,7 @@ The Rent Party API is a REST API at one address. It reads your own records, and 
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-The `v1` on the end is the API’s version. Every request needs a token or a connected app. See [Access tokens](./authentication.md).
+The `v1` on the end is the API’s version. Every request needs an access key or a connected app. See [Access keys](./authentication.md).
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -51,7 +51,7 @@ Four parts of the file answer most questions:
 
 - **`paths`**: every route, its method, and the scope it needs.
 - **`components.schemas`**: every field an answer can carry, with its type. A field that isn’t there is never sent.
-- **`components.securitySchemes`**: the two ways in, a bearer token and OAuth.
+- **`components.securitySchemes`**: the two ways in: an access key sent as a bearer token, and OAuth.
 - **The error responses**: every `code` the [error shape](./authentication.md#errors) can carry, route by route.
 
 ## How does paging work? {#pagination}
@@ -66,4 +66,4 @@ A cursor is a bookmark, not a page number. Finish a game while your script is ha
 
 ## What about limits and errors? {#limits-and-errors}
 
-They’re the same on every route, and they live on the [Access tokens](./authentication.md#rate-limits) page.
+They’re the same on every route, and they live on the [Access keys](./authentication.md#rate-limits) page.

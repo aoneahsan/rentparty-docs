@@ -1,11 +1,11 @@
 ---
 title: As regras
-description: "Como funciona uma partida de Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, negociações, hipotecas, falência e vitória."
+description: "Como funciona uma partida de Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória."
 sidebar_position: 1
 topics: [rules]
 ---
 
-Role dois dados, compre ruas sem dono em que cair, negocie para completar conjuntos de uma cor e construa casas e hotéis para aumentar o aluguel. O jogo cuida do banco, e uma partida pode ser pausada e retomada ao longo de várias noites. Vence o último jogador que não falir.
+Você lança dois dados, compra as ruas sem dono onde parar, negocia para completar conjuntos de cores e constrói casas e hotéis para aumentar o aluguel. O jogo cuida do banco, e uma partida pode ser pausada e retomada ao longo de várias noites. Vence a última pessoa que não estiver falida.
 
 :::note[Números nesta página]
 
@@ -23,7 +23,7 @@ Alguns nomes são próprios do jogo. A página [Nomes do Rent Party](./names.md)
 
 ## Como preparar uma partida? {#setup}
 
-Escolha como jogar: online com amigos, em volta de um celular ou tablet, ou contra personagens da CPU. Depois, ative as regras da casa que quiser antes da primeira jogada.
+Escolha como jogar: online com amigos, em um celular ou tablet compartilhado, ou contra personagens CPU. Depois, ative as regras da casa que quiser antes do primeiro lançamento.
 
 Uma partida comporta de dois a oito jogadores. Cada um começa com 1.500 em dinheiro do jogo e escolhe uma peça. Alguém sempre tem uma favorita.
 
@@ -33,7 +33,7 @@ Cada turno começa com o barulho de dois dados: você avança sua peça no senti
 
 Toda vez que passar pela Partida ou parar nela, o banco paga um salário de 200 em dinheiro do jogo.
 
-Números iguais dão outra jogada. Termine a jogada atual primeiro, inclusive a decisão de comprar ou leiloar. Se tirar números iguais pela terceira vez no mesmo turno, você vai para a Prisão. Nem a sorte dura tanto.
+Dados iguais dão outro lançamento. Termine a jogada atual primeiro, inclusive a decisão de comprar ou leiloar. Se tirar dados iguais pela terceira vez no mesmo turno, você vai para a Prisão. Nem a sorte dura tanto.
 
 ## O que acontece ao parar em uma rua sem dono? {#unowned-streets}
 
@@ -43,9 +43,9 @@ Recusar não impede você de participar. Ainda pode dar lances e talvez comprar 
 
 ## Como funcionam os leilões quando ninguém compra uma rua? {#auctions}
 
-Se o jogador que caiu em uma rua sem dono não a comprar, ela vai imediatamente a leilão. As ofertas circulam pela mesa a partir do jogador seguinte, incluindo quem recusou a compra: na sua vez, aumente o lance ou passe. Ninguém pode ofertar duas vezes seguidas. A maior oferta vence quando a rodada volta a quem a fez.
+Se a pessoa que parou em uma rua sem dono não a comprar, ela vai imediatamente a leilão. Os lances circulam pela mesa a partir da pessoa seguinte, incluindo quem recusou a compra: na sua vez, aumente o lance ou passe. Ninguém dá dois lances seguidos. O maior lance vence quando a vez volta a quem o deu.
 
-Você não pode ofertar mais dinheiro do jogo do que possui. Passe quando o preço subir demais. Se ninguém fizer uma oferta, a rua continua com o banco. A próxima pessoa a parar nela poderá comprá-la ou levá-la a leilão.
+Seu lance não pode passar do dinheiro do jogo que você tem. Passe quando o preço subir demais. Se ninguém der um lance, a rua continua com o banco. A próxima pessoa a parar nela poderá comprá-la ou levá-la a leilão.
 
 Em partidas ao longo de dias, os leilões sempre usam lances secretos. Cada pessoa faz um lance, e vence o maior. Em partidas ao vivo e locais, você pode ativar os lances secretos como regra da casa.
 
@@ -68,25 +68,25 @@ Maya acabou de parar em uma das suas estações, e você possui as quatro. São 
 
 ## Como funciona a Prisão? {#jail}
 
-Você vai para a Prisão ao cair em Vá para a prisão, tirar uma carta que mande você para lá ou obter números iguais três vezes no mesmo turno.
+Você vai para a Prisão ao parar em Vá para a Prisão, tirar uma carta que mande você para lá ou tirar dados iguais três vezes no mesmo turno.
 
-Há três formas de sair: pagar 50 em dinheiro do jogo, usar um passe de saída da prisão ou tirar números iguais. Ao sair pelos dados, você anda o valor tirado, sem jogada extra. Após três tentativas sem números iguais, paga 50 e anda. Se a regra da casa Pena cumprida estiver ativa, a terceira tentativa sem sucesso libera você sem multa.
+Há três formas de sair: pagar 50 em dinheiro do jogo, usar um passe da Prisão ou tirar dados iguais. Ao sair pelos dados, você anda o valor tirado, sem lançamento extra. Após três tentativas sem dados iguais, paga 50 e anda. Se a regra da casa Pena cumprida estiver ativa, a terceira tentativa sem sucesso libera você sem multa.
 
-A Prisão detém sua peça, não suas escrituras: você ainda recebe aluguel, constrói e negocia enquanto estiver lá.
+A Prisão detém sua peça, não suas escrituras: você ainda recebe aluguel, constrói e faz trocas enquanto estiver lá.
 
-Se cair na Prisão por uma jogada comum, você está apenas de passagem.
+Se parar na Prisão com uma jogada normal, você está só de passagem.
 
-## O que são Lucky Break e Neighborhood Mail? {#card-decks}
+## O que são Boa Sorte e Correio do Bairro? {#card-decks}
 
 São dois baralhos, cada um com 16 cartas. Ao parar em uma das suas casas, você compra uma carta. Ela pode movimentar você pelo tabuleiro, dar ou cobrar dinheiro e exigir pagamento por reparos em cada casa e hotel que você possui.
 
-Se tirar um passe de saída da prisão, pode guardá-lo até precisar ou negociá-lo.
+Se tirar um passe da Prisão, pode guardá-lo até precisar ou trocá-lo.
 
 Algumas cartas são um presente. Uma cobrança de reparos não é, especialmente se você construiu bastante.
 
-## O que acontece na Town Square e nas casas de imposto? {#town-square-and-taxes}
+## O que acontece na Praça da Cidade e nas casas de imposto? {#town-square-and-taxes}
 
-Town Square é a esquina de descanso: nada acontece ali, a menos que a [regra da casa](./house-rules.md#house-rules) do cofrinho esteja ativa. O Imposto municipal custa 200 em dinheiro do jogo, e o Imposto da festa custa 100.
+A Praça da Cidade é o canto de descanso: nada acontece ali, a menos que a [regra da casa](./house-rules.md#house-rules) Cofrinho esteja ativa. O Imposto municipal custa 200 em dinheiro do jogo, e o Imposto da festa custa 100.
 
 ## Como construir casas e hotéis? {#building}
 
@@ -100,15 +100,15 @@ O banco tem 32 casas e 12 hotéis no total. Quando acabam, ninguém pode constru
 
 A venda segue a ordem inversa: as construções voltam ao banco por metade do preço, distribuídas igualmente pelo conjunto.
 
-## Como negociar? {#trading}
+## Como funcionam as trocas? {#trading}
 
-Você pode negociar ruas, estações, companhias de serviços, dinheiro do jogo e passes de saída da prisão com qualquer jogador a qualquer momento, salvo se a regra da casa Negociação apenas no próprio turno estiver ativa. Faça uma proposta. A outra pessoa pode aceitar ou recusar.
+Você pode trocar ruas, estações, companhias de serviços, dinheiro do jogo e passes da Prisão com qualquer pessoa a qualquer momento, salvo se a regra da casa Trocas só na sua vez estiver ativa. Faça uma oferta. A outra pessoa pode aceitar ou recusar.
 
-Enquanto dever um pagamento, você só pode negociar para obter o dinheiro necessário.
+Enquanto dever um pagamento, você só pode fazer trocas para obter o dinheiro necessário.
 
-Não é possível negociar uma rua se alguma rua do mesmo conjunto de cor tiver construções. Venda-as ao banco primeiro. Escrituras hipotecadas também podem mudar de dono, e a [seção de hipotecas](#mortgages) explica os 10% pagos por quem as recebe.
+Não é possível trocar uma rua se alguma rua do mesmo conjunto de cor tiver construções. Venda-as ao banco primeiro. Escrituras hipotecadas também podem mudar de dono, e a [seção de hipotecas](#mortgages) explica os 10% pagos por quem as recebe.
 
-As melhores negociações começam com aquela rua de que alguém precisa para completar um conjunto de cor — e com toda a mesa sabendo o quanto ela é desejada.
+As melhores trocas começam com aquela rua de que alguém precisa para completar um conjunto de cor — e com toda a mesa sabendo o quanto ela é desejada.
 
 ## Como funcionam as hipotecas? {#mortgages}
 
@@ -122,20 +122,22 @@ Se uma escritura hipotecada mudar de dono, quem a recebe paga os 10% imediatamen
 
 Primeiro, tente obter o dinheiro: venda construções ao banco por metade do preço ou hipoteque escrituras. Você só vai à falência se isso ainda não for suficiente. O mesmo vale para qualquer outra dívida.
 
-Negociações também contam. Um amigo pode oferecer dinheiro do jogo por uma escritura. Conte suas casas antes de desistir.
+Trocas também contam. Um amigo pode oferecer dinheiro do jogo por uma escritura. Conte suas casas antes de desistir.
 
 Se você deve a outro jogador e ainda não consegue pagar, ele recebe tudo o que sobrou com você. Se a dívida é com o banco, suas escrituras vão a leilão. Em ambos os casos, sua participação termina e os demais continuam.
 
 ## Como vencer? {#winning}
 
-Seja o último jogador sem falir. Até lá, quem está na frente é um alvo justo.
+Seja a última pessoa sem falir. Até lá, quem está na frente é um alvo justo.
 
-O modo Rápido funciona de outra forma: todos começam com duas escrituras aleatórias e, após 20 rodadas, vence quem tiver o maior patrimônio líquido. Ele soma seu dinheiro do jogo, o preço impresso das escrituras sem hipoteca e o custo das construções; escrituras hipotecadas contam pela metade.
+Numa partida Rápida, é diferente: todos começam com duas escrituras aleatórias e, após 20 rodadas, vence quem tiver o maior patrimônio líquido. Ele soma seu dinheiro do jogo, o preço impresso das escrituras sem hipoteca e o custo das construções; escrituras hipotecadas contam pela metade.
 
 ## Quanto tempo dura uma partida? {#game-length}
 
-O tempo que a mesa quiser. O modo Rápido termina após um número definido de rodadas e vence a pessoa com maior patrimônio. Uma partida completa pode se estender por várias noites, com pausas entre elas.
+O tempo que a mesa quiser. Uma partida Rápida termina após um número definido de rodadas e vence a pessoa com maior patrimônio. Uma partida completa pode se estender por várias noites, com pausas entre elas.
 
 Ninguém precisa ficar acordado até 1h da manhã para descobrir quem venceu. [Como pausar uma partida](./pausing.md) explica o caminho.
 
-Prefere aprender jogando? [Treine contra um personagem da CPU](https://rentparty.aoneahsan.com/play).
+Quer saber quais regras outro jogo resolve por você? Os [guias jogo a jogo](../compare/index.mdx) colocam o Rent Party ao lado de outras onze mesas.
+
+Prefere aprender jogando? [Treinar contra um personagem CPU](https://rentparty.aoneahsan.com/play).

@@ -6,17 +6,21 @@
  *   sidebar's order, the posts), writes it once as JSON and adds both routes. Docusaurus prerenders them, so every
  *   card and post is in the built HTML before any script runs.
  * - `postBuild` copies the blog's RSS feed to `/feed.xml` with its own self link, so the two never disagree.
- * - `withLastmod` gives every sitemap URL a date; the sitemap plugin's `createSitemapItems` calls it.
+ * - `withLastmod` gives every sitemap URL a date; the sitemap plugin's `createSitemapItems` calls it. Languages and
+ *   their dates in the root sitemap: `./sitemap-dates.ts`.
  */
 import { readFileSync } from 'node:fs';
 import { access, copyFile, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { setTimeout as delay } from 'node:timers/promises';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { APPS_LASTMOD } from '../src/data/platforms';
 import { writeLlmsFull } from './llms-full';
+import { servedHref } from './served-href';
+import { copyLocaleDates, LOCALE_RELEASE_DAY, localeOf, readWritten } from './sitemap-dates';
+
+export { withLocaleAlternates } from './sitemap-dates';
 
 /** One page as its `/sitemap` card shows it: its own title, description and tag labels. */
 export interface SitePage {
@@ -66,55 +70,6 @@ type SidebarCategory = Extract<SidebarItem, { type: 'category' }>;
 const DOCS_PLUGIN = 'docusaurus-plugin-content-docs';
 const BLOG_PLUGIN = 'docusaurus-plugin-content-blog';
 const ATOM_NAMESPACE = 'http://www.w3.org/2005/Atom';
-
-/** How long `postBuild` waits for the blog plugin's RSS file, and how often it looks. */
-const RSS_WAIT_MS = 30_000;
-const RSS_POLL_MS = 25;
-
-const SITE_LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'] as const;
-const LOCALE_RELEASE_DAY = '2026-11-28';
-const LOCALE_FLAG = process.argv.indexOf('--locale');
-const singleLocale = LOCALE_FLAG < 0 ? process.argv.find((arg) => arg.startsWith('--locale='))?.slice(9)
-  : process.argv[LOCALE_FLAG + 1];
-
-/**
- * Full builds prefix translated URLs. Docusaurus omits that prefix for a single `--locale` build, so its
- * immutable CLI argument supplies the locale in that case. Parallel builds never share a mutable locale value.
- */
-function localeOf(address: string): string {
-  const first = new URL(address).pathname.split('/')[1];
-  return SITE_LOCALES.find((locale) => locale !== 'en' && locale === first) ??
-    SITE_LOCALES.find((locale) => locale === singleLocale) ?? 'en';
-}
-
-/** The same docs route in every language, from the active build's URL. */
-function localeUrl(address: string, locale: string): string {
-  const url = new URL(address);
-  const current = localeOf(address);
-  const currentPrefix = current === 'en' ? '' : `/${current}`;
-  const route = currentPrefix && url.pathname.startsWith(`${currentPrefix}/`)
-    ? url.pathname.slice(currentPrefix.length)
-    : url.pathname;
-  url.pathname = locale === 'en' ? route : `/${locale}${route}`;
-  return url.href;
-}
-
-/** Native Docusaurus sitemap items enriched with reciprocal language links. */
-export function withLocaleAlternates<Item extends { readonly url: string; readonly lastmod?: string | null }>(
-  items: readonly Item[],
-): (Item & { readonly links: readonly { readonly lang: string; readonly url: string }[] })[] {
-  return items.flatMap((item) => {
-    const links = SITE_LOCALES.map((locale) => ({ lang: locale, url: localeUrl(item.url, locale) }));
-    const variants = [...links, { lang: 'x-default', url: localeUrl(item.url, 'en') }];
-    if (localeOf(item.url) !== 'en') return [{ ...item, links: variants }];
-    return SITE_LOCALES.map((locale) => ({
-      ...item,
-      url: localeUrl(item.url, locale),
-      lastmod: locale === 'en' ? item.lastmod : LOCALE_RELEASE_DAY,
-      links: variants,
-    }));
-  });
-}
 
 /**
  * A doc as its card shows it.
@@ -241,36 +196,6 @@ function collect(allContent: AllContent, blogPermalink: string): SitePagesData {
  * @param error - anything a file read rejected with
  * @returns true for `ENOENT`
  */
-function isMissingFile(error: unknown): boolean {
-  return typeof error === 'object' && error !== null && 'code' in error && error.code === 'ENOENT';
-}
-
-/**
- * Reads the blog's RSS file once it is written in full. Docusaurus runs every plugin's `postBuild` at the same time,
- * so the blog plugin may still be writing it. The build starts by clearing its output folder, so a complete file
- * (one that ends with `</rss>`) is this build's.
- *
- * @param file - absolute path of the blog's `rss.xml` in the build output
- * @returns the file's text
- * @throws when the file is not complete within {@link RSS_WAIT_MS}
- */
-async function readWrittenRss(file: string): Promise<string> {
-  const deadline = Date.now() + RSS_WAIT_MS;
-  for (;;) {
-    const text = await readFile(file, 'utf8').catch((error: unknown) => {
-      if (isMissingFile(error)) return '';
-      throw error;
-    });
-    if (text.trimEnd().endsWith('</rss>')) return text;
-    if (Date.now() >= deadline) {
-      throw new Error(
-        `site-pages: ${file} was not written within ${RSS_WAIT_MS / 1000} s. The blog's RSS feed (feedOptions.type) must stay on.`
-      );
-    }
-    await delay(RSS_POLL_MS);
-  }
-}
-
 /**
  * Escapes a value for an XML attribute in double quotes.
  *
@@ -443,6 +368,9 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
 
       async postBuild({ outDir, siteConfig }) {
         if (siteData === null) throw new Error('site-pages: no loaded docs data for public text files.');
+        if (context.i18n.currentLocale !== context.i18n.defaultLocale) {
+          await copyLocaleDates(outDir, context.i18n.currentLocale);
+        }
         await writeLlmsFull(outDir, base, siteConfig.url, siteData);
         const pages = siteData.groups.flatMap((group) => group.pages);
         const pricing = pages.find((page) => routeKey(page.permalink).endsWith('/plans-and-pricing'));
@@ -452,7 +380,7 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           '',
           `> ${pricing.description}`,
           '',
-          `- [${pricing.title}](${new URL(pricing.permalink, siteConfig.url).href})`,
+          `- [${pricing.title}](${servedHref(pricing.permalink, siteConfig.url)})`,
           `- [Rent Party](https://rentparty.aoneahsan.com${base}/pricing.md)`,
           '',
         ].join('\n'), 'utf8');
@@ -461,9 +389,9 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           const grouped = siteData.groups.map((group) => [
             `## ${group.kind === 'category' ? group.label : 'Rent Party'}`,
             '',
-            ...group.pages.map((page) => `- [${page.title}](${new URL(page.permalink, siteConfig.url).href}): ${page.description}`),
+            ...group.pages.map((page) => `- [${page.title}](${servedHref(page.permalink, siteConfig.url)}): ${page.description}`),
           ].join('\n')).join('\n\n');
-          const posts = siteData.posts.map((post) => `- [${post.title}](${new URL(post.permalink, siteConfig.url).href}): ${post.description}`).join('\n');
+          const posts = siteData.posts.map((post) => `- [${post.title}](${servedHref(post.permalink, siteConfig.url)}): ${post.description}`).join('\n');
           await writeFile(path.join(outDir, 'llms.txt'), [
             '# Rent Party',
             '',
@@ -483,7 +411,7 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
         // With no post the blog writes no feed, so there is nothing to copy.
         if (!hasPosts) return;
         const rssPath = path.join(outDir, blogPath, 'rss.xml');
-        const originalRss = await readWrittenRss(rssPath);
+        const originalRss = await readWritten(rssPath, '</rss>', "The blog's RSS feed (feedOptions.type)");
         const language = context.i18n.currentLocale === 'en' ? 'en-US' : context.i18n.currentLocale;
         const rss = originalRss.replace(/<language>[^<]*<\/language>/, `<language>${language}</language>`);
         if (rss === originalRss && !originalRss.includes(`<language>${language}</language>`)) {

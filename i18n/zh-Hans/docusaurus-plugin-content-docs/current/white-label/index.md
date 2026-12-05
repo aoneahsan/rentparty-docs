@@ -5,12 +5,14 @@ description: 让Rent Party以你的名称、标志和域名运行，由Rent Part
 slug: /white-label
 topics: [white-label]
 last_update:
-  date: 2026-11-13
+  date: 2026-11-28
 ---
 
-白标授权让Rent Party换上你的品牌。我们负责托管、部署、连接域名，并应用你的名称、标志和配色；你再把游戏提供给自己的玩家。他们可以玩完整游戏：实时在线棋桌、跨日对局、同设备轮流玩和挑战电脑角色。
+白标授权让Rent Party换上你的品牌。我们负责托管、部署、连接域名，并应用你的名称、标志和配色；你再把游戏提供给自己的玩家。他们可以玩完整游戏：实时在线棋桌、跨日对局、轮流传机和电脑角色。
 
 当前价格及所选平台的总价请见[白标价格页面](https://rentparty.aoneahsan.com/white-label/pricing)。本节解释交付内容；报价以该价格页面为准。
+
+购买前，请先读[授权常见问题](./faq.md)和[配置步骤](./setup.md)，这样授权签发时，域名和品牌文件就已经准备好。
 
 ## 授权与买断有什么区别？ {#license-or-buyout}
 
@@ -33,3 +35,5 @@ last_update:
 ## 完整条款在哪里？ {#terms}
 
 [授权条款简明版](https://rentparty.aoneahsan.com/white-label/license-terms)概述要点；完整协议请见[服务条款](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover)。
+
+[更新与续期](./updates-and-renewals.md)说明包含的更新期结束后会怎样。

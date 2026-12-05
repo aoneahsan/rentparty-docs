@@ -5,7 +5,7 @@ sidebar_position: 4
 description: Conecte Claude, ChatGPT, Claude Code ou Cursor aos seus registros do Rent Party pelo servidor MCP. Veja o endereço, as permissões da página de consentimento, a confirmação para remover uma partida salva e como desconectar.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 O servidor MCP do Rent Party permite que um assistente de IA leia seus registros quando você pedir. *“Quantas das minhas últimas dez partidas eu venci?”* *“Quais partidas salvas não abro há um mês?”* Informe um endereço ao assistente, entre no Rent Party e escolha na página de consentimento o que ele poderá ver. Funciona com Claude, ChatGPT, Claude Code, Cursor e outros assistentes compatíveis com MCP.
@@ -16,7 +16,7 @@ O servidor MCP do Rent Party permite que um assistente de IA leia seus registros
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/mcp
 ```
 
-Ele também aparece em **Configurações → Outros aplicativos → Conectar um assistente de IA**, com um botão para copiar. Você nunca cola um token no assistente. Ele descobre a página de login do Rent Party a partir desse endereço e leva você até ela.
+Ele também aparece em **Configurações → Outros aplicativos → Conectar um assistente de IA**, com um botão para copiar. Você nunca cola uma chave no assistente. Ele descobre a página de login do Rent Party a partir desse endereço e leva você até ela.
 
 ## Como conectar cada assistente? {#connect}
 
@@ -65,9 +65,9 @@ Antes que um assistente veja qualquer dado, o Rent Party mostra em `https://rent
 - **qual aplicativo está pedindo acesso** e o endereço ao qual você voltará;
 - **qual conta Rent Party** será acessada, algo para conferir se você usa mais de uma conta do Google;
 - **o que o aplicativo poderá fazer**, em frases simples, com leitura e remoção separadas e cada uma com sua caixa de seleção. A remoção começa desmarcada;
-- **Aprovar** e **Negar**, lado a lado.
+- **Autorizar** e **Negar**, lado a lado.
 
-Com a [verificação em duas etapas](./two-step-sign-in.md) ativada, Aprovar pede um código. Nada é aprovado em seu nome. Toda nova conexão passa por essa página.
+Com a [verificação em duas etapas](./two-step-sign-in.md) ativada, Autorizar pede um código. Nada é aprovado em seu nome. Toda nova conexão passa por essa página.
 
 O assistente recebe apenas as ferramentas permitidas pelas opções marcadas. Se você permitir só leitura, ele não terá como remover nada.
 
@@ -81,7 +81,7 @@ Sem a permissão de remoção marcada na página de consentimento, o assistente 
 
 ## Como desconectar um assistente? {#disconnect}
 
-Abra **Configurações → Outros aplicativos → Aplicativos conectados** e escolha **Revogar** na linha correspondente. O acesso termina na próxima solicitação feita pelo aplicativo. A lista mostra as permissões de cada aplicativo, a data da conexão e a do último uso. Uma conexão nova aparece assim que você a aprova. O Rent Party também envia um e-mail quando um aplicativo é conectado.
+Abra **Configurações → Outros aplicativos → Aplicativos conectados** e escolha **Remover** na linha correspondente. O acesso termina na próxima solicitação feita pelo aplicativo. A lista mostra as permissões de cada aplicativo, a data da conexão e a do último uso. Uma conexão nova aparece assim que você a aprova. O Rent Party também envia um e-mail quando um aplicativo é conectado.
 
 ## Por que não está funcionando? {#troubleshooting}
 
@@ -89,6 +89,6 @@ Abra **Configurações → Outros aplicativos → Aplicativos conectados** e esc
 |---|---|
 | O assistente pede login novamente | A sessão dele expirou. Entre no Rent Party outra vez a partir do assistente. |
 | Ele diz que falta uma permissão | Essa permissão não foi concedida. Desconecte, conecte novamente e marque-a na página de consentimento. |
-| O Rent Party sumiu das ferramentas ou todas as chamadas falham | O acesso foi revogado. Confira **Aplicativos conectados** e conecte novamente se quiser. |
+| O Rent Party sumiu das ferramentas ou todas as chamadas falham | A conexão foi removida. Confira **Aplicativos conectados** e conecte novamente se quiser. |
 | Uma partida salva que ele disse que removeria ainda está lá | A ação não foi confirmada no Rent Party em até dez minutos. Peça novamente. |
 | Você quer saber quando ele foi usado | **Aplicativos conectados** mostra quando cada aplicativo foi usado pela última vez. |

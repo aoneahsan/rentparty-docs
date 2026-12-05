@@ -113,6 +113,294 @@
   "docs.sitemap.empty.action": {
     "message": "امسح البحث"
   },
+  "docs.compare.intro": {
+    "message": "آخر مراجعة {date}. {link}. إذا اختلفت صفحتهم الآن عمّا كتبناه، فاعتمد صفحتهم."
+  },
+  "docs.compare.check": {
+    "message": "تحقق بنفسك من {name}"
+  },
+  "docs.compare.price.none": {
+    "message": "لم يُذكر سعر"
+  },
+  "docs.compare.price.month": {
+    "message": "{amount} شهريًا"
+  },
+  "docs.compare.price.year": {
+    "message": "{amount} سنويًا"
+  },
+  "docs.compare.rows.title": {
+    "message": "جنبًا إلى جنب"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "على الطاولة"
+  },
+  "docs.compare.rows.where": {
+    "message": "أين قرأناها"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "صفحتهم"
+  },
+  "docs.compare.call.yes": {
+    "message": "نعم"
+  },
+  "docs.compare.call.no": {
+    "message": "لا"
+  },
+  "docs.compare.call.partial": {
+    "message": "جزئيًا"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "لم يُذكر في الصفحات التي راجعناها"
+  },
+  "docs.compare.prices": {
+    "message": "أسعار {name}"
+  },
+  "docs.compare.col.plan": {
+    "message": "الخطة"
+  },
+  "docs.compare.col.price": {
+    "message": "السعر"
+  },
+  "docs.compare.col.note": {
+    "message": "ملاحظتهم"
+  },
+  "docs.compare.col.read": {
+    "message": "تاريخ المراجعة"
+  },
+  "docs.compare.ours": {
+    "message": "أسعارنا وحدودنا في {pricing}، مع تاريخ تحديدها."
+  },
+  "docs.compare.ours.link": {
+    "message": "صفحة الأسعار"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "ألعاب ودية مع الأصدقاء في غرفة خاصة"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "ألعاب مصنفة"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "التناوب على جهاز واحد"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "خصوم يديرهم الكمبيوتر"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "أدوار تمتد أيامًا، ولا يلزم أن يتصل الجميع في الوقت نفسه"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "إيقاف اللعبة مؤقتًا وإكمالها لاحقًا"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "مظاهر تجمعها للوحة والصكوك والقطع والصورة الرمزية"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "صنع لوحتك الخاصة"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "اللعب في المتصفح دون تثبيت أي شيء"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "تطبيق Android على Google Play"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "تطبيق iOS على App Store"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "لا إعلانات لأطراف أخرى"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "لعبة طاولة بالنرد والصكوك من LAN Games، تُلعب عبر الإنترنت، أو دون اتصال ضد الذكاء الاصطناعي، أو بتمرير هاتف واحد بين اللاعبين، على الهواتف والحواسيب وأجهزة الألعاب."
+  },
+  "docs.compare.data.rento.there": {
+    "message": "اختر Rento إذا كان أصدقاؤك يلعبون على Xbox أو Switch أو iPhone ويريدون طاولات تتسع حتى 8 لاعبين في الوقت الفعلي."
+  },
+  "docs.compare.data.rento.here": {
+    "message": "اختر Rent Party إذا كنت تفضّل فتح متصفح على تثبيت أي شيء، وتريد لعبة تنتظر الرمية التالية أيامًا، ولا تريد إعلانات لأطراف أخرى على الطاولة."
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "مجانية مع مشتريات داخل التطبيق وإعلانات"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "اشتراك؛ تعرض صفحة المتجر سعره دون ذكر مدته"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "شراء داخل التطبيق؛ تتراوح حزم العملات بين 10 Coins بسعر 0.99 US$ و160 Coins بسعر 8.99 US$"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "طاولة مجانية في المتصفح ترمي فيها النرد وتشتري الشوارع وتبني الفنادق وتحاول ألا تفلس، مع متجر عملات للمظاهر والإضافات."
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "اختر Richup.io إذا كنت تريد طاولة عامة فورية مع غرباء الآن، في المتصفح، مع متجر لخرائط اللوحات تختار منه."
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "اختر Rent Party إذا كنت تريد التناوب على جهاز واحد، وشخصيات الكمبيوتر لتتدرب ضدها، وألعابًا مصنفة، ومقعدًا محفوظًا حين تتوقف الطاولة أيامًا."
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "لعبة طاولة مجانية عبر الإنترنت؛ يبيع متجر العملات المظاهر وخرائط اللوحات وطاولات 7-8 لاعبين وخيار Remove Ads"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100 عملة"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250 عملة + 25 إضافية"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500 عملة + 80 إضافية؛ وتصل الحزم الأكبر إلى Bank of coins بسعر 99.99 US$"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "لعبة طاولة مجانية لتجارة العقارات تعمل في المتصفح، فيها غرف خاصة وخصوم يديرهم الكمبيوتر، ولا تحتاج إلى إنشاء حساب، ولها متجر لحزم اللوحات والقطع."
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "اختر Rumble Avenue إذا كنت تريد الجلوس إلى طاولة في المتصفح مع أصدقائك أو مع لاعبين يديرهم الكمبيوتر، دون إنشاء أي حساب."
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "اختر Rent Party إذا كنت تريد ألعابًا مصنفة، والتناوب على جهاز واحد، وتطبيق Android، ولعبة تتوقف ثم تُستأنف بعد أيام."
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "مجانية في المتصفح؛ ويبيع متجر مرتبط من الصفحة الرئيسية حزم اللوحات والقطع"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "لوحتان بطابع خاص، 8.99 US$ لكل منهما، في الكتالوج الذي تحمّله صفحة المتجر"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "تتراوح أسعار حزم القطع بين 3.99 US$ و5.49 US$"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "لعبة طاولة مجانية من 8Floor عن الشوارع والإيجار والصفقات، من 2 إلى 4 لاعبين، فيها محرر خرائط وبطولات يومية ولاعبون آليون، على PC وMac وiOS."
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "اختر Business Tour إذا كنت تريد رسم خريطتك الخاصة، وإعادة لعب مباراة ببذرة النرد نفسها، وملاحقة البطولات اليومية على Steam أو iPhone."
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "اختر Rent Party إذا كنت تريد اللعبة في المتصفح دون تنزيل، وأدوارًا تنتظر أيامًا، وحتى 8 لاعبين على طاولة واحدة، ومقعدًا محفوظًا ما دامت اللعبة متوقفة."
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "مجانية مع مشتريات داخل التطبيق"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "شراء داخل التطبيق على iOS؛ لا تذكر صفحة المتجر مدته"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "شراء داخل التطبيق على iOS؛ تتراوح حزم الذهب بين 0.99 US$ و9.99 US$"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "لعبة طاولة عقارية ثلاثية الأبعاد من Clever Mind Games على Android، تقوم على ثمانية مستويات من خصوم مدرَّبين بالذكاء الاصطناعي، عبر الإنترنت أو دون اتصال."
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "اختر Quadropoly إذا كنت تلعب وحدك غالبًا على Android، وتريد ثمانية مستويات للذكاء الاصطناعي، ومئات من قواعد الطاولة، وإعادات لعب لأفضل اللاعبين تتعلم منها."
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "اختر Rent Party إذا كنت تريد غرفة خاصة مع أصدقائك في أي متصفح، والتناوب على جهاز واحد، ولعبة يمكن إيقافها أيامًا دون أن يفقد أحد مقعده."
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "زر تثبيت؛ تحتوي على إعلانات ومشتريات داخل التطبيق"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "دون سعر معلن؛ لا تعرض صفحة المتجر أي مبالغ"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "تطبيق من Reality Games لبناء الثروة، لوحته خريطة حقيقية: اشترِ مباني حقيقية قريبة منك، وتقدّم في ترتيب مدينتك وبلدك."
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "اختر Get Rent إذا كانت متعتك في امتلاك المقهى الحقيقي في شارعك والتنافس في ترتيب مدينتك، في وقتك الخاص، على iPhone."
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "اختر Rent Party إذا كنت تريد طاولة واحدة مع أصدقائك، ونردًا يراه الجميع، والتناوب على جهاز واحد، ولا إعلانات لأطراف أخرى."
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "مجانية مع مشتريات داخل التطبيق وصناديق غنائم وإعلانات"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "شراء داخل التطبيق"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "شراء داخل التطبيق"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "شراء داخل التطبيق؛ أكبر عنصر مدرج هو Buffett Pack بسعر 19.99 US$"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "نادٍ ضخم لألعاب الطاولة عبر الإنترنت: مئات الألعاب المرخصة، وطاولات في الوقت الفعلي أو بالأدوار قد تمتد أيامًا، والانضمام مجاني مع مستوى Premium."
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "اختر Board Game Arena إذا أرادت مجموعتك مئات ألعاب الطاولة المختلفة على مدى أيام، مع طاولات في الوقت الفعلي وبالأدوار مهيأة لذلك."
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "اختر Rent Party إذا كان ما تريده هو سهرة تجارة العقارات نفسها: شخصيات الكمبيوتر لتتدرب ضدها، والتناوب على جهاز واحد، ولوحات وقطع ونرد تجمعها."
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "حسابات مجانية؛ ولا يستطيع إنشاء طاولات لألعاب Premium إلا أعضاء Premium"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "5 US$ أو 5€ شهريًا في تحديث الأسعار بتاريخ 2025-07-01؛ وعرضت صفحة Premium مبلغ 5 € شهريًا في 2026-11-27"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "42 US$ أو 42€ سنويًا منذ 2025-07-01؛ وعرضت صفحة Premium مبلغ 42 € يُدفع مقدمًا في 2026-11-27"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "مساحة لعب مفتوحة في المتصفح لألعاب طاولة مرخصة على طاولات افتراضية، مجانية، ويمكنك فيها أيضًا بناء لعبتك الخاصة بمحررها."
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "اختر Tabletopia إذا كنت تريد رفًا كاملًا من ألعاب الطاولة المرخصة على طاولة افتراضية واحدة، أو تريد بناء لعبتك الخاصة وتجربتها."
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "اختر Rent Party إذا كنت تريد لعبة تطبّق القواعد عنك، وشخصيات الكمبيوتر، وألعابًا مصنفة، وكل ذلك في متصفح الهاتف دون تثبيت أي شيء."
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "مجانية ضمن خطة Bronze المجانية؛ وإنشاء لعبتك الخاصة مجاني للعبة واحدة بإعدادين"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "دون سعر معلن؛ خطة شهرية مدفوعة للألعاب المميزة، ولا سعر لها في الصفحات التي قرأناها"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "دون سعر معلن؛ خطة شهرية مدفوعة تتيح لك أيضًا دعوة لاعبين مجانيين إلى الألعاب المميزة، ولا سعر لها في الصفحات التي قرأناها"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "مساحة لعب فيزيائية مفتوحة من Berserk Games على PC: طاولة ثلاثية الأبعاد تتسع حتى 10 لاعبين، تحضر إليها أي لعبة طاولة أو تبنيها، وتحفظها في منتصف اللعب، وتشاركها على Workshop."
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "اختر Tabletop Simulator إذا كانت مجموعتك تلعب على أجهزة PC، وتريد أي لعبة طاولة تتخيلها على طاولة ثلاثية الأبعاد واحدة، وتحب بناء ألعابها الخاصة ومشاركتها."
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "اختر Rent Party إذا لم يرغب أحد في شراء نسخة، وأردتم قواعد تطبّق نفسها، وطاولة تعيش في متصفح الهاتف مع شخصيات الكمبيوتر وألعاب مصنفة."
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "شراء واحد لكل لاعب؛ ويكفي أن يملك المضيف وحده محتوى DLC ليتاح لكل من على الطاولة"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "أربع نسخ"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "مجموعات من الألعاب الجماعية تستضيفها شاشة واحدة وينضم إليها الجميع من هواتفهم برمز غرفة، في المكان نفسه أو عبر بث مباشر."
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "اختر Jackbox Party Pack إذا كانت سهرتكم جولات سريعة من الرسم والأسئلة على التلفاز، وهاتف كل شخص وحدة تحكم في يده."
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "اختر Rent Party إذا كنت تريد لعبة طويلة واحدة من الشوارع والإيجار، مجانية لكل مقعد، تُلعب على الهواتف وحدها، ويمكن إيقافها ومتابعتها في يوم آخر."
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "السعر الأصلي؛ سعر الحزم من 5 إلى 12 هو 29.99 US$، وسعر الحزم من 1 إلى 4 هو 24.99 US$. وعرض المتجر سعرًا مخفضًا قدره 22.49 US$ في 2026-11-27"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "الحزمة الأولى، بالسعر الأصلي؛ وعرض المتجر سعرًا مخفضًا قدره 9.99 US$ في 2026-11-27"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "تطبيق Gametion للعبتي Ludo والسلم والثعبان للعائلات: غرف عبر الإنترنت مع الأصدقاء، والتناوب على جهاز من 2 إلى 6 لاعبين، أو اللعب ضد الكمبيوتر، مع إعلانات."
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "اختر Ludo King إذا أرادت العائلة لعبة سباق مدتها عشر دقائق يعرفها الجميع، على Android أو iPhone، والأصدقاء على بعد لمسة."
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "اختر Rent Party إذا كنت تريد سهرة أطول من الصكوك والمساومة والفنادق، وألعابًا مصنفة، ولا إعلانات لأطراف أخرى، وأدوارًا تنتظر الرمية التالية أيامًا."
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "زر تثبيت؛ تحتوي على إعلانات ومشتريات داخل التطبيق"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "دون سعر معلن؛ لا تعرض صفحة المتجر أي مبالغ"
+  },
   "theme.ErrorPageContent.title": {
     "message": "هذه الصفحة لا تستجيب.",
     "description": "The title of the fallback page when the page crashed"

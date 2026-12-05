@@ -17,7 +17,7 @@ Eles refletem as configurações atuais do jogo. A página [Como jogar](https://
 
 ## O que acontece quando a partida recomeça? {#resuming}
 
-Ao retomar uma partida pausada, você volta ao mesmo turno e à mesma mesa, com cada escritura exatamente onde ficou. Jogadores conectados à conta podem continuar em outro dispositivo.
+Ao retomar uma partida pausada, você volta ao mesmo turno e à mesma mesa, com cada escritura exatamente onde ficou. Quem entrou na conta pode continuar em outro dispositivo.
 
 ## Como pausar uma partida online? {#pause-vote}
 
@@ -29,7 +29,7 @@ Quando todos dizem sim, a partida é pausada e seu lugar fica guardado.
 
 ## Como voltar a jogar? {#start-again}
 
-Abra a partida em Partidas e toque em **Estou pronto**. O jogo recomeça assim que todos estiverem prontos.
+Abra a partida em Partidas e toque em **Marcar Pronto**. O jogo recomeça assim que todos estiverem prontos.
 
 ## Por quanto tempo uma partida online pausada espera? {#final-call}
 

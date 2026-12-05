@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Rent PartyのREST API。ベースURL、読み取れる情報、初期値20件・最大50件のカーソルページング、全ルートとフィールドを記したOpenAPIファイル。
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Rent PartyのREST APIは1つのアドレスで提供されます。自分の記録を読み取れ、別途許可した場合は保存ゲームを削除できます。すべてのルートとフィールドはOpenAPIファイルが正式な参照先です。このページでは場所と共通の一覧取得ルールを説明します。
@@ -16,7 +16,7 @@ Rent PartyのREST APIは1つのアドレスで提供されます。自分の記�
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-末尾の`v1`がAPIのバージョンです。リクエストにはトークンか連携アプリが必要です。[アクセストークン](./authentication.md)をご覧ください。
+末尾の`v1`がAPIのバージョンです。リクエストにはアクセスキーか接続済みアプリが必要です。[アクセスキー](./authentication.md)をご覧ください。
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -51,7 +51,7 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 - **`paths`：** 各ルート、メソッド、必要な権限。
 - **`components.schemas`：** 応答に含まれる各フィールドと型。記載のないフィールドは送られません。
-- **`components.securitySchemes`：** BearerトークンとOAuthの2つの認証方法。
+- **`components.securitySchemes`：** 2つの認証方法。Bearerトークンとして送るアクセスキーと、OAuthです。
 - **エラー応答：** [エラー形式](./authentication.md#errors)の`code`が取り得る値をルートごとに示します。
 
 ## ページングはどう動きますか？ {#pagination}
@@ -66,4 +66,4 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 ## 制限とエラーは？ {#limits-and-errors}
 
-全ルートで同じです。[アクセストークン](./authentication.md#rate-limits)のページをご覧ください。
+全ルートで同じです。[アクセスキー](./authentication.md#rate-limits)のページをご覧ください。

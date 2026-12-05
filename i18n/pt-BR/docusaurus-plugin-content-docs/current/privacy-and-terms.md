@@ -14,7 +14,7 @@ Não vendemos seus dados pessoais, e você pode excluir sua conta em Configuraç
 Alguns pontos dessa página:
 
 - O Rent Party não exibe anúncios de terceiros. Um pequeno painel pode divulgar outros aplicativos da equipe.
-- Partidas no modo Passe o celular e contra a CPU ficam salvas apenas no seu dispositivo. A equipe não recebe essas partidas salvas.
+- Partidas no mesmo aparelho e contra a CPU ficam salvas apenas no seu dispositivo. A equipe não recebe essas partidas salvas.
 - Rent Party é para pessoas de 13 anos ou mais, e o conteúdo do próprio jogo é adequado para a família.
 - Gravações de voz e as palavras reconhecidas nelas são excluídas em até 24 horas ou imediatamente pela janela de gravação. Outros jogadores nunca as ouvem.
 - Publicações da Comunidade chegam apenas às pessoas com quem você as compartilha. Uma publicação ou comentário excluído é apagado definitivamente 30 dias depois. Em Configurações, você decide se aparece em Online agora.
@@ -36,13 +36,13 @@ Esses são os termos de uso do Rent Party no site rentparty.aoneahsan.com e no a
 - o que acontece quando alguém viola essas regras;
 - quem é dono do jogo e se ele pode mudar ou ficar indisponível;
 - quem responde se algo der errado e qual legislação se aplica;
-- como você será avisado sobre mudanças nos termos e como falar com a equipe.
+- como você fica sabendo de mudanças nos termos e como falar com a equipe.
 
 [Leia os Termos](https://rentparty.aoneahsan.com/terms).
 
 ## Permissões {#permissions}
 
-O Rent Party só pede acesso a notificações, microfone e câmera depois que você escolhe um recurso que precisa deles. Ative os alertas de turno para receber o pedido de notificações. Toque em Iniciar uma gravação ou em Microfone na mesa para receber o pedido de microfone. Toque em Ler código ao entrar em uma sala para receber o pedido de câmera; você também pode digitar o código da sala. Fechar o leitor desliga a câmera.
+O Rent Party só pede acesso a notificações, microfone e câmera depois que você escolhe um recurso que precisa deles. Ative os alertas de turno para receber o pedido de notificações. Toque em Começar para gravar ou em Microfone na mesa para receber o pedido de microfone. Toque em Ler código ao entrar em uma sala para receber o pedido de câmera; você também pode digitar o código da sala. Fechar o leitor desliga a câmera.
 
 A página de permissões lista todas as permissões usadas pelo aplicativo Android e pelo site, a finalidade de cada uma, quando são solicitadas e o que acontece se você recusá-las. [Veja as permissões](https://rentparty.aoneahsan.com/permissions).
 

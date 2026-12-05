@@ -10,6 +10,10 @@ last_update:
 
 A configuração segue a ordem abaixo. Em cada etapa, informamos o que precisamos de você.
 
+A [visão geral da marca própria](./index.md) explica o que a licença cobre. A [página de perguntas](./faq.md) responde sobre código-fonte, exclusividade e pagamentos antes da primeira etapa da configuração.
+
+[O que você recebe em cada plataforma](./delivered.md) mostra quais telas do jogo e do aplicativo a equipe vai adaptar à sua marca antes de você enviar um domínio ou logotipo.
+
 ## O que acontece logo após o pagamento? {#after-paying}
 
 Você paga por transferência Wise na nossa página de pagamento e nos envia a referência da transferência. Após confirmarmos o recebimento, enviamos sua chave de licença e o certificado ao e-mail usado na compra.

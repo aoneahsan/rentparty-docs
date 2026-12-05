@@ -5,7 +5,7 @@ sidebar_position: 3
 description: REST API Rent Party — базовый адрес, доступные данные, постраничная выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 У REST API Rent Party один базовый адрес. Через него можно читать собственные записи и, если вы разрешили, удалять сохранённые партии. Все маршруты и поля описаны в файле OpenAPI — это основной справочник. Здесь указано, где его найти и как устроены списки.
@@ -16,7 +16,7 @@ last_update:
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-`v1` в конце — версия API. Для каждого запроса нужен токен или подключённое приложение. См. [токены доступа](./authentication.md).
+`v1` в конце — версия API. Для каждого запроса нужен ключ доступа или подключённое приложение. См. [«Ключи доступа»](./authentication.md).
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -51,7 +51,7 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 - **`paths`** — маршруты, методы и требуемые разрешения.
 - **`components.schemas`** — возможные поля ответа и их типы. Отсутствующее в схеме поле не передаётся.
-- **`components.securitySchemes`** — два способа входа: bearer-токен и OAuth.
+- **`components.securitySchemes`** — два способа входа: ключ доступа, переданный как bearer-токен, и OAuth.
 - **Ответы с ошибками** — значения `code` в [формате ошибки](./authentication.md#errors) для каждого маршрута.
 
 ## Как работает постраничная выдача? {#pagination}
@@ -66,4 +66,4 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 ## Где посмотреть лимиты и ошибки? {#limits-and-errors}
 
-Они одинаковы для всех маршрутов и описаны на странице [«Токены доступа»](./authentication.md#rate-limits).
+Они одинаковы для всех маршрутов и описаны на странице [«Ключи доступа»](./authentication.md#rate-limits).

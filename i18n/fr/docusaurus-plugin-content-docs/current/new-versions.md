@@ -1,25 +1,27 @@
 ---
 title: "Une nouvelle version vous attend"
 sidebar_label: "Nouvelles versions"
-description: "Mettez Rent Party à jour maintenant, ou le jeu vous le redemandera à la prochaine ouverture. Vos parties sont sauvegardées."
+description: "Mettez Rent Party à jour maintenant, ou le jeu vous le demandera à sa prochaine ouverture. Vos parties sont enregistrées : vous les reprendrez là où vous les avez laissées."
 sidebar_position: 5.8
 topics: [basics]
 ---
 
-Mettez Rent Party à jour maintenant, ou le jeu vous le redemandera à la prochaine ouverture.
+Rent Party garde votre partie en cours pendant que le jeu évolue. Une nouvelle version peut mettre à jour le jeu dans le navigateur ou l’application Android ; l’avis vous indique quelle version est prête et pourquoi l’équipe l’a publiée.
 
-## Mettre Rent Party à jour {#notice}
+## Pourquoi ai-je reçu un avis de mise à jour ? {#notice}
 
-Mettez-le à jour maintenant, ou Rent Party vous le redemandera à la prochaine ouverture.
+Une version normale propose d’abord **Mettre à jour** ou **Plus tard**. Si vous choisissez Plus tard, vous pouvez finir ce que vous faites. Au prochain lancement de Rent Party, cette version devient obligatoire avant de jouer. L’avis affiche la nouvelle version : vous savez ce que vous acceptez.
 
-## Une nouvelle version est nécessaire {#required}
+## Pourquoi la mise à jour est-elle obligatoire maintenant ? {#required}
 
-La nouvelle version annoncée est désormais nécessaire. Mettez le jeu à jour pour continuer à jouer.
+Une version urgente interrompt le jeu immédiatement. Une version normale l’interrompt à partir du lancement qui suit le premier avis. L’écran affiche votre version actuelle, la nouvelle version et la raison donnée par l’équipe quand elle en a indiqué une. Il n’y a qu’un bouton **Mettre à jour** ; dans l’application Android, **Ouvrir Google Play** est aussi proposé.
 
-Cette mise à jour ne peut plus attendre. Mettez Rent Party à jour pour reprendre la partie.
+Vos parties sont enregistrées. Après la mise à jour, vous les reprendrez là où vous les avez laissées.
 
-Vos parties sont sauvegardées. Vous les retrouverez là où vous les aviez laissées.
+## Que fait Mettre à jour ? {#what-update-does}
 
-## Ouvrir Google Play {#store}
+Dans un navigateur, **Mettre à jour** charge la version la plus récente du site. Sur Android, l’application installe un paquet de jeu plus récent quand la version le permet. Si elle exige une application installée plus récente, c’est la mise à jour sur la boutique qui s’ouvre. La page [Obtenir Rent Party](./apps.mdx) donne les liens actuels vers le jeu dans le navigateur et vers Google Play.
 
-La mise à jour n’a pas abouti. Réessayez ou obtenez la nouvelle version depuis le magasin.
+## Et si la mise à jour ne démarre pas ? {#store}
+
+Vérifiez votre connexion et appuyez de nouveau sur **Mettre à jour**. Sur Android, utilisez **Ouvrir Google Play** si la mise à jour dans l’application n’a pas pu démarrer. Si l’écran revient sans cesse, [écrivez à l’équipe Rent Party](./help.md) en indiquant les deux numéros de version qu’il affiche. Le [journal des modifications pour les développeurs](./developers/changelog.md) consigne les changements de l’API, du serveur MCP et des webhooks ; il est distinct de l’avis de version du jeu.

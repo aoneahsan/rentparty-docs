@@ -14,7 +14,7 @@ Consulta la [guía de marca blanca](./index.md) para elegir una licencia o la co
 
 ## ¿Qué incluye la aplicación web? {#web}
 
-El juego completo en cualquier navegador, desde el dominio que elijas: mesas en línea en vivo, partidas con turnos repartidos durante días, partidas por turnos en un dispositivo y personajes CPU como rivales. Puedes pausar una partida y terminarla después; todos los puestos se guardan. Nosotros la alojamos y publicamos cada actualización.
+El juego completo en cualquier navegador, desde el dominio que elijas: mesas en línea en vivo, partidas con turnos repartidos durante días, pasar y jugar en un dispositivo y personajes CPU como rivales. Puedes pausar una partida y terminarla después; todos los asientos se guardan. Nosotros la alojamos y publicamos cada actualización.
 
 ## ¿Qué incluye la aplicación móvil? {#mobile}
 

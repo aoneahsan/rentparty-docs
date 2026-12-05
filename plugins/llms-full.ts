@@ -1,6 +1,7 @@
 /** Build the long AEO document from the guide pages Docusaurus actually rendered. */
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { servedHref } from './served-href';
 import type { SitePage, SitePagesData } from './site-pages';
 
 function decode(html: string): string {
@@ -58,7 +59,8 @@ export async function writeLlmsFull(
       : url.pathname;
     const file = path.join(outDir, route.replace(/^\/+|\/+$/g, ''), 'index.html');
     const body = articleText(await readFile(file, 'utf8'));
-    return [`## ${page.title}`, '', `[${url.href}](${url.href})`, '', page.description, '', body, ''].join('\n');
+    const href = servedHref(page.permalink, siteUrl);
+    return [`## ${page.title}`, '', `[${href}](${href})`, '', page.description, '', body, ''].join('\n');
   }));
   await writeFile(path.join(outDir, 'llms-full.txt'), [
     '# Rent Party docs',

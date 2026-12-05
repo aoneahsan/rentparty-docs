@@ -4,7 +4,7 @@ sidebar_position: 5
 description: Os webhooks do Rent Party avisam seu servidor quando uma partida termina, uma conquista é obtida ou uma partida salva é criada ou removida. Assinados conforme Standard Webhooks, com novas tentativas por pouco mais de um dia e exemplos de verificação em Node, Python e PHP.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Um webhook é uma solicitação `POST` assinada que o Rent Party envia a um endereço seu assim que algo acontece na sua conta. O último jogador declara falência, e seu servidor recebe a notícia de quem venceu. Adicione o endereço em **Configurações → Outros aplicativos → Webhooks**, escolha os eventos e verifique a assinatura de cada solicitação para confirmar que veio de nós.
@@ -17,7 +17,7 @@ Um webhook é uma solicitação `POST` assinada que o Rent Party envia a um ende
 | `achievement.earned` | Você recebe uma conquista |
 | `saved_game.created` | Uma partida é salva na sua conta |
 | `saved_game.deleted` | Uma das suas partidas salvas é removida |
-| `webhook.test` | Você toca em **Enviar evento de teste** |
+| `webhook.test` | Você pressiona **Enviar evento de teste** |
 
 O conteúdo completo de cada evento está no [arquivo OpenAPI](./api.md#reference). Não o repetimos aqui para que esta página não fique desatualizada.
 
@@ -37,7 +37,7 @@ O Rent Party segue a especificação [Standard Webhooks](https://www.standardweb
 | `webhook-timestamp` | Momento do envio, em segundos desde 1970. |
 | `webhook-signature` | `v1,` seguido de uma assinatura HMAC-SHA256 em base64. Pode haver várias, separadas por espaços. |
 
-O segredo de assinatura começa com `whsec_`. Você pode vê-lo novamente seguindo a mesma [regra de dez minutos](./authentication.md#reveal) usada para tokens. **Girar segredo** emite um novo e assina com os dois durante 24 horas, para que um destinatário que aceite qualquer um continue funcionando enquanto você troca o segredo.
+O segredo de assinatura começa com `whsec_`. Você pode vê-lo novamente seguindo a mesma [regra de dez minutos](./authentication.md#reveal) de uma chave de acesso. **Substituir segredo** emite um novo e assina com os dois durante 24 horas, para que um destinatário que aceite qualquer um continue funcionando enquanto você troca o segredo.
 
 ## Como verificar uma solicitação? {#verify}
 
@@ -103,17 +103,16 @@ Qualquer resposta `2xx` conta como entrega. Outro status, tempo esgotado ou cone
 | 7 | Dez horas depois |
 | 8 | Dez horas depois |
 
-Três situações desativam um endereço:
+Duas situações desativam um endereço:
 
 - **`410 Gone`**, imediatamente. Responda com esse código quando você desativar o endereço de propósito.
-- **Todas as oito tentativas falham** para um evento.
 - **Cinco dias consecutivos de entregas perdidas** no endereço.
 
-Quando um endereço é desativado, o Rent Party envia um e-mail com o último erro e um link para reativá-lo.
+Uma entrega que perde as oito tentativas aparece como **Desistiu** no registro, e o endereço continua ativo. Nada é enviado a um endereço enquanto ele está desativado, e os eventos desse período não são guardados para ele. Quando um endereço é desativado, o Rent Party envia um e-mail com o último erro e um link para ativá-lo novamente.
 
-## Como testar e reenviar? {#test-and-replay}
+## Como testar, enviar novamente e pausar? {#test-and-replay}
 
-- **Enviar evento de teste** envia `webhook.test` ao endereço imediatamente.
-- O **registro de entregas** de cada endereço lista todas as tentativas: status, número da tentativa, código de resposta, duração e horário da próxima tentativa. Ele se atualiza conforme as entregas acontecem, sem precisar recarregar.
-- **Reenviar** faz uma nova entrega com o mesmo `webhook-id`. Voltou de uma falha? Reenvie todas as entregas perdidas desde o horário escolhido, até mil de uma vez.
-- **Pausar** suspende os envios a um endereço até você retomá-los.
+- **Enviar evento de teste** envia `webhook.test` ao endereço imediatamente, até dez vezes por hora.
+- **Chamadas recentes**, em cada endereço, lista as entregas mais recentes: o evento, o resultado, em qual tentativa está, a resposta do seu servidor, quanto tempo levou, quando saiu e quando a próxima tentativa está prevista. A lista se atualiza conforme as entregas acontecem, sem precisar recarregar.
+- **Enviar novamente** envia uma entrega outra vez, com o mesmo `webhook-id`, seja qual for o resultado dela: entregue, com falha ou **Desistiu**. Funciona 30 vezes por hora.
+- **Pausar** interrompe os envios a um endereço até você escolher **Ativar novamente**. Os eventos do período em que ele fica pausado não são guardados para ele. As entregas que já estavam na fila saem quando você o ativa novamente, a menos que tenham mais de 30 dias.

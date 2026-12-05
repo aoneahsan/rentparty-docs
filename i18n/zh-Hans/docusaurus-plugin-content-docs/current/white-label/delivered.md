@@ -5,14 +5,16 @@ description: 了解Rent Party白标版在网页、Android和iOS上包含什么�
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-13
+  date: 2026-11-28
 ---
 
 你获得授权的每个平台，都以你的品牌运行与Rent Party相同的游戏。规则、棋盘引擎和游戏模式与目前rentparty.aoneahsan.com上的版本一致。
 
+先看[白标版概览](./index.md)，选择授权或买断。购买后，[配置指南](./setup.md)会介绍域名、标志和配色。
+
 ## 网页应用包含什么？ {#web}
 
-完整游戏运行在你选定域名的浏览器中：实时在线棋桌、可以跨几天轮流走棋的对局、同设备轮流玩，以及电脑角色。游戏可以暂停后继续，每个座位都会保留。我们负责托管并发布更新。
+完整游戏运行在你选定域名的浏览器中：实时在线棋桌、花几天每次走一步的对局、轮流传机，以及电脑角色。游戏可以暂停后继续，每个座位都会保留。我们负责托管并发布更新。
 
 ## 移动应用包含什么？ {#mobile}
 
@@ -25,3 +27,5 @@ last_update:
 ## 哪些内容不包含在内？ {#left-out}
 
 授权不包含源代码，只有[买断](https://rentparty.aoneahsan.com/white-label/buyout)才包含。你选择添加的付费服务和自己的域名，费用由你承担。
+
+[更新与续期](./updates-and-renewals.md)说明两种购买方式都包含的六个月更新，以及之后的安排。

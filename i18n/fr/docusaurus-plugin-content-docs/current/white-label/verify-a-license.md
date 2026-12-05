@@ -10,15 +10,15 @@ last_update:
 
 Tout le monde peut vérifier une version en marque blanche de Rent Party sur la [page de vérification des licences](https://rentparty.aoneahsan.com/verify-license). Notre service de licences effectue cette vérification.
 
-## Comment vérifier une clé ? {#by-key}
+## Comment vérifier une clé ? {#by-key}
 
-Saisissez la clé de licence. Elle commence par `RENTPARTY-WL-`. Le résultat indique si la licence est active, en cours de mise en place ou révoquée. Il affiche ses informations publiques : titulaire, domaines, plateformes et date de fin des mises à jour. Il n'affiche ni adresse e-mail ni prix.
+Saisissez la clé de licence. Elle commence par `RENTPARTY-WL-`. Le résultat indique si la licence est active, en cours de mise en place ou révoquée. Il affiche ses informations publiques : titulaire, domaines, plateformes et date de fin des mises à jour. Il n'affiche ni adresse e-mail ni prix.
 
-## Comment vérifier un domaine ? {#by-domain}
+## Comment vérifier un domaine ? {#by-domain}
 
 Saisissez le domaine, par exemple `play.yourbrand.com`. Chaque version sous licence publie un fichier à l'adresse `/.well-known/rentparty-white-label-license.json`. La vérification lit ce fichier et la licence qu'il désigne.
 
-## Que signifient les réponses ? {#answers}
+## Que signifient les réponses ? {#answers}
 
 | Réponse | Signification |
 |---|---|

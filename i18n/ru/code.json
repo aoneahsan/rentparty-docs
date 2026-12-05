@@ -48,7 +48,7 @@
     "message": "Карта сайта"
   },
   "docs.sitemap.meta.description": {
-    "message": "Все страницы справки Rent Party в одном месте с группировкой и поиском: правила, онлайн-игра, учётная запись, планы, помощь и новости."
+    "message": "Все страницы справки Rent Party в одном месте с группировкой и поиском: правила, онлайн-игра, аккаунт, планы, помощь и новости."
   },
   "docs.sitemap.intro": {
     "message": "Все страницы справки Rent Party с группировкой и поиском."
@@ -112,6 +112,294 @@
   },
   "docs.sitemap.empty.action": {
     "message": "Очистить поиск"
+  },
+  "docs.compare.intro": {
+    "message": "Последняя проверка: {date}. {link}. Если на их странице теперь указано другое, верьте ей."
+  },
+  "docs.compare.check": {
+    "message": "Проверьте {name} сами"
+  },
+  "docs.compare.price.none": {
+    "message": "Цена не указана"
+  },
+  "docs.compare.price.month": {
+    "message": "{amount} в месяц"
+  },
+  "docs.compare.price.year": {
+    "message": "{amount} в год"
+  },
+  "docs.compare.rows.title": {
+    "message": "Рядом друг с другом"
+  },
+  "docs.compare.rows.at_the_table": {
+    "message": "За игровым столом"
+  },
+  "docs.compare.rows.where": {
+    "message": "Где мы это прочитали"
+  },
+  "docs.compare.rows.their_page": {
+    "message": "Их страница"
+  },
+  "docs.compare.call.yes": {
+    "message": "Да"
+  },
+  "docs.compare.call.no": {
+    "message": "Нет"
+  },
+  "docs.compare.call.partial": {
+    "message": "Частично"
+  },
+  "docs.compare.call.not_stated": {
+    "message": "Не указано на проверенных страницах"
+  },
+  "docs.compare.prices": {
+    "message": "Цены {name}"
+  },
+  "docs.compare.col.plan": {
+    "message": "План"
+  },
+  "docs.compare.col.price": {
+    "message": "Цена"
+  },
+  "docs.compare.col.note": {
+    "message": "Их примечание"
+  },
+  "docs.compare.col.read": {
+    "message": "Проверено"
+  },
+  "docs.compare.ours": {
+    "message": "Наши цены и лимиты — на странице «{pricing}», с датой, когда мы их установили."
+  },
+  "docs.compare.ours.link": {
+    "message": "Цены"
+  },
+  "docs.compare.data.feature.online-private-rooms": {
+    "message": "Дружеские игры с друзьями в закрытой комнате"
+  },
+  "docs.compare.data.feature.ranked-play": {
+    "message": "Рейтинговые игры"
+  },
+  "docs.compare.data.feature.pass-and-play": {
+    "message": "Игра на одном устройстве"
+  },
+  "docs.compare.data.feature.cpu-opponents": {
+    "message": "Компьютерные соперники"
+  },
+  "docs.compare.data.feature.turns-over-days": {
+    "message": "Ходы растягиваются на дни, никому не нужно быть в сети одновременно"
+  },
+  "docs.compare.data.feature.pause-and-resume": {
+    "message": "Поставить игру на паузу и доиграть позже"
+  },
+  "docs.compare.data.feature.board-looks": {
+    "message": "Облики поля, карточек собственности, фишек и аватара для коллекции"
+  },
+  "docs.compare.data.feature.board-editor": {
+    "message": "Создать своё поле"
+  },
+  "docs.compare.data.feature.browser-play": {
+    "message": "Работает в браузере, ничего не нужно устанавливать"
+  },
+  "docs.compare.data.feature.android-app": {
+    "message": "Приложение для Android в Google Play"
+  },
+  "docs.compare.data.feature.ios-app": {
+    "message": "Приложение для iOS в App Store"
+  },
+  "docs.compare.data.feature.ad-free": {
+    "message": "Без сторонней рекламы"
+  },
+  "docs.compare.data.rento.what": {
+    "message": "Настольная игра с кубиками и собственностью от LAN Games: онлайн, офлайн против ИИ или с одним телефоном по кругу — на телефонах, ПК и консолях."
+  },
+  "docs.compare.data.rento.there": {
+    "message": "Выбирайте Rento, если ваша компания играет на Xbox, Switch или iPhone и хочет столы до 8 игроков в реальном времени."
+  },
+  "docs.compare.data.rento.here": {
+    "message": "Выбирайте Rent Party, если вам проще открыть браузер, чем что-то устанавливать, нужна игра, которая может днями ждать следующего броска, и не нужна сторонняя реклама за столом."
+  },
+  "docs.compare.data.rento.note.Free": {
+    "message": "Бесплатно, со встроенными покупками и рекламой"
+  },
+  "docs.compare.data.rento.note.NO ADS Subscription": {
+    "message": "Подписка; на странице в магазине цена указана без периода"
+  },
+  "docs.compare.data.rento.note.Rento Deep Board": {
+    "message": "Встроенная покупка; наборы монет — от 10 Coins за 0,99 $ до 160 Coins за 8,99 $"
+  },
+  "docs.compare.data.richup-io.what": {
+    "message": "Бесплатный стол в браузере: бросаете кубики, покупаете улицы, строите отели и стараетесь не обанкротиться; есть магазин за монеты с обликами и дополнениями."
+  },
+  "docs.compare.data.richup-io.there": {
+    "message": "Выбирайте Richup.io, если хотите прямо сейчас сесть за открытый стол с незнакомыми людьми в браузере и выбрать карту поля в магазине."
+  },
+  "docs.compare.data.richup-io.here": {
+    "message": "Выбирайте Rent Party, если нужны игра на одном устройстве, компьютерные соперники для тренировки, рейтинговые игры и место, которое сохраняется, когда стол на паузе несколько дней."
+  },
+  "docs.compare.data.richup-io.note.Free": {
+    "message": "Бесплатная онлайн-настольная игра; магазин за монеты продаёт облики, карты поля, столы на 7–8 игроков и Remove Ads"
+  },
+  "docs.compare.data.richup-io.note.Pile of coins": {
+    "message": "100 монет"
+  },
+  "docs.compare.data.richup-io.note.Sack of coins": {
+    "message": "250 монет + 25 бонусных"
+  },
+  "docs.compare.data.richup-io.note.Wallet of coins": {
+    "message": "500 монет + 80 бонусных; наборы побольше — вплоть до Bank of coins за 99,99 $"
+  },
+  "docs.compare.data.rumble-avenue.what": {
+    "message": "Бесплатная игра про торговлю недвижимостью прямо в браузере: закрытые комнаты, компьютерные соперники, без создания аккаунта, плюс магазин наборов полей и фишек."
+  },
+  "docs.compare.data.rumble-avenue.there": {
+    "message": "Выбирайте Rumble Avenue, если хотите сесть за стол в браузере с друзьями или компьютерными игроками, вообще не создавая аккаунт."
+  },
+  "docs.compare.data.rumble-avenue.here": {
+    "message": "Выбирайте Rent Party, если нужны рейтинговые игры, игра на одном устройстве, приложение для Android и партия, которую можно поставить на паузу и продолжить через несколько дней."
+  },
+  "docs.compare.data.rumble-avenue.note.Free": {
+    "message": "Бесплатно в браузере; магазин по ссылке с главной страницы продаёт наборы полей и фишек"
+  },
+  "docs.compare.data.rumble-avenue.note.Board pack": {
+    "message": "Два тематических поля по 8,99 $ в каталоге, который загружает страница магазина"
+  },
+  "docs.compare.data.rumble-avenue.note.Token pack": {
+    "message": "Наборы фишек — от 3,99 $ до 5,49 $"
+  },
+  "docs.compare.data.business-tour.what": {
+    "message": "Бесплатная настольная игра от 8Floor про улицы, аренду и сделки для 2–4 игроков: редактор карт, ежедневные турниры и боты, на ПК, Mac и iOS."
+  },
+  "docs.compare.data.business-tour.there": {
+    "message": "Выбирайте Business Tour, если хотите нарисовать свою карту, переиграть матч с тем же зерном кубиков и участвовать в ежедневных турнирах в Steam или на iPhone."
+  },
+  "docs.compare.data.business-tour.here": {
+    "message": "Выбирайте Rent Party, если нужны игра в браузере без скачивания, ходы, которые могут ждать днями, до 8 игроков за одним столом и место, которое сохраняется на время паузы."
+  },
+  "docs.compare.data.business-tour.note.Free To Play": {
+    "message": "Бесплатно, со встроенными покупками"
+  },
+  "docs.compare.data.business-tour.note.Club": {
+    "message": "Встроенная покупка в iOS; на странице в магазине период не указан"
+  },
+  "docs.compare.data.business-tour.note.Rare lootbox": {
+    "message": "Встроенная покупка в iOS; наборы золота — от 0,99 $ до 9,99 $"
+  },
+  "docs.compare.data.quadropoly.what": {
+    "message": "Трёхмерная настольная игра про недвижимость от Clever Mind Games для Android, построенная вокруг восьми уровней обученных ИИ-соперников, онлайн или офлайн."
+  },
+  "docs.compare.data.quadropoly.there": {
+    "message": "Выбирайте Quadropoly, если вы в основном играете в одиночку на Android и хотите восемь уровней ИИ, сотни домашних правил и повторы лучших игроков, чтобы учиться."
+  },
+  "docs.compare.data.quadropoly.here": {
+    "message": "Выбирайте Rent Party, если нужны закрытая комната со своими друзьями в любом браузере, игра на одном устройстве и партия, которая может стоять на паузе днями, и никто не потеряет своё место."
+  },
+  "docs.compare.data.quadropoly.note.Free": {
+    "message": "Кнопка «Установить»; есть реклама и встроенные покупки"
+  },
+  "docs.compare.data.quadropoly.note.In-app purchases": {
+    "message": "Только упоминание; суммы на странице в магазине не указаны"
+  },
+  "docs.compare.data.get-rent.what": {
+    "message": "Приложение-«магнат» от Reality Games, где поле — настоящая карта: покупайте реальные здания рядом с собой и поднимайтесь в рейтингах своего города и страны."
+  },
+  "docs.compare.data.get-rent.there": {
+    "message": "Выбирайте Get Rent, если вам интересно владеть настоящим кафе на своей улице и соревноваться в рейтинге своего города в удобном темпе на iPhone."
+  },
+  "docs.compare.data.get-rent.here": {
+    "message": "Выбирайте Rent Party, если нужны один стол, свои друзья, кубики, которые видят все, игра на одном устройстве и никакой сторонней рекламы."
+  },
+  "docs.compare.data.get-rent.note.Free": {
+    "message": "Бесплатно, со встроенными покупками, лутбоксами и рекламой"
+  },
+  "docs.compare.data.get-rent.note.Small Pack": {
+    "message": "Встроенная покупка"
+  },
+  "docs.compare.data.get-rent.note.Normal Pack": {
+    "message": "Встроенная покупка"
+  },
+  "docs.compare.data.get-rent.note.Assistant": {
+    "message": "Встроенная покупка; самый дорогой товар в списке — Buffett Pack за 19,99 $"
+  },
+  "docs.compare.data.board-game-arena.what": {
+    "message": "Огромный онлайн-клуб настольных игр: сотни лицензионных игр, столы в реальном времени или пошаговые, которые могут идти днями; вступить можно бесплатно, есть уровень Premium."
+  },
+  "docs.compare.data.board-game-arena.there": {
+    "message": "Выбирайте Board Game Arena, если ваша компания хочет сотни разных настольных игр на протяжении нескольких дней, со столами в реальном времени и пошаговыми, уже приспособленными для этого."
+  },
+  "docs.compare.data.board-game-arena.here": {
+    "message": "Выбирайте Rent Party, если вам нужен сам вечер торговли недвижимостью: компьютерные соперники для тренировки, игра на одном устройстве, а ещё поля, фишки и кубики для коллекции."
+  },
+  "docs.compare.data.board-game-arena.note.Free": {
+    "message": "Бесплатные аккаунты; создавать столы для игр Premium могут только участники Premium"
+  },
+  "docs.compare.data.board-game-arena.note.Premium monthly": {
+    "message": "5 $ или 5 € в месяц по обновлению цен от 2025-07-01; 2026-11-27 страница Premium показывала 5 € в месяц"
+  },
+  "docs.compare.data.board-game-arena.note.Premium annual": {
+    "message": "42 $ или 42 € в год с 2025-07-01; 2026-11-27 страница Premium показывала 42 € с оплатой вперёд"
+  },
+  "docs.compare.data.tabletopia.what": {
+    "message": "Песочница в браузере с лицензионными настольными играми на виртуальных столах, бесплатно; там же можно собрать свою игру в редакторе."
+  },
+  "docs.compare.data.tabletopia.there": {
+    "message": "Выбирайте Tabletopia, если хотите целую полку лицензионных настольных игр на одном виртуальном столе или собрать и протестировать свою игру."
+  },
+  "docs.compare.data.tabletopia.here": {
+    "message": "Выбирайте Rent Party, если хотите, чтобы правила соблюдались за вас, нужны компьютерные соперники и рейтинговые игры — всё в браузере телефона, ничего не устанавливая."
+  },
+  "docs.compare.data.tabletopia.note.Free To Play": {
+    "message": "Бесплатно, на бесплатном плане Bronze; создать свою игру можно бесплатно — одну игру с двумя раскладками"
+  },
+  "docs.compare.data.tabletopia.note.Silver plan": {
+    "message": "Только упоминание; платный ежемесячный план для премиум-игр, цены на прочитанных нами страницах нет"
+  },
+  "docs.compare.data.tabletopia.note.Gold plan": {
+    "message": "Только упоминание; платный ежемесячный план, который также позволяет приглашать бесплатных игроков в премиум-игры, цены на прочитанных нами страницах нет"
+  },
+  "docs.compare.data.tabletop-simulator.what": {
+    "message": "Физическая песочница от Berserk Games для ПК: трёхмерный стол до 10 игроков, куда можно принести или собрать любую настольную игру, сохранить посреди партии и поделиться ею в Workshop."
+  },
+  "docs.compare.data.tabletop-simulator.there": {
+    "message": "Выбирайте Tabletop Simulator, если ваша компания играет на ПК, хочет любую настольную игру на одном трёхмерном столе и любит собирать свои игры и делиться ими."
+  },
+  "docs.compare.data.tabletop-simulator.here": {
+    "message": "Выбирайте Rent Party, если никто не хочет покупать копию, правила должны работать сами, а стол живёт в браузере телефона, с компьютерными соперниками и рейтинговыми играми."
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
+    "message": "Одна покупка на игрока; DLC для всех за столом нужен только хосту"
+  },
+  "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
+    "message": "Четыре копии"
+  },
+  "docs.compare.data.jackbox-party-packs.what": {
+    "message": "Наборы игр для вечеринок: один экран ведёт игру, а все подключаются со своих телефонов по коду комнаты — в одной комнате или через трансляцию."
+  },
+  "docs.compare.data.jackbox-party-packs.there": {
+    "message": "Выбирайте Jackbox Party Pack, если вечер — это быстрые раунды рисования и викторин на телевизоре, где телефон каждого служит пультом."
+  },
+  "docs.compare.data.jackbox-party-packs.here": {
+    "message": "Выбирайте Rent Party, если нужна одна долгая игра с улицами и арендой, бесплатная для каждого места, только на телефонах, которую можно поставить на паузу и продолжить в другой день."
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
+    "message": "Обычная цена; Packs 5–12 стоят 29,99 $, Packs 1–4 — 24,99 $. 2026-11-27 магазин показывал цену со скидкой 22,49 $"
+  },
+  "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
+    "message": "Первый набор, обычная цена; 2026-11-27 магазин показывал цену со скидкой 9,99 $"
+  },
+  "docs.compare.data.ludo-king.what": {
+    "message": "Приложение Ludo и «Змеи и лестницы» от Gametion для семей: онлайн-комнаты с друзьями, игра на одном устройстве для 2–6 игроков или против компьютера, с рекламой."
+  },
+  "docs.compare.data.ludo-king.there": {
+    "message": "Выбирайте Ludo King, если семья хочет десятиминутную гонку, которую все и так знают, на Android или iPhone, с друзьями в одно касание."
+  },
+  "docs.compare.data.ludo-king.here": {
+    "message": "Выбирайте Rent Party, если хочется долгого вечера с собственностью, торгом и отелями, рейтинговых игр, никакой сторонней рекламы и ходов, которые могут днями ждать следующего броска."
+  },
+  "docs.compare.data.ludo-king.note.Free": {
+    "message": "Кнопка «Установить»; есть реклама и встроенные покупки"
+  },
+  "docs.compare.data.ludo-king.note.In-app purchases": {
+    "message": "Только упоминание; суммы на странице в магазине не указаны"
   },
   "theme.ErrorPageContent.title": {
     "message": "На странице произошёл сбой.",

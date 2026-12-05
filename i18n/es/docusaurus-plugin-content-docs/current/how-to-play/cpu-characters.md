@@ -22,10 +22,10 @@ Todos responden en la mesa, y uno guarda rencor. También puedes escucharlos en 
 
 ## ¿Cómo juegas contra ellos? {#playing}
 
-Al [iniciar una partida](../intro.md#start-a-game), elige personajes CPU en el paso Jugadores. Pueden participar hasta cinco, cada uno con la dificultad que elijas y su propia ficha.
+Al [empezar una partida](../intro.md#start-a-game), elige personajes CPU en el paso Jugadores. Pueden participar hasta cinco, cada uno con la dificultad que elijas y su propia ficha.
 
 No necesitas una cuenta para jugar contra la CPU, pero sí conexión para abrir la partida. El juego guarda el avance en tu dispositivo después de cada movimiento. Si inicias sesión, también ganas monedas.
 
 Puedes pausar una partida contra la CPU en cualquier momento. La práctica esperará mientras consultas [las reglas](./rules.md).
 
-Juega una ronda antes de la noche de juegos. [Practica contra un personaje CPU](https://rentparty.aoneahsan.com/play).
+Juega una ronda antes de la noche de juegos. [Practicar contra un personaje CPU](https://rentparty.aoneahsan.com/play).

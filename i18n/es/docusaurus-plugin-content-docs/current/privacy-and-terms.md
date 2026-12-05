@@ -14,10 +14,10 @@ No vendemos tus datos personales. Puedes eliminar tu cuenta desde Ajustes cuando
 Algunas respuestas que encontrarás allí:
 
 - Rent Party no muestra anuncios de terceros. Un panel pequeño puede promocionar otras aplicaciones del equipo.
-- Las partidas locales y contra personajes CPU se guardan solo en tu dispositivo. El equipo nunca recibe esas partidas guardadas.
+- Las partidas de pasar y jugar y las partidas contra la CPU se guardan solo en tu dispositivo. El equipo nunca recibe esas partidas guardadas.
 - Rent Party es para personas de 13 años o más y el contenido del juego es apto para la familia.
 - Las grabaciones de voz y el texto reconocido se borran en un máximo de 24 horas, o de inmediato desde la pantalla de grabación. Los demás jugadores nunca las oyen.
-- Las publicaciones de la comunidad solo llegan a quienes las compartes. Una publicación o comentario que eliminas desaparece definitivamente 30 días después. En Ajustes decides si apareces en En línea ahora.
+- Las publicaciones de la comunidad solo llegan a quienes las compartes. Una publicación o comentario que eliminas desaparece definitivamente 30 días después. En Ajustes decides si apareces en la lista En línea ahora.
 - Las funciones de IA envían solo los datos que necesitan y solo cuando las usas. La página de privacidad detalla [qué envía cada función y adónde](https://rentparty.aoneahsan.com/privacy#ai-features); [Funciones de IA y voz](./ai-features.md#what-is-sent) lo resume.
 
 [Lee la política de privacidad](https://rentparty.aoneahsan.com/privacy).
@@ -27,7 +27,7 @@ Algunas respuestas que encontrarás allí:
 Los términos son las reglas para usar Rent Party tanto en rentparty.aoneahsan.com como en la aplicación de Android. Al jugar, los aceptas. Explican:
 
 - quién puede usar Rent Party;
-- qué es gratis, qué añaden los planes y cómo se compran un plan y un plan Familiar;
+- qué es gratis, qué añaden los planes y cómo se compran un plan y un plan Family;
 - qué sucede cuando termina un plan;
 - qué valor tienen los billetes y las monedas, y qué dan las invitaciones a amigos;
 - cómo funcionan las funciones de IA y qué incluye cada plan;
@@ -42,7 +42,7 @@ Los términos son las reglas para usar Rent Party tanto en rentparty.aoneahsan.c
 
 ## Permisos {#permissions}
 
-Rent Party pide permiso para notificaciones, micrófono y cámara solo después de que eliges una función que lo requiere. Activa las alertas para que se soliciten las notificaciones. Pulsa Iniciar para grabar o Micrófono en la mesa para que se solicite el micrófono. Toca Escanear código al entrar a una sala para que se solicite la cámara; también puedes escribir el código. Al cerrar el escáner, la cámara se detiene.
+Rent Party pide permiso para notificaciones, micrófono y cámara solo después de que eliges una función que lo requiere. Activa las alertas para que se soliciten las notificaciones. Pulsa Empezar para grabar o Micrófono en la mesa para que se solicite el micrófono. Toca Escanear código al entrar a una sala para que se solicite la cámara; también puedes escribir el código. Al cerrar el escáner, la cámara se detiene.
 
 La página de permisos enumera los que usan la aplicación de Android y el sitio web, para qué sirven, cuándo se solicitan y qué pasa si los rechazas. [Consulta los permisos](https://rentparty.aoneahsan.com/permissions).
 

@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Dirección base de la API REST de Rent Party, datos que permite leer, paginación con cursor de 20 filas por defecto y 50 como máximo, y archivo OpenAPI de referencia.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 La API de Rent Party es una API REST con una sola dirección base. Permite leer tus datos y eliminar una partida guardada cuando lo hayas autorizado. Un archivo OpenAPI describe todas las rutas y campos: esa es la referencia completa. Aquí encontrarás dónde está y cómo funcionan las listas.
@@ -16,7 +16,7 @@ La API de Rent Party es una API REST con una sola dirección base. Permite leer 
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 ```
 
-El `v1` final indica la versión. Cada solicitud necesita un token o una aplicación conectada. Consulta [Tokens de acceso](./authentication.md).
+El `v1` final indica la versión. Cada solicitud necesita una clave de acceso o una app conectada. Consulta [Claves de acceso](./authentication.md).
 
 ```bash
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
@@ -29,10 +29,10 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 |---|---|---|
 | Perfil y estadísticas | Sí | No |
 | Resultados de partidas terminadas | Sí | No |
-| Insignias e historial de clasificación | Sí | No |
+| Insignias e historial de puntuación | Sí | No |
 | Partidas guardadas | Sí | Sí, con el permiso de eliminación |
 
-La API no incluye partidas en curso. Tampoco permite cambiar movimientos, resultados ni clasificaciones. Los resultados muestran lo que vio la mesa al terminar, nunca los datos privados de otro jugador.
+La API no incluye partidas en curso. Tampoco permite cambiar movimientos, resultados ni puntuaciones. Los resultados muestran lo que vio la mesa al terminar, nunca los datos privados de otro jugador.
 
 ## ¿Dónde está la referencia completa? {#reference}
 
@@ -51,7 +51,7 @@ Cuatro partes del archivo responden la mayoría de las preguntas:
 
 - **`paths`**: todas las rutas, sus métodos y los permisos necesarios.
 - **`components.schemas`**: los campos que puede contener una respuesta y sus tipos. Un campo ausente no se envía.
-- **`components.securitySchemes`**: las dos formas de autenticación, token bearer y OAuth.
+- **`components.securitySchemes`**: las dos formas de entrar: una clave de acceso enviada como bearer token, y OAuth.
 - **Respuestas de error**: todos los valores de `code` posibles en la [estructura de errores](./authentication.md#errors), por ruta.
 
 ## ¿Cómo funciona la paginación? {#pagination}
@@ -66,4 +66,4 @@ Un cursor es un marcador, no un número de página. Si termina una partida mient
 
 ## ¿Y los límites y errores? {#limits-and-errors}
 
-Son los mismos en todas las rutas. Consulta [Tokens de acceso](./authentication.md#rate-limits).
+Son los mismos en todas las rutas y se explican en [Claves de acceso](./authentication.md#rate-limits).

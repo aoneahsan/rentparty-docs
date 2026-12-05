@@ -52,7 +52,7 @@
     "description": "The label of footer link with label=Your account linking to /account"
   },
   "link.item.label.Plans and pricing": {
-    "message": "套餐与价格",
+    "message": "方案与价格",
     "description": "The label of footer link with label=Plans and pricing linking to /plans-and-pricing"
   },
   "link.item.label.Help and FAQ": {

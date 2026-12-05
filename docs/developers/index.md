@@ -2,10 +2,10 @@
 title: Rent Party for developers
 sidebar_label: Overview
 sidebar_position: 1
-description: Three ways to take your Rent Party record somewhere else, from a script with an access token, an AI assistant through MCP, or your own server through webhooks, and what none of them can ever do.
+description: Three ways to take your Rent Party record somewhere else, from a script with an access key, an AI assistant through MCP, or your own server through webhooks, and what none of them can ever do.
 topics: [account]
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 Your games leave a trail: wins, ratings, badges, the saves you haven’t finished. This section is for taking that trail somewhere else. A spreadsheet of every game night. A bot in your group chat that posts the winner. An AI assistant that can tell you how your last ten games went.
@@ -16,7 +16,7 @@ There are three ways in, and you open each one yourself under **Settings → Oth
 
 | You want to | Use | It can | Start here |
 |---|---|---|---|
-| Pull your stats and results into your own code | An access token and the API | Read what the token’s scopes allow | [Access tokens](./authentication.md), then [the API](./api.md) |
+| Pull your stats and results into your own code | An access key and the API | Read what the key’s scopes allow | [Access keys](./authentication.md), then [the API](./api.md) |
 | Ask Claude, ChatGPT, Claude Code or Cursor about your games | The MCP server | Read what you approved on the consent page | [AI assistants](./mcp.md) |
 | Hear about it the moment a game ends | Webhooks | Receive events, nothing more | [Webhooks](./webhooks.md) |
 
@@ -33,12 +33,12 @@ That’s the whole list. Nothing here can roll a die, make a bid or touch a game
 
 ## What stays true whichever way you use? {#ground-rules}
 
-- **Nothing’s open until you open it.** A new account has no token, no connected app and no webhook.
+- **Nothing’s open until you open it.** A new account has no access key, no connected app and no webhook.
 - **Removing is never implied.** Reading is one permission. Removing a saved game is a separate one, off until you tick it, and an AI assistant can’t remove anything until you confirm it inside Rent Party.
 - **It’s your seat and nobody else’s.** Every request is answered as you, by the same rules the game uses. Another player’s private data is out of reach, and so is anything they haven’t made public.
-- **You can see every way in.** Settings → Other apps lists every token, connected app and webhook, with when each was last used.
+- **You can see every way in.** Settings → Other apps lists every access key, connected app and webhook, and when each key and app was last used.
 
-Turning on [two-step sign-in](./two-step-sign-in.md) guards all of it: showing a token again or approving a new connection then asks for a code.
+Turning on [two-step sign-in](./two-step-sign-in.md) guards all of it: showing a key again or approving a new connection then asks for a code.
 
 ## What changed lately? {#changes}
 

@@ -5,10 +5,14 @@ description: 从支付白标授权费用到你的Rent Party上线，每一步会
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-13
+  date: 2026-11-28
 ---
 
 配置按以下顺序进行。每一步我们都会告诉你接下来需要提供什么。
+
+[白标版概览](./index.md)说明授权包含哪些内容。开始第一步配置前，[常见问题页面](./faq.md)解答了源代码、独占权和付款方面的问题。
+
+发送域名或标志之前，可以先看[各平台包含什么](./delivered.md)，了解团队会为哪些游戏和应用界面换上你的品牌。
 
 ## 付款后会怎样？ {#after-paying}
 

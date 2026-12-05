@@ -14,4 +14,4 @@ As regras, o jogo online, sua conta, os planos e a ajuda do Rent Party agora est
 
 Os termos vêm do próprio jogo: [as regras](/how-to-play/rules) acompanham a página [Como jogar](https://rentparty.aoneahsan.com/how-to-play), e [Ajuda e perguntas frequentes](/help) acompanha a página de [Ajuda](https://rentparty.aoneahsan.com/help). Aqui, os assuntos ficam separados para você encontrar diretamente a regra de que precisa.
 
-Chegou agora? Comece pelos [Primeiros passos](/). Prefere aprender jogando? [Treine contra um personagem da CPU](https://rentparty.aoneahsan.com/play).
+Chegou agora? Comece pelos [Primeiros passos](/). Prefere aprender jogando? [Treinar contra um personagem CPU](https://rentparty.aoneahsan.com/play).

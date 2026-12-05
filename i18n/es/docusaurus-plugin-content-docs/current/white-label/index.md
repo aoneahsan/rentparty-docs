@@ -34,6 +34,6 @@ Sí. Una regla propia, un tablero de tu ciudad o una función exclusiva son trab
 
 ## ¿Dónde están las condiciones completas? {#terms}
 
-La [licencia en palabras sencillas](https://rentparty.aoneahsan.com/white-label/license-terms) es la versión breve; los [Términos del servicio](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) son el acuerdo completo.
+La [licencia en palabras sencillas](https://rentparty.aoneahsan.com/white-label/license-terms) es la versión breve; los [Términos de servicio](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) son el acuerdo completo.
 
 [Actualizaciones y renovaciones](./updates-and-renewals.md) explica qué sucede al terminar el período de actualizaciones incluido.

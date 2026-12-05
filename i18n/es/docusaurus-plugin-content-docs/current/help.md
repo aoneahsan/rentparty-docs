@@ -5,11 +5,11 @@ sidebar_position: 6
 topics: [help]
 ---
 
-Respuestas rápidas a las preguntas más frecuentes. Si aún necesitas ayuda, consulta al asistente en la [página Ayuda](https://rentparty.aoneahsan.com/help), por escrito o en voz alta, o [escribe al equipo](#write-to-the-team).
+Respuestas rápidas a las preguntas más frecuentes. Si aún necesitas ayuda, consulta al asistente en la página [Ayuda](https://rentparty.aoneahsan.com/help) del juego, por escrito o en voz alta, o [escribe al equipo](#write-to-the-team).
 
 :::note[Las cifras de esta página]
 
-Corresponden a la configuración actual del juego. La [página Ayuda](https://rentparty.aoneahsan.com/help) del juego siempre muestra la versión más reciente.
+Corresponden a la configuración actual del juego. La página [Ayuda](https://rentparty.aoneahsan.com/help) del juego siempre muestra la versión más reciente.
 
 :::
 
@@ -27,9 +27,9 @@ Sí. Inicia sesión con la misma cuenta de Google y encontrarás tus partidas en
 
 ## La partida en línea está pausada. ¿Cómo seguimos? {#paused-game}
 
-Ábrela desde Partidas y pulsa Estoy listo. El juego se reanuda cuando toda la mesa esté lista. Tras 14 días de pausa, quienes estén listos pueden iniciar una última convocatoria de 48 horas; quien siga sin estar listo al terminar pierde por abandono. Si nadie inicia la convocatoria, la partida se cierra sin clasificación después de 21 días. [Pausar una partida](./how-to-play/pausing.md) explica todos los detalles.
+Ábrela desde Partidas y toca Ya puedo jugar. La partida se reanuda cuando toda la mesa esté lista. Después de 14 días en pausa, quien ya haya marcado Listo puede iniciar un aviso final de 48 horas; quien siga sin marcarlo cuando termine queda fuera de la partida. Si nadie inicia ese aviso, la partida se cierra sin puntuación después de 21 días. [Pausar una partida](./how-to-play/pausing.md) explica todos los detalles.
 
-## ¿Cómo compro Pro o Familiar? {#buy-a-plan}
+## ¿Cómo compro Pro o Family? {#buy-a-plan}
 
 Desde [Precios](https://rentparty.aoneahsan.com/pricing) en el sitio web. Un pago con tarjeta se aplica al procesarse. El equipo revisa manualmente los pagos que registras y el plan empieza cuando los confirma. Te enviamos un correo al entrar en revisión y otro al confirmarlo. [Planes y precios](./plans-and-pricing.md#buying) explica ambas opciones.
 
@@ -53,13 +53,13 @@ La [página de aplicaciones](./apps.mdx) reúne los enlaces del navegador y la t
 
 ## ¿Puedo hacerle una pregunta al juego? {#help-assistant}
 
-Sí. En [Ayuda](https://rentparty.aoneahsan.com/help), selecciona **Hacer una pregunta**. También está en el menú de pausa de una partida. El asistente responde solo a partir de estas guías y la página Ayuda, e indica qué páginas consultó para que puedas comprobarlas. Si prefieres hablar, elige **Preguntar por voz**, di tu pregunta y revisa el texto antes de enviarla. [Funciones de IA y voz](./ai-features.md#help-assistant) explica más.
+Sí. En [Ayuda](https://rentparty.aoneahsan.com/help), selecciona **Hacer una pregunta**. También está en el menú de pausa de una partida. El asistente responde solo a partir de estas guías y la página Ayuda, e indica qué páginas consultó para que puedas comprobarlas. Si prefieres hablar, elige **Preguntar con la voz**, di tu pregunta y revisa el texto antes de enviarla. [Funciones de IA y voz](./ai-features.md#help-assistant) explica más.
 
 ## ¿Cómo contacto al equipo? {#write-to-the-team}
 
 Cuéntanos qué pasó o qué te gustaría ver. El formulario de [Ayuda](https://rentparty.aoneahsan.com/help) llega directamente al equipo de Rent Party. Elige un tema: Mi cuenta, Algo no funciona, Pregunta sobre el juego, Una idea, Planes y pagos u Otro asunto.
 
-También puedes hablar. En Ayuda, selecciona **Preguntar por voz** y cuéntanos tu mensaje. Revisarás el texto antes de enviar nada; la grabación se borra en un máximo de 24 horas.
+También puedes hablar. En Ayuda, selecciona **Preguntar con la voz** y cuéntanos tu mensaje. Revisarás el texto antes de enviar nada; la grabación se borra en un máximo de 24 horas.
 
 Si escribes por un pago o error, incluye la referencia del correo o la pantalla de error. Si iniciaste sesión, recibirás la respuesta en tu Bandeja de entrada y por correo.
 
