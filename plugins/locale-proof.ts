@@ -1,7 +1,11 @@
-/** Blocks release builds that still carry a copied English player guide or blog post. */
+/**
+ * Blocks release builds that still carry a copied English player guide, blog post, navbar or footer label, or a word of
+ * the site's own components that a language's `code.json` lacks or leaves in English.
+ */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
+import { codeWords } from './code-words';
 
 const GROUPS = [
   ['docusaurus-plugin-content-docs/current', 'docs'],
@@ -46,6 +50,76 @@ function copiedMetadata(source: string, translated: string): string | null {
   return null;
 }
 
+/** Names every language writes as they are: the brand, the store and the files a reader opens. */
+const SHARED_NAMES = new Set(['Rent Party', 'Google Play', 'sitemap.xml', 'llms.txt', 'feed.xml']);
+
+/** Words a language spells exactly as English does, so a match there is a translation. */
+const SAME_WORD: Readonly<Record<string, ReadonlySet<string>>> = {
+  es: new Set(['No', 'Plan']),
+  fr: new Set(['Site', 'Documentation', '1 page|{count} pages']),
+  'pt-BR': new Set(['Site', 'Feed']),
+};
+
+/**
+ * The navbar and footer labels a locale still shows in English. Their keys carry the English label (`item.label.Help`,
+ * `link.title.Legal`), and the title and credit line come from the config, so no English catalogue is needed.
+ *
+ * @param params.siteDir - the site root
+ * @param params.locale - the locale being built
+ * @param params.english - the English navbar title and footer credit from `docusaurus.config.ts`
+ * @returns one `file :: key` entry per label still in English
+ */
+function englishThemeLabels(params: {
+  siteDir: string;
+  locale: string;
+  english: { title?: string; copyright?: string };
+}): string[] {
+  const { siteDir, locale, english } = params;
+  const sameWord = SAME_WORD[locale] ?? new Set<string>();
+  const left: string[] = [];
+  for (const file of ['navbar.json', 'footer.json']) {
+    const target = path.join(siteDir, 'i18n', locale, 'docusaurus-theme-classic', file);
+    if (!existsSync(target)) {
+      left.push(`${file} is missing`);
+      continue;
+    }
+    const entries = JSON.parse(readFileSync(target, 'utf8')) as Record<string, { message: string }>;
+    for (const [key, { message }] of Object.entries(entries)) {
+      const label = /^(?:item\.label|link\.title|link\.item\.label)\.(.+)$/.exec(key)?.[1];
+      const source = key === 'title' ? english.title : key === 'copyright' ? english.copyright : label;
+      if (source === undefined || message !== source) continue;
+      if (SHARED_NAMES.has(source) || sameWord.has(source)) continue;
+      left.push(`${file} :: ${key}`);
+    }
+  }
+  return left;
+}
+
+/**
+ * The words of the site's own components (the More from Zaions band, the apps cards, the feed, sitemap and comparison
+ * pages, the language control) that a locale's `code.json` lacks or still holds in English. A missing entry prints the
+ * English fallback on the translated page.
+ *
+ * @param params.siteDir - the site root
+ * @param params.locale - the locale being built
+ * @returns one `code.json :: id` entry per word still in English, marked `(missing)` when there is no entry at all
+ */
+function englishCodeWords(params: { siteDir: string; locale: string }): string[] {
+  const { siteDir, locale } = params;
+  const target = path.join(siteDir, 'i18n', locale, 'code.json');
+  if (!existsSync(target)) return ['code.json is missing'];
+  const entries = JSON.parse(readFileSync(target, 'utf8')) as Record<string, { message: string } | undefined>;
+  const sameWord = SAME_WORD[locale] ?? new Set<string>();
+  const left: string[] = [];
+  for (const [id, english] of codeWords(siteDir)) {
+    if (english !== undefined && SHARED_NAMES.has(english)) continue;
+    const entry = entries[id];
+    if (entry === undefined) left.push(`code.json :: ${id} (missing)`);
+    else if (english !== undefined && entry.message === english && !sameWord.has(english)) left.push(`code.json :: ${id}`);
+  }
+  return left;
+}
+
 /** Each current locale is checked independently, so a translator can build its own completed locale. */
 export default function localeProof(context: LoadContext): Plugin {
   return {
@@ -53,6 +127,21 @@ export default function localeProof(context: LoadContext): Plugin {
     async loadContent() {
       const locale = context.i18n.currentLocale;
       if (locale === context.i18n.defaultLocale) return null;
+      const themeConfig = context.siteConfig.themeConfig as {
+        navbar?: { title?: string };
+        footer?: { copyright?: string };
+      };
+      const englishLabels = [
+        ...englishThemeLabels({
+          siteDir: context.siteDir,
+          locale,
+          english: { title: themeConfig.navbar?.title, copyright: themeConfig.footer?.copyright },
+        }),
+        ...englishCodeWords({ siteDir: context.siteDir, locale }),
+      ];
+      if (englishLabels.length > 0) {
+        throw new Error(`locale-proof: ${locale} still shows English in ${englishLabels.join(', ')}`);
+      }
       for (const [translatedPart, sourcePart] of GROUPS) {
         const sourceFolder = path.join(context.siteDir, sourcePart);
         const targetFolder = path.join(context.siteDir, 'i18n', locale, translatedPart);

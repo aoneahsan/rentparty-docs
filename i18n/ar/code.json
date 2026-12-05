@@ -1,4 +1,240 @@
 {
+  "rentparty.language.title": {
+    "message": "اللغة",
+    "description": "The name of the language control: the navbar globe and the footer button"
+  },
+  "rentparty.new_tab": {
+    "message": "(يُفتح في تبويب جديد)",
+    "description": "Read by screen readers after a link that opens a new tab"
+  },
+  "rentparty.ecosystem.title": {
+    "message": "المزيد من Zaions",
+    "description": "The heading of the More from Zaions band before the footer; it also names the band’s controls and the product list"
+  },
+  "rentparty.ecosystem.kicker": {
+    "message": "الطاولة تتسع",
+    "description": "The small line above the More from Zaions heading"
+  },
+  "rentparty.ecosystem.all": {
+    "message": "عرض جميع منتجات Zaions",
+    "description": "The band’s link to the page listing every product"
+  },
+  "rentparty.ecosystem.visit": {
+    "message": "زيارة {name}",
+    "description": "A product card’s button to the product’s own site; {name} is the product’s name"
+  },
+  "rentparty.ecosystem.details": {
+    "message": "التفاصيل",
+    "description": "A product card’s button to the product’s page on this site"
+  },
+  "rentparty.ecosystem.category.web_app": {
+    "message": "تطبيق ويب",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.mobile_app": {
+    "message": "تطبيق هاتف",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.package": {
+    "message": "حزمة",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.wordpress_plugin_saas": {
+    "message": "إضافة WordPress",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.desktop_app_cli": {
+    "message": "تطبيق حاسوب",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.saas_package": {
+    "message": "حزمة برمجية",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.browser_extension": {
+    "message": "إضافة متصفح",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.view_label": {
+    "message": "اختر طريقة عرض المنتجات",
+    "description": "The name of the Grid, List and Table buttons"
+  },
+  "rentparty.ecosystem.view.grid": {
+    "message": "شبكة",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.list": {
+    "message": "قائمة",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.table": {
+    "message": "جدول",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.table.product": {
+    "message": "المنتج",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.angle": {
+    "message": "لماذا قد يهمك",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.open": {
+    "message": "فتح",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.controls.previous": {
+    "message": "المنتجات السابقة",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.next": {
+    "message": "المنتجات التالية",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.pause": {
+    "message": "إيقاف الشرائح",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.play": {
+    "message": "تشغيل الشرائح",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.count": {
+    "message": "{current} من {total}",
+    "description": "Which product leads the band; {current} and {total} are numbers"
+  },
+  "rentparty.ecosystem.products.achat": {
+    "message": "أبقِ الأشخاص الذين تختارهم قريبين بين ليالي اللعب، دون رقم هاتف",
+    "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.callvault": {
+    "message": "احتفظ بمكالماتك المهمة وابحث عنها وأعد سماعها على هاتفك",
+    "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.capacitor-auth-manager": {
+    "message": "مسار واحد لتسجيل الدخول بحساب Google عبر الشاشات التي ينتقل بينها التطبيق",
+    "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.clearhire": {
+    "message": "احتفظ بسجل واضح للبحث عن وظيفة وأنشئ منه سيرتك الذاتية",
+    "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.eatthis": {
+    "message": "اختر وجبة بحسب ما تقدمه لك أو بحسب وقت اليوم",
+    "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.empora": {
+    "message": "يختار صاحب المتجر وحدات WooCommerce التي يحتاجها",
+    "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.habitforge": {
+    "message": "راقب عادتك وهي تتشكل كحبل، مع كل تسجيل يومي",
+    "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.labflow": {
+    "message": "تتبّع عينة الفحص من الطلب إلى النتيجة المعتمدة",
+    "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.lifewell": {
+    "message": "احتفظ بسجل للنوم والماء وبقية روتينك اليومي",
+    "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.linux-cleanup": {
+    "message": "افحص قائمة التنظيف قبل إزالة أي ملف على Linux",
+    "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.macleanup": {
+    "message": "راجع التجربة الجافة مع بقاء مجلداتك الشخصية محمية",
+    "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.native-update": {
+    "message": "أرسل تحديثًا لحزمة Capacitor بينما يأخذ إصدار المتجر وقته",
+    "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.netcage": {
+    "message": "افصل تطبيق Android واحدًا عن الشبكة مع إبقاء بقية الهاتف متصلًا",
+    "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.pregnancypal": {
+    "message": "اجمع ملاحظات كل أسبوع استعدادًا للموعد التالي",
+    "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.smsapp": {
+    "message": "أرسل دفعة رسائل خططت لها من جهاز Android الذي تتحكم به",
+    "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.strata-storage": {
+    "message": "واجهة تخزين واحدة للمحفوظات على الويب والأجهزة الأصلية",
+    "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.tilawah": {
+    "message": "تقدم في الدروس المسجلة بوتيرتك، مع إتاحة التلاوة المباشرة",
+    "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.trizlink": {
+    "message": "اجعل للرابط القصير وجهة واضحة وطريقة لمعرفة نقراته",
+    "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.video-controls-plus": {
+    "message": "شاهد الفيديو بوتيرتك، حتى إطارًا واحدًا في كل مرة",
+    "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.waylock": {
+    "message": "ثبّت المحطات التي تختارها بينما يتغير باقي مسار القيادة",
+    "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.windowsweep": {
+    "message": "اعرف مسار كل ملف قد يُنظف في Windows قبل أن تقرر حذفه",
+    "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.ztools": {
+    "message": "استخدم أداة محلية في المتصفح دون إرسال مدخلاتك إلى الخارج",
+    "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.apps.web.name": {
+    "message": "تطبيق Rent Party للويب",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.web.title": {
+    "message": "في متصفحك",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.web.text": {
+    "message": "اللعب مع الأصدقاء عبر الإنترنت، أو تمرير هاتف واحد بينكم على الأريكة، أو مواجهة شخصيات الكمبيوتر. ويمكن تثبيته على الشاشة الرئيسية أيضًا.",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.web.cta": {
+    "message": "ابدأ لعبة",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.android.title": {
+    "message": "على Android",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.android.text": {
+    "message": "اللعبة نفسها على شاشتك الرئيسية، مع تنبيه حين يحين دورك عبر الإنترنت. ويبقى حسابك وألعابك المحفوظة معك.",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.android.cta": {
+    "message": "احصل عليه من Google Play",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.docs.name": {
+    "message": "الوثائق",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.docs.title": {
+    "message": "هذه الأدلة",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.docs.text": {
+    "message": "القواعد وقواعد الطاولة والغرف عبر الإنترنت والعملات والخطط، صفحة لكل موضوع.",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.here": {
+    "message": "أنت فيها الآن",
+    "description": "Shown on this site’s own card on the apps page, in place of a link"
+  },
   "docs.feed.item.published": {
     "message": "نُشر في {published_date}"
   },

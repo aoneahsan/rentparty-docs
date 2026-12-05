@@ -1,4 +1,240 @@
 {
+  "rentparty.language.title": {
+    "message": "Idioma",
+    "description": "The name of the language control: the navbar globe and the footer button"
+  },
+  "rentparty.new_tab": {
+    "message": "(se abre en una pestaña nueva)",
+    "description": "Read by screen readers after a link that opens a new tab"
+  },
+  "rentparty.ecosystem.title": {
+    "message": "Más de Zaions",
+    "description": "The heading of the More from Zaions band before the footer; it also names the band’s controls and the product list"
+  },
+  "rentparty.ecosystem.kicker": {
+    "message": "La mesa se hace más grande",
+    "description": "The small line above the More from Zaions heading"
+  },
+  "rentparty.ecosystem.all": {
+    "message": "Ver todos los productos de Zaions",
+    "description": "The band’s link to the page listing every product"
+  },
+  "rentparty.ecosystem.visit": {
+    "message": "Visitar {name}",
+    "description": "A product card’s button to the product’s own site; {name} is the product’s name"
+  },
+  "rentparty.ecosystem.details": {
+    "message": "Detalles",
+    "description": "A product card’s button to the product’s page on this site"
+  },
+  "rentparty.ecosystem.category.web_app": {
+    "message": "Aplicación web",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.mobile_app": {
+    "message": "Aplicación móvil",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.package": {
+    "message": "Paquete",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.wordpress_plugin_saas": {
+    "message": "Complemento de WordPress",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.desktop_app_cli": {
+    "message": "Aplicación de escritorio",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.saas_package": {
+    "message": "Paquete de software",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.browser_extension": {
+    "message": "Extensión de navegador",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.view_label": {
+    "message": "Elige cómo ver los productos",
+    "description": "The name of the Grid, List and Table buttons"
+  },
+  "rentparty.ecosystem.view.grid": {
+    "message": "Cuadrícula",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.list": {
+    "message": "Lista",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.table": {
+    "message": "Tabla",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.table.product": {
+    "message": "Producto",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.angle": {
+    "message": "Por qué verlo",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.open": {
+    "message": "Abrir",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.controls.previous": {
+    "message": "Productos anteriores",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.next": {
+    "message": "Productos siguientes",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.pause": {
+    "message": "Pausar diapositivas",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.play": {
+    "message": "Reproducir diapositivas",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.count": {
+    "message": "{current} de {total}",
+    "description": "Which product leads the band; {current} and {total} are numbers"
+  },
+  "rentparty.ecosystem.products.achat": {
+    "message": "Mantén cerca a las personas que eliges entre noches de juego, sin dar tu número de teléfono",
+    "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.callvault": {
+    "message": "La llamada que quieres conservar queda a mano para buscarla y volver a escucharla en tu teléfono",
+    "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.capacitor-auth-manager": {
+    "message": "Una misma forma de iniciar sesión con Google en las pantallas por las que pasa tu juego",
+    "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.clearhire": {
+    "message": "Dale a tu búsqueda de empleo un registro claro y un currículum construido a partir de él",
+    "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.eatthis": {
+    "message": "Elige qué comer según lo que te aporta o según la hora del día",
+    "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.empora": {
+    "message": "Quien lleva una tienda elige los módulos de WooCommerce que necesita",
+    "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.habitforge": {
+    "message": "Mira cómo una rutina toma forma de cuerda, registro tras registro",
+    "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.labflow": {
+    "message": "Sigue una muestra de diagnóstico desde la orden hasta el resultado validado",
+    "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.lifewell": {
+    "message": "Lleva un registro del sueño, el agua y el resto de tu rutina diaria",
+    "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.linux-cleanup": {
+    "message": "Revisa qué se limpiará antes de borrar cualquier archivo de Linux",
+    "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.macleanup": {
+    "message": "Revisa la simulación mientras tus carpetas personales siguen protegidas",
+    "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.native-update": {
+    "message": "Envía una actualización del paquete de Capacitor mientras la publicación en la tienda sigue su curso",
+    "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.netcage": {
+    "message": "Deja una aplicación Android sin conexión mientras el resto del teléfono sigue en línea",
+    "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.pregnancypal": {
+    "message": "Guarda tus notas semana a semana para tenerlas juntas en la próxima cita",
+    "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.smsapp": {
+    "message": "Envía un lote programado desde el dispositivo Android que controlas",
+    "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.strata-storage": {
+    "message": "Usa una sola interfaz de almacenamiento para las partidas guardadas en la web y en dispositivos nativos",
+    "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.tilawah": {
+    "message": "Avanza por las lecciones grabadas a tu ritmo, con recitación en vivo cuando la necesites",
+    "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.trizlink": {
+    "message": "Dale a un enlace corto un destino y una forma de consultar sus clics",
+    "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.video-controls-plus": {
+    "message": "Mira un video a tu ritmo, incluso fotograma a fotograma",
+    "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.waylock": {
+    "message": "Fija las paradas que elijas mientras cambia el resto de tu ruta",
+    "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.windowsweep": {
+    "message": "Conoce cada ruta de limpieza de Windows antes de decidir qué borrar",
+    "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.ztools": {
+    "message": "Abre una herramienta en tu navegador sin enviar lo que escribes a otro lugar",
+    "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.apps.web.name": {
+    "message": "Aplicación web de Rent Party",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.web.title": {
+    "message": "En tu navegador",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.web.text": {
+    "message": "Juega en línea con amigos, pasa un solo celular de mano en mano en el sofá o enfréntate a los personajes CPU. También se instala en tu pantalla de inicio.",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.web.cta": {
+    "message": "Empezar una partida",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.android.title": {
+    "message": "En Android",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.android.text": {
+    "message": "El mismo juego en tu pantalla de inicio, con un aviso cuando te toca jugar en línea. Tu cuenta y tus partidas guardadas van contigo.",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.android.cta": {
+    "message": "Descárgala en Google Play",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.docs.name": {
+    "message": "Documentación",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.docs.title": {
+    "message": "Esta documentación",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.docs.text": {
+    "message": "Las reglas, las reglas de la casa, las salas en línea, las monedas y los planes, cada tema en su propia página.",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.here": {
+    "message": "Ya la estás leyendo",
+    "description": "Shown on this site’s own card on the apps page, in place of a link"
+  },
   "docs.feed.item.published": {
     "message": "Publicado el {published_date}"
   },

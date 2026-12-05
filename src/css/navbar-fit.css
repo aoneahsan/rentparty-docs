@@ -1,0 +1,301 @@
+/* The navbar keeps one row at every width in all ten languages: on a phone its controls are 44px touch targets and
+   the site's name leaves the logo by language; from 997px the bar folds in steps. Loaded after custom.css and
+   language-control.css (customCss in docusaurus.config.ts), so these rules win where they meet. */
+
+/* Docusaurus pins the search box over the bar's end on a phone, where it would sit on the globe. The box joins the row
+   while it rests, after the globe; at 576px and below it still floats over the bar while it is open, as it widens. */
+@media (max-width: 996px) {
+  .navbar__items--right > .navbar__item.dropdown:has(> .rp-language) {
+    display: inline-block;
+    padding-inline: 0;
+  }
+
+  .navbar__items--right > [class*='navbarSearchContainer'] {
+    position: static;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar__items--right > [class*='navbarSearchContainer']:focus-within {
+    position: absolute;
+  }
+}
+
+/* A phone's bar (996px and below): every control is a 44px touch target, with a phone's gaps rather than a desktop's.
+   A touch screen wider than that keeps the 44px globe. The site's name leaves the logo by language (the phone steps
+   after step 4 below). */
+@media (max-width: 996px), (pointer: coarse) {
+  .navbar .rp-language {
+    inline-size: max(2.5rem, 44px);
+    block-size: max(2.5rem, 44px);
+  }
+}
+
+@media (max-width: 996px) {
+  .navbar__toggle {
+    align-items: center;
+    justify-content: center;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    margin-inline-end: 0.125rem;
+  }
+
+  .navbar__brand {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    margin-inline-end: 0.5rem;
+  }
+
+  .navbar__brand .navbar__title {
+    display: var(--rp-brand-name, block);
+  }
+
+  /* Physical, like the plugin's own margin; rtlcss flips both. */
+  .navbar__items--right .navbar__search {
+    margin-left: 4px;
+  }
+
+  .navbar__items--right .navbar__search-input {
+    block-size: 44px;
+  }
+}
+
+/* The search field's wrapper (src/theme/SearchBar) exists only to give the field its translated name; it takes no room. */
+.rp-search {
+  display: contents;
+}
+
+/* The desktop bar keeps every item on one line in every language (sweep of 2026-12-05: ten languages, 997–2560px).
+   Below the width its own words need, a language's bar folds one step at a time: the search field rests as its
+   magnifier and opens over the bar's end while it has focus; then the site's name leaves the logo; then the items sit
+   closer; last, French and Russian labels drop to 15px. Each threshold is the measured need plus a 15px scrollbar and
+   10px of air. Need in px (unfolded / magnifier / logo only / closer / 15px labels):
+   en 1231/1050/895 · zh-Hans 1136/954 · hi 1214/1033/864 · ur 1235/1069/896 · ar 1290/1124/974/918
+   ja 1356/1174/963 · ru 1413/1231/1047/992/953 · pt-BR 1445/1264/998/942 · es 1474/1293/1021/966
+   fr 1485/1303/1059/1004/964. A new or longer label means measuring again (the sweep in the A-030 record). */
+@media (min-width: 997px) {
+  .navbar__brand {
+    margin-inline-end: var(--rp-brand-gap, 1rem);
+  }
+
+  .navbar__logo {
+    margin-inline-end: var(--rp-logo-gap, 0.5rem);
+  }
+
+  .navbar__brand .navbar__title {
+    display: var(--rp-brand-name, block);
+  }
+
+  /* The plugin draws its field left to right in every language, so this margin is physical (rtlcss flips it). */
+  .navbar__items--right .navbar__search {
+    margin-left: var(--rp-search-gap, 16px);
+  }
+
+  .navbar__items--right .navbar__search-input:not(:focus) {
+    inline-size: var(--rp-search-rest, 12.5rem);
+  }
+
+  .navbar__items--right [class*='searchHintContainer'] {
+    display: var(--rp-search-hint, flex);
+  }
+
+  /* While it has focus, the field opens to its full width over the bar's end; an empty box holds its resting place,
+     so nothing else in the bar moves. */
+  .navbar__items--right > [class*='navbarSearchContainer']:focus-within {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: var(--ifm-navbar-padding-horizontal);
+    display: flex;
+    align-items: center;
+    background: var(--ifm-navbar-background-color);
+  }
+
+  .navbar__items--right > [class*='navbarSearchContainer']:focus-within .navbar__search-input {
+    inline-size: 12.5rem;
+  }
+
+  /* The resting box: its gap, the field (never narrower than its own 2.75rem of padding) and the start padding only,
+     since the bar's last item has no end padding. */
+  .navbar__items--right:has(> [class*='navbarSearchContainer']:focus-within)::after {
+    content: '';
+    flex: none;
+    inline-size: calc(
+      var(--rp-search-gap, 16px) + max(var(--rp-search-rest, 12.5rem), 2.75rem) +
+        var(--ifm-navbar-item-padding-horizontal)
+    );
+  }
+}
+
+/* Step 1: the search field rests as its magnifier. */
+@media (min-width: 997px) and (max-width: 1160px) {
+  :root:lang(zh-Hans) {
+    --rp-search-rest: 2rem;
+    --rp-search-gap: 0px;
+    --rp-search-hint: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1259px) {
+  :root:is(:lang(en), :lang(hi), :lang(ur)) {
+    --rp-search-rest: 2rem;
+    --rp-search-gap: 0px;
+    --rp-search-hint: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1314px) {
+  :root:lang(ar) {
+    --rp-search-rest: 2rem;
+    --rp-search-gap: 0px;
+    --rp-search-hint: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1380px) {
+  :root:lang(ja) {
+    --rp-search-rest: 2rem;
+    --rp-search-gap: 0px;
+    --rp-search-hint: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1437px) {
+  :root:lang(ru) {
+    --rp-search-rest: 2rem;
+    --rp-search-gap: 0px;
+    --rp-search-hint: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1509px) {
+  :root:is(:lang(pt-BR), :lang(es), :lang(fr)) {
+    --rp-search-rest: 2rem;
+    --rp-search-gap: 0px;
+    --rp-search-hint: none;
+  }
+}
+
+/* Step 2: the logo stands alone; its alt text still names the site. Chinese never needs it. */
+@media (min-width: 997px) and (max-width: 1099px) {
+  :root:is(:lang(en), :lang(hi), :lang(ur)) {
+    --rp-brand-name: none;
+    --rp-logo-gap: 0px;
+    --rp-brand-gap: 0.5rem;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1149px) {
+  :root:lang(ar) {
+    --rp-brand-name: none;
+    --rp-logo-gap: 0px;
+    --rp-brand-gap: 0.5rem;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1199px) {
+  :root:lang(ja) {
+    --rp-brand-name: none;
+    --rp-logo-gap: 0px;
+    --rp-brand-gap: 0.5rem;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1259px) {
+  :root:lang(ru) {
+    --rp-brand-name: none;
+    --rp-logo-gap: 0px;
+    --rp-brand-gap: 0.5rem;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1329px) {
+  :root:is(:lang(pt-BR), :lang(es), :lang(fr)) {
+    --rp-brand-name: none;
+    --rp-logo-gap: 0px;
+    --rp-brand-gap: 0.5rem;
+  }
+}
+
+/* Step 3: the items sit closer. */
+@media (min-width: 997px) and (max-width: 1029px) {
+  :root:is(:lang(ar), :lang(pt-BR)) {
+    --ifm-navbar-item-padding-horizontal: 0.5rem;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1089px) {
+  :root:is(:lang(es), :lang(ru), :lang(fr)) {
+    --ifm-navbar-item-padding-horizontal: 0.5rem;
+  }
+}
+
+/* Step 4: French and Russian labels drop to 15px at the narrowest desktop widths. */
+@media (min-width: 997px) and (max-width: 1029px) {
+  :root:is(:lang(fr), :lang(ru)) .navbar__items .navbar__link {
+    font-size: 0.9375rem;
+  }
+}
+
+/* The phone steps: below the width a language's name needs, the logo stands alone, as the app's wordmark folds away, so
+   the name never shows cut short (the sidebar's brand row has more room, and follows the bar). The name fits from, in a
+   desktop window with its 15px scrollbar: zh-Hans 357 · ar 364 · en 368 · hi 382 · ur 387 · ru 398 · ja 425 · fr 458 ·
+   pt-BR 480 · es 485. Each threshold adds 10px of air; a phone has no scrollbar, so its own threshold is 15px lower. */
+@media (max-width: 366px) and (pointer: fine), (max-width: 351px) {
+  :root:lang(zh-Hans) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 373px) and (pointer: fine), (max-width: 358px) {
+  :root:lang(ar) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 377px) and (pointer: fine), (max-width: 362px) {
+  :root:lang(en) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 391px) and (pointer: fine), (max-width: 376px) {
+  :root:lang(hi) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 396px) and (pointer: fine), (max-width: 381px) {
+  :root:lang(ur) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 407px) and (pointer: fine), (max-width: 392px) {
+  :root:lang(ru) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 434px) and (pointer: fine), (max-width: 419px) {
+  :root:lang(ja) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 467px) and (pointer: fine), (max-width: 452px) {
+  :root:lang(fr) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 489px) and (pointer: fine), (max-width: 474px) {
+  :root:lang(pt-BR) {
+    --rp-brand-name: none;
+  }
+}
+
+@media (max-width: 494px) and (pointer: fine), (max-width: 479px) {
+  :root:lang(es) {
+    --rp-brand-name: none;
+  }
+}

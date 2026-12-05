@@ -1,6 +1,6 @@
 {
   "title": {
-    "message": "Rent Party docs",
+    "message": "Rent Party کی رہنمائی",
     "description": "The title in the navbar"
   },
   "logo.alt": {
@@ -8,23 +8,23 @@
     "description": "The alt text of navbar logo"
   },
   "item.label.How to play": {
-    "message": "How to play",
+    "message": "کیسے کھیلیں",
     "description": "Navbar item with label How to play"
   },
   "item.label.Online play": {
-    "message": "Online play",
+    "message": "آن لائن کھیل",
     "description": "Navbar item with label Online play"
   },
   "item.label.Plans": {
-    "message": "Plans",
+    "message": "پلان",
     "description": "Navbar item with label Plans"
   },
   "item.label.Help": {
-    "message": "Help",
+    "message": "مدد",
     "description": "Navbar item with label Help"
   },
   "item.label.Get Rent Party": {
-    "message": "Get Rent Party",
+    "message": "Rent Party حاصل کریں",
     "description": "Navbar item with label Get Rent Party"
   },
   "item.label.Start a game": {
@@ -32,7 +32,7 @@
     "description": "Navbar item with label Start a game"
   },
   "item.label.Rent Party web app": {
-    "message": "Rent Party web app",
+    "message": "Rent Party ویب ایپ",
     "description": "Navbar item with label Rent Party web app"
   },
   "item.label.Google Play": {
@@ -40,7 +40,7 @@
     "description": "Navbar item with label Google Play"
   },
   "item.label.All apps": {
-    "message": "All apps",
+    "message": "تمام ایپس",
     "description": "Navbar item with label All apps"
   }
 }

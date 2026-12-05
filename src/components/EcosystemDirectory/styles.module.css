@@ -13,6 +13,9 @@
 .card p { margin: 0; }
 .mark { width: 3.5rem; height: 3.5rem; object-fit: contain; border-radius: .5rem; }
 .category { font-size: .8rem; font-weight: 800; text-transform: uppercase; color: var(--ifm-color-primary-darker); }
+/* As on /apps: no letter-spacing or capitals in a script that joins its letters or has no case. */
+.kicker:is(:lang(ar), :lang(ur), :lang(hi), :lang(zh-Hans), :lang(ja)),
+.category:is(:lang(ar), :lang(ur), :lang(hi), :lang(zh-Hans), :lang(ja)) { letter-spacing: normal; text-transform: none; }
 .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; }
 .actions a { min-height: 2.75rem; display: inline-flex; align-items: center; }
 .showcase .actions a { color: var(--rp-cta-ink); }

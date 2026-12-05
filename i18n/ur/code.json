@@ -1,4 +1,240 @@
 {
+  "rentparty.language.title": {
+    "message": "زبان",
+    "description": "The name of the language control: the navbar globe and the footer button"
+  },
+  "rentparty.new_tab": {
+    "message": "(نئے ٹیب میں کھلتا ہے)",
+    "description": "Read by screen readers after a link that opens a new tab"
+  },
+  "rentparty.ecosystem.title": {
+    "message": "Zaions کی مزید تخلیقات",
+    "description": "The heading of the More from Zaions band before the footer; it also names the band’s controls and the product list"
+  },
+  "rentparty.ecosystem.kicker": {
+    "message": "میز وسیع ہوتی جا رہی ہے",
+    "description": "The small line above the More from Zaions heading"
+  },
+  "rentparty.ecosystem.all": {
+    "message": "Zaions کی تمام مصنوعات دیکھیں",
+    "description": "The band’s link to the page listing every product"
+  },
+  "rentparty.ecosystem.visit": {
+    "message": "{name} دیکھیں",
+    "description": "A product card’s button to the product’s own site; {name} is the product’s name"
+  },
+  "rentparty.ecosystem.details": {
+    "message": "تفصیل",
+    "description": "A product card’s button to the product’s page on this site"
+  },
+  "rentparty.ecosystem.category.web_app": {
+    "message": "ویب ایپ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.mobile_app": {
+    "message": "موبائل ایپ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.package": {
+    "message": "پیکیج",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.wordpress_plugin_saas": {
+    "message": "WordPress پلگ اِن",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.desktop_app_cli": {
+    "message": "ڈیسک ٹاپ ایپ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.saas_package": {
+    "message": "سافٹ ویئر پیکیج",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.browser_extension": {
+    "message": "براؤزر ایکسٹینشن",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.view_label": {
+    "message": "مصنوعات دکھانے کا طریقہ چنیں",
+    "description": "The name of the Grid, List and Table buttons"
+  },
+  "rentparty.ecosystem.view.grid": {
+    "message": "گرڈ",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.list": {
+    "message": "فہرست",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.table": {
+    "message": "جدول",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.table.product": {
+    "message": "مصنوعہ",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.angle": {
+    "message": "کیوں دیکھیں",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.open": {
+    "message": "کھولیں",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.controls.previous": {
+    "message": "پچھلی مصنوعات",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.next": {
+    "message": "اگلی مصنوعات",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.pause": {
+    "message": "سلائیڈ روکیں",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.play": {
+    "message": "سلائیڈ چلائیں",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.count": {
+    "message": "{total} میں سے {current}",
+    "description": "Which product leads the band; {current} and {total} are numbers"
+  },
+  "rentparty.ecosystem.products.achat": {
+    "message": "کھیل کی راتوں کے درمیان اپنے پسندیدہ لوگوں سے رابطے میں رہیں، فون نمبر کے بغیر",
+    "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.callvault": {
+    "message": "جس کال کو سنبھال کر رکھنا چاہیں، اسے اپنے فون پر ڈھونڈیں اور دوبارہ سنیں",
+    "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.capacitor-auth-manager": {
+    "message": "کھیل جہاں بھی کھلے، Google سے سائن اِن کا ایک ہی طریقہ",
+    "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.clearhire": {
+    "message": "نوکری کی تلاش کا صاف ریکارڈ رکھیں اور اسی سے ریزیومے بنائیں",
+    "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.eatthis": {
+    "message": "کھانا اس کی غذائیت یا دن کے وقت کے مطابق چنیں",
+    "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.empora": {
+    "message": "دکان کا مالک اپنی ضرورت کے WooCommerce ماڈیول چنتا ہے",
+    "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.habitforge": {
+    "message": "ہر اندراج کے ساتھ اپنی روزمرہ عادت کو رسی کی شکل لیتے دیکھیں",
+    "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.labflow": {
+    "message": "تشخیصی نمونے کو آرڈر سے تصدیق شدہ نتیجے تک دیکھیں",
+    "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.lifewell": {
+    "message": "نیند، پانی اور روزمرہ معمول کے باقی حصوں کا ریکارڈ رکھیں",
+    "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.linux-cleanup": {
+    "message": "Linux کی کوئی فائل ہٹنے سے پہلے صفائی کی فہرست دیکھیں",
+    "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.macleanup": {
+    "message": "ذاتی فولڈرز محفوظ رکھتے ہوئے صفائی کا پیشگی جائزہ دیکھیں",
+    "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.native-update": {
+    "message": "اسٹور ریلیز کے انتظار کے دوران Capacitor بنڈل کی اپ ڈیٹ بھیجیں",
+    "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.netcage": {
+    "message": "پورا فون آف لائن کیے بغیر Android کی ایک ایپ کا انٹرنیٹ بند کریں",
+    "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.pregnancypal": {
+    "message": "اگلے معائنے کے لیے ہر ہفتے کے نوٹس ایک جگہ رکھیں",
+    "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.smsapp": {
+    "message": "اپنے زیرِ اختیار Android آلے سے طے شدہ پیغامات کا گروہ بھیجیں",
+    "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.strata-storage": {
+    "message": "ویب اور native میں محفوظ کرنے کے لیے ایک اسٹوریج انٹرفیس",
+    "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.tilawah": {
+    "message": "ریکارڈ شدہ اسباق اپنی رفتار سے پڑھیں، براہِ راست تلاوت بھی دستیاب ہے",
+    "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.trizlink": {
+    "message": "ایک مختصر لنک بنائیں جو اپنی منزل تک لے جائے اور اس کے کلکس دکھائے",
+    "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.video-controls-plus": {
+    "message": "ویڈیو اپنی رفتار سے دیکھیں، چاہیں تو ایک ایک فریم آگے بڑھائیں",
+    "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.waylock": {
+    "message": "ڈرائیونگ کے راستے میں پسندیدہ اسٹاپ اپنی جگہ رکھیں، باقی ترتیب بدلیں",
+    "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.windowsweep": {
+    "message": "Windows کی صفائی میں ہر راستہ پہلے نام سے دیکھیں، پھر فیصلہ کریں کیا ہٹانا ہے",
+    "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.ztools": {
+    "message": "براؤزر میں چلنے والا ٹول کھولیں، ان پٹ کہیں اور بھیجے بغیر",
+    "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.apps.web.name": {
+    "message": "Rent Party ویب ایپ",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.web.title": {
+    "message": "آپ کے براؤزر میں",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.web.text": {
+    "message": "دوستوں کے ساتھ آن لائن کھیلیں، صوفے پر ایک ہی فون باری باری آگے بڑھائیں، یا CPU کرداروں کا سامنا کریں۔ اسے ہوم اسکرین پر انسٹال بھی کیا جا سکتا ہے۔",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.web.cta": {
+    "message": "کھیل شروع کریں",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.android.title": {
+    "message": "Android پر",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.android.text": {
+    "message": "وہی کھیل آپ کی ہوم اسکرین پر، اور آن لائن باری آنے پر اطلاع کے ساتھ۔ آپ کا اکاؤنٹ اور محفوظ کیے گئے کھیل بھی ساتھ رہتے ہیں۔",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.android.cta": {
+    "message": "Google Play سے حاصل کریں",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.docs.name": {
+    "message": "رہنمائی",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.docs.title": {
+    "message": "یہ رہنمائی",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.docs.text": {
+    "message": "اصول، میز کے اصول، آن لائن کمرے، سکے اور پلان؛ ہر موضوع کا اپنا صفحہ۔",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.here": {
+    "message": "آپ ابھی یہیں ہیں",
+    "description": "Shown on this site’s own card on the apps page, in place of a link"
+  },
   "docs.feed.item.published": {
     "message": "شائع ہوا: {published_date}"
   },

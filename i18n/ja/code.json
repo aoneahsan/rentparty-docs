@@ -1,4 +1,240 @@
 {
+  "rentparty.language.title": {
+    "message": "言語",
+    "description": "The name of the language control: the navbar globe and the footer button"
+  },
+  "rentparty.new_tab": {
+    "message": "（新しいタブで開きます）",
+    "description": "Read by screen readers after a link that opens a new tab"
+  },
+  "rentparty.ecosystem.title": {
+    "message": "Zaions のほかの作品",
+    "description": "The heading of the More from Zaions band before the footer; it also names the band’s controls and the product list"
+  },
+  "rentparty.ecosystem.kicker": {
+    "message": "テーブルの外にも広がる",
+    "description": "The small line above the More from Zaions heading"
+  },
+  "rentparty.ecosystem.all": {
+    "message": "Zaions のすべての作品を見る",
+    "description": "The band’s link to the page listing every product"
+  },
+  "rentparty.ecosystem.visit": {
+    "message": "{name} を開く",
+    "description": "A product card’s button to the product’s own site; {name} is the product’s name"
+  },
+  "rentparty.ecosystem.details": {
+    "message": "詳しく見る",
+    "description": "A product card’s button to the product’s page on this site"
+  },
+  "rentparty.ecosystem.category.web_app": {
+    "message": "ウェブアプリ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.mobile_app": {
+    "message": "モバイルアプリ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.package": {
+    "message": "パッケージ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.wordpress_plugin_saas": {
+    "message": "WordPress プラグイン",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.desktop_app_cli": {
+    "message": "デスクトップアプリ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.saas_package": {
+    "message": "ソフトウェアパッケージ",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.category.browser_extension": {
+    "message": "ブラウザー拡張機能",
+    "description": "The kind of product named on a card"
+  },
+  "rentparty.ecosystem.view_label": {
+    "message": "作品の表示方法を選ぶ",
+    "description": "The name of the Grid, List and Table buttons"
+  },
+  "rentparty.ecosystem.view.grid": {
+    "message": "グリッド",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.list": {
+    "message": "一覧",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.view.table": {
+    "message": "表",
+    "description": "A way to arrange the product list"
+  },
+  "rentparty.ecosystem.table.product": {
+    "message": "作品",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.angle": {
+    "message": "見てみる理由",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.table.open": {
+    "message": "開く",
+    "description": "A column heading in the product table"
+  },
+  "rentparty.ecosystem.controls.previous": {
+    "message": "前の作品",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.next": {
+    "message": "次の作品",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.pause": {
+    "message": "スライドを一時停止",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.play": {
+    "message": "スライドを再生",
+    "description": "A button under the More from Zaions band"
+  },
+  "rentparty.ecosystem.controls.count": {
+    "message": "{total} 件中 {current} 件",
+    "description": "Which product leads the band; {current} and {total} are numbers"
+  },
+  "rentparty.ecosystem.products.achat": {
+    "message": "電話番号なしで、ゲームの夜の間も大切な人とつながれます",
+    "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.callvault": {
+    "message": "残しておきたい通話を、スマートフォンで探して聞き返せます",
+    "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.capacitor-auth-manager": {
+    "message": "ゲームを行き来する画面で、Google ログインを一つの方法にまとめます",
+    "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.clearhire": {
+    "message": "仕事探しの記録を整理し、そこから履歴書を作れます",
+    "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.eatthis": {
+    "message": "栄養素や一日の時間帯から、食事を選べます",
+    "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.empora": {
+    "message": "店舗のオーナーが、必要な WooCommerce モジュールを選べます",
+    "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.habitforge": {
+    "message": "習慣が続く様子を、記録を重ねるたびに太くなる縄で見られます",
+    "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.labflow": {
+    "message": "検体を、依頼から確認済みの結果まで追えます",
+    "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.lifewell": {
+    "message": "睡眠や水分など、毎日の習慣を記録できます",
+    "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.linux-cleanup": {
+    "message": "Linux のファイルを削除する前に、対象の一覧を確認できます",
+    "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.macleanup": {
+    "message": "個人フォルダーを保護しながら、実行前の結果を確認できます",
+    "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.native-update": {
+    "message": "ストアの審査を待つ間も、Capacitor のバンドル更新を届けられます",
+    "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.netcage": {
+    "message": "スマートフォン全体の接続を切らずに、選んだ Android アプリだけをオフラインにできます",
+    "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.pregnancypal": {
+    "message": "次の診察に向けて、週ごとの記録をまとめておけます",
+    "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.smsapp": {
+    "message": "自分が管理する Android 端末から、計画した一括送信を行えます",
+    "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.strata-storage": {
+    "message": "ウェブとネイティブの保存処理を一つのインターフェースにまとめます",
+    "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.tilawah": {
+    "message": "録画された講義を自分のペースで進め、ライブ朗誦にも参加できます",
+    "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.trizlink": {
+    "message": "短いリンクの行き先を決め、クリックを確認できます",
+    "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.video-controls-plus": {
+    "message": "動画を一コマずつでも、自分のペースで見られます",
+    "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.waylock": {
+    "message": "選んだ立ち寄り先を固定し、残りの経路を変えられます",
+    "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.windowsweep": {
+    "message": "Windows の整理対象を一つずつ確認してから、削除するものを決められます",
+    "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.ztools": {
+    "message": "入力を外に送らずに、ブラウザーで使えるツールを開けます",
+    "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.apps.web.name": {
+    "message": "Rent Partyウェブアプリ",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.web.title": {
+    "message": "ブラウザーで",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.web.text": {
+    "message": "オンラインで友達と、ソファで1台のスマートフォンを回しながら、または CPU キャラクターを相手に遊べます。ホーム画面に追加することもできます。",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.web.cta": {
+    "message": "ゲームを始める",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.android.title": {
+    "message": "Android で",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.android.text": {
+    "message": "同じゲームをホーム画面から開けます。オンラインの手番にはお知らせが届き、アカウントも保存したゲームもそのまま使えます。",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.android.cta": {
+    "message": "Google Play で入手",
+    "description": "The card’s button to that surface"
+  },
+  "rentparty.apps.docs.name": {
+    "message": "ドキュメント",
+    "description": "A surface’s name on its card on the apps page"
+  },
+  "rentparty.apps.docs.title": {
+    "message": "このガイド",
+    "description": "A card heading on the apps page: where this way to play lives"
+  },
+  "rentparty.apps.docs.text": {
+    "message": "ルール、ハウスルール、オンラインのルーム、コイン、プランを1ページずつ説明します。",
+    "description": "What this surface is for, on its card on the apps page"
+  },
+  "rentparty.apps.here": {
+    "message": "このガイドを表示中",
+    "description": "Shown on this site’s own card on the apps page, in place of a link"
+  },
   "docs.feed.item.published": {
     "message": "公開日：{published_date}"
   },
@@ -69,13 +305,13 @@
     "message": "フィードリーダーで読む新しいブログ投稿です。"
   },
   "docs.sitemap.file.rss.label": {
-    "message": "RSS feed"
+    "message": "RSSフィード"
   },
   "docs.sitemap.file.rss.hint": {
     "message": "ブログのアドレスにあるfeed.xmlと同じ投稿です。"
   },
   "docs.sitemap.file.atom.label": {
-    "message": "Atom feed"
+    "message": "Atomフィード"
   },
   "docs.sitemap.file.atom.hint": {
     "message": "同じ投稿をAtom形式で読めます。"

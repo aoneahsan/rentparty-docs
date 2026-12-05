@@ -40,12 +40,16 @@ function articleText(html: string): string {
     .trim();
 }
 
-/** Every indexed guide and blog page contributes its rendered full text, in its built locale. */
+/**
+ * Every indexed guide and blog page contributes its rendered full text, in its built locale, under the site's name in
+ * that locale.
+ */
 export async function writeLlmsFull(
   outDir: string,
   base: string,
   siteUrl: string,
   data: SitePagesData,
+  siteTitle: string,
 ): Promise<void> {
   const pages: SitePage[] = [
     ...data.groups.flatMap((group) => group.pages),
@@ -63,7 +67,7 @@ export async function writeLlmsFull(
     return [`## ${page.title}`, '', `[${href}](${href})`, '', page.description, '', body, ''].join('\n');
   }));
   await writeFile(path.join(outDir, 'llms-full.txt'), [
-    '# Rent Party docs',
+    `# ${siteTitle}`,
     '',
     ...chunks,
   ].join('\n'), 'utf8');

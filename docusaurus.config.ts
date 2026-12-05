@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import type { Config } from '@docusaurus/types';
 import { seoRedirects } from './plugins/seo-redirects.mts';
 import type * as Preset from '@docusaurus/preset-classic';
@@ -13,6 +15,42 @@ const APP_URL = platformHref('web');
 
 /** The blog's route: the blog plugin's `routeBasePath` below, with its leading slash. */
 const BLOG_PATH = '/blog';
+
+/**
+ * The language being built. Docusaurus sets it before it loads this file, for each locale, so the config's own words
+ * (the site's name in every page title, the blog feed's title and credit) can follow the page's language
+ * (facebook/docusaurus#4542). They were English on all nine other languages until 2026-12-05.
+ */
+const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
+
+/** The credit line under every page, and the blog feed's copyright line. */
+const CREDIT = 'developed with love by the Zaions team';
+
+/**
+ * One message from the built locale's translation files, so the config reuses words already translated for the navbar,
+ * footer and blog instead of keeping a second copy. English keeps the words written here.
+ *
+ * @param file - the file under `i18n/<locale>/`
+ * @param key - the message's key in that file
+ * @param english - the English words, used for the English build
+ * @returns the words in the language being built
+ */
+function localeWords(file: string, key: string, english: string): string {
+  if (LOCALE === 'en') return english;
+  const entries = JSON.parse(readFileSync(path.join(__dirname, 'i18n', LOCALE, file), 'utf8')) as Record<
+    string,
+    { message: string } | undefined
+  >;
+  const message = entries[key]?.message;
+  if (message === undefined) throw new Error(`docusaurus.config: i18n/${LOCALE}/${file} has no "${key}"`);
+  return message;
+}
+
+/** The site's name in the language being built: every page title ends with it. */
+const SITE_TITLE = localeWords('docusaurus-theme-classic/navbar.json', 'title', 'Rent Party docs');
+
+/** This build's home page: the root for English, `/<locale>/` for the other nine. */
+const SITE_HOME = `${SITE_URL}/${LOCALE === 'en' ? '' : `${LOCALE}/`}`;
 
 /**
  * Analytics stay off unless the build environment names an ID, and each provider is skipped entirely when its
@@ -45,7 +83,7 @@ const clarityTags: Config['headTags'] = CLARITY_PROJECT_ID
   : [];
 
 const config: Config = {
-  title: 'Rent Party docs',
+  title: SITE_TITLE,
   tagline: 'The rules, online play, your account, plans and help for Rent Party.',
   favicon: 'img/logo.svg',
 
@@ -90,8 +128,10 @@ const config: Config = {
 
   headTags: [
     // Publisher entity on every page (rentparty-docs#1 AEO 7-8): the owner and Zaions, with the profiles in
-    // projects-finalization-record/ecosystem/owner-profile.json, which match aoneahsan.com.
-    { tagName: 'script', attributes: { type: 'application/ld+json' }, innerHTML: JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://aoneahsan.com/#person", "name": "Ahsan Mahmood", "alternateName": ["Ahsan", "aoneahsan", "a1ahsan", "A1 Ahsan", "AOne Ahsan"], "url": "https://aoneahsan.com", "jobTitle": "Founder and developer, Zaions", "worksFor": {"@id": "https://zaions.com/#organization"}, "sameAs": ["https://aoneahsan.com", "https://zaions.com", "https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan", "https://www.npmjs.com/~aoneahsan", "https://www.upwork.com/freelancers/aoneahsan", "https://orcid.org/0009-0006-2311-8687"]}, {"@type": "Organization", "@id": "https://zaions.com/#organization", "name": "Zaions", "alternateName": ["Zaions products", "Zaions projects"], "url": "https://zaions.com", "logo": "https://zaions.com/assets/logos/zaions-mark.png", "founder": {"@id": "https://aoneahsan.com/#person"}, "sameAs": ["https://zaions.com", "https://github.com/aoneahsan"]}, {"@type": "WebSite", "@id": "https://rentparty-docs.aoneahsan.com/#website", "name": "Rent Party Docs", "url": "https://rentparty-docs.aoneahsan.com/", "publisher": {"@id": "https://zaions.com/#organization"}, "author": {"@id": "https://aoneahsan.com/#person"}, "about": {"@type": "SoftwareApplication", "name": "Rent Party", "url": "https://rentparty.aoneahsan.com"}}]}) },
+    // projects-finalization-record/ecosystem/owner-profile.json, which match aoneahsan.com. The person and Zaions keep
+    // one wording in every language, because the same ids describe them on every site; the website node is this
+    // build's own language edition, named and addressed in that language (2026-12-05; it was English everywhere).
+    { tagName: 'script', attributes: { type: 'application/ld+json' }, innerHTML: JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://aoneahsan.com/#person", "name": "Ahsan Mahmood", "alternateName": ["Ahsan", "aoneahsan", "a1ahsan", "A1 Ahsan", "AOne Ahsan"], "url": "https://aoneahsan.com", "jobTitle": "Founder and developer, Zaions", "worksFor": {"@id": "https://zaions.com/#organization"}, "sameAs": ["https://aoneahsan.com", "https://zaions.com", "https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan", "https://www.npmjs.com/~aoneahsan", "https://www.upwork.com/freelancers/aoneahsan", "https://orcid.org/0009-0006-2311-8687"]}, {"@type": "Organization", "@id": "https://zaions.com/#organization", "name": "Zaions", "alternateName": ["Zaions products", "Zaions projects"], "url": "https://zaions.com", "logo": "https://zaions.com/assets/logos/zaions-mark.png", "founder": {"@id": "https://aoneahsan.com/#person"}, "sameAs": ["https://zaions.com", "https://github.com/aoneahsan"]}, {"@type": "WebSite", "@id": `${SITE_HOME}#website`, "name": LOCALE === 'en' ? 'Rent Party Docs' : SITE_TITLE, "url": SITE_HOME, "inLanguage": LOCALE, "publisher": {"@id": "https://zaions.com/#organization"}, "author": {"@id": "https://aoneahsan.com/#person"}, "about": {"@type": "SoftwareApplication", "name": "Rent Party", "url": "https://rentparty.aoneahsan.com"}}]}) },
     ...(clarityTags ?? []),
   ],
 
@@ -137,15 +177,19 @@ const config: Config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
-            title: 'Rent Party docs: what’s new',
-            description: 'Changes to the Rent Party docs, newest first.',
-            copyright: 'Made by the Rent Party team.',
-            language: 'en-US',
+            title: localeWords('docusaurus-plugin-content-blog/options.json', 'title', 'Rent Party docs: what’s new'),
+            description: localeWords(
+              'docusaurus-plugin-content-blog/options.json',
+              'description',
+              'Changes to the Rent Party docs, newest first.',
+            ),
+            copyright: localeWords('docusaurus-theme-classic/footer.json', 'copyright', CREDIT),
+            language: LOCALE === 'en' ? 'en-US' : LOCALE,
           },
         },
         pages: false,
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/language-control.css', './src/css/navbar-fit.css'],
         },
         sitemap: {
           // Every URL carries a truthful lastmod and nothing else: search engines ignore changefreq and priority.
@@ -298,7 +342,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: 'developed with love by the Zaions team',
+      copyright: CREDIT,
     },
   } satisfies Preset.ThemeConfig,
 };

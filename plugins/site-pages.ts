@@ -16,6 +16,7 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { APPS_LASTMOD } from '../src/data/platforms';
+import { localizeFeedLinks } from './feed-links';
 import { writeLlmsFull } from './llms-full';
 import { servedHref } from './served-href';
 import { copyLocaleDates, LOCALE_RELEASE_DAY, localeOf, readWritten } from './sitemap-dates';
@@ -370,8 +371,12 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
         if (siteData === null) throw new Error('site-pages: no loaded docs data for public text files.');
         if (context.i18n.currentLocale !== context.i18n.defaultLocale) {
           await copyLocaleDates(outDir, context.i18n.currentLocale);
+          // A blog with posts puts feed links in every page's head: none renamed means the plugin changed its words.
+          if (hasPosts && (await localizeFeedLinks(outDir, context.i18n.currentLocale)) === 0) {
+            throw new Error('site-pages: no "RSS Feed" link title found to translate; recheck plugins/feed-links.ts.');
+          }
         }
-        await writeLlmsFull(outDir, base, siteConfig.url, siteData);
+        await writeLlmsFull(outDir, base, siteConfig.url, siteData, siteConfig.title);
         const pages = siteData.groups.flatMap((group) => group.pages);
         const pricing = pages.find((page) => routeKey(page.permalink).endsWith('/plans-and-pricing'));
         if (pricing === undefined) throw new Error('site-pages: the pricing guide is missing.');

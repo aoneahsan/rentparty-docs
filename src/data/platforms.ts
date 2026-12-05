@@ -8,10 +8,10 @@ export type PlatformId = 'web' | 'android' | 'docs';
 
 export interface Platform {
   id: PlatformId;
-  /** Store or surface name (a proper name, not copy). */
+  /** Store or surface name. A store's own name stays as it is in every language; `AppsList` translates the rest. */
   name: string;
   href: string;
-  /** What this surface is for, in Rent Party's words. */
+  /** What this surface is for, in Rent Party's words, translated by `AppsList` (`rentparty.apps.<id>.<field>`). */
   title: string;
   text: string;
   cta: string;
@@ -24,12 +24,6 @@ export const PLATFORMS: readonly Platform[] = [
   {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty', title: 'On Android', text: 'The same game on your home screen, with a buzz when it’s your turn online. Your account and saved games come with you.', cta: 'Get it on Google Play', verified: '2026-11-21'},
   {id: 'docs', name: 'Documentation', href: 'https://rentparty-docs.aoneahsan.com', title: 'These docs', text: 'The rules, the house rules, online rooms, coins and plans, one page each.', cta: 'Read the docs', verified: '2026-11-20'},
 ];
-
-export const APPS_PAGE = {
-  title: 'Get Rent Party',
-  description: 'Every place Rent Party is released: the web app, the Android app on Google Play and these docs.',
-  lead: 'Game night runs in your browser or the Android app. Keep the rules a tab away.',
-} as const;
 
 /** This site is the docs surface. */
 export const CURRENT_SURFACE: PlatformId = 'docs';
