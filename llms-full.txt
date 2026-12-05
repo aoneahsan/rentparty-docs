@@ -72,7 +72,7 @@ Last updated on Nov 28, 2026
 
 ## Page tours and the walkthrough
 
-[https://rentparty-docs.aoneahsan.com/tours-and-walkthrough](https://rentparty-docs.aoneahsan.com/tours-and-walkthrough)
+[https://rentparty-docs.aoneahsan.com/tours-and-walkthrough/](https://rentparty-docs.aoneahsan.com/tours-and-walkthrough/)
 
 Rent Party’s two ways to learn the game: a tour of the page you’re on, from the button in the header, and How Rent Party works, six screens covering one game night.
 
@@ -116,7 +116,7 @@ Last updated on Nov 27, 2026
 
 ## Learn the game
 
-[https://rentparty-docs.aoneahsan.com/learn-the-game](https://rentparty-docs.aoneahsan.com/learn-the-game)
+[https://rentparty-docs.aoneahsan.com/learn-the-game/](https://rentparty-docs.aoneahsan.com/learn-the-game/)
 
 Rent Party’s Learn the game: the real game screen on a demo table, a coach through every control in 16 steps, then a practice game against a CPU character.
 
@@ -190,7 +190,7 @@ Last updated on Nov 28, 2026
 
 ## Online play
 
-[https://rentparty-docs.aoneahsan.com/online-play](https://rentparty-docs.aoneahsan.com/online-play)
+[https://rentparty-docs.aoneahsan.com/online-play/](https://rentparty-docs.aoneahsan.com/online-play/)
 
 Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice at the table, trading on anyone's turn and rated games.
 
@@ -323,7 +323,7 @@ Last updated on Nov 28, 2026
 
 ## Online now and matches
 
-[https://rentparty-docs.aoneahsan.com/online-now](https://rentparty-docs.aoneahsan.com/online-now)
+[https://rentparty-docs.aoneahsan.com/online-now/](https://rentparty-docs.aoneahsan.com/online-now/)
 
 Who’s on Rent Party right now, hiding yourself from the list, challenging a friend to a friendly game or a coin challenge, inviting someone to your room, and finding a match at a similar reputation level.
 
@@ -337,11 +337,7 @@ Online now needs you to be signed in.
 
 Signed-in players who are online, with friends first and everyone else after. When the list is long, it shows the first part of it, friends always first.
 
-Each card shows what that person is doing:
-
-StatusMeansAroundOnline, not in a game.In a gamePlaying now.Looking for a matchWaiting for a match.
-
-Every card carries the person’s reputation level. From a card you can Challenge, Invite to room or Add friend.
+Each card shows the person’s token, their name, which opens their profile, and their reputation level. From a card you can Challenge or Add friend.
 
 ### How do you hide yourself?​
 
@@ -363,7 +359,7 @@ There’s one challenge between the two of you at a time, and an hourly limit on
 
 ### How do you invite someone to your room?​
 
-Choose Invite to room on their card. They get an invite in their inbox and join your waiting room. No waiting room yet? Choose Start a room first.
+Start a room, then send them its game invite: a link, a QR code or the 6-character room code. Online play covers invites and how long they last.
 
 ### How does Find a match work?​
 
@@ -381,15 +377,15 @@ A coin table can open at a set reputation level, and you need enough coins for i
 
 ### What if nobody’s online?​
 
-Start a room and share the link. Friends get a nudge when you open one. Online play covers rooms and invites.
+Start a room and share the link. Online play covers rooms and invites.
 
 For a conversation between games, Community posts give your group another place to talk about the last table.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 5, 2026
 
 ## Reputation and streaks
 
-[https://rentparty-docs.aoneahsan.com/reputation](https://rentparty-docs.aoneahsan.com/reputation)
+[https://rentparty-docs.aoneahsan.com/reputation/](https://rentparty-docs.aoneahsan.com/reputation/)
 
 How Rent Party’s reputation works. What the score counts, the 10 levels, the New label, your daily streak, and the streak badges for 7 and 30 days in a row.
 
@@ -441,7 +437,7 @@ Last updated on Nov 27, 2026
 
 ## Table records
 
-[https://rentparty-docs.aoneahsan.com/table-records](https://rentparty-docs.aoneahsan.com/table-records)
+[https://rentparty-docs.aoneahsan.com/table-records/](https://rentparty-docs.aoneahsan.com/table-records/)
 
 Keeping a real-board Rent Party game between nights. Record the deeds, bucks and box, read the edit log, share the record with friends, and bring the game online as a friends’ game.
 
@@ -513,7 +509,7 @@ Last updated on Nov 27, 2026
 
 ## Replays
 
-[https://rentparty-docs.aoneahsan.com/replays](https://rentparty-docs.aoneahsan.com/replays)
+[https://rentparty-docs.aoneahsan.com/replays/](https://rentparty-docs.aoneahsan.com/replays/)
 
 Every finished Rent Party game has a replay. Where to open one, what it shows, the controls, and how long an online replay is kept.
 
@@ -565,7 +561,7 @@ Last updated on Nov 27, 2026
 
 ## Coins: coin packs, coin tables and sending coins
 
-[https://rentparty-docs.aoneahsan.com/coins](https://rentparty-docs.aoneahsan.com/coins)
+[https://rentparty-docs.aoneahsan.com/coins/](https://rentparty-docs.aoneahsan.com/coins/)
 
 Where Rent Party coins come from, coin packs on the website, coin tables and how table fees settle, coin challenges with friends, and sending coins to another player.
 
@@ -660,7 +656,7 @@ Last updated on Nov 28, 2026
 
 ## City boards
 
-[https://rentparty-docs.aoneahsan.com/city-boards](https://rentparty-docs.aoneahsan.com/city-boards)
+[https://rentparty-docs.aoneahsan.com/city-boards/](https://rentparty-docs.aoneahsan.com/city-boards/)
 
 Take your table to a new city. Its streets and cards have local names; the rules stay the same. Coins buy looks, never luck.
 
@@ -682,7 +678,7 @@ Last updated on Nov 27, 2026
 
 ## Your account
 
-[https://rentparty-docs.aoneahsan.com/account](https://rentparty-docs.aoneahsan.com/account)
+[https://rentparty-docs.aoneahsan.com/account/](https://rentparty-docs.aoneahsan.com/account/)
 
 Signing in to Rent Party with Google, setting up your name and token, your profile and the leaderboard, your inbox and notifications, downloading your data, blocking and reporting, and deleting your account.
 
@@ -762,7 +758,7 @@ Last updated on Nov 28, 2026
 
 ## Community
 
-[https://rentparty-docs.aoneahsan.com/community](https://rentparty-docs.aoneahsan.com/community)
+[https://rentparty-docs.aoneahsan.com/community/](https://rentparty-docs.aoneahsan.com/community/)
 
 Rent Party’s community feed. Writing a post, choosing who sees it, likes and comments, reporting a post or comment, blocking someone, and why a post may not go through.
 
@@ -812,7 +808,7 @@ Last updated on Nov 27, 2026
 
 ## Plans and pricing
 
-[https://rentparty-docs.aoneahsan.com/plans-and-pricing](https://rentparty-docs.aoneahsan.com/plans-and-pricing)
+[https://rentparty-docs.aoneahsan.com/plans-and-pricing/](https://rentparty-docs.aoneahsan.com/plans-and-pricing/)
 
 Rent Party is free to play, start to finish. What the Pro and Family plans add, how buying a plan works, when a plan starts and ends, and how friend invites earn Pro.
 
@@ -906,7 +902,7 @@ Last updated on Nov 27, 2026
 
 ## AI features and voice
 
-[https://rentparty-docs.aoneahsan.com/ai-features](https://rentparty-docs.aoneahsan.com/ai-features)
+[https://rentparty-docs.aoneahsan.com/ai-features/](https://rentparty-docs.aoneahsan.com/ai-features/)
 
 Rent Party’s help assistant, game recaps, trade reads, table talk and voice recordings: where each one is, what each sends, the AI levels and allowances, how to switch the CPU voices off, and what happens when AI is resting.
 
@@ -1058,7 +1054,7 @@ Last updated on Nov 27, 2026
 
 ## Time for a new version
 
-[https://rentparty-docs.aoneahsan.com/new-versions](https://rentparty-docs.aoneahsan.com/new-versions)
+[https://rentparty-docs.aoneahsan.com/new-versions/](https://rentparty-docs.aoneahsan.com/new-versions/)
 
 Update now, or Rent Party asks you to the next time you open it. Your games are saved. You’ll pick up right where you left off.
 
@@ -1088,7 +1084,7 @@ Last updated on Nov 28, 2026
 
 ## Help and FAQ
 
-[https://rentparty-docs.aoneahsan.com/help](https://rentparty-docs.aoneahsan.com/help)
+[https://rentparty-docs.aoneahsan.com/help/](https://rentparty-docs.aoneahsan.com/help/)
 
 Answers about signing in, where games are saved, switching devices, paused games, buying a plan, turn alerts, deleting an account and reporting someone, plus how to reach the Rent Party team.
 
@@ -1155,7 +1151,7 @@ Last updated on Nov 28, 2026
 
 ## Privacy and terms
 
-[https://rentparty-docs.aoneahsan.com/privacy-and-terms](https://rentparty-docs.aoneahsan.com/privacy-and-terms)
+[https://rentparty-docs.aoneahsan.com/privacy-and-terms/](https://rentparty-docs.aoneahsan.com/privacy-and-terms/)
 
 What Rent Party’s privacy policy, terms, permissions and delete-account pages cover, with a link to each. The game’s own pages are the ones that apply.
 
@@ -1231,7 +1227,7 @@ Last updated on Nov 28, 2026
 
 ## Who built Rent Party?
 
-[https://rentparty-docs.aoneahsan.com/about-developer](https://rentparty-docs.aoneahsan.com/about-developer)
+[https://rentparty-docs.aoneahsan.com/about-developer/](https://rentparty-docs.aoneahsan.com/about-developer/)
 
 Ahsan Mahmood and the Zaions team built Rent Party for a night with family and friends.
 
@@ -1270,7 +1266,7 @@ Last updated on Nov 27, 2026
 
 ## Get Rent Party
 
-[https://rentparty-docs.aoneahsan.com/apps](https://rentparty-docs.aoneahsan.com/apps)
+[https://rentparty-docs.aoneahsan.com/apps/](https://rentparty-docs.aoneahsan.com/apps/)
 
 Every place Rent Party is released — the browser game, the Android app on Google Play, and these docs.
 
@@ -1283,11 +1279,11 @@ Rent Party web app
 
 ### In your browser
 Play online with friends, pass one phone around the couch, or take on the CPU characters. It installs to your home screen too.
-Start a game
+Start a game (opens in a new tab)
 
 ## How to play Rent Party
 
-[https://rentparty-docs.aoneahsan.com/how-to-play](https://rentparty-docs.aoneahsan.com/how-to-play)
+[https://rentparty-docs.aoneahsan.com/how-to-play/](https://rentparty-docs.aoneahsan.com/how-to-play/)
 
 The classic property-trading rules, applied for you. Auctions, rent, building, mortgages, Jail, bankruptcy, house rules, the CPU characters, and pausing a game to finish it over days.
 
@@ -1296,7 +1292,7 @@ How a Rent Party game plays, rule by rule. Turns, buying, auctions, rent, Jail, 
 
 ## The rules
 
-[https://rentparty-docs.aoneahsan.com/how-to-play/rules](https://rentparty-docs.aoneahsan.com/how-to-play/rules)
+[https://rentparty-docs.aoneahsan.com/how-to-play/rules/](https://rentparty-docs.aoneahsan.com/how-to-play/rules/)
 
 How a Rent Party game plays, rule by rule. Turns, buying, auctions, rent, Jail, the two card decks, building, trading, mortgages, bankruptcy and winning.
 
@@ -1435,7 +1431,7 @@ Last updated on Nov 28, 2026
 
 ## House rules
 
-[https://rentparty-docs.aoneahsan.com/how-to-play/house-rules](https://rentparty-docs.aoneahsan.com/how-to-play/house-rules)
+[https://rentparty-docs.aoneahsan.com/how-to-play/house-rules/](https://rentparty-docs.aoneahsan.com/how-to-play/house-rules/)
 
 The four presets and every house rule you can switch on before a Rent Party game, from the piggy bank on Town Square to sealed bids and Quick deal.
 
@@ -1464,7 +1460,7 @@ Last updated on Nov 27, 2026
 
 ## Pausing a game
 
-[https://rentparty-docs.aoneahsan.com/how-to-play/pausing](https://rentparty-docs.aoneahsan.com/how-to-play/pausing)
+[https://rentparty-docs.aoneahsan.com/how-to-play/pausing/](https://rentparty-docs.aoneahsan.com/how-to-play/pausing/)
 
 How pausing works in Rent Party. Local and CPU games pause any time, online games pause when the whole table agrees, and a paused game waits with every seat saved.
 
@@ -1511,7 +1507,7 @@ Last updated on Nov 27, 2026
 
 ## CPU characters
 
-[https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters](https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters)
+[https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/)
 
 Rent Party’s six computer rivals, from Sunny to Pip, the level each one is best at, and how to practice against them without an account.
 
@@ -1539,7 +1535,7 @@ Last updated on Nov 27, 2026
 
 ## Rent Party names
 
-[https://rentparty-docs.aoneahsan.com/how-to-play/names](https://rentparty-docs.aoneahsan.com/how-to-play/names)
+[https://rentparty-docs.aoneahsan.com/how-to-play/names/](https://rentparty-docs.aoneahsan.com/how-to-play/names/)
 
 What Rent Party’s own words mean, from streets, deeds and stations to Town Square, Lucky Break, Neighborhood Mail, bucks, coins and the three kinds of invite.
 
@@ -1560,7 +1556,7 @@ Last updated on Nov 27, 2026
 
 ## Moving to Rent Party from another game
 
-[https://rentparty-docs.aoneahsan.com/compare](https://rentparty-docs.aoneahsan.com/compare)
+[https://rentparty-docs.aoneahsan.com/compare/](https://rentparty-docs.aoneahsan.com/compare/)
 
 How Rent Party differs from eleven other games, what stays behind when you try it, and how to get a table going. Every price and row is dated and sourced.
 
@@ -1604,7 +1600,7 @@ Last updated on Nov 27, 2026
 
 ## Moving from Board Game Arena to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/board-game-arena](https://rentparty-docs.aoneahsan.com/compare/board-game-arena)
+[https://rentparty-docs.aoneahsan.com/compare/board-game-arena/](https://rentparty-docs.aoneahsan.com/compare/board-game-arena/)
 
 Board Game Arena has hundreds of games and Rent Party has one. When that one is the right pick, how to start a game over days, and dated facts on both.
 
@@ -1652,7 +1648,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Business Tour to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/business-tour](https://rentparty-docs.aoneahsan.com/compare/business-tour)
+[https://rentparty-docs.aoneahsan.com/compare/business-tour/](https://rentparty-docs.aoneahsan.com/compare/business-tour/)
 
 Business Tour has a map editor and Rent Party doesn't yet. What you give up, how to get a table going in a browser, and the dated facts on both games.
 
@@ -1696,7 +1692,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Get Rent to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/get-rent](https://rentparty-docs.aoneahsan.com/compare/get-rent)
+[https://rentparty-docs.aoneahsan.com/compare/get-rent/](https://rentparty-docs.aoneahsan.com/compare/get-rent/)
 
 Get Rent's board is the real world and Rent Party's is one table with friends. They're different games, so here's what changes and how to start, with dated facts.
 
@@ -1742,7 +1738,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from a Jackbox Party Pack to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/jackbox-party-packs](https://rentparty-docs.aoneahsan.com/compare/jackbox-party-packs)
+[https://rentparty-docs.aoneahsan.com/compare/jackbox-party-packs/](https://rentparty-docs.aoneahsan.com/compare/jackbox-party-packs/)
 
 Jackbox packs are quick rounds on a shared screen, and Rent Party is one long game. Keep both for different nights. How to start, with dated facts on both.
 
@@ -1788,7 +1784,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Ludo King to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/ludo-king](https://rentparty-docs.aoneahsan.com/compare/ludo-king)
+[https://rentparty-docs.aoneahsan.com/compare/ludo-king/](https://rentparty-docs.aoneahsan.com/compare/ludo-king/)
 
 Ludo King is a ten-minute race game with ads, and Rent Party is a longer night of deeds. How to teach the family, how to start, and dated facts on both.
 
@@ -1832,7 +1828,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Quadropoly to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/quadropoly](https://rentparty-docs.aoneahsan.com/compare/quadropoly)
+[https://rentparty-docs.aoneahsan.com/compare/quadropoly/](https://rentparty-docs.aoneahsan.com/compare/quadropoly/)
 
 Quadropoly is built around solo play with eight AI levels. What Rent Party's CPU characters offer instead, how to bring friends in, and the dated facts on both.
 
@@ -1880,7 +1876,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Rento to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/rento](https://rentparty-docs.aoneahsan.com/compare/rento)
+[https://rentparty-docs.aoneahsan.com/compare/rento/](https://rentparty-docs.aoneahsan.com/compare/rento/)
 
 Nothing carries over from Rento, and nothing needs to. How to get your Rento crew to a Rent Party table in a browser, with the dated facts on both games.
 
@@ -1926,7 +1922,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Richup.io to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/richup-io](https://rentparty-docs.aoneahsan.com/compare/richup-io)
+[https://rentparty-docs.aoneahsan.com/compare/richup-io/](https://rentparty-docs.aoneahsan.com/compare/richup-io/)
 
 Both games open in a browser, so moving from Richup.io takes one link. What stays behind, how to start a room for friends, and the dated facts on both.
 
@@ -1972,7 +1968,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Rumble Avenue to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/rumble-avenue](https://rentparty-docs.aoneahsan.com/compare/rumble-avenue)
+[https://rentparty-docs.aoneahsan.com/compare/rumble-avenue/](https://rentparty-docs.aoneahsan.com/compare/rumble-avenue/)
 
 Rumble Avenue asks for no account, and Rent Party only asks for one online. How to get a table going, and the dated facts on both games.
 
@@ -2020,7 +2016,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Tabletop Simulator to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator](https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator)
+[https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator/](https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator/)
 
 Tabletop Simulator is a PC sandbox every player buys. Rent Party opens in a browser with the rules built in. What changes, how to start, and dated facts on both.
 
@@ -2066,7 +2062,7 @@ Last updated on Nov 28, 2026
 
 ## Moving from Tabletopia to Rent Party
 
-[https://rentparty-docs.aoneahsan.com/compare/tabletopia](https://rentparty-docs.aoneahsan.com/compare/tabletopia)
+[https://rentparty-docs.aoneahsan.com/compare/tabletopia/](https://rentparty-docs.aoneahsan.com/compare/tabletopia/)
 
 On Tabletopia your group moves the pieces and keeps the rules. On Rent Party the game does that. What you give up, how to start, and dated facts on both.
 
@@ -2112,7 +2108,7 @@ Last updated on Nov 28, 2026
 
 ## White-label Rent Party
 
-[https://rentparty-docs.aoneahsan.com/white-label](https://rentparty-docs.aoneahsan.com/white-label)
+[https://rentparty-docs.aoneahsan.com/white-label/](https://rentparty-docs.aoneahsan.com/white-label/)
 
 Run Rent Party under your own name, logo and domain, hosted by the Rent Party team, or buy its source code outright. What a license covers and how it differs from a buyout.
 
@@ -2152,7 +2148,7 @@ Last updated on Nov 28, 2026
 
 ## What you get on each platform
 
-[https://rentparty-docs.aoneahsan.com/white-label/delivered](https://rentparty-docs.aoneahsan.com/white-label/delivered)
+[https://rentparty-docs.aoneahsan.com/white-label/delivered/](https://rentparty-docs.aoneahsan.com/white-label/delivered/)
 
 What a white-label Rent Party includes on the web and on Android and iOS, and what stays the same as Rent Party itself.
 
@@ -2184,7 +2180,7 @@ Last updated on Nov 28, 2026
 
 ## Setting up your Rent Party
 
-[https://rentparty-docs.aoneahsan.com/white-label/setup](https://rentparty-docs.aoneahsan.com/white-label/setup)
+[https://rentparty-docs.aoneahsan.com/white-label/setup/](https://rentparty-docs.aoneahsan.com/white-label/setup/)
 
 What happens between paying for a white-label license and your Rent Party going live, step by step.
 
@@ -2220,7 +2216,7 @@ Last updated on Nov 28, 2026
 
 ## Updates and renewals
 
-[https://rentparty-docs.aoneahsan.com/white-label/updates-and-renewals](https://rentparty-docs.aoneahsan.com/white-label/updates-and-renewals)
+[https://rentparty-docs.aoneahsan.com/white-label/updates-and-renewals/](https://rentparty-docs.aoneahsan.com/white-label/updates-and-renewals/)
 
 The updates included with a white-label license or a buyout, what counts as an update, and how to renew with your license key.
 
@@ -2248,7 +2244,7 @@ Last updated on Nov 13, 2026
 
 ## Verify a license
 
-[https://rentparty-docs.aoneahsan.com/white-label/verify-a-license](https://rentparty-docs.aoneahsan.com/white-label/verify-a-license)
+[https://rentparty-docs.aoneahsan.com/white-label/verify-a-license/](https://rentparty-docs.aoneahsan.com/white-label/verify-a-license/)
 
 How to check whether a white-label Rent Party is licensed, by its license key or by the domain it runs on, and what each answer means.
 
@@ -2273,7 +2269,7 @@ Last updated on Nov 13, 2026
 
 ## White-label questions
 
-[https://rentparty-docs.aoneahsan.com/white-label/faq](https://rentparty-docs.aoneahsan.com/white-label/faq)
+[https://rentparty-docs.aoneahsan.com/white-label/faq/](https://rentparty-docs.aoneahsan.com/white-label/faq/)
 
 Answers about white-label Rent Party licenses and the source buyout, from source code and exclusivity to iOS, trademarks and payments.
 
@@ -2319,7 +2315,7 @@ Last updated on Nov 28, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/](https://rentparty-docs.aoneahsan.com/developers/)
 
-Three ways to take your Rent Party record somewhere else, from a script with an access token, an AI assistant through MCP, or your own server through webhooks, and what none of them can ever do.
+Three ways to take your Rent Party record somewhere else, from a script with an access key, an AI assistant through MCP, or your own server through webhooks, and what none of them can ever do.
 
 On this page
 Rent Party for developers
@@ -2329,7 +2325,7 @@ There are three ways in, and you open each one yourself under Settings → Other
 
 ### Which one do you need?​
 
-You want toUseIt canStart herePull your stats and results into your own codeAn access token and the APIRead what the token’s scopes allowAccess tokens, then the APIAsk Claude, ChatGPT, Claude Code or Cursor about your gamesThe MCP serverRead what you approved on the consent pageAI assistantsHear about it the moment a game endsWebhooksReceive events, nothing moreWebhooks
+You want toUseIt canStart herePull your stats and results into your own codeAn access key and the APIRead what the key’s scopes allowAccess keys, then the APIAsk Claude, ChatGPT, Claude Code or Cursor about your gamesThe MCP serverRead what you approved on the consent pageAI assistantsHear about it the moment a game endsWebhooksReceive events, nothing moreWebhooks
 
 ### What can it reach?​
 
@@ -2347,75 +2343,75 @@ That’s the whole list. Nothing here can roll a die, make a bid or touch a game
 
 ### What stays true whichever way you use?​
 
-- Nothing’s open until you open it. A new account has no token, no connected app and no webhook.
+- Nothing’s open until you open it. A new account has no access key, no connected app and no webhook.
 
 - Removing is never implied. Reading is one permission. Removing a saved game is a separate one, off until you tick it, and an AI assistant can’t remove anything until you confirm it inside Rent Party.
 
 - It’s your seat and nobody else’s. Every request is answered as you, by the same rules the game uses. Another player’s private data is out of reach, and so is anything they haven’t made public.
 
-- You can see every way in. Settings → Other apps lists every token, connected app and webhook, with when each was last used.
+- You can see every way in. Settings → Other apps lists every access key, connected app and webhook, and when each key and app was last used.
 
-Turning on two-step sign-in guards all of it: showing a token again or approving a new connection then asks for a code.
+Turning on two-step sign-in guards all of it: showing a key again or approving a new connection then asks for a code.
 
 ### What changed lately?​
 
 Every change to the API, the MCP server and webhooks goes in the developer changelog.
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
-## Access tokens and sign-in for apps
+## Access keys and sign-in for apps
 
-[https://rentparty-docs.aoneahsan.com/developers/authentication](https://rentparty-docs.aoneahsan.com/developers/authentication)
+[https://rentparty-docs.aoneahsan.com/developers/authentication/](https://rentparty-docs.aoneahsan.com/developers/authentication/)
 
-How your own code proves it may read your Rent Party records. Access tokens and their scopes, the 10-minute rule for seeing one again, expiry, OAuth for apps, rate limits and the error shape.
+How your own code proves it may read your Rent Party records. Access keys and their scopes, the 10-minute rule for seeing one again, end dates, OAuth for apps, rate limits and the error shape.
 
 On this page
-Access tokens and sign-in for apps
-An access token is a long secret your code sends with every request, as Authorization: Bearer <token>. You make it under Settings → Other apps, pick what it may read and when it runs out, and revoke it whenever you like. An app that connects for you uses OAuth instead, so you never hand it a token.
+Access keys and sign-in for apps
+An access key is a long secret your code sends with every request, as Authorization: Bearer <key>. You make it under Settings → Other apps, tick what it can see, choose when it stops working, and remove it whenever you like. An app that connects for you uses OAuth instead, so you never hand it a key.
 
-### How do you make a token?​
+### How do you make a key?​
 
-- Open Settings → Other apps → Access tokens and choose New token.
+- Open Settings → Other apps → Access keys and choose Make an access key.
 
-- Name it so you’ll know it in a month. Game-night spreadsheet beats token 1.
+- Name it so you’ll know it in a month. Game night spreadsheet beats key 1.
 
-- Pick its scopes and how long it lasts.
+- Tick what it can see, and choose when it stops working.
 
-- The token shows once, with a copy button. Put it somewhere safe before you close the panel.
+- Choose Make the key. It shows in full, with a copy button. Put it somewhere safe before you close the panel.
 
-The list then shows each token’s name, scopes, first few characters, when it was made and when it was last used. Never the whole thing. You get an email every time a token is made, so one you didn’t make won’t slip past you.
+The list then shows each key’s name, what it can see, its first few characters, its end date and when it was last used. Never the whole thing. You get an email every time a key is made or replaced, so one you didn’t make won’t slip past you.
 
-### Can you see a token again?​
+### Can you see a key again?​
 
-Yes, within 10 minutes of signing in. Choose Reveal on its row:
+Yes, within 10 minutes of signing in. Choose Show on its row:
 
-WhenWhat happensYou signed in under 10 minutes agoThe token shows.You signed in longer agoRent Party says so and offers Sign in again, which brings you back to the same row.Two-step sign-in is onYou also enter a code from your authenticator app, even inside the 10 minutes.
+WhenWhat happensYou signed in under 10 minutes agoThe key shows. It hides again after a minute, or when you leave the field.You signed in longer agoRent Party says so and offers Sign in again to show it, which brings you back to the same row.Two-step sign-in is onYou also enter a code from your authenticator app, even inside the 10 minutes.
 
-Why the fuss? Staying signed in for weeks is handy, and it’s also exactly what a borrowed phone looks like. A fresh sign-in proves it’s you asking. Reveal works 10 times an hour, every reveal is noted on your account, and a token never travels by email.
+Why the fuss? Staying signed in for weeks is handy, and it’s also exactly what a borrowed phone looks like. A fresh sign-in proves it’s you asking. Show works 10 times an hour, each one is recorded against your account, and a key never travels by email.
 
 ### What do the scopes mean?​
 
 Every part of your record has a read scope. Saved games have one more:
 
-ScopeLets the token<part>:readRead your profile and stats, finished game results, badges and rating history, or saved gamessaved_games:deleteRemove one of your saved games
+ScopeLets the key<part>:readRead your profile and stats, finished game results, badges and rating history, or saved gamessaves:deleteRemove one of your saved games
 
 There’s no scope that changes a game, a profile or a result. The exact scope names are in the OpenAPI file.
 
-Removing is never implied. Reading saved games doesn’t let a token remove them. The remove scope sits apart on the screen, off until you tick it. A token’s scopes never grow once it’s made: need more, make a new token and revoke the old one. No token can hold a team permission, ever.
+Removing is never implied. Reading saved games doesn’t let a key remove them. The remove scope sits apart on the screen, under What it can change, off until you tick it. A key’s scopes never grow once it’s made: need more, make a new key and remove the old one. No key can hold a team permission, ever.
 
-### How long does a token last?​
+### How long does a key last?​
 
-You pick 30, 90 or 365 days. Rent Party emails you 7 days before it runs out. After that date, every request with it answers 401.
+You choose 30, 90 or 365 days, or Never. A key that can remove saved games needs an end date, so Never is off while that box is ticked. The list shows each key’s end date. After that date, every request with it answers 401.
 
-### How do you replace or revoke a token?​
+### How do you replace or remove a key?​
 
-- Rotate makes a new token. The old one keeps working for 24 hours while you swap it into your code, then it’s revoked. Both sit in the list until then.
+- Replace makes a new key with the same name and scopes. It lasts 90 days, or has no end date if the old one had none. The old key keeps working for 24 hours while you swap the new one into your code, then it stops.
 
-- Revoke stops a token at once. The next request with it answers 401. Press it twice to confirm. There’s no dialog.
+- Remove stops a key at once. The next request with it answers 401. Press it twice to confirm. There’s no dialog.
 
-Deleting your Rent Party account revokes every token, connected app and webhook along with it.
+Deleting your Rent Party account removes every key, connected app and webhook along with it.
 
-### How does an app connect without a token?​
+### How does an app connect without a key?​
 
 Through OAuth 2.1, the same sign-in an AI assistant uses. The app sends you to Rent Party’s consent page at https://rentparty.aoneahsan.com/oauth/consent, which shows:
 
@@ -2427,11 +2423,11 @@ Through OAuth 2.1, the same sign-in an AI assistant uses. The app sends you to R
 
 - Approve and Deny, side by side.
 
-With two-step sign-in on, Approve asks for a code. The app then shows under Settings → Other apps → Connected apps, where you can rename or revoke it. Revoking ends its access on its very next request. More on that page: AI assistants.
+With two-step sign-in on, Approve asks for a code. The app then shows under Settings → Other apps → Connected apps, where you can rename or remove it. Removing it ends its access on its very next request. More on that page: AI assistants.
 
 ### How many requests can you send?​
 
-Each token and each connected app gets 120 requests a minute. Above that sits a daily total for your whole account, set by your plan. Every token and app you have shares it, so making more tokens doesn’t raise it. Settings → Other apps shows your plan’s numbers beside today’s count.
+Each key and each connected app gets 120 requests a minute. Above that sits a daily total for your whole account, set by your plan. Every key and app you have shares it, so making more keys doesn’t raise it. Settings → Other apps shows your plan’s numbers beside today’s count, which starts again at midnight UTC.
 
 Every answer carries three headers:
 
@@ -2451,9 +2447,9 @@ Every error, on every route, has one shape:
 
 "code": "reauth_required",
 
-"message": "Sign in again to see this token.",
+"message": "Sign in again to do this. Revealing or creating a key needs a sign-in from the last 10 minutes.",
 
-"details": { "max_age_seconds": 600 },
+"details": { "max_age_seconds": 600, "needs_aal2": false },
 
 "correlation_id": "…"
 
@@ -2463,15 +2459,15 @@ Every error, on every route, has one shape:
 
 Program against code. The message is for people and may change its wording. Writing to us about a failed request? Quote the correlation_id. It’s how we find that one request, and nothing else.
 
-StatusUsually means401No token, a wrong one, or one that’s revoked or expired403The token lacks a scope (details names it), or a fresh sign-in is needed404Nothing with that id in your record, and that includes anything that’s someone else’s429Rate limit reached. See Retry-After
+StatusUsually means401No key, a wrong one, or one that’s removed or expired403The key lacks a scope (details names it), or a fresh sign-in is needed404Nothing with that id in your record, and that includes anything that’s someone else’s429Rate limit reached. See Retry-After
 
 The full list of codes is in the OpenAPI file.
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
 ## The Rent Party API
 
-[https://rentparty-docs.aoneahsan.com/developers/api](https://rentparty-docs.aoneahsan.com/developers/api)
+[https://rentparty-docs.aoneahsan.com/developers/api/](https://rentparty-docs.aoneahsan.com/developers/api/)
 
 The Rent Party REST API. Its base address, what it reads, cursor pagination at 20 rows by default and 50 at most, and the OpenAPI file that describes every route and field.
 
@@ -2483,7 +2479,7 @@ The Rent Party API is a REST API at one address. It reads your own records, and 
 
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1
 
-The v1 on the end is the API’s version. Every request needs a token or a connected app. See Access tokens.
+The v1 on the end is the API’s version. Every request needs an access key or a connected app. See Access keys.
 
 curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
@@ -2511,7 +2507,7 @@ Four parts of the file answer most questions:
 
 - components.schemas: every field an answer can carry, with its type. A field that isn’t there is never sent.
 
-- components.securitySchemes: the two ways in, a bearer token and OAuth.
+- components.securitySchemes: the two ways in: an access key sent as a bearer token, and OAuth.
 
 - The error responses: every code the error shape can carry, route by route.
 
@@ -2529,13 +2525,13 @@ A cursor is a bookmark, not a page number. Finish a game while your script is ha
 
 ### What about limits and errors?​
 
-They’re the same on every route, and they live on the Access tokens page.
+They’re the same on every route, and they live on the Access keys page.
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
 ## Connect an AI assistant (MCP)
 
-[https://rentparty-docs.aoneahsan.com/developers/mcp](https://rentparty-docs.aoneahsan.com/developers/mcp)
+[https://rentparty-docs.aoneahsan.com/developers/mcp/](https://rentparty-docs.aoneahsan.com/developers/mcp/)
 
 Connect Claude, ChatGPT, Claude Code or Cursor to your Rent Party records through the MCP server. The address, what the consent page asks, how removing a saved game is confirmed, and how to disconnect.
 
@@ -2547,7 +2543,7 @@ The Rent Party MCP server lets an AI assistant read your records when you ask. �
 
 https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/mcp
 
-It’s also under Settings → Other apps → Connect an AI assistant, with a copy button. You never paste a token into an assistant. It finds Rent Party’s sign-in from this address and sends you there.
+It’s also under Settings → Other apps → Connect an AI assistant, with a copy button. You never paste a key into an assistant. It finds Rent Party’s sign-in from this address and sends you there.
 
 ### How do you connect each assistant?​
 
@@ -2621,18 +2617,18 @@ Without the remove permission ticked on the consent page, the assistant can’t 
 
 ### How do you disconnect an assistant?​
 
-Open Settings → Other apps → Connected apps and choose Revoke on its row. Its access ends on the next request it makes. The list shows each app’s permissions, when it connected and when it was last used, and a new one appears the moment you approve it. Rent Party also emails you whenever an app connects.
+Open Settings → Other apps → Connected apps and choose Remove on its row. Its access ends on the next request it makes. The list shows each app’s permissions, when it connected and when it was last used, and a new one appears the moment you approve it. Rent Party also emails you whenever an app connects.
 
 ### Why isn’t it working?​
 
-You seeWhat to doThe assistant wants you to sign in againIts sign-in ran out. Sign in to Rent Party again from the assistant.It says it’s missing a permissionIt wasn’t given that one. Disconnect, reconnect, and tick it on the consent page.Rent Party is gone from its tools, or every call failsIt was revoked. Check Connected apps, then reconnect if you want it back.A saved game it said it would clear is still thereIt wasn’t confirmed in Rent Party within 10 minutes. Ask again.You want to know what it’s been up toConnected apps shows when each app was last used.
+You seeWhat to doThe assistant wants you to sign in againIts sign-in ran out. Sign in to Rent Party again from the assistant.It says it’s missing a permissionIt wasn’t given that one. Disconnect, reconnect, and tick it on the consent page.Rent Party is gone from its tools, or every call failsIt was removed. Check Connected apps, then reconnect if you want it back.A saved game it said it would clear is still thereIt wasn’t confirmed in Rent Party within 10 minutes. Ask again.You want to know what it’s been up toConnected apps shows when each app was last used.
 
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
 ## Webhooks
 
-[https://rentparty-docs.aoneahsan.com/developers/webhooks](https://rentparty-docs.aoneahsan.com/developers/webhooks)
+[https://rentparty-docs.aoneahsan.com/developers/webhooks/](https://rentparty-docs.aoneahsan.com/developers/webhooks/)
 
 Rent Party webhooks tell your own server when a game finishes, a badge is earned or a saved game comes and goes. Signed with Standard Webhooks, retried for just over a day, with checking code for Node, Python and PHP.
 
@@ -2642,7 +2638,7 @@ A webhook is a signed POST from Rent Party to an address you own, sent the momen
 
 ### Which events are there?​
 
-EventSent whengame.finishedA game you played in endsachievement.earnedYou earn a badgesaved_game.createdA game is saved to your accountsaved_game.deletedOne of your saved games is removedwebhook.testYou press Send test event
+EventSent whengame.finishedA game you played in endsachievement.earnedYou earn a badgesaved_game.createdA game is saved to your accountsaved_game.deletedOne of your saved games is removedwebhook.testYou press Send a test event
 
 Each event’s full payload is in the OpenAPI file. This page doesn’t copy it, so it can’t fall behind.
 
@@ -2660,7 +2656,7 @@ Rent Party follows the Standard Webhooks spec. Every request has three headers:
 
 HeaderHoldswebhook-idThe event’s id. It stays the same on every retry, so use it to skip a repeatwebhook-timestampWhen it was sent, in seconds since 1970webhook-signaturev1, and a base64 HMAC-SHA256 signature. There can be more than one, separated by spaces
 
-The signing secret starts whsec_. You can see it again under the same 10-minute rule as a token. Rotate issues a new secret and signs with both for 24 hours, so a receiver that accepts either keeps working while you swap it in.
+The signing secret starts whsec_. You can see it again under the same 10-minute rule as an access key. Replace the secret issues a new one and signs with both for 24 hours, so a receiver that accepts either keeps working while you swap it in.
 
 ### How do you check a request?​
 
@@ -2728,34 +2724,32 @@ Any 2xx counts as delivered. Anything else, whether another status, a timeout or
 
 AttemptSent1Right away25 seconds later35 minutes later430 minutes later52 hours later65 hours later710 hours later810 hours later
 
-Three things switch an address off:
+Two things switch an address off:
 
 - 410 Gone, at once. Answer with it when you’ve retired the address on purpose.
 
-- All eight attempts missing for one event.
-
 - 5 days of missed deliveries in a row on the address.
 
-When an address is switched off, Rent Party emails you its last error and a link to switch it back on.
+A delivery that misses all eight attempts shows Gave up in the log, and the address stays on. Nothing is sent to an address while it’s off, and events from that time aren’t kept for it. When an address is switched off, Rent Party emails you its last error and a link to turn it back on.
 
-### How do you test and replay?​
+### How do you test, send again and pause?​
 
-- Send test event sends webhook.test to the address now.
+- Send a test event sends webhook.test to the address now, up to 10 times an hour.
 
-- The delivery log on each address lists every attempt: status, attempt number, response code, how long it took and when the next retry is due. It updates as deliveries happen, no reload needed.
+- Recent calls on each address lists its latest deliveries: the event, the result, which attempt it’s on, your server’s answer, how long it took, when it went out and when the next try is due. It updates as deliveries happen, no reload needed.
 
-- Replay sends one delivery again, with the same webhook-id. Back from an outage? Replay every missed delivery since a time you choose, up to 1,000 at once.
+- Send again sends one delivery again, with the same webhook-id, whether it was delivered, failed or gave up. It works 30 times an hour.
 
-- Pause holds sends to an address until you resume it.
+- Pause stops sends to an address until you choose Turn back on. Events from while it’s paused aren’t kept for it. Deliveries that were already waiting go out when you turn it back on, unless they’re more than 30 days old.
 
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
 ## Two-step sign-in
 
-[https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in](https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in)
+[https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in/](https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in/)
 
-Turn on two-step sign-in for your Rent Party account with an authenticator app, keep your recovery codes safe, choose whether to remember a browser for 7 days, and what to do if you lose your phone.
+Turn on two-step sign-in for your Rent Party account with an authenticator app, keep your recovery codes safe, choose whether to trust a browser for 7 days, and what to do if you lose your phone.
 
 On this page
 Two-step sign-in
@@ -2779,19 +2773,19 @@ Turning it on shows 10 recovery codes, once. They’re your spare key for the da
 
 - Make new codes replaces the whole set, and the old ones stop working. It asks for a current code first.
 
-### What does “Remember this browser” do?​
+### What does “Trust this browser” do?​
 
-After you enter a code, the sign-in screen offers Remember this browser for 7 days. It starts unticked, and it stays that way unless you tick it.
+After you enter a code, the sign-in screen offers Trust this browser for 7 days. It starts unticked, and it stays that way unless you tick it.
 
 You leave itNext time you sign inUntickedRent Party asks for a code again.TickedThis browser on this device skips the code for 7 days. Any other browser or device still asks.
 
-Signing out ends it for that browser. Settings → Security → Trusted browsers lists every remembered browser, when it was remembered and when that runs out. Forget ends one, Forget all ends every one, and turning two-step off forgets them all.
+Signing out ends it for that browser. Settings → Security → Trusted browsers lists every trusted browser, when it was trusted and when that runs out. Forget ends one, Forget all ends every one, and turning two-step off forgets them all.
 
-A remembered browser still asks for a code to show an access token or a webhook secret, to change two-step sign-in itself, and to open the admin screens.
+A trusted browser still asks for a code to show an access key or a webhook secret, to change two-step sign-in itself, and to open the admin screens.
 
 ### Where else does it ask for a code?​
 
-- Showing a token or a secret again. See Access tokens.
+- Showing a key or a secret again. See Access keys.
 
 - Approving a new app or AI assistant on the consent page. See AI assistants.
 
@@ -2803,13 +2797,13 @@ Write to us from Help. Before switching two-step off on an account, the team che
 
 ### Do admins have to use it?​
 
-Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a remembered browser doesn’t count there.
+Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a trusted browser doesn’t count there.
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
 ## Developer changelog
 
-[https://rentparty-docs.aoneahsan.com/developers/changelog](https://rentparty-docs.aoneahsan.com/developers/changelog)
+[https://rentparty-docs.aoneahsan.com/developers/changelog/](https://rentparty-docs.aoneahsan.com/developers/changelog/)
 
 Every change to the Rent Party API, the MCP server and webhooks, newest first.
 
@@ -2821,14 +2815,14 @@ Changes to the docs themselves are on What’s new.
 
 ### 19 November 2026​
 
-- Access tokens under Settings → Other apps, the /v1 API with its OpenAPI file, the MCP server for AI assistants, webhooks for finished games, badges and saved games, and two-step sign-in under Settings → Security.
+- Access keys under Settings → Other apps, the /v1 API with its OpenAPI file, the MCP server for AI assistants, webhooks for finished games, badges and saved games, and two-step sign-in under Settings → Security.
 
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 5, 2026
 
 ## More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem](https://rentparty-docs.aoneahsan.com/ecosystem)
+[https://rentparty-docs.aoneahsan.com/ecosystem/](https://rentparty-docs.aoneahsan.com/ecosystem/)
 
 The other games, apps and tools from the Zaions team, seen from the Rent Party table.
 
@@ -2851,7 +2845,7 @@ Keep the people you choose close between game nights, without a phone numberVisi
 
 ## AchatAI · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/achat](https://rentparty-docs.aoneahsan.com/ecosystem/achat)
+[https://rentparty-docs.aoneahsan.com/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ecosystem/achat/)
 
 Keep the people you choose close between game nights, without a phone number.
 
@@ -2874,7 +2868,7 @@ Last updated on Nov 27, 2026
 
 ## CallVault · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/callvault](https://rentparty-docs.aoneahsan.com/ecosystem/callvault)
+[https://rentparty-docs.aoneahsan.com/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ecosystem/callvault/)
 
 A call you want to keep is yours to find and replay on your phone.
 
@@ -2897,7 +2891,7 @@ Last updated on Nov 27, 2026
 
 ## Capacitor Auth Manager · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager)
+[https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/)
 
 One Google sign-in path across the screens a game might travel between.
 
@@ -2920,7 +2914,7 @@ Last updated on Nov 27, 2026
 
 ## ClearHire · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/clearhire](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire)
+[https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/)
 
 Give a job search its own clear record and a resume built from it.
 
@@ -2943,7 +2937,7 @@ Last updated on Nov 27, 2026
 
 ## Eat This · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/eatthis](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis)
+[https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/)
 
 Pick a meal by what it gives you, or by the time of day.
 
@@ -2966,7 +2960,7 @@ Last updated on Nov 27, 2026
 
 ## Empora · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/empora](https://rentparty-docs.aoneahsan.com/ecosystem/empora)
+[https://rentparty-docs.aoneahsan.com/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ecosystem/empora/)
 
 A shop owner chooses the WooCommerce modules they need.
 
@@ -2989,7 +2983,7 @@ Last updated on Nov 27, 2026
 
 ## HabitForge · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/habitforge](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge)
+[https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/)
 
 Watch a routine take shape as a rope, check-in by check-in.
 
@@ -3012,7 +3006,7 @@ Last updated on Nov 27, 2026
 
 ## LabFlow · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/labflow](https://rentparty-docs.aoneahsan.com/ecosystem/labflow)
+[https://rentparty-docs.aoneahsan.com/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/ecosystem/labflow/)
 
 Follow a diagnostic sample from order to validated result.
 
@@ -3035,7 +3029,7 @@ Last updated on Nov 27, 2026
 
 ## LifeWell · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/lifewell](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell)
+[https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/)
 
 Keep a record of sleep, water and the rest of the daily routine.
 
@@ -3058,7 +3052,7 @@ Last updated on Nov 27, 2026
 
 ## linux-cleanup · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup)
+[https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/)
 
 Inspect a cleanup list before any Linux file is removed.
 
@@ -3081,7 +3075,7 @@ Last updated on Nov 27, 2026
 
 ## macleanup · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/macleanup](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup)
+[https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/)
 
 See the dry run while personal folders stay protected.
 
@@ -3104,7 +3098,7 @@ Last updated on Nov 27, 2026
 
 ## Native Update · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/native-update](https://rentparty-docs.aoneahsan.com/ecosystem/native-update)
+[https://rentparty-docs.aoneahsan.com/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/)
 
 Send a Capacitor bundle update while a store release takes its own time.
 
@@ -3127,7 +3121,7 @@ Last updated on Nov 27, 2026
 
 ## NetCage · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/netcage](https://rentparty-docs.aoneahsan.com/ecosystem/netcage)
+[https://rentparty-docs.aoneahsan.com/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/)
 
 Set one Android app offline without taking the whole phone offline.
 
@@ -3150,7 +3144,7 @@ Last updated on Nov 27, 2026
 
 ## PregnancyPal · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal)
+[https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/)
 
 Keep week-by-week notes together for the next appointment.
 
@@ -3173,7 +3167,7 @@ Last updated on Nov 27, 2026
 
 ## SMS App · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/smsapp](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp)
+[https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/)
 
 Send a planned batch from the Android device you control.
 
@@ -3196,7 +3190,7 @@ Last updated on Nov 27, 2026
 
 ## Strata Storage · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage)
+[https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/)
 
 Give web and native saves one storage interface.
 
@@ -3219,7 +3213,7 @@ Last updated on Nov 27, 2026
 
 ## Tilawah · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/tilawah](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah)
+[https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/)
 
 Move through recorded lessons at your pace, with live recitation available.
 
@@ -3242,7 +3236,7 @@ Last updated on Nov 27, 2026
 
 ## Trizlink · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/trizlink](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink)
+[https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/)
 
 Give one short link a place to lead and a way to see its clicks.
 
@@ -3265,7 +3259,7 @@ Last updated on Nov 27, 2026
 
 ## Video Controls Plus · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus](https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus)
+[https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/)
 
 Take a video at your own pace, even one frame at a time.
 
@@ -3288,7 +3282,7 @@ Last updated on Nov 27, 2026
 
 ## Waylock · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/waylock](https://rentparty-docs.aoneahsan.com/ecosystem/waylock)
+[https://rentparty-docs.aoneahsan.com/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ecosystem/waylock/)
 
 Keep chosen stops in place while the rest of a driving route changes.
 
@@ -3311,7 +3305,7 @@ Last updated on Nov 27, 2026
 
 ## windowsweep · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep)
+[https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/)
 
 Name every Windows cleanup path before deciding what leaves.
 
@@ -3334,7 +3328,7 @@ Last updated on Nov 27, 2026
 
 ## ZTools · More from Zaions
 
-[https://rentparty-docs.aoneahsan.com/ecosystem/ztools](https://rentparty-docs.aoneahsan.com/ecosystem/ztools)
+[https://rentparty-docs.aoneahsan.com/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/)
 
 Reach a browser-local utility without sending the input away.
 
@@ -3357,7 +3351,7 @@ Last updated on Nov 27, 2026
 
 ## What’s new in the Rent Party docs
 
-[https://rentparty-docs.aoneahsan.com/blog](https://rentparty-docs.aoneahsan.com/blog)
+[https://rentparty-docs.aoneahsan.com/blog/](https://rentparty-docs.aoneahsan.com/blog/)
 
 Changes to the Rent Party docs, newest first.
 
@@ -3370,7 +3364,7 @@ Read more
 
 ## Table records, coins, Online now and Community
 
-[https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community](https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community)
+[https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/](https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/)
 
 Five new pages in the Rent Party docs, for table records, Online now and matches, reputation and streaks, coins and the community feed, plus the 2-minute offline rule for live games.
 
@@ -3394,7 +3388,7 @@ Online play now explains the 2-minute offline rule for live games.
 
 ## The Rent Party docs are here
 
-[https://rentparty-docs.aoneahsan.com/blog/rent-party-docs-are-here](https://rentparty-docs.aoneahsan.com/blog/rent-party-docs-are-here)
+[https://rentparty-docs.aoneahsan.com/blog/rent-party-docs-are-here/](https://rentparty-docs.aoneahsan.com/blog/rent-party-docs-are-here/)
 
 The rules, online play, your account, plans and help for Rent Party, in one place, with search on every page.
 

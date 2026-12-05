@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <atom:link href="https://rentparty-docs.aoneahsan.com/ru/feed.xml" rel="self" type="application/rss+xml"/>
-        <title>Rent Party docs: what’s new</title>
+        <title>Что нового в справке Rent Party</title>
         <link>https://rentparty-docs.aoneahsan.com/ru/blog/</link>
-        <description>Changes to the Rent Party docs, newest first.</description>
+        <description>Изменения справки Rent Party, начиная с последних.</description>
         <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ru</language>
-        <copyright>Made by the Rent Party team.</copyright>
+        <copyright>создано с любовью командой Zaions</copyright>
         <item>
             <title><![CDATA[Записи настольных партий, монеты, игроки онлайн и сообщество]]></title>
             <link>https://rentparty-docs.aoneahsan.com/ru/blog/table-records-coins-and-community/</link>
@@ -19,7 +19,7 @@
             <content:encoded><![CDATA[<p>Пять новых страниц рассказывают о записях настольных партий, игроках онлайн и подборе соперников, репутации и сериях, монетах и ленте сообщества.</p>
 <!-- -->
 <ul>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/table-records/">Записи настольных партий</a>: сохраняйте участки, деньги и карточки физической партии между встречами, делитесь записью с друзьями и переносите её в игру.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/table-records/">Записи настольных партий</a>: сохраняйте собственность, баксы и содержимое коробки настольной партии между вечерами, делитесь записью с друзьями и переносите её в онлайн-игру.</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/online-now/">Игроки онлайн и партии</a>: смотрите, кто сейчас играет, скрывайте своё присутствие, приглашайте друга или ищите соперника близкого уровня.</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/reputation/">Репутация и серии</a>: узнайте, из чего складывается счёт, как устроены десять уровней, статус «Новичок» и значки за ежедневные серии.</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/coins/">Монеты</a>: наборы монет на сайте, столы и испытания за монеты, а также переводы друзьям. Монеты используются только внутри игры и не имеют денежной стоимости.</li>
@@ -32,11 +32,11 @@
             <link>https://rentparty-docs.aoneahsan.com/ru/blog/rent-party-docs-are-here/</link>
             <guid>https://rentparty-docs.aoneahsan.com/ru/blog/rent-party-docs-are-here/</guid>
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Правила, онлайн-игра, учётная запись, планы и помощь по Rent Party собраны в одном месте. Поиск доступен на каждой странице.]]></description>
-            <content:encoded><![CDATA[<p>Правила, онлайн-игра, учётная запись, планы и помощь по Rent Party теперь собраны в одном месте. Поиск доступен на каждой странице.</p>
+            <description><![CDATA[Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party собраны в одном месте. Поиск доступен на каждой странице.]]></description>
+            <content:encoded><![CDATA[<p>Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party теперь собраны в одном месте. Поиск доступен на каждой странице.</p>
 <!-- -->
-<p>Тексты опираются на саму игру: <a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/">правила</a> соответствуют странице <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">«Как играть»</a>, а раздел <a class="" href="https://rentparty-docs.aoneahsan.com/ru/help/">«Помощь и вопросы»</a> — странице <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">«Помощь»</a>. Здесь всё разложено по темам, чтобы нужное правило было проще найти.</p>
-<p>Впервые здесь? Начните с <a class="" href="https://rentparty-docs.aoneahsan.com/ru/">первого знакомства</a>. Предпочитаете разбираться за партией? <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">Потренируйтесь с персонажем CPU</a>.</p>]]></content:encoded>
+<p>Тексты опираются на саму игру: <a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/">правила</a> соответствуют странице <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">«Правила игры»</a>, а раздел <a class="" href="https://rentparty-docs.aoneahsan.com/ru/help/">«Помощь и вопросы»</a> — странице <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">«Помощь»</a>. Здесь всё разложено по темам, чтобы нужное правило было проще найти.</p>
+<p>Впервые здесь? Начните с <a class="" href="https://rentparty-docs.aoneahsan.com/ru/">первого знакомства</a>. Предпочитаете разбираться за партией? <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">Потренируйтесь против компьютерного соперника</a>.</p>]]></content:encoded>
         </item>
     </channel>
 </rss>

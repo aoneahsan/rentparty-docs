@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>Rent Party docs: what’s new</title>
+        <title>Rent Partyドキュメントの新着情報</title>
         <link>https://rentparty-docs.aoneahsan.com/ja/blog/</link>
-        <description>Changes to the Rent Party docs, newest first.</description>
+        <description>Rent Partyドキュメントの変更を新しい順に掲載します。</description>
         <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
-        <copyright>Made by the Rent Party team.</copyright>
+        <copyright>Zaionsチームが心を込めて開発しました</copyright>
         <item>
             <title><![CDATA[テーブルの記録、コイン、オンライン中、コミュニティ]]></title>
             <link>https://rentparty-docs.aoneahsan.com/ja/blog/table-records-coins-and-community/</link>
@@ -18,10 +18,10 @@
             <content:encoded><![CDATA[<p>Rent Partyの新しい機能を説明する5ページを追加しました。テーブルの記録、オンライン中のプレイヤーと対戦、評判と連続記録、コイン、コミュニティ投稿です。</p>
 <!-- -->
 <ul>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/table-records/">テーブルの記録</a>：実物のボードで遊んだ権利書、bucks、箱の中身を次のゲーム会まで残し、フレンドと共有してオンラインへ移せます。</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-now/">オンライン中のプレイヤーと対戦</a>：今いる人を見つけ、自分を隠し、フレンドに対戦を申し込むか近いレベルの相手を探せます。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/table-records/">テーブルの記録</a>：実物のボードで遊んだ権利書、バックス、箱の中身を次のゲーム会まで残し、友達と共有してオンラインに移せます。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-now/">オンライン中のプレイヤーと対戦</a>：今いる人を見つけ、自分を隠し、友達に対戦を申し込むか近いレベルの相手を探せます。</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/reputation/">評判と連続記録</a>：スコアの内訳、10段階のレベル、「新人」の表示、毎日の連続記録バッジを説明します。</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/coins/">コイン</a>：ウェブサイトでのコインパック、コインテーブルと対戦、送金について。コインはアプリ内だけで使え、現金価値はありません。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/coins/">コイン</a>：ウェブサイトでのコインパック、コインのテーブルと対戦、送金について。コインはアプリ内だけで使え、現金価値はありません。</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/community/">コミュニティ</a>：投稿、公開範囲、いいね、コメント、通報とブロックを説明します。</li>
 </ul>
 <p><a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-play/#offline">オンライン対戦</a>には、ライブゲームでの2分間のオフラインルールも加えました。</p>]]></content:encoded>

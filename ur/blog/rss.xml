@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>Rent Party docs: what’s new</title>
+        <title>Rent Party کی رہنمائی میں نیا کیا ہے</title>
         <link>https://rentparty-docs.aoneahsan.com/ur/blog/</link>
-        <description>Changes to the Rent Party docs, newest first.</description>
+        <description>Rent Party کی رہنمائی میں تبدیلیاں، نئی پہلے۔</description>
         <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ur</language>
-        <copyright>Made by the Rent Party team.</copyright>
+        <copyright>Zaions ٹیم نے محبت سے بنایا</copyright>
         <item>
             <title><![CDATA[میز کے ریکارڈ، سکے، آن لائن دوست اور کمیونٹی]]></title>
             <link>https://rentparty-docs.aoneahsan.com/ur/blog/table-records-coins-and-community/</link>
@@ -21,7 +21,7 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ur/table-records/">میز کے ریکارڈ</a>: حقیقی بورڈ والے کھیل کی دستاویزات، کھیل کے پیسے اور ڈبہ اگلی رات تک محفوظ رکھیں، دوستوں سے بانٹیں اور آن لائن لائیں۔</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ur/online-now/">آن لائن دوست اور مقابلے</a>: دیکھیں کون موجود ہے، خود کو چھپائیں، دوست کو چیلنج دیں یا اپنے درجے کے کسی کھلاڑی سے مقابلہ ڈھونڈیں۔</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ur/reputation/">درجہ اور سلسلہ</a>: اسکور میں کیا شمار ہوتا ہے، 10 درجے، ’’نیا‘‘ اور روزانہ کے سلسلے کے بیجز۔</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ur/coins/">سکے</a>: ویب سائٹ پر سکوں کے پیک، سکوں والی میزیں، چیلنج اور دوستوں کو سکے بھیجنا۔ سکے صرف گیم میں کام آتے ہیں؛ ان کی نقد قیمت نہیں۔</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ur/coins/">سکے</a>: ویب سائٹ پر سکوں کے پیک، سکوں کی میزیں، چیلنج اور دوستوں کو سکے بھیجنا۔ سکے صرف گیم میں کام آتے ہیں؛ ان کی نقد قیمت نہیں۔</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ur/community/">کمیونٹی</a>: پوسٹس، انہیں کون دیکھ سکتا ہے، پسند، تبصرے، رپورٹ اور بلاک۔</li>
 </ul>
 <p><a class="" href="https://rentparty-docs.aoneahsan.com/ur/online-play/#offline">آن لائن کھیل</a> میں اب براہِ راست کھیل کے لیے 2 منٹ آف لائن رہنے کا قاعدہ بھی ہے۔</p>]]></content:encoded>

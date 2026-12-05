@@ -1,102 +1,102 @@
 # Rent Party
 
-> ما هي Rent Party، وطرق اللعب الثلاث، وكيف تبدأ لعبتك الأولى بحساب أو دونه.
+> ما هو Rent Party، وطرق اللعب الثلاث، وكيف تبدأ لعبتك الأولى بحساب أو دونه.
 
 ## Rent Party
 
-- [ابدأ مع Rent Party](https://rentparty-docs.aoneahsan.com/ar/): ما هي Rent Party، وطرق اللعب الثلاث، وكيف تبدأ لعبتك الأولى بحساب أو دونه.
-- [جولات الصفحات والدليل المصور](https://rentparty-docs.aoneahsan.com/ar/tours-and-walkthrough): طريقتان للتعرف على Rent Party: جولة في الصفحة التي تراها من زر الترويسة، ودليل «كيف تعمل Rent Party» في ست شاشات لليلة لعب واحدة.
-- [تعلّم اللعبة](https://rentparty-docs.aoneahsan.com/ar/learn-the-game): تشرح لك «تعلّم اللعبة» شاشة Rent Party الحقيقية على طاولة تجريبية، ويمر بك مرشد على أدواتها في 16 خطوة، ثم يقودك إلى لعبة تدريب ضد الحاسوب.
-- [اللعب عبر الإنترنت](https://rentparty-docs.aoneahsan.com/ar/online-play): دليل اللعب عبر الإنترنت في Rent Party، من الغرف المباشرة والألعاب الممتدة لأيام إلى الدعوات والمؤقتات والمزايدات المختومة والتصويت والمشاهدة والدردشة والصوت والتبادل والألعاب المصنفة.
-- [المتصلون الآن والمواجهات](https://rentparty-docs.aoneahsan.com/ar/online-now): من الموجود في Rent Party الآن، وإخفاء نفسك من القائمة، وتحدي صديق في لعبة ودية أو تحدي عملات، ودعوة شخص إلى غرفتك، والعثور على خصم من مستوى سمعة قريب.
-- [السمعة وسلاسل الاستمرار](https://rentparty-docs.aoneahsan.com/ar/reputation): كيف تعمل السمعة في Rent Party، وما تحتسبه الدرجة، والمستويات العشرة، ووسم «جديد»، وسلسلة الحضور اليومي، وشارات 7 و30 يومًا متتاليًا.
-- [سجلات الطاولة](https://rentparty-docs.aoneahsan.com/ar/table-records): احتفظ بلعبة Rent Party على لوح حقيقي بين الليالي. سجّل الملكيات والأموال وما في الصندوق، وراجع سجل التعديلات وشارك السجل مع الأصدقاء وانقل اللعبة إلى الإنترنت كلعبة ودية.
-- [إعادات اللعب](https://rentparty-docs.aoneahsan.com/ar/replays): لكل لعبة Rent Party منتهية إعادة لعب. أين تفتحها، وماذا تعرض، وأدوات التحكم بها، ومدة الاحتفاظ بإعادة اللعب عبر الإنترنت.
-- [العملات: الحزم والطاولات وإرسال العملات](https://rentparty-docs.aoneahsan.com/ar/coins): مصادر العملات في Rent Party وحزمها على الموقع وطاولات العملات وتسوية رسومها وتحديات الأصدقاء وإرسال العملات إلى لاعب آخر.
-- [ألواح المدن](https://rentparty-docs.aoneahsan.com/ar/city-boards): خذ طاولتك إلى مدينة جديدة. تحمل شوارعها وبطاقاتها أسماء محلية، وتبقى القواعد كما هي. العملات تشتري المظهر، لا الحظ.
-- [حسابك](https://rentparty-docs.aoneahsan.com/ar/account): تسجيل الدخول إلى Rent Party بحساب Google، وإعداد اسمك وقطعتك، وملفك الشخصي ولوحة الصدارة، وصندوق الوارد والإشعارات، وتنزيل بياناتك، والحظر والإبلاغ، وحذف الحساب.
-- [المجتمع](https://rentparty-docs.aoneahsan.com/ar/community): خلاصة مجتمع Rent Party: كتابة منشور وتحديد من يراه والإعجابات والتعليقات والإبلاغ عن منشور أو تعليق وحظر شخص، ولماذا قد يُرفض منشور.
-- [الخطط والأسعار](https://rentparty-docs.aoneahsan.com/ar/plans-and-pricing): Rent Party مجانية للعب من البداية إلى النهاية. ما تضيفه خطتا Pro وFamily، وكيف تشتري خطة، ومتى تبدأ وتنتهي، وكيف تكسب Pro بدعوات الأصدقاء.
-- [ميزات الذكاء الاصطناعي والصوت](https://rentparty-docs.aoneahsan.com/ar/ai-features): مساعد Rent Party وملخصات الألعاب وقراءة التبادل وحديث الطاولة والتسجيلات الصوتية: مكان كل ميزة، وما ترسله، ومستويات الذكاء الاصطناعي وحدود الاستخدام، وطريقة كتم شخصيات CPU، وما يحدث عند توقف الذكاء الاصطناعي مؤقتًا.
-- [حان وقت إصدار جديد](https://rentparty-docs.aoneahsan.com/ar/new-versions): حدّث الآن، أو ستذكرك Rent Party في المرة التالية التي تفتحها فيها. ألعابك محفوظة وستكمل من حيث توقفت.
-- [المساعدة والأسئلة الشائعة](https://rentparty-docs.aoneahsan.com/ar/help): إجابات عن تسجيل الدخول ومكان حفظ الألعاب وتغيير الجهاز والألعاب المتوقفة وشراء خطة وتنبيهات الدور وحذف الحساب والإبلاغ عن شخص، وكيف تصل إلى فريق Rent Party.
-- [الخصوصية والشروط](https://rentparty-docs.aoneahsan.com/ar/privacy-and-terms): ملخص لما تغطيه صفحات الخصوصية والشروط والأذونات وحذف الحساب في Rent Party، مع رابط لكل صفحة. تسري الصفحات الموجودة داخل اللعبة نفسها.
-- [من بنى Rent Party؟](https://rentparty-docs.aoneahsan.com/ar/about-developer): بنى Ahsan Mahmood وفريق Zaions لعبة Rent Party لأمسيات الأسرة والأصدقاء.
-- [احصل على Rent Party](https://rentparty-docs.aoneahsan.com/ar/apps): كل مكان صدرت فيه Rent Party: لعبة المتصفح، وتطبيق Android على Google Play، وهذه الأدلة.
+- [ابدأ مع Rent Party](https://rentparty-docs.aoneahsan.com/ar/): ما هو Rent Party، وطرق اللعب الثلاث، وكيف تبدأ لعبتك الأولى بحساب أو دونه.
+- [جولات الصفحات والدليل المصور](https://rentparty-docs.aoneahsan.com/ar/tours-and-walkthrough/): طريقتان للتعرف على Rent Party: جولة في الصفحة التي تراها من زر الترويسة، ودليل «كيف يعمل Rent Party» في ست شاشات لليلة لعب واحدة.
+- [تعلّم اللعبة](https://rentparty-docs.aoneahsan.com/ar/learn-the-game/): تشرح لك «تعلّم اللعبة» شاشة Rent Party الحقيقية على طاولة تجريبية، ويمر بك مرشد على أدواتها في 16 خطوة، ثم يقودك إلى لعبة تدريبية ضد الكمبيوتر.
+- [اللعب عبر الإنترنت](https://rentparty-docs.aoneahsan.com/ar/online-play/): دليل اللعب عبر الإنترنت في Rent Party، من الغرف المباشرة والألعاب الممتدة لأيام إلى الدعوات والمؤقتات والمزايدات السرية والتصويت والمشاهدة والدردشة والصوت والمبادلة والألعاب المصنفة.
+- [المتصلون الآن والمواجهات](https://rentparty-docs.aoneahsan.com/ar/online-now/): من الموجود في Rent Party الآن، وإخفاء نفسك من القائمة، وتحدي صديق في لعبة ودية أو تحدي عملات، ودعوة شخص إلى غرفتك، والعثور على خصم من مستوى سمعة قريب.
+- [السمعة وسلاسل الاستمرار](https://rentparty-docs.aoneahsan.com/ar/reputation/): كيف تعمل السمعة في Rent Party، وما تحتسبه الدرجة، والمستويات العشرة، ووسم «جديد»، وسلسلة الحضور اليومي، وشارات 7 و30 يومًا متتاليًا.
+- [سجلات الطاولات](https://rentparty-docs.aoneahsan.com/ar/table-records/): احتفظ بلعبة Rent Party على لوحة حقيقية بين الليالي. سجّل الصكوك والأموال وما في الصندوق، وراجع سجل التعديلات وشارك السجل مع الأصدقاء وانقل اللعبة إلى الإنترنت كلعبة ودية.
+- [إعادات اللعب](https://rentparty-docs.aoneahsan.com/ar/replays/): لكل لعبة Rent Party منتهية إعادة لعب. أين تفتحها، وماذا تعرض، وأدوات التحكم بها، ومدة الاحتفاظ بإعادة اللعب عبر الإنترنت.
+- [العملات: الحزم والطاولات وإرسال العملات](https://rentparty-docs.aoneahsan.com/ar/coins/): مصادر العملات في Rent Party وحزمها على الموقع وطاولات العملات وتسوية رسومها وتحديات الأصدقاء وإرسال العملات إلى لاعب آخر.
+- [لوحات المدن](https://rentparty-docs.aoneahsan.com/ar/city-boards/): خذ طاولتك إلى مدينة جديدة. تحمل شوارعها وبطاقاتها أسماء محلية، وتبقى القواعد كما هي. العملات تشتري المظهر، لا الحظ.
+- [حسابك](https://rentparty-docs.aoneahsan.com/ar/account/): تسجيل الدخول إلى Rent Party بحساب Google، وإعداد اسمك وقطعتك، وملفك الشخصي ولوحة الصدارة، وصندوق الوارد والإشعارات، وتنزيل بياناتك، والحظر والإبلاغ، وحذف الحساب.
+- [المجتمع](https://rentparty-docs.aoneahsan.com/ar/community/): خلاصة مجتمع Rent Party: كتابة منشور وتحديد من يراه والإعجابات والتعليقات والإبلاغ عن منشور أو تعليق وحظر شخص، ولماذا قد يُرفض منشور.
+- [الخطط والأسعار](https://rentparty-docs.aoneahsan.com/ar/plans-and-pricing/): Rent Party مجاني للعب من البداية إلى النهاية. ما تضيفه خطتا Pro وFamily، وكيف تشتري خطة، ومتى تبدأ وتنتهي، وكيف تكسب Pro بدعوات الأصدقاء.
+- [ميزات الذكاء الاصطناعي والصوت](https://rentparty-docs.aoneahsan.com/ar/ai-features/): مساعد Rent Party وملخصات الألعاب وقراءة المبادلة وحديث الطاولة والتسجيلات الصوتية: مكان كل ميزة، وما ترسله، ومستويات الذكاء الاصطناعي وحدود الاستخدام، وطريقة كتم شخصيات الكمبيوتر، وما يحدث عند توقف الذكاء الاصطناعي مؤقتًا.
+- [حان وقت الإصدار الجديد](https://rentparty-docs.aoneahsan.com/ar/new-versions/): حدّث الآن، وإلا فسيطلب منك Rent Party التحديث في المرة التالية التي تفتحه فيها. ألعابك محفوظة، وستعود إلى الموضع الذي توقفت عنده.
+- [المساعدة والأسئلة الشائعة](https://rentparty-docs.aoneahsan.com/ar/help/): إجابات عن تسجيل الدخول ومكان حفظ الألعاب وتغيير الجهاز والألعاب المتوقفة وشراء خطة وتنبيهات الدور وحذف الحساب والإبلاغ عن شخص، وكيف تصل إلى فريق Rent Party.
+- [الخصوصية والشروط](https://rentparty-docs.aoneahsan.com/ar/privacy-and-terms/): ملخص لما تغطيه صفحات الخصوصية والشروط والأذونات وحذف الحساب في Rent Party، مع رابط لكل صفحة. تسري الصفحات الموجودة داخل اللعبة نفسها.
+- [من بنى Rent Party؟](https://rentparty-docs.aoneahsan.com/ar/about-developer/): بنى Ahsan Mahmood وفريق Zaions لعبة Rent Party لأمسيات الأسرة والأصدقاء.
+- [احصل على Rent Party](https://rentparty-docs.aoneahsan.com/ar/apps/): كل مكان صدر فيه Rent Party: لعبة المتصفح، وتطبيق Android على Google Play، وهذه الأدلة.
 
 ## طريقة اللعب
 
-- [كيف تلعب Rent Party](https://rentparty-docs.aoneahsan.com/ar/how-to-play): قواعد تداول العقارات المعروفة، تطبقها اللعبة لك. المزادات والإيجار والبناء والرهون والسجن والإفلاس وقواعد الطاولة وشخصيات CPU وإيقاف اللعبة لاستكمالها على مدى أيام.
-- [القواعد](https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules): كيف تسير لعبة Rent Party قاعدةً قاعدة: الأدوار والشراء والمزادات والإيجار والسجن ومجموعتا البطاقات والبناء والتبادل والرهن والإفلاس والفوز.
-- [قواعد الطاولة](https://rentparty-docs.aoneahsan.com/ar/how-to-play/house-rules): مجموعات القواعد الأربع وكل قاعدة يمكنك تفعيلها قبل لعبة Rent Party، من حصالة ساحة المدينة إلى العطاءات المختومة والصفقة السريعة.
-- [إيقاف اللعبة مؤقتًا](https://rentparty-docs.aoneahsan.com/ar/how-to-play/pausing): كيف يعمل الإيقاف المؤقت في Rent Party. تتوقف الألعاب المحلية وضد الحاسوب في أي وقت، وتتوقف ألعاب الإنترنت بموافقة الطاولة كلها، وتنتظر اللعبة المتوقفة مع حفظ كل مقعد.
-- [الشخصيات الحاسوبية](https://rentparty-docs.aoneahsan.com/ar/how-to-play/cpu-characters): خصوم Rent Party الحاسوبيون الستة، من Sunny إلى Pip، والمستوى الأنسب لكل منهم، وكيف تتدرب معهم دون حساب.
-- [مصطلحات Rent Party](https://rentparty-docs.aoneahsan.com/ar/how-to-play/names): معاني مصطلحات Rent Party، من الشوارع وبطاقات الملكية والمحطات إلى Town Square وLucky Break وNeighborhood Mail، وأموال اللعب والعملات وأنواع الدعوات الثلاثة.
+- [كيف تلعب Rent Party](https://rentparty-docs.aoneahsan.com/ar/how-to-play/): القواعد الكلاسيكية لألعاب تجارة العقارات، تطبّقها اللعبة عنك. المزادات والإيجار والبناء والرهون والسجن والإفلاس وقواعد الطاولة وشخصيات الكمبيوتر وإيقاف اللعبة لاستكمالها على مدى أيام.
+- [القواعد](https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/): كيف تسير لعبة Rent Party قاعدةً قاعدة: الأدوار والشراء والمزادات والإيجار والسجن ومجموعتا البطاقات والبناء والمبادلة والرهن والإفلاس والفوز.
+- [قواعد الطاولة](https://rentparty-docs.aoneahsan.com/ar/how-to-play/house-rules/): الإعدادات الجاهزة الأربعة وكل قاعدة يمكنك تفعيلها قبل لعبة Rent Party، من حصالة ساحة البلدة إلى المزايدات السرية والصفقة السريعة.
+- [إيقاف اللعبة مؤقتًا](https://rentparty-docs.aoneahsan.com/ar/how-to-play/pausing/): كيف يعمل الإيقاف المؤقت في Rent Party. تتوقف الألعاب المحلية وضد الكمبيوتر في أي وقت، وتتوقف ألعاب الإنترنت بموافقة الطاولة كلها، وتنتظر اللعبة المتوقفة مع حفظ كل مقعد.
+- [شخصيات الكمبيوتر](https://rentparty-docs.aoneahsan.com/ar/how-to-play/cpu-characters/): خصوم Rent Party الستة الذين يديرهم الكمبيوتر، من Sunny إلى Pip، والمستوى الأنسب لكل منهم، وكيف تتدرب معهم دون حساب.
+- [مصطلحات Rent Party](https://rentparty-docs.aoneahsan.com/ar/how-to-play/names/): معاني مصطلحات Rent Party، من الشوارع والصكوك والمحطات إلى ساحة البلدة و«فرصة سعيدة» و«بريد الحي»، وأموال اللعب والعملات وأنواع الدعوات الثلاثة.
 
 ## الانتقال إلى Rent Party
 
-- [الانتقال إلى Rent Party من لعبة أخرى](https://rentparty-docs.aoneahsan.com/ar/compare): كيف تختلف Rent Party عن إحدى عشرة لعبة أخرى، وما يبقى هناك عندما تجربها، وكيف تبدأ اللعب. كل سعر ومعلومة مؤرخان وموثقان.
-- [الانتقال من Board Game Arena إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/board-game-arena): تضم Board Game Arena مئات الألعاب، بينما تقدم Rent Party لعبة واحدة. متى تكون هذه اللعبة خيارك، وكيف تبدأ لعبة تمتد لأيام، ومعلومات مؤرخة عن كلتيهما.
-- [الانتقال من Business Tour إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/business-tour): تملك Business Tour محرر خرائط، بينما لا تملكه Rent Party بعد. ما الذي ستتركه، وكيف تبدأ اللعب في المتصفح، ومعلومات مؤرخة عن اللعبتين.
-- [الانتقال من Get Rent إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/get-rent): لوح Get Rent هو العالم الحقيقي، ولوح Rent Party طاولة مع الأصدقاء. لعبتان مختلفتان؛ إليك ما يتغير وكيف تبدأ، مع معلومات مؤرخة.
-- [الانتقال من Jackbox Party Pack إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/jackbox-party-packs): حزم Jackbox جولات سريعة على شاشة مشتركة، بينما تقدم Rent Party لعبة طويلة واحدة. احتفظ باللعبتين لليالٍ مختلفة. طريقة البدء ومعلومات مؤرخة عنهما.
-- [الانتقال من Ludo King إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/ludo-king): Ludo King سباق لعشر دقائق مع إعلانات، بينما Rent Party ليلة أطول من تبادل الملكيات. كيف تعلّم الأسرة وتبدأ، مع معلومات مؤرخة عن اللعبتين.
-- [الانتقال من Quadropoly إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/quadropoly): تتمحور Quadropoly حول اللعب الفردي بثمانية مستويات ذكاء اصطناعي. ما الذي تقدمه شخصيات الحاسوب في Rent Party، وكيف تدعو الأصدقاء، مع معلومات مؤرخة.
-- [الانتقال من Rento إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/rento): لا تنتقل محتويات Rento، ولا يلزم ذلك. كيف تدعو أصدقاءك إلى طاولة Rent Party في المتصفح، مع معلومات مؤرخة عن اللعبتين.
-- [الانتقال من Richup.io إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/richup-io): تفتح اللعبتان في المتصفح، لذا يكفي رابط للانتقال من Richup.io. ما الذي يبقى هناك وكيف تفتح غرفة للأصدقاء، مع معلومات مؤرخة عنهما.
-- [الانتقال من Rumble Avenue إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/rumble-avenue): لا تتطلب Rumble Avenue حسابًا، وRent Party تتطلبه للعب عبر الإنترنت فقط. كيف تبدأ، ومعلومات مؤرخة عن اللعبتين.
-- [الانتقال من Tabletop Simulator إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/tabletop-simulator): Tabletop Simulator مساحة لعب للحاسوب يشتريها كل لاعب. تفتح Rent Party في المتصفح وقواعدها مدمجة. ما الذي يتغير وكيف تبدأ، مع معلومات مؤرخة.
-- [الانتقال من Tabletopia إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/tabletopia): تحرك المجموعة القطع وتتابع القواعد بنفسها في Tabletopia. تتولى Rent Party ذلك. ما الذي تتركه وكيف تبدأ، مع معلومات مؤرخة.
+- [الانتقال إلى Rent Party من لعبة أخرى](https://rentparty-docs.aoneahsan.com/ar/compare/): كيف يختلف Rent Party عن إحدى عشرة لعبة أخرى، وما يبقى هناك عندما تجربه، وكيف تبدأ اللعب. كل سعر ومعلومة مؤرخان وموثقان.
+- [الانتقال من Board Game Arena إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/board-game-arena/): تضم Board Game Arena مئات الألعاب، بينما يقدم Rent Party لعبة واحدة. متى تكون هذه اللعبة خيارك، وكيف تبدأ لعبة تمتد لأيام، ومعلومات مؤرخة عن كلتيهما.
+- [الانتقال من Business Tour إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/business-tour/): تملك Business Tour محرر خرائط، بينما لا يملكه Rent Party بعد. ما الذي ستتركه، وكيف تبدأ اللعب في المتصفح، ومعلومات مؤرخة عن اللعبتين.
+- [الانتقال من Get Rent إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/get-rent/): لوحة Get Rent هي العالم الحقيقي، ولوحة Rent Party طاولة مع الأصدقاء. لعبتان مختلفتان؛ إليك ما يتغير وكيف تبدأ، مع معلومات مؤرخة.
+- [الانتقال من Jackbox Party Pack إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/jackbox-party-packs/): حزم Jackbox جولات سريعة على شاشة مشتركة، بينما يقدم Rent Party لعبة طويلة واحدة. احتفظ باللعبتين لليالٍ مختلفة. طريقة البدء ومعلومات مؤرخة عنهما.
+- [الانتقال من Ludo King إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/ludo-king/): Ludo King سباق لعشر دقائق مع إعلانات، أما Rent Party فسهرة أطول حول صكوك الملكية. كيف تعلّم الأسرة وتبدأ، مع معلومات مؤرخة عن اللعبتين.
+- [الانتقال من Quadropoly إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/quadropoly/): تتمحور Quadropoly حول اللعب الفردي بثمانية مستويات ذكاء اصطناعي. ما الذي تقدمه شخصيات الكمبيوتر في Rent Party، وكيف تدعو الأصدقاء، مع معلومات مؤرخة.
+- [الانتقال من Rento إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/rento/): لا تنتقل محتويات Rento، ولا يلزم ذلك. كيف تدعو أصدقاءك إلى طاولة Rent Party في المتصفح، مع معلومات مؤرخة عن اللعبتين.
+- [الانتقال من Richup.io إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/richup-io/): تفتح اللعبتان في المتصفح، لذا يكفي رابط للانتقال من Richup.io. ما الذي يبقى هناك وكيف تفتح غرفة للأصدقاء، مع معلومات مؤرخة عنهما.
+- [الانتقال من Rumble Avenue إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/rumble-avenue/): لا تتطلب Rumble Avenue حسابًا، بينما لا يطلبه Rent Party إلا للعب عبر الإنترنت. كيف تبدأ، ومعلومات مؤرخة عن اللعبتين.
+- [الانتقال من Tabletop Simulator إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/tabletop-simulator/): Tabletop Simulator مساحة لعب للحاسوب يشتريها كل لاعب. يفتح Rent Party في المتصفح وقواعده مدمجة. ما الذي يتغير وكيف تبدأ، مع معلومات مؤرخة.
+- [الانتقال من Tabletopia إلى Rent Party](https://rentparty-docs.aoneahsan.com/ar/compare/tabletopia/): تحرك المجموعة القطع وتتابع القواعد بنفسها في Tabletopia. يتولى Rent Party ذلك. ما الذي تتركه وكيف تبدأ، مع معلومات مؤرخة.
 
 ## الترخيص بعلامتك التجارية
 
-- [Rent Party بعلامتك](https://rentparty-docs.aoneahsan.com/ar/white-label): شغّل Rent Party باسمك وشعارك ونطاقك، مع استضافة فريق Rent Party، أو اشترِ شفرتها المصدرية كاملة. ما يشمله الترخيص والفرق بينه وبين شراء الملكية.
-- [ما تحصل عليه على كل منصة](https://rentparty-docs.aoneahsan.com/ar/white-label/delivered): ما تتضمنه نسخة Rent Party بعلامتك على الويب وAndroid وiOS، وما يبقى كما هو في Rent Party الأصلية.
-- [إعداد نسختك من Rent Party](https://rentparty-docs.aoneahsan.com/ar/white-label/setup): ما يحدث بين دفع ثمن ترخيص Rent Party بعلامتك وإطلاق نسختك، خطوة بخطوة.
-- [التحديثات والتجديدات](https://rentparty-docs.aoneahsan.com/ar/white-label/updates-and-renewals): التحديثات التي يشملها ترخيص Rent Party بعلامتك أو شراء ملكيتها، وما يُعد تحديثًا وكيف تجدد بمفتاح الترخيص.
-- [التحقق من ترخيص](https://rentparty-docs.aoneahsan.com/ar/white-label/verify-a-license): كيف تتحقق من ترخيص نسخة Rent Party بعلامة أخرى باستخدام مفتاحها أو نطاقها، وما تعنيه كل نتيجة.
-- [أسئلة عن الترخيص بعلامتك](https://rentparty-docs.aoneahsan.com/ar/white-label/faq): إجابات عن تراخيص Rent Party بعلامة العميل وشراء الشفرة المصدرية، من الحصرية إلى iOS والعلامات التجارية والمدفوعات.
+- [Rent Party بعلامتك](https://rentparty-docs.aoneahsan.com/ar/white-label/): شغّل Rent Party باسمك وشعارك ونطاقك، مع استضافة فريق Rent Party، أو اشترِ شفرته المصدرية كاملة. ما يشمله الترخيص والفرق بينه وبين شراء الملكية.
+- [ما تحصل عليه على كل منصة](https://rentparty-docs.aoneahsan.com/ar/white-label/delivered/): ما تتضمنه نسخة Rent Party بعلامتك على الويب وAndroid وiOS، وما يبقى كما هو في Rent Party الأصلي.
+- [إعداد نسختك من Rent Party](https://rentparty-docs.aoneahsan.com/ar/white-label/setup/): ما يحدث بين دفع ثمن ترخيص Rent Party بعلامتك وإطلاق نسختك، خطوة بخطوة.
+- [التحديثات والتجديدات](https://rentparty-docs.aoneahsan.com/ar/white-label/updates-and-renewals/): التحديثات التي يشملها ترخيص Rent Party بعلامتك أو شراء ملكيته، وما يُعد تحديثًا وكيف تجدد بمفتاح الترخيص.
+- [التحقق من ترخيص](https://rentparty-docs.aoneahsan.com/ar/white-label/verify-a-license/): كيف تتحقق من ترخيص نسخة Rent Party بعلامة أخرى باستخدام مفتاحها أو نطاقها، وما تعنيه كل نتيجة.
+- [أسئلة عن الترخيص بعلامتك](https://rentparty-docs.aoneahsan.com/ar/white-label/faq/): إجابات عن تراخيص Rent Party بعلامة العميل وشراء الشفرة المصدرية، من الحصرية إلى iOS والعلامات التجارية والمدفوعات.
 
 ## للمطورين
 
-- [Rent Party للمطورين](https://rentparty-docs.aoneahsan.com/ar/developers/): ثلاث طرق لاستخدام سجلاتك في Rent Party خارج اللعبة: شفرة بمفتاح وصول، أو مساعد ذكاء اصطناعي عبر MCP، أو خادمك عبر ويب هوك، وما لا يستطيع أي منها فعله.
-- [مفاتيح الوصول ودخول التطبيقات](https://rentparty-docs.aoneahsan.com/ar/developers/authentication): كيف تثبت شفرتك حق قراءة سجلاتك في Rent Party: مفاتيح الوصول وصلاحياتها، وقاعدة الدقائق العشر لإعادة إظهار مفتاح، والانتهاء، وOAuth للتطبيقات، وحدود الطلبات وشكل الخطأ.
-- [واجهة API في Rent Party](https://rentparty-docs.aoneahsan.com/ar/developers/api): واجهة REST في Rent Party: عنوانها الأساسي وما تقرؤه وتقسيم النتائج بمؤشر، 20 صفًا افتراضيًا و50 كحد أقصى، وملف OpenAPI الذي يصف كل مسار وحقل.
-- [توصيل مساعد ذكاء اصطناعي (MCP)](https://rentparty-docs.aoneahsan.com/ar/developers/mcp): صِل Claude أو ChatGPT أو Claude Code أو Cursor بسجلاتك في Rent Party عبر خادم MCP. العنوان، وصفحة الموافقة، وتأكيد إزالة لعبة محفوظة، وطريقة قطع الاتصال.
-- [خطافات الويب](https://rentparty-docs.aoneahsan.com/ar/developers/webhooks): تُبلغ خطافات الويب في Rent Party خادمك عند انتهاء لعبة أو الحصول على شارة أو إنشاء لعبة محفوظة أو حذفها. تُوقَّع وفق معيار Standard Webhooks ويُعاد إرسالها لمدة تزيد قليلًا على يوم، مع أمثلة للتحقق في Node وPython وPHP.
-- [التحقق بخطوتين](https://rentparty-docs.aoneahsan.com/ar/developers/two-step-sign-in): فعّل التحقق بخطوتين لحسابك في Rent Party بتطبيق رموز تحقق، واحفظ رموز الاسترداد، واختر تذكر المتصفح لسبعة أيام، واعرف ما تفعل إذا فقدت هاتفك.
-- [سجل تغييرات المطورين](https://rentparty-docs.aoneahsan.com/ar/developers/changelog): كل تغيير في API وخادم MCP والويب هوك في Rent Party، من الأحدث إلى الأقدم.
+- [Rent Party للمطورين](https://rentparty-docs.aoneahsan.com/ar/developers/): ثلاث طرق لاستخدام سجلاتك في Rent Party خارج اللعبة: شفرة بمفتاح وصول، أو مساعد ذكاء اصطناعي عبر MCP، أو خادمك عبر خطافات الويب، وما لا يستطيع أي منها فعله.
+- [مفاتيح الوصول ودخول التطبيقات](https://rentparty-docs.aoneahsan.com/ar/developers/authentication/): كيف تثبت شفرتك حق قراءة سجلاتك في Rent Party: مفاتيح الوصول وصلاحياتها، وقاعدة الدقائق العشر لإعادة إظهار مفتاح، وتواريخ الانتهاء، وOAuth للتطبيقات، وحدود الطلبات وشكل الخطأ.
+- [واجهة API في Rent Party](https://rentparty-docs.aoneahsan.com/ar/developers/api/): واجهة REST في Rent Party: عنوانها الأساسي وما تقرؤه وتقسيم النتائج بمؤشر، 20 صفًا افتراضيًا و50 كحد أقصى، وملف OpenAPI الذي يصف كل مسار وحقل.
+- [توصيل مساعد ذكاء اصطناعي (MCP)](https://rentparty-docs.aoneahsan.com/ar/developers/mcp/): صِل Claude أو ChatGPT أو Claude Code أو Cursor بسجلاتك في Rent Party عبر خادم MCP. العنوان، وصفحة الموافقة، وتأكيد إزالة لعبة محفوظة، وطريقة قطع الاتصال.
+- [خطافات الويب](https://rentparty-docs.aoneahsan.com/ar/developers/webhooks/): تُبلغ خطافات الويب في Rent Party خادمك عند انتهاء لعبة أو الحصول على شارة أو إنشاء لعبة محفوظة أو حذفها. تُوقَّع وفق معيار Standard Webhooks ويُعاد إرسالها لمدة تزيد قليلًا على يوم، مع أمثلة للتحقق في Node وPython وPHP.
+- [التحقق بخطوتين](https://rentparty-docs.aoneahsan.com/ar/developers/two-step-sign-in/): فعّل التحقق بخطوتين لحسابك في Rent Party بتطبيق رموز تحقق، واحفظ رموز الاسترداد، واختر الثقة بالمتصفح لسبعة أيام، واعرف ما تفعل إذا فقدت هاتفك.
+- [سجل تغييرات المطورين](https://rentparty-docs.aoneahsan.com/ar/developers/changelog/): كل تغيير في API وخادم MCP وخطافات الويب في Rent Party، من الأحدث إلى الأقدم.
 
 ## المزيد من Zaions
 
-- [المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem): ألعاب وتطبيقات وأدوات أخرى من فريق Zaions، كما تراها من طاولة Rent Party.
-- [AchatAI · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat): أبقِ الأشخاص الذين تختارهم قريبين بين ليالي اللعب، دون رقم هاتف.
-- [CallVault · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault): احتفظ بمكالماتك المهمة وابحث عنها وأعد سماعها على هاتفك.
-- [Capacitor Auth Manager · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager): مسار واحد لتسجيل الدخول بحساب Google عبر الشاشات التي ينتقل بينها التطبيق.
-- [ClearHire · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire): احتفظ بسجل واضح للبحث عن وظيفة وأنشئ منه سيرتك الذاتية.
-- [Eat This · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis): اختر وجبة بحسب ما تقدمه لك أو بحسب وقت اليوم.
-- [Empora · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora): يختار صاحب المتجر وحدات WooCommerce التي يحتاجها.
-- [HabitForge · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge): راقب عادتك وهي تتشكل كحبل، مع كل تسجيل يومي.
-- [LabFlow · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow): تتبّع عينة الفحص من الطلب إلى النتيجة المعتمدة.
-- [LifeWell · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell): احتفظ بسجل للنوم والماء وبقية روتينك اليومي.
-- [linux-cleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup): افحص قائمة التنظيف قبل إزالة أي ملف على Linux.
-- [macleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup): راجع التجربة الجافة مع بقاء مجلداتك الشخصية محمية.
-- [Native Update · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update): أرسل تحديثًا لحزمة Capacitor بينما يأخذ إصدار المتجر وقته.
-- [NetCage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage): افصل تطبيق Android واحدًا عن الشبكة مع إبقاء بقية الهاتف متصلًا.
-- [PregnancyPal · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal): اجمع ملاحظات كل أسبوع استعدادًا للموعد التالي.
-- [SMS App · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp): أرسل دفعة رسائل خططت لها من جهاز Android الذي تتحكم به.
-- [Strata Storage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage): واجهة تخزين واحدة للمحفوظات على الويب والأجهزة الأصلية.
-- [Tilawah · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah): تقدم في الدروس المسجلة بوتيرتك، مع إتاحة التلاوة المباشرة.
-- [Trizlink · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink): اجعل للرابط القصير وجهة واضحة وطريقة لمعرفة نقراته.
-- [Video Controls Plus · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus): شاهد الفيديو بوتيرتك، حتى إطارًا واحدًا في كل مرة.
-- [Waylock · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock): ثبّت المحطات التي تختارها بينما يتغير باقي مسار القيادة.
-- [windowsweep · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep): اعرف مسار كل ملف قد يُنظف في Windows قبل أن تقرر حذفه.
-- [ZTools · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools): استخدم أداة محلية في المتصفح دون إرسال مدخلاتك إلى الخارج.
+- [المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/): ألعاب وتطبيقات وأدوات أخرى من فريق Zaions، كما تراها من طاولة Rent Party.
+- [AchatAI · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat/): أبقِ الأشخاص الذين تختارهم قريبين بين ليالي اللعب، دون رقم هاتف.
+- [CallVault · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault/): احتفظ بمكالماتك المهمة وابحث عنها وأعد سماعها على هاتفك.
+- [Capacitor Auth Manager · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): مسار واحد لتسجيل الدخول بحساب Google عبر الشاشات التي ينتقل بينها التطبيق.
+- [ClearHire · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/): احتفظ بسجل واضح للبحث عن وظيفة وأنشئ منه سيرتك الذاتية.
+- [Eat This · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis/): اختر وجبة بحسب ما تقدمه لك أو بحسب وقت اليوم.
+- [Empora · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/): يختار صاحب المتجر وحدات WooCommerce التي يحتاجها.
+- [HabitForge · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge/): راقب عادتك وهي تتشكل كحبل، مع كل تسجيل يومي.
+- [LabFlow · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow/): تتبّع عينة الفحص من الطلب إلى النتيجة المعتمدة.
+- [LifeWell · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/): احتفظ بسجل للنوم والماء وبقية روتينك اليومي.
+- [linux-cleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/): افحص قائمة التنظيف قبل إزالة أي ملف على Linux.
+- [macleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/): راجع التجربة الجافة مع بقاء مجلداتك الشخصية محمية.
+- [Native Update · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/): أرسل تحديثًا لحزمة Capacitor بينما يأخذ إصدار المتجر وقته.
+- [NetCage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/): افصل تطبيق Android واحدًا عن الشبكة مع إبقاء بقية الهاتف متصلًا.
+- [PregnancyPal · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal/): اجمع ملاحظات كل أسبوع استعدادًا للموعد التالي.
+- [SMS App · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/): أرسل دفعة رسائل خططت لها من جهاز Android الذي تتحكم به.
+- [Strata Storage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/): واجهة تخزين واحدة للمحفوظات على الويب والأجهزة الأصلية.
+- [Tilawah · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/): تقدم في الدروس المسجلة بوتيرتك، مع إتاحة التلاوة المباشرة.
+- [Trizlink · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/): اجعل للرابط القصير وجهة واضحة وطريقة لمعرفة نقراته.
+- [Video Controls Plus · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/): شاهد الفيديو بوتيرتك، حتى إطارًا واحدًا في كل مرة.
+- [Waylock · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock/): ثبّت المحطات التي تختارها بينما يتغير باقي مسار القيادة.
+- [windowsweep · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/): اعرف مسار كل ملف قد يُنظف في Windows قبل أن تقرر حذفه.
+- [ZTools · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/): استخدم أداة محلية في المتصفح دون إرسال مدخلاتك إلى الخارج.
 
 ## الجديد في وثائق Rent Party
 
-- [سجلات الطاولة والعملات والمتصلون الآن والمجتمع](https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community): خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.
-- [أدلة Rent Party أصبحت هنا](https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here): القواعد واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.
+- [سجلات الطاولة والعملات والمتصلون الآن والمجتمع](https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/): خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.
+- [أدلة Rent Party أصبحت هنا](https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/): القواعد واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.
 
 ## llms-full.txt
 

@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>Rent Party docs: what’s new</title>
+        <title>Novedades de la documentación de Rent Party</title>
         <link>https://rentparty-docs.aoneahsan.com/es/blog/</link>
-        <description>Changes to the Rent Party docs, newest first.</description>
+        <description>Cambios en la documentación de Rent Party, de la más reciente a la más antigua.</description>
         <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
-        <copyright>Made by the Rent Party team.</copyright>
+        <copyright>desarrollado con cariño por el equipo de Zaions</copyright>
         <item>
-            <title><![CDATA[Registros de mesa, monedas, jugadores en línea y comunidad]]></title>
+            <title><![CDATA[Registros de mesa, monedas, En línea ahora y Comunidad]]></title>
             <link>https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community/</link>
             <guid>https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community/</guid>
             <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Cinco guías nuevas de Rent Party sobre registros de mesa, partidas y jugadores en línea, reputación, monedas y comunidad, más la regla de dos minutos sin conexión.]]></description>
-            <content:encoded><![CDATA[<p>Cinco páginas nuevas explican lo que llegó a Rent Party: registros de mesa, jugadores en línea y partidas, reputación y rachas, monedas y publicaciones de la comunidad.</p>
+            <description><![CDATA[Cinco guías nuevas de Rent Party sobre registros de mesa, En línea ahora y búsqueda de partidas, reputación, monedas y comunidad, más la regla de dos minutos sin conexión.]]></description>
+            <content:encoded><![CDATA[<p>Cinco páginas nuevas explican lo que llegó a Rent Party: registros de mesa, En línea ahora y búsqueda de partidas, reputación y rachas, monedas y publicaciones de la comunidad.</p>
 <!-- -->
 <ul>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/table-records/">Registros de mesa</a>: conserva títulos, billetes y piezas de una partida con tablero físico entre noches, compártela con amigos y continúen en línea.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/online-now/">Jugadores en línea y partidas</a>: mira quién está disponible, ocúltate de la lista, desafía a un amigo o busca rival de nivel parecido.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/reputation/">Reputación y rachas</a>: qué mide tu puntuación, los diez niveles, la etiqueta «Nuevo» y las insignias por volver varios días seguidos.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/coins/">Monedas</a>: paquetes en el sitio web, mesas y desafíos con monedas, y transferencias. Las monedas solo se usan en el juego y no tienen valor en efectivo.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/table-records/">Registros de mesa</a>: conserva escrituras, billetes y la caja de una partida con tablero físico entre noches, compártela con amigos y continúen en línea.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/online-now/">En línea ahora y búsqueda de partidas</a>: mira quién está disponible, ocúltate de la lista, desafía a un amigo o busca rival de nivel parecido.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/reputation/">Reputación y rachas</a>: qué mide tu puntuación de reputación, los diez niveles, la etiqueta «Nuevo» y las insignias por volver varios días seguidos.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/coins/">Monedas</a>: paquetes en el sitio web, mesas y retos con monedas, y transferencias. Las monedas solo se usan en el juego y no tienen valor en efectivo.</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/community/">Comunidad</a>: publicaciones, quién puede verlas, reacciones, comentarios, reportes y bloqueos.</li>
 </ul>
-<p><a class="" href="https://rentparty-docs.aoneahsan.com/es/online-play/#offline">Juego en línea</a> también explica la regla de dos minutos sin conexión en partidas en vivo.</p>]]></content:encoded>
+<p><a class="" href="https://rentparty-docs.aoneahsan.com/es/online-play/#offline">Jugar en línea</a> también explica la regla de dos minutos sin conexión en partidas en vivo.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Ya están aquí las guías de Rent Party]]></title>
