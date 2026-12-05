@@ -58,13 +58,15 @@ export function notFoundProblems(html: string): string[] {
  * Finds Markdown bold that reached the reader as literal asterisks (ISSUE-037). CommonMark closes `**` after
  * punctuation only when a space or more punctuation follows it, and opens one before punctuation only after a space or
  * punctuation. Japanese and Chinese put no space around `。`, `：` or a code span, so `**全員が別の街にいる。**ログイン`
- * prints its asterisks. Scripts, styles and code are left out: an asterisk there is meant.
+ * prints its asterisks. Scripts, styles and code are left out: an asterisk there is meant. The minifier drops the
+ * quotes around a description with no space in it, as most Japanese and Chinese ones are, so all three forms are read.
  *
  * @param html - a built page
  * @returns a short excerpt around each leaked run, empty when the text and the description carry none
  */
 export function leakedBold(html: string): string[] {
-  const description = /<meta[^>]+name=["']?description["']?[^>]+content="([^"]*)"/i.exec(html)?.[1] ?? '';
+  const meta = /<meta[^>]+name=["']?description["']?[^>]*\scontent=(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i.exec(html);
+  const description = meta?.slice(1).find((value) => value !== undefined) ?? '';
   const text = html
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<(script|style|pre|code|kbd|textarea)\b[\s\S]*?<\/\1>/gi, ' ')
