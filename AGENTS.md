@@ -1,12 +1,12 @@
 # AGENTS.md — Rent Party public docs
 
-**Last Updated:** 2026-12-05
+**Last Updated:** 2026-12-06
 
 | Context record | Value |
 |---|---|
 | Last optimized | 2026-11-10 |
 | Next routine optimization eligible | 2026-12-10 |
-| Guide bytes | 6980 B |
+| Guide bytes | 7165 B |
 
 The `AGENTS.md` and `CLAUDE.md` pair are mirrors except for the first heading. Update both together.
 
@@ -44,7 +44,7 @@ A docs change is ready only when typecheck and build pass without errors, the ex
 - `static/CNAME` contains exactly `rentparty-docs.aoneahsan.com`; `docusaurus.config.ts` uses the same canonical URL and `/` base path.
 - GitHub Pages serves the `gh-pages` branch (`build_type` legacy, path `/`); there is no GitHub Actions workflow (owner, 2026-10-31). `static/CNAME` and `static/.nojekyll` must stay. Method: `aoneahsan-cccs-docusaurus` → `references/domains-and-deploy.md`. Do not add another host or deploy script.
 - `plugins/site-pages.ts` generates `/sitemap`, `/feed`, and `feed.xml`; it gives sitemap entries their last-modified date. `src/theme/BlogListPage` supplies the blog list's missing `<h1>`, and `src/theme/SiteMetadata` gives the 404 page `noindex` and no canonical, `og:url` or language alternates (F-DISC-03, held by `plugins/seo-contract.mts`); `src/theme/NavbarItem/LocaleDropdownNavbarItem` draws the language control as the app's globe in the navbar at every width and as the footer's language button, which the wrapped `src/theme/Footer/Copyright` puts first on the footer's last line (A-030, D-265). `src/theme/NavbarItem/DropdownNavbarItem/Desktop` is the stock desktop dropdown plus Escape, which closes an open list, even one under a resting pointer, and gives focus back to its button (WCAG 1.4.13). Every component under `src/theme/` must be checked after Docusaurus upgrades.
-- Each language is held at build time. `plugins/locale-proof.ts` fails a release build that still carries a copied English guide, blog post, navbar or footer label, or a component word a locale's `code.json` lacks or leaves in English: `plugins/code-words.ts` reads every `translate()` and `<Translate>` id under `src/`, lists the ids built from data (product lines, `/apps` cards, comparison facts), and fails on a call it cannot read. The More from Zaions band uses the game's own words; each product line is the lead of that product's page here. The config reads the site's name and the blog feed's title, description and credit from each locale's own files (`localeWords`), and `plugins/feed-links.ts` renames the feed links Docusaurus titles in English. `src/theme/SearchBar` gives the search field its translated label. `src/css/navbar-fit.css` keeps the navbar on one row in all ten: 44 px controls on a phone, where the site's name leaves the logo by language, and fold steps from 997 px up; `src/css/language-control.css` styles the globe, its list and the footer button. Recheck the feed links, the search label and the navbar fit after every Docusaurus or search-plugin upgrade.
+- Each language is held at build time. `plugins/locale-proof.ts` fails a release build that still carries a copied English guide, blog post, navbar or footer label, or a component word a locale's `code.json` lacks or leaves in English: `plugins/code-words.ts` reads every `translate()` and `<Translate>` id under `src/`, lists the ids built from data (product lines, `/apps` cards, comparison facts), and fails on a call it cannot read. It also fails bold that Japanese or Chinese punctuation keeps from closing (`plugins/markdown-bold.ts`), and `plugins/seo-contract.mts` fails a page that still prints `**` (ISSUE-037). The More from Zaions band uses the game's own words; each product line is the lead of that product's page here. The config reads the site's name and the blog feed's title, description and credit from each locale's own files (`localeWords`), and `plugins/feed-links.ts` renames the feed links Docusaurus titles in English. `src/theme/SearchBar` gives the search field its translated label. `src/css/navbar-fit.css` keeps the navbar on one row in all ten: 44 px controls on a phone, where the site's name leaves the logo by language, and fold steps from 997 px up; `src/css/language-control.css` styles the globe, its list and the footer button. Recheck the feed links, the search label and the navbar fit after every Docusaurus or search-plugin upgrade.
 - Analytics stays disabled while `.env.example` IDs are empty. Enabling analytics requires the approved first-visit notice in the same change.
 - Never commit an `.env`, key, token, password, product secret, private product source, or private operational record.
 - The owner maintains `main` directly. Other contributors use forks and pull requests. Never force-push or weaken branch protection.

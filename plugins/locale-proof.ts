@@ -1,11 +1,13 @@
 /**
- * Blocks release builds that still carry a copied English player guide, blog post, navbar or footer label, or a word of
- * the site's own components that a language's `code.json` lacks or leaves in English.
+ * Blocks release builds that still carry a copied English player guide, blog post, navbar or footer label, a word of
+ * the site's own components that a language's `code.json` lacks or leaves in English, or bold that the language's
+ * punctuation keeps from closing (ISSUE-037).
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
 import { codeWords } from './code-words';
+import { unclosableBold } from './markdown-bold';
 
 const GROUPS = [
   ['docusaurus-plugin-content-docs/current', 'docs'],
@@ -163,6 +165,10 @@ export default function localeProof(context: LoadContext): Plugin {
           const targetBlocks = proseBlocks(translation);
           if ([...proseBlocks(english)].some((block) => targetBlocks.has(block))) {
             throw new Error(`locale-proof: ${locale}/${relative} still contains an English prose block`);
+          }
+          const bold = unclosableBold(translation);
+          if (bold.length > 0) {
+            throw new Error(`locale-proof: ${locale}/${relative} has bold its punctuation keeps from closing, ${bold.join(', ')}`);
           }
         }
       }

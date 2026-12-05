@@ -49,10 +49,10 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 主に確認するのは次の4項目です。
 
-- **`paths`：** 各ルート、メソッド、必要な権限。
-- **`components.schemas`：** 応答に含まれる各フィールドと型。記載のないフィールドは送られません。
-- **`components.securitySchemes`：** 2つの認証方法。Bearerトークンとして送るアクセスキーと、OAuthです。
-- **エラー応答：** [エラー形式](./authentication.md#errors)の`code`が取り得る値をルートごとに示します。
+- **`paths`**：各ルート、メソッド、必要な権限。
+- **`components.schemas`**：応答に含まれる各フィールドと型。記載のないフィールドは送られません。
+- **`components.securitySchemes`**：2つの認証方法。Bearerトークンとして送るアクセスキーと、OAuthです。
+- **エラー応答**：[エラー形式](./authentication.md#errors)の`code`が取り得る値をルートごとに示します。
 
 ## ページングはどう動きますか？ {#pagination}
 

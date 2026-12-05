@@ -38,9 +38,9 @@ last_update:
 
 ## 还有哪些地方会要求验证码？ {#other-codes}
 
-- **再次显示访问密钥或签名密钥。**见[访问密钥](./authentication.md#reveal)。
-- **在授权页面批准新应用或AI助手。**见[AI助手](./mcp.md#consent)。
-- **关闭两步登录。**关闭前需要当前验证码。
+- **再次显示访问密钥或签名密钥**。见[访问密钥](./authentication.md#reveal)。
+- **在授权页面批准新应用或AI助手**。见[AI助手](./mcp.md#consent)。
+- **关闭两步登录**。关闭前需要当前验证码。
 
 ## 手机和恢复码都丢了怎么办？ {#lost-everything}
 

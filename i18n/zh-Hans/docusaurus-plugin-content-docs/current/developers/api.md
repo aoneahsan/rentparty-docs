@@ -49,10 +49,10 @@ curl -H "Authorization: Bearer $RENTPARTY_TOKEN" \
 
 文件的四个部分能解答多数问题：
 
-- **`paths`：**各路由、请求方法及所需权限范围。
-- **`components.schemas`：**响应可能包含的字段及类型。未列出的字段不会发送。
-- **`components.securitySchemes`：**两种接入方式：以Bearer令牌形式发送的访问密钥，以及OAuth。
-- **错误响应：**按路由列出[错误格式](./authentication.md#errors)可能返回的`code`。
+- **`paths`**：各路由、请求方法及所需权限范围。
+- **`components.schemas`**：响应可能包含的字段及类型。未列出的字段不会发送。
+- **`components.securitySchemes`**：两种接入方式：以Bearer令牌形式发送的访问密钥，以及OAuth。
+- **错误响应**：按路由列出[错误格式](./authentication.md#errors)可能返回的`code`。
 
 ## 分页怎样运作？ {#pagination}
 

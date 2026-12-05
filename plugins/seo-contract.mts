@@ -13,6 +13,7 @@
  * - Every `sitemap.xml` URL is slashed and exists in the output.
  * - Every own link in `llms.txt` is slashed (or names a file) and exists in the output, so none answers 301 (F-DISC-07).
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
+ * - No Markdown bold reaches a reader as literal `**`, in the text or the description (ISSUE-037).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -54,6 +55,24 @@ export function notFoundProblems(html: string): string[] {
 }
 
 /**
+ * Finds Markdown bold that reached the reader as literal asterisks (ISSUE-037). CommonMark closes `**` after
+ * punctuation only when a space or more punctuation follows it, and opens one before punctuation only after a space or
+ * punctuation. Japanese and Chinese put no space around `。`, `：` or a code span, so `**全員が別の街にいる。**ログイン`
+ * prints its asterisks. Scripts, styles and code are left out: an asterisk there is meant.
+ *
+ * @param html - a built page
+ * @returns a short excerpt around each leaked run, empty when the text and the description carry none
+ */
+export function leakedBold(html: string): string[] {
+  const description = /<meta[^>]+name=["']?description["']?[^>]+content="([^"]*)"/i.exec(html)?.[1] ?? '';
+  const text = html
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<(script|style|pre|code|kbd|textarea)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]+>/g, '');
+  return [...`${description}\n${text}`.matchAll(/.{0,12}\*\*.{0,12}/g)].map(([excerpt]) => excerpt.replace(/\s+/g, ' ').trim());
+}
+
+/**
  * Checks one built page against the contract.
  *
  * @param html - the page's HTML
@@ -82,6 +101,8 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
       problems.push('a JSON-LD block does not parse');
     }
   }
+  const leaks = leakedBold(html);
+  if (leaks.length > 0) problems.push(`${leaks.length} literal ** run(s), the first "${leaks[0]}"`);
   return problems.map((problem) => `${file}: ${problem}`);
 }
 
