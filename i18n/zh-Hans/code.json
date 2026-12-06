@@ -112,7 +112,7 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "让Google登录在游戏可能使用的各个平台上走同一条路",
+    "message": "让 Google 登录在游戏可能使用的各个平台上走同一条路",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "店主可以自行挑选需要的WooCommerce模块",
+    "message": "店主可以自行挑选需要的 WooCommerce 模块",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -140,7 +140,7 @@
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "删除任何Linux文件前，先看清清理清单",
+    "message": "删除任何 Linux 文件前，先看清清理清单",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
@@ -148,11 +148,11 @@
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "应用商店版本还在准备时，也能发送Capacitor资源包更新",
+    "message": "应用商店版本还在准备时，也能发送 Capacitor 资源包更新",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "只让某个Android应用离线，手机其他部分仍可联网",
+    "message": "只让某个 Android 应用离线，手机其他部分仍可联网",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,7 +160,7 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "从你自己掌控的Android设备发送计划好的批量短信",
+    "message": "从你自己掌控的 Android 设备发送计划好的批量短信",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
@@ -184,7 +184,7 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "决定清理什么之前，先看清每条Windows路径",
+    "message": "决定清理什么之前，先看清每条 Windows 路径",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
@@ -236,25 +236,25 @@
     "description": "Shown on this site’s own card on the apps page, in place of a link"
   },
   "docs.feed.item.published": {
-    "message": "发布于{published_date}"
+    "message": "发布于 {published_date}"
   },
   "docs.feed.title": {
     "message": "更新动态"
   },
   "docs.feed.meta.description": {
-    "message": "Rent Party文档的最新消息，按发布时间从新到旧排列。可用RSS或Atom在订阅应用中阅读。"
+    "message": "Rent Party 文档的最新消息，按发布时间从新到旧排列。可用 RSS 或 Atom 在订阅应用中阅读。"
   },
   "docs.feed.intro": {
-    "message": "Rent Party文档的所有文章，最新的排在前面。"
+    "message": "Rent Party 文档的所有文章，最新的排在前面。"
   },
   "docs.feed.rss.heading": {
-    "message": "使用RSS订阅"
+    "message": "使用 RSS 订阅"
   },
   "docs.feed.rss.body": {
-    "message": "RSS是新文章的简明列表。把下方链接复制到你的订阅应用，新文章发布后就会自动出现在那里。"
+    "message": "RSS 是新文章的简明列表。把下方链接复制到你的订阅应用，新文章发布后就会自动出现在那里。"
   },
   "docs.feed.rss.link_label": {
-    "message": "RSS链接"
+    "message": "RSS 链接"
   },
   "docs.feed.copy": {
     "message": "复制链接"
@@ -266,10 +266,10 @@
     "message": "无法自动复制。请选择链接并手动复制。"
   },
   "docs.feed.atom.label": {
-    "message": "Atom订阅"
+    "message": "Atom 订阅"
   },
   "docs.feed.atom.hint": {
-    "message": "同样的文章，使用Atom格式。"
+    "message": "同样的文章，使用 Atom 格式。"
   },
   "docs.feed.item.read": {
     "message": "阅读文章"
@@ -284,10 +284,10 @@
     "message": "网站地图"
   },
   "docs.sitemap.meta.description": {
-    "message": "Rent Party文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、方案、帮助与更新。"
+    "message": "Rent Party 文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、方案、帮助与更新。"
   },
   "docs.sitemap.intro": {
-    "message": "Rent Party文档的全部页面，按主题分组并可搜索。"
+    "message": "Rent Party 文档的全部页面，按主题分组并可搜索。"
   },
   "docs.sitemap.files.label": {
     "message": "文件"
@@ -305,16 +305,16 @@
     "message": "新博客文章，可在订阅应用中阅读。"
   },
   "docs.sitemap.file.rss.label": {
-    "message": "RSS订阅"
+    "message": "RSS 订阅"
   },
   "docs.sitemap.file.rss.hint": {
-    "message": "与feed.xml相同的文章，位于博客地址。"
+    "message": "与 feed.xml 相同的文章，位于博客地址。"
   },
   "docs.sitemap.file.atom.label": {
-    "message": "Atom订阅"
+    "message": "Atom 订阅"
   },
   "docs.sitemap.file.atom.hint": {
-    "message": "同样的文章，使用Atom格式。"
+    "message": "同样的文章，使用 Atom 格式。"
   },
   "docs.sitemap.file.llms.label": {
     "message": "llms.txt"
@@ -329,10 +329,10 @@
     "message": "试试“暂停”或“帮助”"
   },
   "docs.sitemap.search.count": {
-    "message": "共{count}页"
+    "message": "共 {count} 页"
   },
   "docs.sitemap.search.count_query": {
-    "message": "“{query}”匹配{count}页"
+    "message": "“{query}”匹配 {count} 页"
   },
   "docs.sitemap.group.docs": {
     "message": "文档"
@@ -389,7 +389,7 @@
     "message": "所查页面未说明"
   },
   "docs.compare.prices": {
-    "message": "{name}的价格"
+    "message": "{name} 的价格"
   },
   "docs.compare.col.plan": {
     "message": "方案"

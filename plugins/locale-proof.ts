@@ -1,12 +1,13 @@
 /**
  * Blocks release builds that still carry a copied English player guide, blog post, navbar or footer label, a word of
  * the site's own components that a language's `code.json` lacks or leaves in English, or bold that the language's
- * punctuation keeps from closing (ISSUE-037).
+ * punctuation keeps from closing (ISSUE-037), or Chinese set solid against a Latin letter or a digit (ISSUE-038).
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
 import { codeWords } from './code-words';
+import { unspacedHanLatin, unspacedHanLatinJson } from './han-latin';
 import { unclosableBold } from './markdown-bold';
 
 const GROUPS = [
@@ -20,6 +21,22 @@ function articles(folder: string): string[] {
     const name = path.join(folder, entry.name);
     if (entry.isDirectory()) return articles(name);
     return /\.mdx?$/.test(entry.name) ? [name] : [];
+  });
+}
+
+/** Every solid Chinese–Latin join in a language's pages and translation files, as `file line: "excerpt"`. */
+function hanLatinJoins(folder: string): string[] {
+  const files = (dir: string): string[] =>
+    readdirSync(dir, { withFileTypes: true }).flatMap((entry) =>
+      entry.isDirectory() ? files(path.join(dir, entry.name)) : [path.join(dir, entry.name)]);
+  return files(folder).flatMap((file) => {
+    const relative = path.relative(folder, file);
+    // the two records the docs never publish (docusaurus.config.ts excludes them)
+    if (/(?:^|[\\/])(?:MANUAL-TASKS\.md$|search-consoles[\\/])/.test(relative)) return [];
+    const text = readFileSync(file, 'utf8');
+    if (/\.mdx?$/.test(file)) return unspacedHanLatin(text).map((hit) => `${relative} ${hit}`);
+    if (file.endsWith('.json')) return unspacedHanLatinJson(text).map((hit) => `${relative} ${hit}`);
+    return [];
   });
 }
 
@@ -170,6 +187,14 @@ export default function localeProof(context: LoadContext): Plugin {
           if (bold.length > 0) {
             throw new Error(`locale-proof: ${locale}/${relative} has bold its punctuation keeps from closing, ${bold.join(', ')}`);
           }
+        }
+      }
+      // Chinese spaces every join with a Latin letter or a digit, as the game's own words do (ISSUE-038)
+      if (locale === 'zh-Hans') {
+        const joins = hanLatinJoins(path.join(context.siteDir, 'i18n', locale));
+        if (joins.length > 0) {
+          const more = joins.length > 6 ? ` and ${joins.length - 6} more` : '';
+          throw new Error(`locale-proof: ${locale} sets Chinese solid against Latin in ${joins.slice(0, 6).join('; ')}${more}`);
         }
       }
       return null;

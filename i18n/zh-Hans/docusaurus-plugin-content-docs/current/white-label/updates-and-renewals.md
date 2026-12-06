@@ -12,15 +12,15 @@ last_update:
 
 ## 哪些算作更新？ {#what-counts}
 
-我们向Rent Party正式发布的一切内容：修复、规则和引擎改进、新功能，以及新的城市棋盘。只为你制作的改动属于定制开发。
+我们向 Rent Party 正式发布的一切内容：修复、规则和引擎改进、新功能，以及新的城市棋盘。只为你制作的改动属于定制开发。
 
 ## 更新期结束后会怎样？ {#when-they-end}
 
-你的Rent Party会继续运行当时的版本，功能不会因此关闭。
+你的 Rent Party 会继续运行当时的版本，功能不会因此关闭。
 
 ## 如何续期？ {#renew}
 
-在[更新页面](https://rentparty.aoneahsan.com/white-label/updates)选择续期方案，然后输入授权密钥和购买时使用的邮箱。可续期3、6或12个月；页面会显示各方案的当前价格。
+在[更新页面](https://rentparty.aoneahsan.com/white-label/updates)选择续期方案，然后输入授权密钥和购买时使用的邮箱。可续期 3、6 或 12 个月；页面会显示各方案的当前价格。
 
 ## 续期从什么时候开始？ {#start}
 

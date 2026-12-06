@@ -1,7 +1,7 @@
 ---
-title: 配置你的Rent Party
+title: 配置你的 Rent Party
 sidebar_label: 配置
-description: 从支付白标授权费用到你的Rent Party上线，每一步会发生什么。
+description: 从支付白标授权费用到你的 Rent Party 上线，每一步会发生什么。
 topics: [white-label]
 sidebar_position: 3
 last_update:
@@ -16,11 +16,11 @@ last_update:
 
 ## 付款后会怎样？ {#after-paying}
 
-在付款页面通过Wise转账，并把转账参考号发给我们。确认到账后，我们会把授权密钥和证书发送至你购买时使用的邮箱。
+在付款页面通过 Wise 转账，并把转账参考号发给我们。确认到账后，我们会把授权密钥和证书发送至你购买时使用的邮箱。
 
 ## 我需要提供什么？ {#what-we-need}
 
-1. **你的域名**，例如`play.yourbrand.com`。你需要添加我们提供的DNS记录。
+1. **你的域名**，例如 `play.yourbrand.com`。你需要添加我们提供的 DNS 记录。
 2. **你的名称和标志**，以文件形式提供，供我们放在棋盘角落和应用图标上。
 3. **你的品牌颜色**，如果希望采用特定配色。
 

@@ -1,14 +1,14 @@
 ---
 slug: rent-party-docs-are-here
-title: Rent Party文档上线了
-description: Rent Party的规则、在线玩法、账号、方案和帮助都在这里，每个页面都能搜索。
+title: Rent Party 文档上线了
+description: Rent Party 的规则、在线玩法、账号、方案和帮助都在这里，每个页面都能搜索。
 authors:
-  - name: "Rent Party团队"
+  - name: "Rent Party 团队"
     url: https://rentparty.aoneahsan.com
 date: 2026-10-10
 ---
 
-Rent Party的规则、在线玩法、账号、方案和帮助现在集中在一个地方，每个页面都能搜索。
+Rent Party 的规则、在线玩法、账号、方案和帮助现在集中在一个地方，每个页面都能搜索。
 
 <!-- truncate -->
 

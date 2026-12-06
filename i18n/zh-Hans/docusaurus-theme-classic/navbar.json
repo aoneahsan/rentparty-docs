@@ -1,6 +1,6 @@
 {
   "title": {
-    "message": "Rent Party文档",
+    "message": "Rent Party 文档",
     "description": "The title in the navbar"
   },
   "logo.alt": {
@@ -24,7 +24,7 @@
     "description": "Navbar item with label Help"
   },
   "item.label.Get Rent Party": {
-    "message": "获取Rent Party",
+    "message": "获取 Rent Party",
     "description": "Navbar item with label Get Rent Party"
   },
   "item.label.Start a game": {
@@ -32,7 +32,7 @@
     "description": "Navbar item with label Start a game"
   },
   "item.label.Rent Party web app": {
-    "message": "Rent Party网页版",
+    "message": "Rent Party 网页版",
     "description": "Navbar item with label Rent Party web app"
   },
   "item.label.Google Play": {

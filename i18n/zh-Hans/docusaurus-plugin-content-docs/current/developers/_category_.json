@@ -7,5 +7,5 @@
     "type": "doc",
     "id": "developers/index"
   },
-  "description": "从代码或AI助手读取你自己的Rent Party记录和结果，在游戏结束时接收Webhook，并开启两步登录。"
+  "description": "从代码或 AI 助手读取你自己的 Rent Party 记录和结果，在游戏结束时接收 Webhook，并开启两步登录。"
 }
