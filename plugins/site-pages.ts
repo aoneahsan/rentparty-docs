@@ -5,7 +5,8 @@
  * - `allContentLoaded` reads what the docs and blog plugins loaded (each page's title, description and tags, the
  *   sidebar's order, the posts), writes it once as JSON and adds both routes. Docusaurus prerenders them, so every
  *   card and post is in the built HTML before any script runs.
- * - `postBuild` copies the blog's RSS feed to `/feed.xml` with its own self link, so the two never disagree.
+ * - `postBuild` first fails the build when a client script carries this machine's folders (`./local-paths.ts`), then
+ *   copies the blog's RSS feed to `/feed.xml` with its own self link, so the two never disagree.
  * - `withLastmod` gives every sitemap URL a date; the sitemap plugin's `createSitemapItems` calls it. Languages and
  *   their dates in the root sitemap: `./sitemap-dates.ts`.
  */
@@ -18,6 +19,7 @@ import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/
 import { APPS_LASTMOD } from '../src/data/platforms';
 import { localizeFeedLinks } from './feed-links';
 import { writeLlmsFull } from './llms-full';
+import { assertNoLocalPaths } from './local-paths';
 import { servedHref } from './served-href';
 import { copyLocaleDates, LOCALE_RELEASE_DAY, localeOf, readWritten } from './sitemap-dates';
 
@@ -368,6 +370,7 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
       },
 
       async postBuild({ outDir, siteConfig }) {
+        assertNoLocalPaths(outDir, context.siteDir);
         if (siteData === null) throw new Error('site-pages: no loaded docs data for public text files.');
         if (context.i18n.currentLocale !== context.i18n.defaultLocale) {
           await copyLocaleDates(outDir, context.i18n.currentLocale);
