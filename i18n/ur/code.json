@@ -104,7 +104,7 @@
     "description": "Which product leads the band; {current} and {total} are numbers"
   },
   "rentparty.ecosystem.products.achat": {
-    "message": "کھیل کی راتوں کے درمیان اپنے پسندیدہ لوگوں سے رابطے میں رہیں، فون نمبر کے بغیر",
+    "message": "کھیل والی شاموں کے درمیان بھی اپنے چنے ہوئے لوگوں سے رابطے میں رہیں، فون نمبر دیے بغیر",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.callvault": {
