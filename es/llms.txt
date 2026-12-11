@@ -7,7 +7,7 @@
 - [Primeros pasos con Rent Party](https://rentparty-docs.aoneahsan.com/es/): Qué es Rent Party, las tres formas de jugar y cómo empezar tu primera partida, con cuenta o sin ella.
 - [Recorridos por las páginas y guía del juego](https://rentparty-docs.aoneahsan.com/es/tours-and-walkthrough/): Dos maneras de conocer Rent Party: recorrer la página actual con el botón del encabezado o ver seis pantallas sobre una noche de juego.
 - [Aprender a jugar](https://rentparty-docs.aoneahsan.com/es/learn-the-game/): Aprender a jugar, de Rent Party: la pantalla real del juego en una mesa de demostración, una guía de 16 pasos por cada control y, después, una partida de práctica contra un personaje CPU.
-- [Jugar en línea](https://rentparty-docs.aoneahsan.com/es/online-play/): Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz e intercambios.
+- [Jugar en línea](https://rentparty-docs.aoneahsan.com/es/online-play/): Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz y silencio en la mesa, el sonido de tu turno e intercambios.
 - [En línea ahora y búsqueda de partidas](https://rentparty-docs.aoneahsan.com/es/online-now/): Quién está jugando en Rent Party ahora, cómo ocultarte de la lista, desafiar a un amigo, invitar a una sala y encontrar un rival con un nivel de reputación parecido.
 - [Reputación y rachas](https://rentparty-docs.aoneahsan.com/es/reputation/): Cómo funciona la reputación en Rent Party, qué mide la puntuación de reputación, los diez niveles, la etiqueta Nuevo y las insignias por rachas de 7 y 30 días.
 - [Registro de mesa](https://rentparty-docs.aoneahsan.com/es/table-records/): Conserva una partida de Rent Party con un tablero físico entre noches. Registra escrituras, billetes y la caja, consulta el historial, comparte el registro con amigos y lleva la partida en línea como una partida entre amigos.
@@ -30,7 +30,7 @@
 - [Las reglas](https://rentparty-docs.aoneahsan.com/es/how-to-play/rules/): Cómo se juega una partida de Rent Party, regla por regla: turnos, compras, subastas, alquiler, la Cárcel, los dos mazos de cartas, construir, intercambios, hipotecas, quiebra y victoria.
 - [Reglas de la casa](https://rentparty-docs.aoneahsan.com/es/how-to-play/house-rules/): Los cuatro ajustes predefinidos y todas las reglas que puedes activar antes de una partida de Rent Party, desde la alcancía en Plaza del Pueblo hasta las pujas selladas y el reparto rápido.
 - [Pausar una partida](https://rentparty-docs.aoneahsan.com/es/how-to-play/pausing/): Cómo funciona la pausa en Rent Party. Las partidas locales y contra la CPU se detienen en cualquier momento; las partidas en línea requieren el acuerdo de toda la mesa.
-- [Personajes CPU](https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters/): Los seis rivales controlados por la computadora en Rent Party, desde Sunny hasta Pip, sus niveles y cómo practicar sin una cuenta.
+- [Personajes CPU](https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters/): Los once rivales controlados por la computadora en Rent Party, el nivel ideal de cada uno, los asientos «Al azar» y «Vecino misterioso», y cómo practicar contra ellos sin una cuenta.
 - [Nombres de Rent Party](https://rentparty-docs.aoneahsan.com/es/how-to-play/names/): Qué significan los términos de Rent Party, desde calles, escrituras y estaciones hasta Plaza del Pueblo, Golpe de suerte, Correo del barrio, billetes, monedas y los tres tipos de invitación.
 
 ## Venir a Rent Party
@@ -95,6 +95,7 @@
 
 ## Novedades de la documentación de Rent Party
 
+- [Once rivales, subastas más justas y diez idiomas](https://rentparty-docs.aoneahsan.com/es/blog/table-life-and-ten-languages/): Novedades de las guías de Rent Party desde octubre: once personajes CPU, todas las pujas a la vista, silencio en la mesa, el sonido de tu turno, bloqueo de ofertas y «No se intercambia», diez idiomas y páginas nuevas, de «Aprender a jugar» a «Desarrolladores».
 - [Registros de mesa, monedas, En línea ahora y Comunidad](https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community/): Cinco guías nuevas de Rent Party sobre registros de mesa, En línea ahora y búsqueda de partidas, reputación, monedas y comunidad, más la regla de dos minutos sin conexión.
 - [Ya están aquí las guías de Rent Party](https://rentparty-docs.aoneahsan.com/es/blog/rent-party-docs-are-here/): Reglas, juego en línea, tu cuenta, planes y ayuda de Rent Party en un solo lugar, con búsqueda en todas las páginas.
 

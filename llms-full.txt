@@ -192,7 +192,7 @@ Last updated on Nov 28, 2026
 
 [https://rentparty-docs.aoneahsan.com/online-play/](https://rentparty-docs.aoneahsan.com/online-play/)
 
-Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice at the table, trading on anyone's turn and rated games.
+Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice and mutes at the table, the your-turn sound, trading on anyone's turn and rated games.
 
 On this page
 Online play
@@ -249,13 +249,13 @@ Miss a turn in either mode and the game plays it for you with safe moves. That c
 
 Each decision has its own timer. When one runs out:
 
-Time runs out onWhat happensYour turnThe game plays your turn with safe moves. That counts as a strike.Buying a streetThe deed goes to auction. That counts as a strike.A bidYou pass. That counts as a strike.A choiceThe game makes the safe choice for you. That counts as a strike.Raising money you oweThe game raises the money for you: buildings are sold first, then deeds are mortgaged. You’re bankrupt only if that still isn’t enough. Running out of time counts as a strike.A trade offerThe offer closes. No strike for that.
+Time runs out onWhat happensYour turnThe game plays your turn with safe moves. That counts as a strike.Buying a streetThe deed goes to auction. That counts as a strike.A bidYou pass. No strike for that.Reading what you landed onThe table moves on. No strike for that.A choiceThe game makes the safe choice for you. That counts as a strike.Raising money you oweThe game raises the money for you: buildings are sold first, then deeds are mortgaged. You’re bankrupt only if that still isn’t enough. Running out of time counts as a strike.A trade offerThe offer closes. No strike for that.
 
 Connection lost? Your timer keeps running, so reconnect when you can. In a live game, you have 2 minutes to come back: What if someone goes offline? explains.
 
 ### How do sealed bids work?​
 
-Nobody sees your bid before the reveal, not even spectators. Your bid is sealed until everyone has bid or time runs out. Bids are revealed at the deadline, and if you haven’t bid by then, you pass, which counts as a strike.
+Nobody sees your bid before the reveal, not even spectators. Your bid is sealed until everyone has bid or time runs out. Bids are revealed at the deadline. If you haven’t sealed one by then, it counts as no bid. No strike for that.
 
 ### How do you pause an online game?​
 
@@ -300,6 +300,12 @@ Yes. Seated players have two buttons beside Chat:
 ButtonWhat a tap doesMicStarts off. Tap to talk to the table; tap again to go quiet.SpeakerStarts on. Tap to stop listening; tap again to hear the table.
 
 The first tap on Mic is when your browser, or Android, asks to use the microphone. If voice isn’t on right now, either button tries again. Sound that a browser holds back starts with your next tap anywhere on the game. Spectators don’t join the voice, and you never hear a player you’ve blocked, or who blocked you. Nothing you say is recorded; Privacy explains what happens when you talk at the table.
+
+Someone too loud? Tap their seat and choose Mute for me: you won’t hear them in this game, and nobody else is told. The host also has Mute for the table, which holds for everyone until the host lifts it, whatever that player does with their own Mic. The muted player sees that the host muted them. CPU characters take the same two switches for their voices, and the host’s More menu has Mute every CPU for the table.
+
+### How do you know it’s your turn?​
+
+A sound tells you. Chime plays when it’s your move, even with the game in another tab. Phones buzz too. You can pick Knock, a spoken “Your turn” or Off instead, in Settings under Appearance or mid-game from the pause menu, and online the More menu has it as well. Online it plays for your own seat, never while you’re watching. At a table on one device, it plays for each player’s turn. Your pick stays on this device and, signed in, on your account.
 
 ### Can you trade while you wait?​
 
@@ -746,7 +752,7 @@ Privacy and terms in these docs collects the account and game-data answers in on
 
 From Settings, or on the Delete account page. You confirm with Google, and the account is deleted at once and can’t be undone. We email you when it’s done. To keep a copy of your data, download it first.
 
-- Deleted at once: your profile, cloud saves, saved replays, friends, blocks, coins, collection, daily-challenge progress and push subscriptions, voice recordings and AI allowance counts. A paid plan ends with the account.
+- Deleted at once: your profile, cloud saves, saved replays, friends, blocks, coins, collection, daily-challenge progress and push subscriptions, voice recordings, AI allowance counts, and your access keys, connected apps, webhook addresses, recovery codes and trusted browsers. A paid plan ends with the account.
 
 - What stays: finished online games keep your seat as “Former player”. Payment records stay only as long as tax law requires, with no game data. Reports you made or received keep an anonymous id. A recap you asked for stays with its game for the rest of the table, with no link to you.
 
@@ -956,11 +962,11 @@ Three switches in Settings, under Appearance, decide how you hear them:
 
 SwitchStartsWhat it doesCPU characters speak out loudOnA voice on your browser or phone reads their lines, each character with their own pitch and pace.Show their linesOnA speech bubble by the character’s seat, for about 3 seconds.Fresh lines for each gameOffOur writing service writes new lines for the game. Left off, the characters use their own written lines, all on your device.
 
-Turn the first two off and the CPU characters play quietly. In a game, the pause menu has a CPU voices switch for speaking out loud, so you don’t have to leave the table to quiet them. Signed in, your switches follow you to every device. No voice on your browser or phone? You’ll see the bubbles without sound.
+Turn the first two off and the CPU characters play quietly. In a game, the pause menu has a CPU voices switch for speaking out loud, so you don’t have to leave the table to quiet them. To quiet just one, tap its seat and choose Mute for me. Its bubbles still show. Signed in, your switches follow you to every device. No voice on your browser or phone? You’ll see the bubbles without sound.
 
 The first time you play CPU characters on a device, a small card beside the table offers fresh lines. Choose Turn on or Not now; Settings changes it any time. Fresh lines come from an allowance for each game, counted by the day in pass-and-play and CPU games, and when they run out, the characters go back to their own written lines.
 
-The six rivals are on the CPU characters page.
+The eleven rivals are on the CPU characters page.
 
 ### How do voice recordings work?​
 
@@ -1335,9 +1341,11 @@ Turning it down isn’t the end of it. You can still bid, and you might get it f
 
 If the player who lands on an unowned street doesn’t buy it, it goes to auction straight away. Bidding goes round the table from the next player, the one who turned it down included: when it’s your go, raise the bid or pass. Nobody bids twice in a row, and the highest bid wins once it comes back round to its bidder.
 
+Every seat’s row shows its latest bid, and the leader’s row says Leading, so a glance tells you who’s still in and how far everyone went. In an online game, each bid has its own timer. Run out of time and you pass. It’s never a missed turn, so it costs you no strike.
+
 You can’t bid more bucks than you’re holding. Pass when the price gets silly. If nobody bids at all, the street stays with the bank, so the next person to land on it gets the same choice to buy it or send it to auction.
 
-In a game over days, auctions are always sealed bids. One bid each, highest wins. Live and local games can switch sealed bids on as a house rule.
+In a game over days, auctions are always sealed bids. One bid each, highest wins. Live and local games can switch sealed bids on as a house rule. Online, a bid you haven’t sealed by the deadline counts as no bid. That isn’t a missed turn either.
 
 Nothing makes a street look better than somebody else bidding on it.
 
@@ -1392,6 +1400,10 @@ You can trade streets, stations, utilities, bucks and Jail passes with any playe
 While you owe a payment, you can only trade to raise the money for it.
 
 You can’t trade a street while any street in its color set has buildings. Sell them back to the bank first. Mortgaged deeds can change hands too, and the mortgage section explains the 10% the receiver pays.
+
+Tired of one player’s offers? Tap their seat and choose Block offers from Priya, or whoever it is. Priya’s offers stop reaching you. All Priya reads is that you’re not taking offers right now, so a block looks just like a break. To take a break from the whole table, switch on No offers for now in the trade window’s first step. Switch it off when you’re ready to deal again.
+
+Some streets you keep. In Manage, each deed and each Jail pass you hold has its own Not for trade switch, and everyone at the table sees the badge, so nobody asks. A kept deed still earns rent and can still be built on; it only leaves the trade window. If it changes hands any other way, through a bankruptcy for one, the mark comes off by itself.
 
 The best deals start with one street that someone needs to finish a color set, and with everyone else at the table knowing exactly how badly.
 
@@ -1509,7 +1521,7 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/)
 
-Rent Party’s six computer rivals, from Sunny to Pip, the level each one is best at, and how to practice against them without an account.
+Rent Party’s eleven computer rivals, the level each one is best at, the Random and Mystery neighbor seats, and how to practice against them without an account.
 
 On this page
 CPU characters
@@ -1517,17 +1529,27 @@ They’re the computer opponents, each with a name and a personality, and you ca
 
 ### Who are the rivals?​
 
-Every rival talks back, and one of them holds grudges. You can hear them out loud, too: table talk has the switches.
+Every rival talks back, and one of them holds grudges. You can hear them out loud, too: table talk has the switches. Tap a rival’s seat and choose Mute for me to quiet just that one; its bubbles still show.
 
-RivalPlays likeBest atSaysSunnyBuys first, plans later.Easy“Is that one for sale? I’ll take it.”Captain MossCollects stations like ships in bottles.Normal“All aboard. That’s my station.”LuluWill trade you anything, twice.Normal“Utility for your street? Final offer. Probably.”Auntie FernCounts every buck twice. Sometimes three times.Hard“Slow and steady buys the street.”BeaBakes cookies, builds hotels.Hard“You’re on my street? Lovely.”PipNever forgets an auction.Expert“You outbid me. I’ll remember that.”
+RivalPlays likeBest atSaysSunnyBuys first, plans later.Easy“Is that one for sale? I’ll take it.”ZuzuLoud bids. Looser pockets.Easy“Loudest bid in the room. That’s me.”Captain MossCollects stations like ships in bottles.Normal“All aboard. That’s my station.”LuluWill trade you anything, twice.Normal“Utility for your street? Final offer. Probably.”RustyBuys anything cheap. Sells nothing, ever.Normal“Sell? Oh, I don’t sell. I collect.”Auntie FernCounts every buck twice. Sometimes three times.Hard“Slow and steady buys the street.”BeaBakes cookies, builds hotels.Hard“You’re on my street? Lovely.”Mr TockNever early. Bids at the last tick.Hard“Tick, tock, and that’s my bid.”DotKeeps a lamp lit for the grandest streets.Hard“I saw that one from the lighthouse.”PipNever forgets an auction.Expert“You outbid me. I’ll remember that.”Professor HootKnows every rule, and quotes most of them.Expert“Patience. The rules reward it, eventually.”
+
+Ten of them will sit at any table. Auntie Fern takes her time. She joins once whoever sets up the game has earned The long game, the badge for finishing a game that took a week or more. Your badges are on Achievements.
 
 ### How do you play against them?​
 
-Choose CPU characters when you start a game, then add them at the Players step. Up to 5 CPU characters can join one game, each with a difficulty you pick, and each character plays their own token.
+Choose CPU characters when you start a game, then add them at the Players step. Up to 5 CPU characters can join one game. Each seat gets its own character and its own difficulty, and each character plays their own token.
 
 CPU games need no account, but a connection is needed to open one. The game saves on your device after every move. Play signed in and they earn coins too.
 
 A CPU game pauses any time, so a practice round can wait while you check a rule on the rules page.
+
+### What are Random and the Mystery neighbor?​
+
+Two more picks sit at the end of the character list, after the rivals you already know.
+
+PickWhat happensRandomAny character not already at your table, picked when the game starts.Mystery neighborA different neighbor rolls every turn. Same seat, same bucks, new face.
+
+The seat tells you who’s playing right now, such as “Mystery neighbor, as Pip this turn,” so you know whose habits you’re up against. It never wears a face that’s already on the board, so no two tokens look alike. It keeps the level you picked. In an online room, the host fills the CPU seats in the lobby, where a Random seat reads Random until the game starts.
 
 Get a round in before game night. Practice against a CPU character.
 Edit this page
@@ -1549,7 +1571,7 @@ Rent Party wordWhat it meansstreetA deed in a color set. Houses and hotels go he
 
 ### Around the game​
 
-Rent Party wordWhat it meansCPU charactersThe computer opponents, each with a name and a personality. Meet them.game inviteAn invite to a game room: a link, a QR code or a 6-character room code.Family inviteAn invite to a seat on a Family plan, sent by email.friend inviteAn invite to Rent Party itself. Confirmed ones earn coins, a badge and months of Pro.
+Rent Party wordWhat it meansCPU charactersThe computer opponents, each with a name and a personality. Meet them.Random · Mystery neighborTwo picks for a CPU seat: a character drawn when the game starts, or a different one every turn. How they play.Not for tradeA deed or Jail pass its owner keeps out of every trade. Trading explains.game inviteAn invite to a game room: a link, a QR code or a 6-character room code.Family inviteAn invite to a seat on a Family plan, sent by email.friend inviteAn invite to Rent Party itself. Confirmed ones earn coins, a badge and months of Pro.
 
 Edit this page
 Last updated on Nov 27, 2026
@@ -1596,7 +1618,7 @@ Better you hear it from us. There's no board editor or iOS app; on an iPhone you
 
 Then start where you like: Start a game.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Board Game Arena to Rent Party
 
@@ -1630,10 +1652,10 @@ Then Board Game Arena is the better home, with real-time and turn-based tables a
 
 Board Game Arena describes a Premium hotseat mode on one device. Its pages didn't say whether it has computer players, pausing, looks to collect, making your own board, Android or iOS apps, or third-party ads, so those rows are left out.
 
-Last checked November 27, 2026. Check Board Game Arena yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Board Game Arena yourself. If their page says something different now, believe their page.
 
 #### Board Game Arena’s prices
-PlanPriceTheir noteRead onFree$0Free accounts; only Premium members can create tables for Premium gamesNovember 27, 2026Premium monthly$5 a month$5 or 5€ a month in the 2025-07-01 price update; the Premium page showed 5 € a month on 2026-11-27November 27, 2026Premium annual$42 a year$42 or 42€ a year from 2025-07-01; the Premium page showed 42 € billed upfront on 2026-11-27November 27, 2026
+PlanPriceTheir noteRead onFree$0Free accounts; only Premium members can create tables for Premium gamesDecember 10, 2026Premium monthly$5 a month$5 or 5€ a month in the 2025-07-01 price update; the Premium page showed us no price on 2026-12-10 (5 € a month on 2026-11-27)December 10, 2026Premium annual$42 a year$42 or 42€ a year from 2025-07-01; the Premium page showed us no price on 2026-12-10 (42 € billed upfront on 2026-11-27)December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1644,7 +1666,7 @@ For another table with a broad game library, see Tabletopia before picking your 
 
 One game, done properly: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Business Tour to Rent Party
 
@@ -1674,10 +1696,10 @@ Map makers, anyone who wants to replay a match from the same dice seed, and play
 
 ### Dated facts on both​
 
-Last checked November 27, 2026. Check Business Tour yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Business Tour yourself. If their page says something different now, believe their page.
 
 #### Business Tour’s prices
-PlanPriceTheir noteRead onFree To Play$0Free to play with in-app purchasesNovember 27, 2026Club$1.99In-app purchase on iOS; the listing shows no intervalNovember 27, 2026Rare lootbox$0.99In-app purchase on iOS; gold packs run $0.99 to $9.99November 27, 2026
+PlanPriceTheir noteRead onFree To Play$0Free to play with in-app purchasesDecember 10, 2026Club$1.99In-app purchase on iOS; the listing shows no intervalDecember 10, 2026Rare lootbox$0.99In-app purchase on iOS; the gold packs listed run $0.99 to $3.99December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1688,7 +1710,7 @@ To compare another property game with CPU opponents, see Quadropoly.
 
 No download, one roll away: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Get Rent to Rent Party
 
@@ -1720,10 +1742,10 @@ Owning real places on a real map and ranking against your city, on an iPhone, in
 
 Get Rent's pages didn't say whether it has private rooms for friends, pass-and-play, computer players, turns spread over days, pausing, looks to collect, making your own board, play in the browser, or an Android app, so those rows are left out.
 
-Last checked November 27, 2026. Check Get Rent (Landlord GO) yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Get Rent (Landlord GO) yourself. If their page says something different now, believe their page.
 
 #### Get Rent (Landlord GO)’s prices
-PlanPriceTheir noteRead onFree$0Free with in-app purchases, loot boxes and advertisingNovember 27, 2026Small Pack$1.99In-app purchaseNovember 27, 2026Normal Pack$4.99In-app purchaseNovember 27, 2026Assistant$5.99In-app purchase; the largest listed item is Buffett Pack $19.99November 27, 2026
+PlanPriceTheir noteRead onFree$0Free with in-app purchases, loot boxes and advertisingDecember 10, 2026Small Pack$1.99In-app purchaseDecember 10, 2026Normal Pack$4.99In-app purchaseDecember 10, 2026Assistant$5.99In-app purchase; the largest listed item is Buffett Pack $19.99December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1734,7 +1756,7 @@ For a property game on a fixed board instead of a real map, read the Rento guide
 
 Try a night at one table: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from a Jackbox Party Pack to Rent Party
 
@@ -1766,10 +1788,10 @@ A crowd that wants quick rounds on a TV, where someone can join for ten minutes 
 
 Jackbox's pages didn't say whether the packs have ranked games, pass-and-play, computer players, turns spread over days, pausing, looks to collect, making your own board, Android or iOS apps, or third-party ads, so those rows are left out.
 
-Last checked November 27, 2026. Check The Jackbox Party Packs yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check The Jackbox Party Packs yourself. If their page says something different now, believe their page.
 
 #### The Jackbox Party Packs’s prices
-PlanPriceTheir noteRead onThe Jackbox Party Pack 12$29.99List price; Packs 5 to 12 list at $29.99 and Packs 1 to 4 at $24.99. The shop showed a sale price of $22.49 on 2026-11-27November 27, 2026The Jackbox Party Pack$24.99The first pack, list price; the shop showed a sale price of $9.99 on 2026-11-27November 27, 2026
+PlanPriceTheir noteRead onThe Jackbox Party Pack 12$29.99List price; Packs 5 to 12 list at $29.99 and Packs 1 to 4 at $24.99. The shop showed no sale price on 2026-12-10December 10, 2026The Jackbox Party Pack$24.99The first pack, list price; the shop showed no sale price on 2026-12-10December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1780,7 +1802,7 @@ For another game that travels around a family screen, see Ludo King.
 
 Longer night, same crew: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Ludo King to Rent Party
 
@@ -1810,10 +1832,10 @@ Ludo King does that best, with friends a tap away on Android or iPhone and a gam
 
 ### Dated facts​
 
-Last checked November 27, 2026. Check Ludo King yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Ludo King yourself. If their page says something different now, believe their page.
 
 #### Ludo King’s prices
-PlanPriceTheir noteRead onFree$0Install button; contains ads and in-app purchasesNovember 27, 2026In-app purchasesNo price shownQuote only; the listing shows no amountsNovember 27, 2026
+PlanPriceTheir noteRead onFree$0Install button; contains ads and in-app purchasesDecember 10, 2026In-app purchasesNo price shownQuote only; the listing shows no amountsDecember 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1824,7 +1846,7 @@ For a different shared-screen party night, see The Jackbox Party Packs.
 
 A longer game for a longer evening: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Quadropoly to Rent Party
 
@@ -1858,10 +1880,10 @@ Solo Android players who want eight AI levels, hundreds of house rules and repla
 
 Quadropoly's pages didn't say whether it has pass-and-play, turns spread over days, pausing, looks to collect, making your own board, play in the browser, or an iOS app, so those rows are left out.
 
-Last checked November 27, 2026. Check Quadropoly yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Quadropoly yourself. If their page says something different now, believe their page.
 
 #### Quadropoly’s prices
-PlanPriceTheir noteRead onFree$0Install button; contains ads and in-app purchasesNovember 27, 2026In-app purchasesNo price shownQuote only; the listing shows no amountsNovember 27, 2026
+PlanPriceTheir noteRead onFree$0Install button; contains ads and in-app purchasesDecember 10, 2026In-app purchasesNo price shownQuote only; the listing shows no amountsDecember 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1872,7 +1894,7 @@ If you're choosing among CPU property games, Business Tour offers another starti
 
 Pick a rival with a name: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Rento to Rent Party
 
@@ -1904,10 +1926,10 @@ Stay with Rento. Rent Party has no console version and no iOS app; on an iPhone 
 
 ### Rento and Rent Party, dated​
 
-Last checked November 27, 2026. Check Rento yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Rento yourself. If their page says something different now, believe their page.
 
 #### Rento’s prices
-PlanPriceTheir noteRead onFree$0Free with in-app purchases and advertisingNovember 27, 2026NO ADS Subscription$1.99Subscription; the listing shows the price without its intervalNovember 27, 2026Rento Deep Board$1.99In-app purchase; coin packs run 10 Coins $0.99 to 160 Coins $8.99November 27, 2026
+PlanPriceTheir noteRead onFree$0Free with in-app purchases and advertisingDecember 10, 2026NO ADS Subscription$1.99Subscription; the listing shows the price without its intervalDecember 10, 2026Rento Deep Board$1.99In-app purchase; coin packs run 10 Coins $0.99 to 160 Coins $8.99December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1918,7 +1940,7 @@ For another browser property table, read Richup.io; Get Rent takes the property 
 
 Ready when they are: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Richup.io to Rent Party
 
@@ -1950,10 +1972,10 @@ Stay on Richup.io for an instant public table or a store of board maps. Our publ
 
 Richup.io's pages didn't say whether it has ranked games, pass-and-play on one phone, computer players, turns spread over days, pausing, making your own board, or Android and iOS apps, so those rows are left out.
 
-Last checked November 27, 2026. Check Richup.io yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Richup.io yourself. If their page says something different now, believe their page.
 
 #### Richup.io’s prices
-PlanPriceTheir noteRead onFree$0Free online board game; a coin store sells looks, board maps, 7-8 player tables and Remove AdsNovember 27, 2026Pile of coins$3.99100 coinsNovember 27, 2026Sack of coins$9.99250 coins + 25 bonusNovember 27, 2026Wallet of coins$19.99500 coins + 80 bonus; bigger packs run up to Bank of coins at $99.99November 27, 2026
+PlanPriceTheir noteRead onFree$0Free online board game; a coin store sells looks, board maps, 7-8 player tables and Remove AdsDecember 10, 2026Pile of coins$3.99100 coinsDecember 10, 2026Sack of coins$9.99250 coins + 25 bonusDecember 10, 2026Wallet of coins$19.99500 coins + 80 bonus; bigger packs run up to Bank of coins at $99.99December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -1964,7 +1986,7 @@ If you're weighing browser property games, read the Rumble Avenue guide too.
 
 Try the other table: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Rumble Avenue to Rent Party
 
@@ -1998,10 +2020,10 @@ Then Rumble Avenue suits you better: friends or computer players at a browser ta
 
 Rumble Avenue sells board and token looks. Its FAQ says there is no app-store version yet. Its pages didn't say whether it has ranked games, pass-and-play, turns spread over days, pausing, making your own board, or third-party ads, so those rows are left out.
 
-Last checked November 27, 2026. Check Rumble Avenue yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Rumble Avenue yourself. If their page says something different now, believe their page.
 
 #### Rumble Avenue’s prices
-PlanPriceTheir noteRead onFree$0Free to play in the browser; a store linked from the home page sells board and token packsNovember 27, 2026Board pack$8.99Two themed boards, $8.99 each, in the catalogue the store page loadsNovember 27, 2026Token pack$3.99Token packs run $3.99 to $5.49November 27, 2026
+PlanPriceTheir noteRead onFree$0Free to play in the browser; a store linked from the home page sells board and token packsDecember 10, 2026Board pack$8.99Two themed boards, $8.99 each, in the catalogue the store page loadsDecember 10, 2026Token pack$3.99Token packs run $3.99 to $5.49December 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -2012,7 +2034,7 @@ For another browser property table, Richup.io makes a useful next comparison.
 
 Your seat's waiting: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Tabletop Simulator to Rent Party
 
@@ -2044,10 +2066,10 @@ Stay on Tabletop Simulator if you want any board game you can imagine on one 3D 
 
 Tabletop Simulator's pages didn't say whether it has ranked games, computer players, turns spread over days, looks to collect, play in the browser, Android or iOS apps, or third-party ads, so those rows are left out.
 
-Last checked November 27, 2026. Check Tabletop Simulator yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Tabletop Simulator yourself. If their page says something different now, believe their page.
 
 #### Tabletop Simulator’s prices
-PlanPriceTheir noteRead onTabletop Simulator$19.99One purchase per player; only the host needs a DLC for everyone at the tableNovember 27, 2026Tabletop Simulator 4-pack$59.99Four copiesNovember 27, 2026
+PlanPriceTheir noteRead onTabletop Simulator$19.99One purchase per player; only the host needs a DLC for everyone at the tableDecember 10, 2026Tabletop Simulator 4-pack$59.99Four copiesDecember 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -2058,7 +2080,7 @@ For a different virtual tabletop, see how Tabletopia handles a game night.
 
 No copy to buy: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## Moving from Tabletopia to Rent Party
 
@@ -2090,10 +2112,10 @@ Tabletopia is the place for licensed games on one table, or for building and pla
 
 Tabletopia describes hotseat play on mobile and a 30-day return window on paid plans. Its pages didn't say whether it has ranked games, computer players, turns spread over days, looks to collect, or third-party ads, so those rows are left out.
 
-Last checked November 27, 2026. Check Tabletopia yourself. If their page says something different now, believe their page.
+Last checked December 10, 2026. Check Tabletopia yourself. If their page says something different now, believe their page.
 
 #### Tabletopia’s prices
-PlanPriceTheir noteRead onFree To Play$0Free to play, on a free Bronze plan; creating your own game is free for one game with two setupsNovember 27, 2026Silver planNo price shownQuote only; a paid monthly plan for premium games, with no price on the pages we readNovember 27, 2026Gold planNo price shownQuote only; a paid monthly plan that also lets you invite free players to premium games, with no price on the pages we readNovember 27, 2026
+PlanPriceTheir noteRead onFree To Play$0Free to play, on a free Bronze plan; creating your own game is free for one game with two setupsDecember 10, 2026Silver planNo price shownQuote only; a paid monthly plan for premium games, with no price on the pages we readDecember 10, 2026Gold planNo price shownQuote only; a paid monthly plan that also lets you invite free players to premium games, with no price on the pages we readDecember 10, 2026
 
 Our own prices and limits are on the Pricing page, with the date they were set.
 
@@ -2104,7 +2126,7 @@ If the appeal is a table with many games, compare Board Game Arena and Tabletop 
 
 Let the game keep the rules: Start a game.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## White-label Rent Party
 
@@ -2401,7 +2423,7 @@ Removing is never implied. Reading saved games doesn’t let a key remove them. 
 
 ### How long does a key last?​
 
-You choose 30, 90 or 365 days, or Never. A key that can remove saved games needs an end date, so Never is off while that box is ticked. The list shows each key’s end date. After that date, every request with it answers 401.
+You choose 30, 90 or 365 days, or Never. A key that can remove saved games needs an end date, so Never is off while that box is ticked. The list shows each key’s end date. Rent Party emails you 7 days before a key ends, unless you’ve already replaced it. After that date, every request with it answers 401.
 
 ### How do you replace or remove a key?​
 
@@ -2463,7 +2485,7 @@ StatusUsually means401No key, a wrong one, or one that’s removed or expired403
 
 The full list of codes is in the OpenAPI file.
 Edit this page
-Last updated on Dec 5, 2026
+Last updated on Dec 11, 2026
 
 ## The Rent Party API
 
@@ -2736,14 +2758,16 @@ A delivery that misses all eight attempts shows Gave up in the log, and the addr
 
 - Send a test event sends webhook.test to the address now, up to 10 times an hour.
 
-- Recent calls on each address lists its latest deliveries: the event, the result, which attempt it’s on, your server’s answer, how long it took, when it went out and when the next try is due. It updates as deliveries happen, no reload needed.
+- Recent calls on each address lists its latest deliveries: the event, the result, which attempt it’s on, your server’s answer, how long it took, when it went out and when the next try is due. A call waiting for a paused address shows Waiting. It updates as deliveries happen, no reload needed.
 
 - Send again sends one delivery again, with the same webhook-id, whether it was delivered, failed or gave up. It works 30 times an hour.
 
-- Pause stops sends to an address until you choose Turn back on. Events from while it’s paused aren’t kept for it. Deliveries that were already waiting go out when you turn it back on, unless they’re more than 30 days old.
+- Send failed calls again puts every delivery that failed or gave up in the last hour, 24 hours, 7 days or 30 days back in the queue and sends it now, oldest first, up to 1,000 at once. Test events aren’t included. It shares the 30 an hour with Send again.
+
+- Pause stops sends to an address until you choose Turn back on. Calls for it wait for up to 3 days. When you turn it back on, they go out at once; any older than 3 days are dropped and show Gave up.
 
 Edit this page
-Last updated on Dec 5, 2026
+Last updated on Dec 11, 2026
 
 ## Two-step sign-in
 
@@ -2813,12 +2837,20 @@ Every change to the API, the MCP server and webhooks goes here, newest first. Th
 
 Changes to the docs themselves are on What’s new.
 
+### 11 December 2026​
+
+- Pause stops sends to an address until you choose Turn back on. Calls for it wait for up to 3 days. When you turn it back on, they go out at once; any older than 3 days are dropped and show Gave up.
+
+- Send failed calls again puts every delivery that failed or gave up in the last hour, 24 hours, 7 days or 30 days back in the queue and sends it now, oldest first, up to 1,000 at once. Test events aren’t included.
+
+- Access keys: Rent Party emails you 7 days before a key ends, unless you’ve already replaced it.
+
 ### 19 November 2026​
 
 - Access keys under Settings → Other apps, the /v1 API with its OpenAPI file, the MCP server for AI assistants, webhooks for finished games, badges and saved games, and two-step sign-in under Settings → Security.
 
 Edit this page
-Last updated on Dec 5, 2026
+Last updated on Dec 11, 2026
 
 ## More from Zaions
 
@@ -3355,12 +3387,40 @@ Last updated on Nov 27, 2026
 
 Changes to the Rent Party docs, newest first.
 
-### Table records, coins, Online now and Community
-October 26, 2026
+### Eleven rivals, fairer auctions and ten languages
+December 11, 2026
 The Rent Party team
 
-Five new pages cover what’s new in Rent Party: table records, Online now and matches, reputation and streaks, coins, and the community feed.
+Five new neighbors moved in and the auctions got fairer, all in ten languages.
 Read more
+
+## Eleven rivals, fairer auctions and ten languages
+
+[https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/)
+
+What’s new in the Rent Party docs since October. Eleven CPU characters, every bid on show, mutes, the your-turn sound, trade blocks and Not for trade, ten languages, and new pages from Learn the game to Developers.
+
+Eleven rivals, fairer auctions and ten languages
+December 11, 2026
+The Rent Party team
+
+Five new neighbors moved in and the auctions got fairer, all in ten languages.
+
+- CPU characters: Mr Tock, Dot, Rusty, Professor Hoot and Zuzu join the table, and any CPU seat can be Random or the Mystery neighbor.
+
+- Auctions: every seat shows its latest bid, and online, a bid you run out of time on is a pass, never a strike.
+
+- Trading: block one player’s offers, take a break from all of them, or mark a deed Not for trade.
+
+- Voice at the table: mute someone for yourself, or, as the host, for the whole table. The your-turn sound tells you it’s your move.
+
+- Learn the game, Replays and City boards: a coached demo table, a replay of every finished game, and new cities to play in.
+
+- Developers: access keys, connected apps such as Claude and ChatGPT, webhooks and two-step sign-in.
+
+- Get Rent Party, Time for a new version, Moving to Rent Party, White-label and More from Zaions round out the new pages.
+
+Every page now reads in ten languages. Pick yours from the language menu at the top of any page.
 
 ## Table records, coins, Online now and Community
 

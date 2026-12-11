@@ -7,7 +7,7 @@
 - [开始玩 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/): 认识 Rent Party 的三种玩法，了解有无账号时如何开始第一局游戏。
 - [页面导览与游戏介绍](https://rentparty-docs.aoneahsan.com/zh-Hans/tours-and-walkthrough/): Rent Party 有两种入门方式：从页眉按钮打开当前页面的导览，或通过六个画面了解一场游戏夜如何进行。
 - [学习玩法](https://rentparty-docs.aoneahsan.com/zh-Hans/learn-the-game/): Rent Party 的“学习玩法”：在演示棋桌上打开真正的游戏画面，用 16 步带你认识每个操作，最后和电脑角色玩一局练习赛。
-- [在线玩法](https://rentparty-docs.aoneahsan.com/zh-Hans/online-play/): 了解 Rent Party 在线玩法：实时房间与跨日对局、邀请和房间代码、回合计时和失误、两分钟离线规则、密封出价、棋桌投票、协商结束游戏、观战、聊天、语音、非自己回合交易以及计分对局。
+- [在线玩法](https://rentparty-docs.aoneahsan.com/zh-Hans/online-play/): 了解 Rent Party 在线玩法：实时房间与跨日对局、邀请和房间代码、回合计时和漏回合、两分钟离线规则、密封出价、棋桌投票、协商结束游戏、观战、聊天、棋桌语音与静音、轮到你的提示音、非自己回合交易以及计分对局。
 - [当前在线与配对](https://rentparty-docs.aoneahsan.com/zh-Hans/online-now/): 查看谁正在 Rent Party、如何隐藏自己、向好友发起好友局或游戏币挑战、邀请别人加入房间，以及寻找声誉等级相近的对手。
 - [声誉与连续登录](https://rentparty-docs.aoneahsan.com/zh-Hans/reputation/): 了解 Rent Party 的声誉分数由什么组成、十个等级、“新玩家”标记、每日连续登录，以及连续 7 天和 30 天的徽章。
 - [对局记录](https://rentparty-docs.aoneahsan.com/zh-Hans/table-records/): 把现实棋盘上的 Rent Party 游戏留到下次聚会：记录地契、游戏现金与盒中物件，查看修改日志、与好友共享，或将游戏转为在线好友对局。
@@ -30,7 +30,7 @@
 - [游戏规则](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/rules/): 逐条了解 Rent Party 怎么玩：回合、买地、拍卖、租金、监狱、两套卡牌、建房、交易、抵押、破产和获胜。
 - [自定规则](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/house-rules/): 了解 Rent Party 开局前可选择的四套预设及全部自定规则，从城镇广场的储蓄罐到密封出价和开局发地契。
 - [暂停游戏](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/pausing/): 了解 Rent Party 的暂停方式：本地和电脑对局随时可暂停，在线对局须全桌同意，暂停后每个人的座位都会保留。
-- [电脑角色](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/cpu-characters/): 认识 Rent Party 的六位电脑对手，从 Sunny 到 Pip，了解各自擅长的难度，以及如何不用账号和他们练习。
+- [电脑角色](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/cpu-characters/): 认识 Rent Party 的十一位电脑对手，了解各自擅长的难度、“随机”和“神秘邻居”两种座位，以及如何不用账号和他们练习。
 - [Rent Party 名词](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/names/): 认识 Rent Party 自己的叫法：街道、地契、车站、城镇广场、幸运时刻、街坊来信、游戏现金、游戏币，以及三种邀请。
 
 ## 开始使用 Rent Party
@@ -64,7 +64,7 @@
 - [Rent Party API](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/api/): Rent Party REST API 的基本地址、可读取的数据、默认每页 20 条且最多 50 条的游标分页，以及描述全部路由和字段的 OpenAPI 文件。
 - [连接 AI 助手（MCP）](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/mcp/): 通过 MCP 服务器让 Claude、ChatGPT、Claude Code 或 Cursor 访问你的 Rent Party 记录。了解地址、授权页面、删除存档时的确认步骤，以及如何断开连接。
 - [Webhook](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/webhooks/): Rent Party 通过 Webhook 通知你的服务器游戏结束、获得徽章或存档增删。请求使用 Standard Webhooks 签名，失败后重试一天多，并提供 Node、Python 和 PHP 验证示例。
-- [两步登录](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/two-step-sign-in/): 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复码，选择是否信任浏览器 7 天，并了解丢失手机时怎么办。
+- [两步登录](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/two-step-sign-in/): 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 7 天，并了解丢失手机时怎么办。
 - [开发者更新记录](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/changelog/): Rent Party API、MCP 服务器和 Webhook 的全部变化，按时间从近到远排列。
 
 ## Zaions 的其他产品
@@ -95,6 +95,7 @@
 
 ## Rent Party 文档更新
 
+- [十一位对手、更公平的拍卖和十种语言](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-life-and-ten-languages/): Rent Party 文档自 10 月以来的新内容：十一位电脑角色、每次出价一目了然、静音、轮到你的提示音、屏蔽报价和“不参与交易”、十种语言，以及从“学习玩法”到“开发者指南”的一批新页面。
 - [游戏桌记录、游戏币、在线玩家与社区](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-records-coins-and-community/): Rent Party 文档新增五个页面，介绍游戏桌记录、在线玩家与匹配、声望与连续参与、游戏币和社区信息流，以及实时游戏的两分钟离线规则。
 - [Rent Party 文档上线了](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/rent-party-docs-are-here/): Rent Party 的规则、在线玩法、账号、方案和帮助都在这里，每个页面都能搜索。
 

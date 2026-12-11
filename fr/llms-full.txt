@@ -192,7 +192,7 @@ Dernière mise à jour le 5 déc. 2026
 
 [https://rentparty-docs.aoneahsan.com/fr/online-play/](https://rentparty-docs.aoneahsan.com/fr/online-play/)
 
-Salons en direct ou parties sur plusieurs jours dans Rent Party : invitations, délais, absence, enchères secrètes, votes, spectateurs, chat, voix, échanges et classement.
+Salons en direct ou parties sur plusieurs jours dans Rent Party : invitations, délais, absence, enchères secrètes, votes, spectateurs, chat, voix et mise en sourdine, son de votre tour, échanges et classement.
 
 Sur cette page
 Jeu en ligne
@@ -245,17 +245,17 @@ L'hôte peut retirer un joueur, ce qui libère sa place. S'il part, le rôle pas
 
 ### Et si je manque un tour ?​
 
-Dans les deux modes, le jeu effectue des actions prudentes à votre place. Cela compte comme une pénalité. Trois pénalités consécutives en direct entraînent un forfait ; sur plusieurs jours, deux suffisent.
+Dans les deux modes, le jeu effectue des actions prudentes à votre place. Cela compte comme un avertissement. Trois avertissements consécutifs en direct entraînent un forfait ; sur plusieurs jours, deux suffisent.
 
 Chaque décision possède son propre délai. À son expiration :
 
-Délai expiré pourConséquenceVotre tourLe jeu joue prudemment à votre place ; une pénalité est comptée.L'achat d'une rueLe titre part aux enchères ; une pénalité est comptée.Une enchèreVous passez ; une pénalité est comptée.Un choixLe jeu choisit l'option prudente ; une pénalité est comptée.Trouver l'argent dûLe jeu vend d'abord les bâtiments, puis hypothèque des titres. Vous ne faites faillite que si cela ne suffit pas. L'expiration compte comme une pénalité.Une offre d'échangeL'offre se ferme, sans pénalité.
+Délai expiré pourConséquenceVotre tourLe jeu joue prudemment à votre place ; un avertissement est compté.L'achat d'une rueLe titre part aux enchères ; un avertissement est compté.Une enchèreVous passez, sans avertissement.Lire le résultat de votre caseLa table continue, sans avertissement.Un choixLe jeu choisit l'option prudente ; un avertissement est compté.Trouver l'argent dûLe jeu vend d'abord les bâtiments, puis hypothèque des titres. Vous ne faites faillite que si cela ne suffit pas. L'expiration compte comme un avertissement.Une offre d'échangeL'offre se ferme, sans avertissement.
 
 Connexion perdue ? Votre chronomètre continue. Revenez dès que possible. En direct, vous disposez de deux minutes : voir Que se passe-t-il si quelqu'un perd la connexion ?.
 
 ### Comment fonctionnent les enchères secrètes ?​
 
-Personne ne voit votre offre avant la révélation, pas même les spectateurs. Elle reste scellée jusqu'à ce que tous aient enchéri ou que le délai expire. Les offres sont alors révélées. Sans offre de votre part, vous passez et recevez une pénalité.
+Personne ne voit votre offre avant la révélation, pas même les spectateurs. Elle reste scellée jusqu'à ce que tous aient enchéri ou que le délai expire. Les offres sont alors révélées. Si vous n'avez pas scellé d'offre d'ici là, c'est comme si vous n'aviez rien proposé. Aucun avertissement pour cela.
 
 ### Comment mettre une partie en ligne en pause ?​
 
@@ -300,6 +300,12 @@ Oui. Deux boutons apparaissent à côté du chat pour les joueurs assis :
 BoutonActionMicrophoneDésactivé au départ. Appuyez pour parler à la table ; appuyez à nouveau pour couper le son.Haut-parleurActivé au départ. Appuyez pour ne plus écouter ; appuyez à nouveau pour entendre la table.
 
 Le navigateur ou Android demande l'accès au microphone lors du premier appui sur Microphone. Si la voix n'est pas disponible à cet instant, l'un ou l'autre bouton réessaie. Si le navigateur retient le son, votre prochain appui dans le jeu le lance. Les spectateurs ne participent pas à la conversation. Vous n'entendez jamais une personne que vous avez bloquée ou qui a bloqué votre compte. Vos paroles ne sont pas enregistrées ; la politique de confidentialité explique le fonctionnement de la voix à la table.
+
+Quelqu'un parle trop fort ? Appuyez sur sa place et choisissez Couper pour moi : vous ne l'entendrez plus dans cette partie, et personne d'autre n'est prévenu. L'hôte dispose aussi de Couper pour la table, qui vaut pour tout le monde jusqu'à ce que l'hôte rétablisse le son, quoi que ce joueur fasse de son propre bouton Microphone. La personne concernée voit que l'hôte lui a coupé le son. Les deux mêmes options existent pour la voix des personnages CPU, et le menu Plus de l'hôte propose Couper tous les personnages CPU pour la table.
+
+### Comment savoir que c'est votre tour ?​
+
+Un son vous prévient. Le son Carillon retentit quand c'est à vous, même si le jeu est dans un autre onglet. Les téléphones vibrent aussi. Vous pouvez choisir à la place Toc toc, « À vous de jouer » dit à voix haute, ou Désactivé. Ce choix se fait dans Paramètres → Apparence, en cours de partie depuis le menu de pause et, en ligne, dans le menu Plus. En ligne, il ne retentit que pour votre place, jamais quand vous regardez une partie. Quand toute la table joue sur un seul appareil, il retentit au tour de chaque joueur. Votre réglage reste sur cet appareil et, si vous vous connectez, sur votre compte.
 
 ### Peut-on échanger pendant le tour d'un autre joueur ?​
 
@@ -744,7 +750,7 @@ La page Confidentialité et conditions d'utilisation de cette documentation rass
 
 Depuis Paramètres ou la page Supprimer le compte. Vous confirmez avec Google. La suppression est immédiate et irréversible ; nous vous envoyons un e-mail après l'opération. Téléchargez vos données avant si vous souhaitez en conserver une copie.
 
-- Supprimés immédiatement : votre profil, sauvegardes cloud, rediffusions enregistrées, amis, blocages, pièces, collection, progression des défis quotidiens, abonnements aux notifications push, enregistrements vocaux et compteurs de quotas IA. Tout abonnement payant se termine avec votre compte.
+- Supprimés immédiatement : votre profil, sauvegardes cloud, rediffusions enregistrées, amis, blocages, pièces, collection, progression des défis quotidiens, abonnements aux notifications push, enregistrements vocaux, compteurs de quotas IA, ainsi que vos clés d'accès, applications connectées, adresses de webhook, codes de récupération et navigateurs de confiance. Tout abonnement payant se termine avec votre compte.
 
 - Conservés : les parties en ligne terminées gardent votre place sous « Ancien joueur ». Les données de paiement restent uniquement pendant la durée exigée par la loi fiscale, sans données de jeu. Les signalements envoyés ou reçus conservent un identifiant anonyme. Un résumé que vous avez demandé reste associé à la partie pour les autres joueurs, sans lien vers vous.
 
@@ -954,11 +960,11 @@ Trois réglages, dans Paramètres → Apparence, déterminent comment vous les e
 
 RéglageÉtat initialEffetFaire parler les personnages CPUActivéUne voix du navigateur ou du téléphone lit les répliques, avec une hauteur et un rythme propres à chacun.Afficher leurs répliquesActivéUne bulle apparaît près de leur place pendant environ trois secondes.Nouvelles répliques à chaque partieDésactivéNotre service de rédaction crée des répliques pour la partie. Sinon, les personnages utilisent les textes intégrés à votre appareil.
 
-Désactivez les deux premiers réglages pour jouer en silence. Pendant une partie, le menu de pause propose Voix des personnages CPU : inutile de quitter la table. Avec votre compte, vos réglages vous suivent sur chaque appareil. Sans voix disponible sur le navigateur ou le téléphone, les bulles restent visibles sans son.
+Désactivez les deux premiers réglages pour jouer en silence. Pendant une partie, le menu de pause propose Voix des personnages CPU : inutile de quitter la table. Pour ne couper la voix que d'un seul personnage, appuyez sur sa place et choisissez Couper pour moi. Ses bulles restent affichées. Avec votre compte, vos réglages vous suivent sur chaque appareil. Sans voix disponible sur le navigateur ou le téléphone, les bulles restent visibles sans son.
 
 La première fois que vous jouez contre des personnages CPU sur un appareil, une petite carte près de la table propose de nouvelles répliques. Choisissez Activer ou Pas maintenant ; vous pourrez changer d'avis dans Paramètres. Ces répliques utilisent un quota par partie, compté par jour dans les parties à tour de rôle et contre le CPU. Quand le quota est épuisé, les personnages reprennent leurs textes intégrés.
 
-Les six adversaires sont présentés sur la page Personnages CPU.
+Les onze adversaires sont présentés sur la page Personnages CPU.
 
 ### Comment fonctionnent les enregistrements vocaux ?​
 
@@ -1331,9 +1337,11 @@ Même après un refus, vous pouvez enchérir. La rue pourrait vous coûter moins
 
 Si le joueur qui arrive sur une rue libre ne l'achète pas, les enchères commencent aussitôt. Les offres circulent autour de la table depuis le joueur suivant, y compris celui qui a refusé l'achat. À votre tour, augmentez l'offre ou passez. Personne n'enchérit deux fois de suite. La plus haute offre gagne lorsqu'on revient à son auteur.
 
+La ligne de chaque place affiche sa dernière offre, et celle du meilleur enchérisseur indique En tête. D'un coup d'œil, vous voyez qui est encore en lice et jusqu'où chacun est allé. Dans une partie en ligne, chaque tour d'enchère a son propre délai. Si le temps s'écoule, vous passez. Ce n'est jamais un tour manqué : vous ne recevez donc aucun avertissement.
+
 Vous ne pouvez pas offrir plus de billets que vous n'en possédez. Si personne n'enchérit, la rue reste à la banque ; le prochain joueur qui y arrive pourra l'acheter ou relancer les enchères.
 
-Dans une partie sur plusieurs jours, les offres sont toujours secrètes : chacun en soumet une, et la plus haute gagne. Une partie en direct ou locale peut aussi activer cette règle maison.
+Dans une partie sur plusieurs jours, les offres sont toujours secrètes : chacun en soumet une, et la plus haute gagne. Une partie en direct ou locale peut aussi activer cette règle maison. En ligne, si vous n'avez pas scellé d'offre avant l'échéance, c'est comme si vous n'aviez rien proposé. Ce n'est pas non plus un tour manqué.
 
 ### Comment fonctionnent les loyers ?​
 
@@ -1378,6 +1386,10 @@ Vous pouvez échanger rues, gares, services publics, billets et laissez-passer d
 Si vous devez un paiement, vous ne pouvez échanger que pour réunir la somme nécessaire.
 
 Une rue ne peut pas être échangée tant qu'une rue de son ensemble de couleur porte des bâtiments. Revendez-les d'abord à la banque. Un titre hypothéqué peut changer de mains ; la section sur les hypothèques explique les 10 % dus par son nouveau propriétaire.
+
+Les offres d'un joueur vous lassent ? Appuyez sur sa place et choisissez Bloquer les offres de Priya, ou de la personne concernée. Les offres de Priya ne vous parviennent plus. Priya voit seulement que vous n'acceptez pas d'offres pour l'instant : un blocage ressemble donc à une simple pause. Pour suspendre les offres de toute la table, activez Aucune offre pour l'instant à la première étape de la fenêtre d'échange. Désactivez cette option quand vous souhaitez reprendre les échanges.
+
+Certaines rues, vous les gardez. Dans Gérer, chaque titre et chaque laissez-passer de prison que vous détenez a sa propre option Hors échange, et toute la table voit la mention : personne ne vient vous les demander. Un titre gardé rapporte toujours son loyer et peut toujours recevoir des constructions ; il quitte seulement la fenêtre d'échange. S'il change de mains autrement, lors d'une faillite par exemple, la mention disparaît d'elle-même.
 
 Un échange intéressant commence souvent par la rue dont un joueur a besoin pour compléter son ensemble, sous les yeux de toute la table.
 
@@ -1495,7 +1507,7 @@ Dernière mise à jour le 5 déc. 2026
 
 [https://rentparty-docs.aoneahsan.com/fr/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/fr/how-to-play/cpu-characters/)
 
-Les six adversaires CPU de Rent Party, de Sunny à Pip : leur niveau préféré et comment s’entraîner contre eux sans compte.
+Les onze adversaires CPU de Rent Party, leur niveau préféré, les places Au hasard et Voisin mystère, et comment s’entraîner contre eux sans compte.
 
 Sur cette page
 Personnages CPU
@@ -1503,17 +1515,27 @@ Ce sont les adversaires contrôlés par l’ordinateur, chacun avec son nom et s
 
 ### Qui sont vos adversaires ?​
 
-Ils ont tous de la répartie, et l’un d’eux a la mémoire longue. Vous pouvez aussi les entendre : la page Dialogues à la table explique les réglages.
+Ils ont tous de la répartie, et l’un d’eux a la mémoire longue. Vous pouvez aussi les entendre : la page Dialogues à la table explique les réglages. Appuyez sur la place d’un adversaire et choisissez Couper pour moi pour ne faire taire que lui ; ses bulles restent affichées.
 
-AdversaireSon styleSon niveau préféréSa répliqueSunnyAchète d’abord, réfléchit ensuite.Facile« Celle-ci est en vente ? Je la prends. »Capitaine MossCollectionne les gares comme des bateaux en bouteille.Normal« En voiture. Cette gare est à moi. »LuluVous échangerait n’importe quoi. Deux fois.Normal« Votre rue contre mon service public ? Dernière offre. Sans doute. »Tante FernCompte chaque billet deux fois. Parfois trois.Difficile« La patience permet d’acheter la rue. »BeaFait des biscuits et construit des hôtels.Difficile« Vous êtes dans ma rue ? Quel plaisir. »PipN’oublie jamais une enchère.Expert« Vous avez surenchéri. Je m’en souviendrai. »
+AdversaireSon styleSon niveau préféréSa répliqueSunnyAchète d’abord, réfléchit ensuite.Facile« Celle-ci est en vente ? Je la prends. »ZuzuEnchères bruyantes. Poches trouées.Facile« L’enchère la plus bruyante de la salle. C’est moi. »Capitaine MossCollectionne les gares comme des bateaux en bouteille.Normal« En voiture. Cette gare est à moi. »LuluVous échangerait n’importe quoi. Deux fois.Normal« Votre rue contre mon service public ? Dernière offre. Sans doute. »RustyAchète tout ce qui est bon marché. Ne vend jamais rien.Normal« Vendre ? Oh, je ne vends pas. Je collectionne. »Tante FernCompte chaque billet deux fois. Parfois trois.Difficile« La patience permet d’acheter la rue. »BeaFait des biscuits et construit des hôtels.Difficile« Vous êtes dans ma rue ? Quel plaisir. »Monsieur TockJamais en avance. Enchérit au dernier tic.Difficile« Tic, tac, et voilà mon enchère. »DotGarde une lampe allumée pour les plus grandes rues.Difficile« Celle-là, je l’ai vue depuis le phare. »PipN’oublie jamais une enchère.Expert« Vous avez surenchéri. Je m’en souviendrai. »Professeur HootConnaît toutes les règles, et en cite la plupart.Expert« Patience. Les règles finissent toujours par la récompenser. »
+
+Dix d’entre eux s’installent à n’importe quelle table. Tante Fern prend son temps. Elle ne vient qu’une fois que la personne qui prépare la partie a obtenu « La partie au long cours », le badge décerné pour avoir terminé une partie qui a duré au moins une semaine. Vos badges se trouvent sur la page Succès.
 
 ### Comment jouer contre eux ?​
 
-Choisissez des personnages CPU quand vous commencez une partie, puis ajoutez-les à l’étape Joueurs. Jusqu’à 5 personnages CPU peuvent participer à une partie, chacun au niveau choisi et avec son propre pion.
+Choisissez des personnages CPU quand vous commencez une partie, puis ajoutez-les à l’étape Joueurs. Jusqu’à 5 personnages CPU peuvent participer à une partie. Chaque place reçoit son personnage et son niveau, et chaque personnage joue avec son propre pion.
 
 Une partie contre le CPU ne nécessite aucun compte, mais une connexion est nécessaire pour l’ouvrir. Le jeu sauvegarde sur votre appareil après chaque action. Si vous jouez avec votre compte, ces parties rapportent aussi des pièces.
 
 Une partie contre le CPU peut être mise en pause à tout moment. Votre entraînement peut donc attendre pendant que vous vérifiez une règle sur la page des règles.
+
+### Que sont les choix Au hasard et Voisin mystère ?​
+
+Deux autres choix figurent à la fin de la liste des personnages, après les adversaires que vous connaissez déjà.
+
+ChoixCe qui se passeAu hasardUn personnage qui n’est pas déjà à votre table, tiré au sort au début de la partie.Voisin mystèreUn voisin différent lance les dés à chaque tour. Même place, mêmes billets, nouveau visage.
+
+La place indique qui joue en ce moment, par exemple « Voisin mystère, en Pip ce tour-ci », pour que vous sachiez à quelles habitudes vous avez affaire. Le Voisin mystère ne prend jamais un visage déjà présent sur le plateau, si bien que deux pions ne se ressemblent jamais. Il garde le niveau que vous avez choisi. Dans un salon en ligne, l’hôte remplit les places CPU dans le hall, où une place Au hasard affiche « Au hasard » jusqu’au début de la partie.
 
 Faites un tour avant la soirée de jeu. S’entraîner contre un personnage CPU.
 Éditer cette page
@@ -1535,7 +1557,7 @@ Mot de Rent PartyCe qu’il signifieRueUne propriété dans une série de couleu
 
 ### Autour du jeu​
 
-Mot de Rent PartyCe qu’il signifiePersonnages CPULes adversaires contrôlés par l’ordinateur, chacun avec son nom et sa personnalité. Faites leur connaissance.Invitation à une partieUn lien, un code QR ou un code de salon à 6 caractères pour rejoindre un salon.Invitation FamilyUne invitation par e-mail à occuper une place dans un abonnement Family.Invitation d’amiUne invitation à rejoindre Rent Party. Une fois confirmée, elle rapporte des pièces, un badge et des mois de Pro.
+Mot de Rent PartyCe qu’il signifiePersonnages CPULes adversaires contrôlés par l’ordinateur, chacun avec son nom et sa personnalité. Faites leur connaissance.Au hasard · Voisin mystèreDeux choix pour une place CPU : un personnage tiré au sort au début de la partie, ou un personnage différent à chaque tour. Comment ils jouent.Hors échangeUn titre ou un laissez-passer de prison que son propriétaire garde à l’écart de tout échange. La section Échanges l’explique.Invitation à une partieUn lien, un code QR ou un code de salon à 6 caractères pour rejoindre un salon.Invitation FamilyUne invitation par e-mail à occuper une place dans un abonnement Family.Invitation d’amiUne invitation à rejoindre Rent Party. Une fois confirmée, elle rapporte des pièces, un badge et des mois de Pro.
 
 Éditer cette page
 Dernière mise à jour le 5 déc. 2026
@@ -1582,7 +1604,7 @@ Autant vous les dire directement. Il n'y a ni éditeur de plateau ni application
 
 À vous de choisir quand commencer : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 27 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Board Game Arena à Rent Party
 
@@ -1616,10 +1638,10 @@ Board Game Arena vous conviendra mieux, avec des parties en direct et au tour pa
 
 Board Game Arena décrit un mode Premium à tour de rôle sur un seul appareil. Ses pages ne précisaient pas si la plateforme propose des adversaires contrôlés par l'ordinateur, la pause, des apparences à collectionner, un éditeur de plateau, des applications Android et iOS ou des publicités de tiers ; ces lignes ne figurent donc pas dans la comparaison.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Board Game Arena par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Board Game Arena par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Board Game Arena
-AbonnementPrixLeur noteConsultéFree0 $USComptes gratuits ; seuls les membres Premium peuvent créer des tables pour les jeux Premium27 novembre 2026Premium monthly5 $US par mois5 $US ou 5 € par mois dans la mise à jour des prix du 2025-07-01 ; la page Premium affichait 5 € par mois le 2026-11-2727 novembre 2026Premium annual42 $US par an42 $US ou 42 € par an depuis le 2025-07-01 ; la page Premium affichait 42 € payés d’avance le 2026-11-2727 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USComptes gratuits ; seuls les membres Premium peuvent créer des tables pour les jeux Premium10 décembre 2026Premium monthly5 $US par mois5 $US ou 5 € par mois dans la mise à jour des prix du 2025-07-01 ; la page Premium ne nous a montré aucun prix le 2026-12-10 (5 € par mois le 2026-11-27)10 décembre 2026Premium annual42 $US par an42 $US ou 42 € par an depuis le 2025-07-01 ; la page Premium ne nous a montré aucun prix le 2026-12-10 (42 € payés d’avance le 2026-11-27)10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1630,7 +1652,7 @@ Pour une autre table qui réunit de nombreux jeux, voyez Tabletopia avant de cho
 
 Un jeu, soigné jusque dans les détails : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Business Tour à Rent Party
 
@@ -1660,10 +1682,10 @@ Aux créateurs de cartes, aux joueurs qui veulent rejouer une partie avec la mê
 
 ### Caractéristiques datées des deux jeux​
 
-Dernière vérification le 27 novembre 2026. Vérifiez Business Tour par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Business Tour par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Business Tour
-AbonnementPrixLeur noteConsultéFree To Play0 $USGratuit, avec achats intégrés27 novembre 2026Club1,99 $USAchat intégré sur iOS ; la fiche n’indique pas de période27 novembre 2026Rare lootbox0,99 $USAchat intégré sur iOS ; les packs d’or vont de 0,99 $US à 9,99 $US27 novembre 2026
+AbonnementPrixLeur noteConsultéFree To Play0 $USGratuit, avec achats intégrés10 décembre 2026Club1,99 $USAchat intégré sur iOS ; la fiche n’indique pas de période10 décembre 2026Rare lootbox0,99 $USAchat intégré sur iOS ; les packs d’or affichés vont de 0,99 $US à 3,99 $US10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1674,7 +1696,7 @@ Pour comparer un autre jeu de négociation immobilière avec des adversaires con
 
 Sans téléchargement, à un lancer de dés : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Get Rent à Rent Party
 
@@ -1706,10 +1728,10 @@ Pour posséder des lieux réels sur une carte réelle et vous mesurer aux joueur
 
 Les pages de Get Rent ne précisaient pas la disponibilité de salons privés, du jeu à tour de rôle sur un appareil, d'adversaires contrôlés par l'ordinateur, des tours sur plusieurs jours, de la pause, des apparences à collectionner, d'un éditeur de plateau, du jeu dans le navigateur ou d'une application Android ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Get Rent (Landlord GO) par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Get Rent (Landlord GO) par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Get Rent (Landlord GO)
-AbonnementPrixLeur noteConsultéFree0 $USGratuit, avec achats intégrés, coffres à butin et publicité27 novembre 2026Small Pack1,99 $USAchat intégré27 novembre 2026Normal Pack4,99 $USAchat intégré27 novembre 2026Assistant5,99 $USAchat intégré ; l’article le plus cher de la liste est Buffett Pack à 19,99 $US27 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USGratuit, avec achats intégrés, coffres à butin et publicité10 décembre 2026Small Pack1,99 $USAchat intégré10 décembre 2026Normal Pack4,99 $USAchat intégré10 décembre 2026Assistant5,99 $USAchat intégré ; l’article le plus cher de la liste est Buffett Pack à 19,99 $US10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1720,7 +1742,7 @@ Pour un jeu immobilier sur un plateau fixe plutôt que sur une vraie carte, lise
 
 Essayez une soirée autour d'une table : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer d'un Jackbox Party Pack à Rent Party
 
@@ -1752,10 +1774,10 @@ Quand un groupe veut des manches rapides sur un téléviseur, où chacun peut ar
 
 Les pages de Jackbox ne précisaient pas si les Party Packs proposent des parties classées, le jeu à tour de rôle sur un appareil, des adversaires contrôlés par l'ordinateur, des tours sur plusieurs jours, la pause, des apparences à collectionner, un éditeur de plateau, des applications Android ou iOS ou des publicités de tiers ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez The Jackbox Party Packs par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez The Jackbox Party Packs par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de The Jackbox Party Packs
-AbonnementPrixLeur noteConsultéThe Jackbox Party Pack 1229,99 $USPrix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. La boutique affichait un prix soldé de 22,49 $US le 2026-11-2727 novembre 2026The Jackbox Party Pack24,99 $USLe premier pack, prix catalogue ; la boutique affichait un prix soldé de 9,99 $US le 2026-11-2727 novembre 2026
+AbonnementPrixLeur noteConsultéThe Jackbox Party Pack 1229,99 $USPrix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. La boutique n’affichait aucun prix soldé le 2026-12-1010 décembre 2026The Jackbox Party Pack24,99 $USLe premier pack, prix catalogue ; la boutique n’affichait aucun prix soldé le 2026-12-1010 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1766,7 +1788,7 @@ Pour un autre jeu qui réunit la famille autour d'un même écran, voyez Ludo Ki
 
 Une soirée plus longue avec le même groupe : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Ludo King à Rent Party
 
@@ -1796,10 +1818,10 @@ Ludo King convient mieux à ce moment-là : vos amis sont à portée d'un geste 
 
 ### Caractéristiques datées​
 
-Dernière vérification le 27 novembre 2026. Vérifiez Ludo King par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Ludo King par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Ludo King
-AbonnementPrixLeur noteConsultéFree0 $USBouton Installer ; contient des publicités et des achats intégrés27 novembre 2026In-app purchasesAucun tarif indiquéMention seule ; la fiche n’indique aucun montant27 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USBouton Installer ; contient des publicités et des achats intégrés10 décembre 2026In-app purchasesAucun tarif indiquéMention seule ; la fiche n’indique aucun montant10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1810,7 +1832,7 @@ Pour une autre soirée de jeu autour d'un écran partagé, voyez les Jackbox Par
 
 Une partie plus longue pour une plus longue soirée : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Quadropoly à Rent Party
 
@@ -1844,10 +1866,10 @@ Si vous jouez en solo sur Android et recherchez huit niveaux d'IA, des centaines
 
 Les pages de Quadropoly ne précisaient pas la disponibilité du jeu à tour de rôle sur un appareil, des tours sur plusieurs jours, de la pause, d'apparences à collectionner, d'un éditeur de plateau, du jeu dans le navigateur ou d'une application iOS ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Quadropoly par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Quadropoly par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Quadropoly
-AbonnementPrixLeur noteConsultéFree0 $USBouton Installer ; contient des publicités et des achats intégrés27 novembre 2026In-app purchasesAucun tarif indiquéMention seule ; la fiche n’indique aucun montant27 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USBouton Installer ; contient des publicités et des achats intégrés10 décembre 2026In-app purchasesAucun tarif indiquéMention seule ; la fiche n’indique aucun montant10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1858,7 +1880,7 @@ Si vous hésitez entre plusieurs jeux immobiliers contre l'ordinateur, Business 
 
 Choisissez un adversaire qui porte un nom : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Rento à Rent Party
 
@@ -1890,10 +1912,10 @@ Rento reste alors le meilleur choix. Rent Party n'a pas de version console ni d'
 
 ### Rento et Rent Party, avec les dates de vérification​
 
-Dernière vérification le 27 novembre 2026. Vérifiez Rento par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Rento par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Rento
-AbonnementPrixLeur noteConsultéFree0 $USGratuit, avec achats intégrés et publicité27 novembre 2026NO ADS Subscription1,99 $USAbonnement ; la fiche affiche le prix sans sa période27 novembre 2026Rento Deep Board1,99 $USAchat intégré ; les packs de pièces vont de 10 Coins à 0,99 $US jusqu’à 160 Coins à 8,99 $US27 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USGratuit, avec achats intégrés et publicité10 décembre 2026NO ADS Subscription1,99 $USAbonnement ; la fiche affiche le prix sans sa période10 décembre 2026Rento Deep Board1,99 $USAchat intégré ; les packs de pièces vont de 10 Coins à 0,99 $US jusqu’à 160 Coins à 8,99 $US10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1904,7 +1926,7 @@ Pour une autre table de jeu immobilier dans le navigateur, lisez Richup.io ; Get
 
 Quand tout le monde est prêt : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Richup.io à Rent Party
 
@@ -1936,10 +1958,10 @@ Restez sur Richup.io pour rejoindre immédiatement une table publique ou profite
 
 Les pages de Richup.io ne précisaient pas la disponibilité de parties classées, du jeu à tour de rôle sur un téléphone, d'adversaires contrôlés par l'ordinateur, des tours sur plusieurs jours, de la pause, d'un éditeur de plateau ou d'applications Android et iOS ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Richup.io par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Richup.io par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Richup.io
-AbonnementPrixLeur noteConsultéFree0 $USJeu de plateau en ligne gratuit ; une boutique à pièces vend des apparences, des cartes de plateau, des tables de 7 à 8 joueurs et Remove Ads27 novembre 2026Pile of coins3,99 $US100 pièces27 novembre 2026Sack of coins9,99 $US250 pièces + 25 en bonus27 novembre 2026Wallet of coins19,99 $US500 pièces + 80 en bonus ; les plus gros packs vont jusqu’à Bank of coins à 99,99 $US27 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USJeu de plateau en ligne gratuit ; une boutique à pièces vend des apparences, des cartes de plateau, des tables de 7 à 8 joueurs et Remove Ads10 décembre 2026Pile of coins3,99 $US100 pièces10 décembre 2026Sack of coins9,99 $US250 pièces + 25 en bonus10 décembre 2026Wallet of coins19,99 $US500 pièces + 80 en bonus ; les plus gros packs vont jusqu’à Bank of coins à 99,99 $US10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1950,7 +1972,7 @@ Si vous comparez des jeux immobiliers dans le navigateur, lisez aussi le guide R
 
 Essayez l'autre table : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Rumble Avenue à Rent Party
 
@@ -1984,10 +2006,10 @@ Rumble Avenue vous conviendra mieux : amis et adversaires contrôlés par l'ordi
 
 Rumble Avenue vend des apparences de plateaux et de pions. Sa FAQ indique qu'il n'existe pas encore de version distribuée dans une boutique d'applications. Ses pages ne précisaient pas la disponibilité de parties classées, du jeu à tour de rôle, des tours sur plusieurs jours, de la pause, d'un éditeur de plateau ou de publicités de tiers ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Rumble Avenue par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Rumble Avenue par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Rumble Avenue
-AbonnementPrixLeur noteConsultéFree0 $USGratuit dans le navigateur ; une boutique accessible depuis la page d’accueil vend des packs de plateaux et de pions27 novembre 2026Board pack8,99 $USDeux plateaux thématiques, 8,99 $US chacun, dans le catalogue que charge la page de la boutique27 novembre 2026Token pack3,99 $USLes packs de pions vont de 3,99 $US à 5,49 $US27 novembre 2026
+AbonnementPrixLeur noteConsultéFree0 $USGratuit dans le navigateur ; une boutique accessible depuis la page d’accueil vend des packs de plateaux et de pions10 décembre 2026Board pack8,99 $USDeux plateaux thématiques, 8,99 $US chacun, dans le catalogue que charge la page de la boutique10 décembre 2026Token pack3,99 $USLes packs de pions vont de 3,99 $US à 5,49 $US10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -1998,7 +2020,7 @@ Pour une autre table de jeu immobilier dans le navigateur, Richup.io est une com
 
 Votre place vous attend : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Tabletop Simulator à Rent Party
 
@@ -2030,10 +2052,10 @@ Gardez Tabletop Simulator si vous voulez imaginer n'importe quel jeu sur une tab
 
 Les pages de Tabletop Simulator ne précisaient pas la disponibilité de parties classées, d'adversaires contrôlés par l'ordinateur, de tours sur plusieurs jours, d'apparences à collectionner, du jeu dans le navigateur, d'applications Android ou iOS ou de publicités de tiers ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Tabletop Simulator par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Tabletop Simulator par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Tabletop Simulator
-AbonnementPrixLeur noteConsultéTabletop Simulator19,99 $USUn achat par joueur ; seul l’hôte a besoin d’un DLC pour toute la table27 novembre 2026Tabletop Simulator 4-pack59,99 $USQuatre copies27 novembre 2026
+AbonnementPrixLeur noteConsultéTabletop Simulator19,99 $USUn achat par joueur ; seul l’hôte a besoin d’un DLC pour toute la table10 décembre 2026Tabletop Simulator 4-pack59,99 $USQuatre copies10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -2044,7 +2066,7 @@ Pour une autre table virtuelle, voyez comment Tabletopia organise une soirée de
 
 Aucun exemplaire à acheter : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Passer de Tabletopia à Rent Party
 
@@ -2076,10 +2098,10 @@ Tabletopia convient pour découvrir des jeux sous licence sur une même table, o
 
 Tabletopia décrit un mode à tour de rôle sur mobile et une période de retour de 30 jours pour les abonnements payants. Ses pages ne précisaient pas la disponibilité de parties classées, d'adversaires contrôlés par l'ordinateur, de tours sur plusieurs jours, d'apparences à collectionner ou de publicités de tiers ; ces lignes sont donc absentes.
 
-Dernière vérification le 27 novembre 2026. Vérifiez Tabletopia par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
+Dernière vérification le 10 décembre 2026. Vérifiez Tabletopia par vous-même. Si leur page indique autre chose aujourd’hui, fiez-vous à leur page.
 
 #### Les tarifs de Tabletopia
-AbonnementPrixLeur noteConsultéFree To Play0 $USGratuit, avec l’abonnement Bronze gratuit ; créer son propre jeu est gratuit pour un jeu avec deux configurations27 novembre 2026Silver planAucun tarif indiquéMention seule ; un abonnement mensuel payant pour les jeux premium, sans prix sur les pages que nous avons lues27 novembre 2026Gold planAucun tarif indiquéMention seule ; un abonnement mensuel payant qui permet aussi d’inviter des joueurs gratuits à des jeux premium, sans prix sur les pages que nous avons lues27 novembre 2026
+AbonnementPrixLeur noteConsultéFree To Play0 $USGratuit, avec l’abonnement Bronze gratuit ; créer son propre jeu est gratuit pour un jeu avec deux configurations10 décembre 2026Silver planAucun tarif indiquéMention seule ; un abonnement mensuel payant pour les jeux premium, sans prix sur les pages que nous avons lues10 décembre 2026Gold planAucun tarif indiquéMention seule ; un abonnement mensuel payant qui permet aussi d’inviter des joueurs gratuits à des jeux premium, sans prix sur les pages que nous avons lues10 décembre 2026
 
 Nos prix et nos limites figurent sur la page Tarifs, avec la date à laquelle nous les avons fixés.
 
@@ -2090,7 +2112,7 @@ Si une table aux nombreux jeux vous attire, comparez aussi Board Game Arena et T
 
 Laissez le jeu appliquer les règles : lancer une partie.
 Éditer cette page
-Dernière mise à jour le 28 nov. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Rent Party en marque blanche
 
@@ -2387,7 +2409,7 @@ La suppression n'est jamais implicite. Lire vos sauvegardes ne permet pas à une
 
 ### Combien de temps dure une clé ?​
 
-Vous choisissez 30, 90 ou 365 jours, ou Jamais. Une clé qui peut supprimer des parties sauvegardées doit avoir une date de fin : Jamais est donc indisponible tant que cette case est cochée. La liste indique la date de fin de chaque clé. Passé cette date, chaque requête avec cette clé reçoit 401.
+Vous choisissez 30, 90 ou 365 jours, ou Jamais. Une clé qui peut supprimer des parties sauvegardées doit avoir une date de fin : Jamais est donc indisponible tant que cette case est cochée. La liste indique la date de fin de chaque clé. Rent Party vous envoie un e-mail 7 jours avant la fin d'une clé, sauf si vous l'avez déjà remplacée. Passé cette date, chaque requête avec cette clé reçoit 401.
 
 ### Comment remplacer ou retirer une clé ?​
 
@@ -2449,7 +2471,7 @@ StatutSignification habituelle401Clé absente, erronée, retirée ou expirée.40
 
 La liste complète des codes se trouve dans le fichier OpenAPI.
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## L'API Rent Party
 
@@ -2722,14 +2744,16 @@ Une livraison dont les huit tentatives échouent apparaît avec la mention Aband
 
 - Envoyer un événement de test envoie immédiatement webhook.test à l'adresse, jusqu'à 10 fois par heure.
 
-- Appels récents, sur chaque adresse, liste ses dernières livraisons : l'événement, le résultat, le numéro de la tentative, la réponse de votre serveur, la durée, l'heure d'envoi et l'heure de la prochaine tentative. La liste se met à jour au fil des livraisons, sans recharger la page.
+- Appels récents, sur chaque adresse, liste ses dernières livraisons : l'événement, le résultat, le numéro de la tentative, la réponse de votre serveur, la durée, l'heure d'envoi et l'heure de la prochaine tentative. Un appel destiné à une adresse en pause affiche En attente. La liste se met à jour au fil des livraisons, sans recharger la page.
 
 - Renvoyer envoie de nouveau une livraison, avec le même webhook-id, qu'elle ait abouti, échoué ou été abandonnée. Ce bouton fonctionne 30 fois par heure.
 
-- Mettre en pause arrête les envois vers une adresse jusqu'à ce que vous choisissiez Réactiver. Les événements survenus pendant la pause ne sont pas conservés pour elle. Les livraisons qui attendaient déjà partent quand vous la réactivez, sauf si elles datent de plus de 30 jours.
+- Renvoyer les appels échoués remet en file d'attente toutes les livraisons échouées ou abandonnées au cours de la dernière heure, des 24 dernières heures, des 7 ou des 30 derniers jours, et les envoie aussitôt, les plus anciennes d'abord, jusqu'à 1 000 à la fois. Les événements de test ne sont pas inclus. Ce bouton partage avec Renvoyer la limite de 30 fois par heure.
+
+- Mettre en pause arrête les envois vers une adresse jusqu'à ce que vous choisissiez Réactiver. Les appels qui lui sont destinés restent en attente jusqu'à 3 jours. Quand vous la réactivez, ils partent aussitôt ; ceux qui ont plus de 3 jours sont écartés et affichent Abandonné.
 
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Connexion en deux étapes
 
@@ -2799,12 +2823,20 @@ Les changements de l'API, du serveur MCP et des webhooks apparaissent ici, du pl
 
 Les changements de cette documentation sont annoncés dans les nouveautés.
 
+### 11 décembre 2026​
+
+- Mettre en pause arrête les envois vers une adresse jusqu'à ce que vous choisissiez Réactiver. Les appels qui lui sont destinés restent en attente jusqu'à 3 jours. Quand vous la réactivez, ils partent aussitôt ; ceux qui ont plus de 3 jours sont écartés et affichent Abandonné.
+
+- Renvoyer les appels échoués remet en file d'attente toutes les livraisons échouées ou abandonnées au cours de la dernière heure, des 24 dernières heures, des 7 ou des 30 derniers jours, et les envoie aussitôt, les plus anciennes d'abord, jusqu'à 1 000 à la fois. Les événements de test ne sont pas inclus.
+
+- Clés d'accès : Rent Party vous envoie un e-mail 7 jours avant la fin d'une clé, sauf si vous l'avez déjà remplacée.
+
 ### 19 novembre 2026​
 
 - Clés d'accès dans Paramètres → Autres applications ; API /v1 et son fichier OpenAPI ; serveur MCP pour les assistants IA ; webhooks pour les parties terminées, les badges et les sauvegardes ; connexion en deux étapes dans Paramètres → Sécurité.
 
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 11 déc. 2026
 
 ## Découvrez Zaions
 
@@ -3341,12 +3373,40 @@ Dernière mise à jour le 27 nov. 2026
 
 Les changements de la documentation Rent Party, du plus récent au plus ancien.
 
-### Registres de table, pièces, joueurs en ligne et communauté
-26 octobre 2026
+### Onze adversaires, des enchères plus équitables et dix langues
+11 décembre 2026
 L’équipe Rent Party
 
-Cinq nouvelles pages présentent les nouveautés de Rent Party : registres de table, joueurs en ligne et défis, réputation et séries, pièces et fil de communauté.
+Cinq nouveaux voisins ont emménagé et les enchères sont devenues plus équitables, le tout en dix langues.
 Lire plus
+
+## Onze adversaires, des enchères plus équitables et dix langues
+
+[https://rentparty-docs.aoneahsan.com/fr/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/fr/blog/table-life-and-ten-languages/)
+
+Les nouveautés de la documentation Rent Party depuis octobre : onze personnages CPU, chaque offre affichée, la mise en sourdine, le son de votre tour, le blocage des offres et « Hors échange », dix langues, et de nouvelles pages, de Découvrir le jeu à Développeurs.
+
+Onze adversaires, des enchères plus équitables et dix langues
+11 décembre 2026
+L’équipe Rent Party
+
+Cinq nouveaux voisins ont emménagé et les enchères sont devenues plus équitables, le tout en dix langues.
+
+- Personnages CPU : Monsieur Tock, Dot, Rusty, Professeur Hoot et Zuzu rejoignent la table, et chaque place CPU peut être « Au hasard » ou « Voisin mystère ».
+
+- Enchères : chaque place affiche sa dernière offre et, en ligne, si le temps s’écoule pendant une enchère, vous passez, sans jamais recevoir d’avertissement.
+
+- Échanges : bloquez les offres d’un joueur, mettez toutes les offres en pause ou marquez un titre « Hors échange ».
+
+- La voix à la table : coupez le son de quelqu’un rien que pour vous ou, si vous accueillez la partie, pour toute la table. Le son de votre tour vous prévient quand c’est à vous.
+
+- Découvrir le jeu, Rediffusions et Plateaux de ville : une table de démonstration guidée, une rediffusion pour chaque partie terminée et de nouvelles villes où jouer.
+
+- Développeurs : clés d’accès, applications connectées comme Claude et ChatGPT, webhooks et connexion en deux étapes.
+
+- Obtenir Rent Party, Une nouvelle version vous attend, Découvrir Rent Party depuis un autre jeu, Marque blanche et Découvrez Zaions complètent les nouvelles pages.
+
+Chaque page se lit désormais en dix langues. Choisissez la vôtre dans le menu Langue, en haut de n’importe quelle page.
 
 ## Registres de table, pièces, joueurs en ligne et communauté
 

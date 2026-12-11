@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rentparty-docs.aoneahsan.com/blog/</id>
     <title>Rent Party docs: what’s new</title>
-    <updated>2026-10-26T00:00:00.000Z</updated>
+    <updated>2026-12-11T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://rentparty-docs.aoneahsan.com/blog/"/>
     <subtitle>Changes to the Rent Party docs, newest first.</subtitle>
     <icon>https://rentparty-docs.aoneahsan.com/img/logo.svg</icon>
     <rights>developed with love by the Zaions team</rights>
+    <entry>
+        <title type="html"><![CDATA[Eleven rivals, fairer auctions and ten languages]]></title>
+        <id>https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/</id>
+        <link href="https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[What’s new in the Rent Party docs since October. Eleven CPU characters, every bid on show, mutes, the your-turn sound, trade blocks and Not for trade, ten languages, and new pages from Learn the game to Developers.]]></summary>
+        <content type="html"><![CDATA[<p>Five new neighbors moved in and the auctions got fairer, all in ten languages.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/">CPU characters</a>: Mr Tock, Dot, Rusty, Professor Hoot and Zuzu join the table, and any CPU seat can be Random or the Mystery neighbor.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/how-to-play/rules/#auctions">Auctions</a>: every seat shows its latest bid, and online, a bid you run out of time on is a pass, never a strike.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/how-to-play/rules/#trading">Trading</a>: block one player’s offers, take a break from all of them, or mark a deed Not for trade.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/online-play/#voice">Voice at the table</a>: mute someone for yourself, or, as the host, for the whole table. <a class="" href="https://rentparty-docs.aoneahsan.com/online-play/#turn-sound">The your-turn sound</a> tells you it’s your move.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/learn-the-game/">Learn the game</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/replays/">Replays</a> and <a class="" href="https://rentparty-docs.aoneahsan.com/city-boards/">City boards</a>: a coached demo table, a replay of every finished game, and new cities to play in.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/developers/">Developers</a>: access keys, connected apps such as Claude and ChatGPT, webhooks and two-step sign-in.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/apps/">Get Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/new-versions/">Time for a new version</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/compare/">Moving to Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/white-label/">White-label</a> and <a class="" href="https://rentparty-docs.aoneahsan.com/ecosystem/">More from Zaions</a> round out the new pages.</li>
+</ul>
+<p>Every page now reads in ten languages. Pick yours from the language menu at the top of any page.</p>]]></content>
+        <author>
+            <name>The Rent Party team</name>
+            <uri>https://rentparty.aoneahsan.com</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Table records, coins, Online now and Community]]></title>
         <id>https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/</id>

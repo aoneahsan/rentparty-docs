@@ -7,7 +7,7 @@
 - [Rent Party を始める](https://rentparty-docs.aoneahsan.com/ja/): Rent Party の遊び方は三つ。アカウントの有無にかかわらず、最初のゲームを始める方法を説明します。
 - [ページツアーとウォークスルー](https://rentparty-docs.aoneahsan.com/ja/tours-and-walkthrough/): Rent Partyを知る2つの方法。ヘッダーから今いるページを案内するツアーと、ゲーム会の流れを6画面で紹介する「Rent Party の仕組み」。
 - [遊び方を学ぶ](https://rentparty-docs.aoneahsan.com/ja/learn-the-game/): Rent Partyの「遊び方を学ぶ」では、実際のゲーム画面にあるデモテーブルで16手順の案内を受け、その後CPU相手の練習ゲームを始められます。
-- [オンライン対戦](https://rentparty-docs.aoneahsan.com/ja/online-play/): Rent Partyのライブと数日かけるゲーム、招待とルームコード、手番の制限時間、2分間のオフラインルール、非公開入札、投票、観戦、チャット、音声、取引、レーティング対象ゲーム。
+- [オンライン対戦](https://rentparty-docs.aoneahsan.com/ja/online-play/): Rent Partyのライブと数日かけるゲーム、招待とルームコード、手番の制限時間、2分間のオフラインルール、非公開入札、投票、観戦、チャット、音声とミュート、手番の通知音、取引、レーティング対象ゲーム。
 - [オンライン中のプレイヤーと対戦](https://rentparty-docs.aoneahsan.com/ja/online-now/): Rent Partyで今オンラインの人、自分を一覧から隠す方法、友達とのフレンドリー対戦やコイン対戦、ルームへの招待、評判レベルが近い相手を探す方法。
 - [評判と連続記録](https://rentparty-docs.aoneahsan.com/ja/reputation/): Rent Partyの評判スコアの内訳、10段階のレベル、「新人」表示、毎日の連続記録、7日・30日連続のバッジを説明します。
 - [テーブルの記録](https://rentparty-docs.aoneahsan.com/ja/table-records/): 実物のボードを使ったRent Partyを別の日に続ける方法。権利書、バックス、箱の中身、編集履歴、友達との共有、オンラインへの移行を説明します。
@@ -30,7 +30,7 @@
 - [ゲームのルール](https://rentparty-docs.aoneahsan.com/ja/how-to-play/rules/): Rent Partyの手番、購入、競売、家賃、刑務所、2種類のカード、建築、取引、抵当、破産、勝利条件を順に説明します。
 - [ハウスルール](https://rentparty-docs.aoneahsan.com/ja/how-to-play/house-rules/): Rent Partyの4つのプリセットと、ゲーム開始前に選べるハウスルール。街の広場の貯金箱から非公開入札、最初に権利書を配るルールまで。
 - [ゲームの一時停止](https://rentparty-docs.aoneahsan.com/ja/how-to-play/pausing/): Rent Partyの一時停止。ローカルとCPUのゲームはいつでも止められ、オンラインでは全員の同意が必要です。席と状態は保たれます。
-- [CPUキャラクター](https://rentparty-docs.aoneahsan.com/ja/how-to-play/cpu-characters/): SunnyからPipまで、Rent Partyの6人のコンピューター対戦相手。得意な難易度と、アカウントなしで練習する方法を紹介します。
+- [CPUキャラクター](https://rentparty-docs.aoneahsan.com/ja/how-to-play/cpu-characters/): Rent Partyの11人のコンピューター対戦相手と、それぞれが得意な難易度、ランダムと謎のご近所さんの席、アカウントなしで練習する方法を紹介します。
 - [Rent Partyの用語](https://rentparty-docs.aoneahsan.com/ja/how-to-play/names/): 通り、権利書、駅、街の広場、幸運のチャンス、ご近所からの便り、バックス、コイン、3種類の招待など、Rent Party独自の言葉を説明します。
 
 ## Rent Partyへの移行
@@ -95,6 +95,7 @@
 
 ## Rent Partyドキュメントの新着情報
 
+- [11人の対戦相手、より公平な競売、10の言語](https://rentparty-docs.aoneahsan.com/ja/blog/table-life-and-ten-languages/): 10月以降のRent Partyドキュメントの新着です。11人のCPUキャラクター、全員の入札の表示、ミュート、手番の通知音、提案のブロックと「取引に出さない」、10の言語、そして「遊び方を学ぶ」から「開発者向けRent Party」までの新しいページを紹介します。
 - [テーブルの記録、コイン、オンライン中、コミュニティ](https://rentparty-docs.aoneahsan.com/ja/blog/table-records-coins-and-community/): テーブルの記録、オンライン中のプレイヤーと対戦、評判と連続記録、コイン、コミュニティの5ページと、ライブゲームでの2分間のオフラインルールを追加しました。
 - [Rent Partyのドキュメントができました](https://rentparty-docs.aoneahsan.com/ja/blog/rent-party-docs-are-here/): Rent Partyのルール、オンライン対戦、アカウント、プラン、ヘルプを1か所にまとめ、全ページを検索できます。
 

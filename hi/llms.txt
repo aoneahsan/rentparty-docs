@@ -7,7 +7,7 @@
 - [Rent Party की शुरुआत](https://rentparty-docs.aoneahsan.com/hi/): Rent Party क्या है, खेलने के तीन तरीके और अपना पहला खेल कैसे शुरू करें—खाते के साथ या उसके बिना।
 - [पेज का परिचय और खेल की झलक](https://rentparty-docs.aoneahsan.com/hi/tours-and-walkthrough/): Rent Party सीखने के दो तरीके: शीर्ष बटन से मौजूदा पेज का छोटा परिचय, और छह स्क्रीन में पूरी खेल की शाम दिखाने वाला “Rent Party कैसे चलता है”।
 - [खेल सीखें](https://rentparty-docs.aoneahsan.com/hi/learn-the-game/): Rent Party का असली गेम स्क्रीन एक अभ्यास मेज़ पर: 16 कदमों में हर नियंत्रण सीखें, फिर CPU किरदार के साथ अभ्यास खेल शुरू करें।
-- [ऑनलाइन खेल](https://rentparty-docs.aoneahsan.com/hi/online-play/): Rent Party में लाइव और कई दिनों वाले कमरे, निमंत्रण, बारी की समय सीमा, ऑफ़लाइन नियम, गुप्त बोलियाँ, मतदान, दर्शक, बातचीत, आवाज़, सौदे और रेटिंग।
+- [ऑनलाइन खेल](https://rentparty-docs.aoneahsan.com/hi/online-play/): Rent Party में लाइव और कई दिनों वाले कमरे, निमंत्रण, बारी की समय सीमा, ऑफ़लाइन नियम, गुप्त बोलियाँ, मतदान, दर्शक, बातचीत, मेज़ पर आवाज़ और म्यूट, आपकी बारी की आवाज़, सौदे और रेटिंग।
 - [अभी ऑनलाइन और मैच](https://rentparty-docs.aoneahsan.com/hi/online-now/): अभी Rent Party पर कौन है, खुद को सूची से छिपाना, दोस्त को खेल या सिक्कों वाली चुनौती देना, कमरे में बुलाना और समान प्रतिष्ठा स्तर का मैच पाना।
 - [प्रतिष्ठा और लगातार खेलने का क्रम](https://rentparty-docs.aoneahsan.com/hi/reputation/): Rent Party की प्रतिष्ठा कैसे गिनी जाती है—स्कोर के हिस्से, 10 स्तर, “नया” का मतलब, रोज़ का क्रम और 7 व 30 दिनों के बैज।
 - [मेज़ के रिकॉर्ड](https://rentparty-docs.aoneahsan.com/hi/table-records/): असली बोर्ड वाला Rent Party खेल अगली शाम तक रखें। मालिकाना कार्ड, खेल के पैसे और डिब्बा दर्ज करें, बदलाव का रिकॉर्ड पढ़ें, दोस्तों से साझा करें और खेल ऑनलाइन ले जाएँ।
@@ -30,7 +30,7 @@
 - [खेल के नियम](https://rentparty-docs.aoneahsan.com/hi/how-to-play/rules/): Rent Party का खेल कैसे चलता है—बारी, खरीद, नीलामी, किराया, जेल, दोनों कार्ड सेट, निर्माण, सौदे, गिरवी, दिवालिया होना और जीत।
 - [घरेलू नियम](https://rentparty-docs.aoneahsan.com/hi/how-to-play/house-rules/): Rent Party खेल से पहले चुने जा सकने वाले चार तैयार नियम समूह और हर अलग घरेलू नियम, शहर के चौक की गुल्लक से लेकर “गुप्त बोलियाँ” और “तेज़ बाँट” तक।
 - [खेल रोकना](https://rentparty-docs.aoneahsan.com/hi/how-to-play/pausing/): Rent Party में खेल कैसे रुकता और फिर शुरू होता है। एक डिवाइस या CPU वाला खेल कभी भी रुक सकता है; ऑनलाइन खेल के लिए पूरी मेज़ की सहमति चाहिए।
-- [CPU किरदार](https://rentparty-docs.aoneahsan.com/hi/how-to-play/cpu-characters/): Rent Party के छह कंप्यूटर प्रतिद्वंद्वी, Sunny से Pip तक; हर एक किस स्तर पर अच्छा है और बिना खाते के उनसे अभ्यास कैसे करें।
+- [CPU किरदार](https://rentparty-docs.aoneahsan.com/hi/how-to-play/cpu-characters/): Rent Party के ग्यारह कंप्यूटर प्रतिद्वंद्वी, हर एक किस स्तर पर अच्छा है, रैंडम और रहस्यमय पड़ोसी वाली सीटें, और बिना खाते के उनसे अभ्यास कैसे करें।
 - [Rent Party के नाम और शब्द](https://rentparty-docs.aoneahsan.com/hi/how-to-play/names/): Rent Party की भाषा में सड़क, मालिकाना कार्ड, स्टेशन, शहर का चौक, लकी ब्रेक, मोहल्ले की डाक, खेल के पैसे, सिक्के और तीन तरह के निमंत्रण का अर्थ।
 
 ## Rent Party पर आना
@@ -95,6 +95,7 @@
 
 ## Rent Party गाइड में नया क्या है
 
+- [ग्यारह प्रतिद्वंद्वी, ज़्यादा निष्पक्ष नीलामी और दस भाषाएँ](https://rentparty-docs.aoneahsan.com/hi/blog/table-life-and-ten-languages/): अक्टूबर से अब तक Rent Party गाइड में क्या नया आया है। ग्यारह CPU किरदार, हर बोली सबके सामने, म्यूट, आपकी बारी की आवाज़, प्रस्ताव रोकना और “सौदे से बाहर”, दस भाषाएँ, और “खेल सीखें” से डेवलपर तक नए पेज।
 - [मेज़ के रिकॉर्ड, सिक्के, अभी ऑनलाइन और समुदाय](https://rentparty-docs.aoneahsan.com/hi/blog/table-records-coins-and-community/): Rent Party की पाँच नई गाइड—मेज़ के रिकॉर्ड, अभी ऑनलाइन और मैच, प्रतिष्ठा और लगातार खेलने का क्रम, सिक्के और समुदाय की फ़ीड—साथ ही लाइव खेल के लिए 2 मिनट का ऑफ़लाइन नियम।
 - [Rent Party की गाइड यहाँ हैं](https://rentparty-docs.aoneahsan.com/hi/blog/rent-party-docs-are-here/): Rent Party के नियम, ऑनलाइन खेल, आपका खाता, प्लान और मदद एक जगह हैं; हर पेज पर खोज की जा सकती है।
 

@@ -5,11 +5,30 @@
         <title>Rent Partyドキュメントの新着情報</title>
         <link>https://rentparty-docs.aoneahsan.com/ja/blog/</link>
         <description>Rent Partyドキュメントの変更を新しい順に掲載します。</description>
-        <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>Zaionsチームが心を込めて開発しました</copyright>
+        <item>
+            <title><![CDATA[11人の対戦相手、より公平な競売、10の言語]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/ja/blog/table-life-and-ten-languages/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/ja/blog/table-life-and-ten-languages/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[10月以降のRent Partyドキュメントの新着です。11人のCPUキャラクター、全員の入札の表示、ミュート、手番の通知音、提案のブロックと「取引に出さない」、10の言語、そして「遊び方を学ぶ」から「開発者向けRent Party」までの新しいページを紹介します。]]></description>
+            <content:encoded><![CDATA[<p>新しいご近所さんが5人引っ越してきて、競売はより公平になりました。どれも10の言語で読めます。</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/how-to-play/cpu-characters/">CPUキャラクター</a>：Mr Tock、Dot、Rusty、Professor Hoot、Zuzuがテーブルに加わりました。どのCPUの席も、ランダムか謎のご近所さんにできます。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/how-to-play/rules/#auctions">競売</a>：各席に最新の入札が表示されます。オンラインで時間切れになった入札は見送りになり、連続欠席には数えません。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/how-to-play/rules/#trading">取引</a>：1人のプレイヤーからの提案を受けない、全員からの提案をしばらく休む、権利書を「取引に出さない」にする、の3つができるようになりました。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-play/#voice">テーブルでの音声</a>：誰かを自分だけミュートすることも、主催者ならテーブル全体でミュートすることもできます。<a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-play/#turn-sound">手番の通知音</a>が、自分の手番を知らせます。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/learn-the-game/">遊び方を学ぶ</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/ja/replays/">リプレイ</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/ja/city-boards/">都市ボード</a>：案内付きのデモテーブル、終了したすべてのゲームのリプレイ、新しく遊べる都市。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/developers/">開発者向けRent Party</a>：アクセスキー、ClaudeやChatGPTなどの接続済みアプリ、Webhook、2段階ログイン。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/apps/">Rent Party を手に入れる</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/ja/new-versions/">新しいバージョンが必要です</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/ja/compare/">ほかのゲームから Rent Party に移る</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/ja/white-label/">ホワイトラベル版Rent Party</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/ja/ecosystem/">Zaions のほかの作品</a>も新しく加わりました。</li>
+</ul>
+<p>すべてのページが10の言語で読めるようになりました。どのページでも、上部の言語メニューから選べます。</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[テーブルの記録、コイン、オンライン中、コミュニティ]]></title>
             <link>https://rentparty-docs.aoneahsan.com/ja/blog/table-records-coins-and-community/</link>

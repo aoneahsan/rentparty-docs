@@ -7,7 +7,7 @@
 - [Primeiros passos no Rent Party](https://rentparty-docs.aoneahsan.com/pt-BR/): O que é o Rent Party, três formas de jogar e como começar sua primeira partida, com ou sem conta.
 - [Tours das páginas e apresentação do jogo](https://rentparty-docs.aoneahsan.com/pt-BR/tours-and-walkthrough/): As duas formas de conhecer o Rent Party: um tour da página atual, iniciado pelo botão no cabeçalho, e Como Rent Party funciona, com seis telas sobre uma noite de jogos.
 - [Aprender a jogar](https://rentparty-docs.aoneahsan.com/pt-BR/learn-the-game/): Aprender a jogar, do Rent Party: a tela real da partida numa mesa de demonstração, um guia por todos os controles em 16 etapas e, depois, uma partida de treino contra um personagem CPU.
-- [Jogo online](https://rentparty-docs.aoneahsan.com/pt-BR/online-play/): Como jogar Rent Party online: salas ao vivo e partidas ao longo de dias, convites e códigos de sala, cronômetros e faltas, regra de dois minutos sem conexão, lances secretos, votações da mesa, Terminar por acordo, espectadores, bate-papo, voz à mesa, trocas na vez de qualquer pessoa e partidas classificadas.
+- [Jogo online](https://rentparty-docs.aoneahsan.com/pt-BR/online-play/): Como jogar Rent Party online: salas ao vivo e partidas ao longo de dias, convites e códigos de sala, cronômetros e faltas, regra de dois minutos sem conexão, lances secretos, votações da mesa, Terminar por acordo, espectadores, bate-papo, voz à mesa e como silenciar alguém, o som da sua vez, trocas na vez de qualquer pessoa e partidas classificadas.
 - [Online agora e partidas](https://rentparty-docs.aoneahsan.com/pt-BR/online-now/): Veja quem está no Rent Party, oculte sua presença, desafie um amigo para uma partida amigável ou com moedas, convide alguém para sua sala e encontre jogadores com nível de reputação semelhante.
 - [Reputação e sequências](https://rentparty-docs.aoneahsan.com/pt-BR/reputation/): Como funciona a reputação no Rent Party: o que entra na nota, os dez níveis, o rótulo Novo, a sequência diária e as medalhas por 7 e 30 dias consecutivos.
 - [Registros de mesa](https://rentparty-docs.aoneahsan.com/pt-BR/table-records/): Guarde uma partida do Rent Party em tabuleiro físico entre noites de jogos. Registre escrituras, dinheiro do jogo e peças da caixa, confira o histórico de alterações, compartilhe com amigos e leve a partida para o jogo online entre amigos.
@@ -30,7 +30,7 @@
 - [As regras](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/rules/): Como funciona uma partida de Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória.
 - [Regras da casa](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/house-rules/): Os quatro conjuntos prontos e todas as regras da casa que você pode ativar antes de uma partida de Rent Party, do cofrinho na Praça da Cidade a lances secretos e partidas rápidas.
 - [Como pausar uma partida](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/pausing/): Como funciona a pausa no Rent Party. Partidas locais e contra a CPU podem ser pausadas a qualquer momento; partidas online pausam com a concordância de toda a mesa, preservando todos os lugares.
-- [Personagens CPU](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/cpu-characters/): Os seis adversários controlados pelo computador no Rent Party, de Sunny a Pip, a dificuldade de cada um e como treinar contra eles sem uma conta.
+- [Personagens CPU](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/cpu-characters/): Os onze adversários controlados pelo computador no Rent Party, o nível em que cada um se sai melhor, os lugares Aleatório e Vizinho misterioso e como treinar contra eles sem uma conta.
 - [Nomes do Rent Party](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/names/): O significado dos termos do Rent Party, de ruas, escrituras e estações a Praça da Cidade, Boa Sorte, Correio do Bairro, dinheiro do jogo, moedas e três tipos de convite.
 
 ## Mudando para o Rent Party
@@ -95,6 +95,7 @@
 
 ## Novidades na documentação do Rent Party
 
+- [Onze adversários, leilões mais justos e dez idiomas](https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-life-and-ten-languages/): Novidades na documentação do Rent Party desde outubro. Onze personagens CPU, todos os lances à vista, opções para silenciar, o som da sua vez, bloqueio de ofertas e Fora de troca, dez idiomas e páginas novas, de Aprender a jogar a Desenvolvedores.
 - [Registros de mesa, moedas, Online agora e Comunidade](https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-records-coins-and-community/): Cinco páginas novas na documentação do Rent Party sobre registros de mesa, Online agora e partidas, reputação e sequências, moedas e o feed da comunidade, além da regra de dois minutos sem conexão em partidas ao vivo.
 - [A documentação do Rent Party chegou](https://rentparty-docs.aoneahsan.com/pt-BR/blog/rent-party-docs-are-here/): Regras, jogo online, sua conta, planos e ajuda do Rent Party em um só lugar, com busca em todas as páginas.
 

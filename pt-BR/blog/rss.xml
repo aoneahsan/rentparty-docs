@@ -4,11 +4,30 @@
         <title>Novidades na documentação do Rent Party</title>
         <link>https://rentparty-docs.aoneahsan.com/pt-BR/blog/</link>
         <description>Atualizações da documentação do Rent Party, das mais recentes para as mais antigas.</description>
-        <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
         <copyright>desenvolvido com carinho pela equipe Zaions</copyright>
+        <item>
+            <title><![CDATA[Onze adversários, leilões mais justos e dez idiomas]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-life-and-ten-languages/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-life-and-ten-languages/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Novidades na documentação do Rent Party desde outubro. Onze personagens CPU, todos os lances à vista, opções para silenciar, o som da sua vez, bloqueio de ofertas e Fora de troca, dez idiomas e páginas novas, de Aprender a jogar a Desenvolvedores.]]></description>
+            <content:encoded><![CDATA[<p>Cinco vizinhos novos chegaram ao bairro e os leilões ficaram mais justos, tudo em dez idiomas.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/cpu-characters/">Personagens CPU</a>: Mr Tock, Dot, Rusty, Professor Hoot e Zuzu se juntam à mesa, e qualquer lugar de CPU pode ser Aleatório ou o Vizinho misterioso.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/rules/#auctions">Leilões</a>: cada lugar mostra seu lance mais recente e, no jogo online, se o tempo de um lance acabar, você passa, e isso nunca conta como falta.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/rules/#trading">Trocas</a>: bloqueie as ofertas de um jogador, faça uma pausa em todas elas ou marque uma escritura como Fora de troca.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/online-play/#voice">Voz à mesa</a>: silencie alguém só para você ou, se a sala for sua, para a mesa toda. <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/online-play/#turn-sound">O som da sua vez</a> avisa que chegou a hora de jogar.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/learn-the-game/">Aprender a jogar</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/replays/">Gravações das partidas</a> e <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/city-boards/">Tabuleiros de cidades</a>: uma mesa de demonstração com guia, a gravação de cada partida concluída e novas cidades para jogar.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/developers/">Desenvolvedores</a>: chaves de acesso, aplicativos conectados como Claude e ChatGPT, webhooks e verificação em duas etapas.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/apps/">Baixar Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/new-versions/">Hora de instalar uma nova versão</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/compare/">Vindo de outro jogo para o Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/white-label/">Marca própria</a> e <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/">Mais da Zaions</a> completam a lista de páginas novas.</li>
+</ul>
+<p>Agora, todas as páginas estão em dez idiomas. Escolha o seu no menu de idiomas, no topo de qualquer página.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Registros de mesa, moedas, Online agora e Comunidade]]></title>
             <link>https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-records-coins-and-community/</link>

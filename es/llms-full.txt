@@ -192,7 +192,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/es/online-play/](https://rentparty-docs.aoneahsan.com/es/online-play/)
 
-Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz e intercambios.
+Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz y silencio en la mesa, el sonido de tu turno e intercambios.
 
 En esta página
 Jugar en línea
@@ -249,13 +249,13 @@ En cualquiera de los dos modos, el juego lo juega por ti con movimientos seguros
 
 Cada decisión tiene su propio reloj. Cuando se acaba:
 
-Se acaba el tiempo paraQué pasaTu turnoEl juego juega tu turno con movimientos seguros. Cuenta como falta.Comprar una calleLa escritura sale a subasta. Cuenta como falta.Una pujaPasas. Cuenta como falta.Una elecciónEl juego elige la opción segura por ti. Cuenta como falta.Reunir los billetes que debesEl juego los reúne por ti: primero vende edificios y después hipoteca escrituras. Solo quedas en quiebra si aun así no alcanza. Quedarte sin tiempo cuenta como falta.Una oferta de intercambioLa oferta se cierra. Eso no cuenta como falta.
+Se acaba el tiempo paraQué pasaTu turnoEl juego juega tu turno con movimientos seguros. Cuenta como falta.Comprar una calleLa escritura sale a subasta. Cuenta como falta.Una pujaPasas. Eso no cuenta como falta.Leer lo que pasó en tu casillaLa mesa continúa. Eso no cuenta como falta.Una elecciónEl juego elige la opción segura por ti. Cuenta como falta.Reunir los billetes que debesEl juego los reúne por ti: primero vende edificios y después hipoteca escrituras. Solo quedas en quiebra si aun así no alcanza. Quedarte sin tiempo cuenta como falta.Una oferta de intercambioLa oferta se cierra. Eso no cuenta como falta.
 
 ¿Se cortó la conexión? Tu reloj sigue corriendo, así que vuelve a conectarte cuando puedas. En una partida en vivo tienes 2 minutos para volver: ¿Qué pasa si alguien se desconecta? lo explica.
 
 ### ¿Cómo funcionan las pujas selladas?​
 
-Nadie ve tu puja antes de que se revele, ni siquiera los espectadores. Tu puja queda sellada hasta que todos pujen o se acabe el tiempo. Las pujas se revelan al cumplirse el plazo y, si para entonces no pujaste, pasas, y eso cuenta como falta.
+Nadie ve tu puja antes de que se revele, ni siquiera los espectadores. Tu puja queda sellada hasta que todos pujen o se acabe el tiempo. Las pujas se revelan al cumplirse el plazo. Si para entonces no sellaste la tuya, se considera que no pujaste. Eso no cuenta como falta.
 
 ### ¿Cómo se pausa una partida en línea?​
 
@@ -300,6 +300,12 @@ Sí. Quienes juegan tienen dos botones junto al chat:
 BotónQué hace un toqueMicrófonoEmpieza apagado. Tócalo para hablarle a la mesa; tócalo otra vez para callarte.AltavozEmpieza encendido. Tócalo para dejar de escuchar; tócalo otra vez para oír a la mesa.
 
 El primer toque en Micrófono es cuando tu navegador, o Android, pide permiso para usar el micrófono. Si la voz no está disponible en ese momento, cualquiera de los dos botones vuelve a intentarlo. El sonido que un navegador retiene empieza con tu siguiente toque en cualquier parte del juego. Los espectadores no entran en la voz, y nunca oyes a alguien que bloqueaste o que te bloqueó. Nada de lo que dices se graba; Privacidad explica qué pasa cuando hablas en la mesa.
+
+¿Alguien habla demasiado alto? Toca su asiento y elige Silenciar para mí: no oirás a esa persona en esta partida, y nadie más se entera. El anfitrión también tiene Silenciar para la mesa, que vale para todos hasta que quite el silencio, haga lo que haga esa persona con su propio Micrófono. La persona silenciada ve que la silenció el anfitrión. Los mismos dos controles sirven para las voces de los personajes CPU, y el menú Más del anfitrión incluye Silenciar a todos los personajes CPU para toda la mesa.
+
+### ¿Cómo sabes que es tu turno?​
+
+Te avisa un sonido. Suena Campanilla cuando te toca, aunque el juego esté en otra pestaña. El teléfono también vibra. En su lugar puedes elegir Toc toc, una voz que dice «Tu turno» o Desactivado, en Ajustes → Apariencia o, durante la partida, desde el menú de pausa; en línea también está en el menú Más. En línea suena para tu propio asiento, nunca mientras solo miras la partida. En una mesa con un solo dispositivo, suena en el turno de cada persona. Tu elección se guarda en este dispositivo y, si inicias sesión, en tu cuenta.
 
 ### ¿Puedes intercambiar mientras esperas?​
 
@@ -668,7 +674,7 @@ Lleva tu mesa a otra ciudad. Sus calles y cartas tienen nombres locales; las reg
 
 Cada ciudad tiene siete estilos: nombres de calles, tarjetas de escritura, reversos de cartas, billetes, un avatar, dados y una ficha. Compra uno a la vez o completa la colección. Ninguno cambia las reglas ni la suerte.
 
-EstiloQué cambiaQuién lo veNombres de callesLas calles, estaciones y cartas usan nombres de la ciudad. El alquiler y las reglas no cambian.Toda la mesa cuando eres anfitriónTarjetas de escrituraTus tarjetas de escritura llevan una banda como una señal de calle y un lugar emblemático de fondo.Tú, en tu pantallaReversos de cartasEl reverso muestra un lugar emblemático de la ciudad. Solo cambia el reverso.Tú, en tu pantallaBilletesTus billetes de juego llevan el código y símbolo de la moneda del país y un lugar emblemático. Los importes no cambian.Tú, en tu pantallaAvatarTu imagen lleva un marco de la ciudad y su lugar emblemático en la insignia.Toda la mesaDadosDados con los colores de la ciudad y su lugar emblemático en la cara del uno. Cada tirada sigue siendo justa.Toda la mesaFichaTu ficha en el tablero, marcada para esa ciudad.Toda la mesa
+EstiloQué cambiaQuién lo veNombres de callesLas calles, estaciones y cartas usan nombres de la ciudad. El alquiler y las reglas no cambian.Toda la mesa, en las partidas que organizasTarjetas de escrituraTus tarjetas de escritura llevan una banda como una señal de calle y un lugar emblemático de fondo.Tú, en tu pantallaReversos de cartasEl reverso muestra un lugar emblemático de la ciudad. Solo cambia el reverso.Tú, en tu pantallaBilletesTus billetes de juego llevan el código y símbolo de la moneda del país y un lugar emblemático. Los importes no cambian.Tú, en tu pantallaAvatarTu imagen lleva un marco de la ciudad y su lugar emblemático en la insignia.Toda la mesaDadosDados con los colores de la ciudad y su lugar emblemático en la cara del uno. Cada tirada sigue siendo justa.Toda la mesaFichaTu ficha en el tablero, marcada para esa ciudad.Toda la mesa
 
 El anfitrión elige la ciudad para toda la mesa en línea. Todos ven sus calles y cartas.
 
@@ -746,7 +752,7 @@ Privacidad y términos en estas guías reúne las respuestas sobre la cuenta y l
 
 Desde Ajustes o la página Eliminar cuenta. Confirmas con Google; la cuenta se borra de inmediato y no se puede recuperar. Te enviamos un correo al terminar. Si quieres conservar tus datos, descárgalos primero.
 
-- Se borra de inmediato: perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de desafíos diarios, suscripciones push, grabaciones de voz y recuentos de uso de IA. Un plan pagado termina con la cuenta.
+- Se borra de inmediato: perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de desafíos diarios, suscripciones push, grabaciones de voz, recuentos de uso de IA, y tus claves de acceso, apps conectadas, direcciones de webhook, códigos de recuperación y navegadores de confianza. Un plan pagado termina con la cuenta.
 
 - Permanece: las partidas en línea terminadas conservan tu lugar como «Exjugador». Los registros de pago se conservan solo durante el tiempo exigido por la legislación fiscal, sin datos de juego. Los reportes hechos por ti o sobre ti conservan un identificador anónimo. Un resumen que solicitaste permanece con la partida para el resto de la mesa, sin vincularte a ti.
 
@@ -950,17 +956,17 @@ Es solo una recomendación. Tú decides la oferta, y puedes enviarla sin leer el
 
 ### ¿Cómo funcionan las charlas en la mesa?​
 
-Los personajes CPU hablan cuando sucede algo: una compra, un alquiler, un intercambio o una visita a la cárcel. Si caes en la calle de Bea, te lo hará saber: «¿Caíste en mi calle? Qué gusto».
+Los personajes CPU hablan cuando sucede algo: una compra, un alquiler, un intercambio o una visita a la cárcel. Si caes en la calle de Bea, te lo hará saber: «¿Estás en mi calle? Qué gusto».
 
 En Ajustes → Apariencia hay tres controles:
 
 ControlEstado inicialQué haceLos personajes CPU hablan en voz altaActivadoUna voz del navegador o teléfono lee sus frases; cada personaje tiene su tono y ritmo.Mostrar sus frasesActivadoMuestra un globo junto al asiento del personaje durante unos tres segundos.Frases nuevas para cada partidaDesactivadoNuestro servicio de redacción crea frases para esa partida. Si está desactivado, los personajes usan las frases guardadas en tu dispositivo.
 
-Desactiva los dos primeros si prefieres que jueguen en silencio. Durante una partida, Voces de la CPU en el menú de pausa apaga la voz sin que tengas que salir de la mesa. Si inicias sesión, tus ajustes se aplican en todos tus dispositivos. Si el navegador o teléfono no dispone de voz, verás los globos sin sonido.
+Desactiva los dos primeros si prefieres que jueguen en silencio. Durante una partida, Voces de la CPU en el menú de pausa apaga la voz sin que tengas que salir de la mesa. Para dejar de oír solo a uno, toca su asiento y elige Silenciar para mí. Sus globos seguirán apareciendo. Si inicias sesión, tus ajustes se aplican en todos tus dispositivos. Si el navegador o teléfono no dispone de voz, verás los globos sin sonido.
 
 La primera vez que juegas contra personajes CPU en un dispositivo, una tarjeta junto a la mesa ofrece frases nuevas. Elige Activar o Ahora no; puedes cambiarlo en Ajustes. Las frases tienen un límite por partida, contado por día en las partidas locales y contra la CPU. Cuando se agotan, los personajes vuelven a sus frases guardadas.
 
-Conoce a los seis rivales en Personajes CPU.
+Conoce a los once rivales en Personajes CPU.
 
 ### ¿Cómo funcionan las grabaciones de voz?​
 
@@ -1335,9 +1341,11 @@ Rechazarla no te deja fuera: todavía puedes pujar y quizá comprarla por menos 
 
 Si quien cae en una calle sin dueño no la compra, se subasta de inmediato. Las pujas recorren la mesa desde el siguiente jugador e incluyen a quien la rechazó. Cuando te toque, sube la puja o pasa. Nadie puja dos veces seguidas. La puja más alta gana cuando la ronda vuelve a quien la hizo.
 
+La fila de cada asiento muestra su última puja, y la de quien va al frente dice Va ganando, así que con un vistazo sabes quién sigue pujando y hasta dónde llegó cada uno. En una partida en línea, cada puja tiene su propio reloj. Si se te acaba el tiempo, pasas. Nunca es un turno perdido, así que no te cuesta ninguna falta.
+
 No puedes ofrecer más billetes de los que tienes. Pasa si el precio se dispara. Si nadie puja, la calle queda en el banco y la próxima persona que caiga allí podrá comprarla o volver a subastarla.
 
-En partidas durante días, las subastas siempre usan pujas selladas: cada persona hace una y gana la más alta. En vivo y en partidas locales, puedes activar las pujas selladas como regla de la casa.
+En partidas durante días, las subastas siempre usan pujas selladas: cada persona hace una y gana la más alta. En vivo y en partidas locales, puedes activar las pujas selladas como regla de la casa. En línea, si vence el plazo y no sellaste tu puja, se considera que no pujaste. Eso tampoco es un turno perdido.
 
 Una calle se ve más atractiva cuando otra persona empieza a pujar por ella.
 
@@ -1392,6 +1400,10 @@ Puedes intercambiar calles, estaciones, servicios, billetes y pases para salir d
 Mientras debes un pago, solo puedes negociar para reunir lo que debes.
 
 No puedes intercambiar una calle si alguna del mismo grupo tiene edificios. Véndelos al banco primero. Las escrituras hipotecadas también pueden cambiar de dueño; la sección de hipotecas explica el 10 % que paga quien las recibe.
+
+¿Te cansaron las ofertas de alguien? Toca su asiento y elige Bloquear ofertas de Priya, o de quien sea. Las ofertas de Priya dejan de llegarte. Priya solo ve que ahora no aceptas ofertas, así que un bloqueo no se distingue de un descanso. Para tomarte un descanso de toda la mesa, activa Sin ofertas por ahora en el primer paso de la ventana de negociación. Desactívalo cuando quieras volver a negociar.
+
+Algunas calles te las quedas. En Administrar, cada escritura y cada pase para salir de la Cárcel que tengas tiene su propio interruptor No se intercambia, y toda la mesa ve la etiqueta, así que nadie pregunta. Una escritura marcada sigue cobrando alquiler y se puede seguir construyendo en ella; solo desaparece de la ventana de negociación. Si cambia de dueño de otra forma, por ejemplo en una quiebra, la marca se quita sola.
 
 Los mejores tratos empiezan con esa calle que alguien necesita para completar un grupo de color y con toda la mesa sabiendo cuánto la desea.
 
@@ -1509,7 +1521,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters/)
 
-Los seis rivales controlados por la computadora en Rent Party, desde Sunny hasta Pip, sus niveles y cómo practicar sin una cuenta.
+Los once rivales controlados por la computadora en Rent Party, el nivel ideal de cada uno, los asientos «Al azar» y «Vecino misterioso», y cómo practicar contra ellos sin una cuenta.
 
 En esta página
 Personajes CPU
@@ -1517,17 +1529,27 @@ Son oponentes controlados por la computadora. Cada uno tiene nombre y personalid
 
 ### ¿Quiénes son tus rivales?​
 
-Todos responden en la mesa, y uno guarda rencor. También puedes escucharlos en voz alta: charlas en la mesa explica cómo activarlas.
+Todos responden en la mesa, y uno guarda rencor. También puedes escucharlos en voz alta: charlas en la mesa explica cómo activarlas. Toca el asiento de un rival y elige Silenciar para mí para dejar de oír solo a ese personaje; sus globos seguirán apareciendo.
 
-RivalCómo juegaNivel idealLo que diceSunnyCompra primero y planea después.Fácil«¿Esa está a la venta? Me la llevo».Captain MossColecciona estaciones como barcos en botellas.Normal«Todos a bordo. Esa estación es mía».LuluTe ofrece cualquier trato, incluso dos veces.Normal«¿Un servicio por tu calle? Última oferta. Creo».Auntie FernCuenta cada billete dos veces. A veces tres.Difícil«Con calma se compra la calle».BeaHornea galletas y construye hoteles.Difícil«¿Caíste en mi calle? Qué gusto».PipJamás olvida una subasta.Experto«Me superaste en la puja. Lo recordaré».
+RivalCómo juegaNivel idealLo que diceSunnyCompra primero, planea después.Fácil«¿Está en venta? Me la llevo».ZuzuPujas ruidosas. Bolsillos rotos.Fácil«La puja más fuerte de la sala. Esa soy yo».Captain MossColecciona estaciones como barcos en botella.Normal«Todos a bordo. Esa estación es mía».LuluTe cambiaría cualquier cosa. Dos veces.Normal«¿Mi servicio público por tu calle? Oferta final. Probablemente».RustyCompra todo lo barato. No vende nada, nunca.Normal«¿Vender? Ah, yo no vendo. Colecciono».Auntie FernCuenta cada billete dos veces. A veces, tres.Difícil«Despacio y con constancia se compra la calle».BeaHornea galletas y construye hoteles.Difícil«¿Estás en mi calle? Qué gusto».Mr TockNunca llega antes de tiempo. Puja en el último tic.Difícil«Tic, tac, y esa es mi puja».DotMantiene una lámpara encendida para las calles más grandiosas.Difícil«Esa la vi desde el faro».PipNunca olvida una subasta.Experto«Ofreciste más que yo. Lo recordaré».Professor HootSe sabe todas las reglas y cita casi todas.Experto«Paciencia. Las reglas la recompensan, tarde o temprano».
+
+Diez de ellos se sientan a cualquier mesa. Auntie Fern se toma su tiempo. Se une cuando quien prepara la partida ya consiguió «La partida larga», la insignia por terminar una partida que duró una semana o más. Tus insignias están en Logros.
 
 ### ¿Cómo juegas contra ellos?​
 
-Al empezar una partida, elige personajes CPU en el paso Jugadores. Pueden participar hasta cinco, cada uno con la dificultad que elijas y su propia ficha.
+Al empezar una partida, elige personajes CPU en el paso Jugadores. Pueden participar hasta cinco. Cada asiento tiene su propio personaje y su propia dificultad, y cada personaje juega con su ficha.
 
 No necesitas una cuenta para jugar contra la CPU, pero sí conexión para abrir la partida. El juego guarda el avance en tu dispositivo después de cada movimiento. Si inicias sesión, también ganas monedas.
 
 Puedes pausar una partida contra la CPU en cualquier momento. La práctica esperará mientras consultas las reglas.
+
+### ¿Qué son «Al azar» y «Vecino misterioso»?​
+
+Al final de la lista de personajes, después de los rivales que ya conoces, hay dos opciones más.
+
+OpciónQué pasaAl azarCualquier personaje que aún no esté en tu mesa, elegido al empezar la partida.Vecino misteriosoCada turno aparece un vecino distinto. Mismo asiento, mismos billetes, otra cara.
+
+El asiento muestra quién juega en ese momento, por ejemplo «Vecino misterioso, como Pip en este turno», para que sepas a qué estilo de juego te enfrentas. Nunca se pone la cara de un personaje que ya está en el tablero, así que no hay dos fichas iguales. Mantiene el nivel que elegiste. En una sala en línea, el anfitrión asigna los asientos CPU en la sala de espera, donde un asiento «Al azar» sigue diciendo «Al azar» hasta que empieza la partida.
 
 Juega una ronda antes de la noche de juegos. Practicar contra un personaje CPU.
 Editar esta página
@@ -1549,7 +1571,7 @@ Término de Rent PartyQué significacalleUna propiedad de un grupo de color. Aqu
 
 ### Fuera del tablero​
 
-Término de Rent PartyQué significaPersonajes CPULos oponentes controlados por la computadora; cada uno tiene nombre y personalidad. Conócelos.invitación a la partidaUna invitación a una sala: un enlace, un código QR o un código de sala de 6 caracteres.invitación a FamilyUna invitación por correo a un lugar en un plan Family.invitación a un amigoUna invitación para unirse a Rent Party. Las invitaciones confirmadas dan monedas, una insignia y meses de Pro.
+Término de Rent PartyQué significaPersonajes CPULos oponentes controlados por la computadora; cada uno tiene nombre y personalidad. Conócelos.Al azar · Vecino misteriosoDos opciones para un asiento CPU: un personaje sorteado al empezar la partida o uno distinto en cada turno. Cómo juegan.No se intercambiaUna escritura o un pase para salir de la Cárcel que su dueño deja fuera de todo intercambio. Intercambios lo explica.invitación a la partidaUna invitación a una sala: un enlace, un código QR o un código de sala de 6 caracteres.invitación a FamilyUna invitación por correo a un lugar en un plan Family.invitación a un amigoUna invitación para unirse a Rent Party. Las invitaciones confirmadas dan monedas, una insignia y meses de Pro.
 
 Editar esta página
 Última actualización en 5 dic 2026
@@ -1596,7 +1618,7 @@ Queremos decirlo claramente. No hay editor de tableros ni aplicación para iOS; 
 
 Después, empieza donde quieras: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Board Game Arena a Rent Party
 
@@ -1630,10 +1652,10 @@ Entonces Board Game Arena te ofrece más opciones: ya tiene mesas en vivo y por 
 
 Board Game Arena describe un modo Premium para jugar en un solo dispositivo. Sus páginas no decían si tiene jugadores de computadora, pausas, estilos para coleccionar, crear tu propio tablero, aplicaciones para Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Board Game Arena por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Board Game Arena por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Board Game Arena
-PlanPrecioSu notaConsultadoFreeUSD 0Cuentas gratuitas; solo los miembros Premium pueden crear mesas de juegos Premium27 de noviembre de 2026Premium monthlyUSD 5 al mesUSD 5 o 5€ al mes en la actualización de precios del 2025-07-01; la página Premium mostraba 5 € al mes el 2026-11-2727 de noviembre de 2026Premium annualUSD 42 al añoUSD 42 o 42€ al año desde el 2025-07-01; la página Premium mostraba 42 € cobrados por adelantado el 2026-11-2727 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Cuentas gratuitas; solo los miembros Premium pueden crear mesas de juegos Premium10 de diciembre de 2026Premium monthlyUSD 5 al mesUSD 5 o 5€ al mes en la actualización de precios del 2025-07-01; la página Premium no nos mostró ningún precio el 2026-12-10 (5 € al mes el 2026-11-27)10 de diciembre de 2026Premium annualUSD 42 al añoUSD 42 o 42€ al año desde el 2025-07-01; la página Premium no nos mostró ningún precio el 2026-12-10 (42 € cobrados por adelantado el 2026-11-27)10 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1644,7 +1666,7 @@ Si quieres otra mesa con una gran colección de juegos, mira Tabletopia antes de
 
 Un solo juego, bien hecho: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Business Tour a Rent Party
 
@@ -1674,10 +1696,10 @@ A quien crea mapas, quiere repetir una partida con la misma secuencia de dados o
 
 ### Datos fechados de ambos​
 
-Última revisión: 27 de noviembre de 2026. Comprueba Business Tour por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Business Tour por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Business Tour
-PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratuito, con compras dentro de la app27 de noviembre de 2026ClubUSD 1.99Compra dentro de la app en iOS; la ficha no muestra el periodo27 de noviembre de 2026Rare lootboxUSD 0.99Compra dentro de la app en iOS; los paquetes de oro van de USD 0.99 a USD 9.9927 de noviembre de 2026
+PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratuito, con compras dentro de la app10 de diciembre de 2026ClubUSD 1.99Compra dentro de la app en iOS; la ficha no muestra el periodo10 de diciembre de 2026Rare lootboxUSD 0.99Compra dentro de la app en iOS; los paquetes de oro que aparecen van de USD 0.99 a USD 3.9910 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1688,7 +1710,7 @@ Para comparar otro juego de propiedades con rivales de la CPU, mira Quadropoly.
 
 Sin descargas y a una tirada de distancia: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Get Rent a Rent Party
 
@@ -1720,10 +1742,10 @@ Para tener lugares reales en un mapa real y competir con tu ciudad desde un iPho
 
 Las páginas de Get Rent no decían si tiene salas privadas para amigos, pasar y jugar, jugadores de computadora, turnos durante días, pausas, estilos para coleccionar, crear tu propio tablero, juego en el navegador o aplicación Android. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Get Rent (Landlord GO) por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Get Rent (Landlord GO) por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Get Rent (Landlord GO)
-PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app, cajas de botín y publicidad27 de noviembre de 2026Small PackUSD 1.99Compra dentro de la app27 de noviembre de 2026Normal PackUSD 4.99Compra dentro de la app27 de noviembre de 2026AssistantUSD 5.99Compra dentro de la app; el artículo más caro de la lista es Buffett Pack por USD 19.9927 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app, cajas de botín y publicidad10 de diciembre de 2026Small PackUSD 1.99Compra dentro de la app10 de diciembre de 2026Normal PackUSD 4.99Compra dentro de la app10 de diciembre de 2026AssistantUSD 5.99Compra dentro de la app; el artículo más caro de la lista es Buffett Pack por USD 19.9910 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1734,7 +1756,7 @@ Si prefieres un juego de propiedades en un tablero fijo en lugar de un mapa real
 
 Prueba una noche en una sola mesa: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Jackbox Party Packs a Rent Party
 
@@ -1766,10 +1788,10 @@ Un grupo grande que quiere rondas breves en un televisor, donde alguien pueda en
 
 Las páginas de Jackbox no decían si sus paquetes tienen partidas clasificatorias, pasar y jugar, jugadores de computadora, turnos durante días, pausas, estilos para coleccionar, crear tu propio tablero, aplicaciones Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba The Jackbox Party Packs por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba The Jackbox Party Packs por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de The Jackbox Party Packs
-PlanPrecioSu notaConsultadoThe Jackbox Party Pack 12USD 29.99Precio de lista; los Packs 5 a 12 cuestan USD 29.99 de lista y los Packs 1 a 4, USD 24.99. La tienda mostraba un precio rebajado de USD 22.49 el 2026-11-2727 de noviembre de 2026The Jackbox Party PackUSD 24.99El primer pack, precio de lista; la tienda mostraba un precio rebajado de USD 9.99 el 2026-11-2727 de noviembre de 2026
+PlanPrecioSu notaConsultadoThe Jackbox Party Pack 12USD 29.99Precio de lista; los Packs 5 a 12 cuestan USD 29.99 de lista y los Packs 1 a 4, USD 24.99. La tienda no mostraba ningún precio rebajado el 2026-12-1010 de diciembre de 2026The Jackbox Party PackUSD 24.99El primer pack, precio de lista; la tienda no mostraba ningún precio rebajado el 2026-12-1010 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1780,7 +1802,7 @@ Si buscas otro juego que se comparte en la pantalla de la familia, mira Ludo Kin
 
 Una noche más larga con el mismo grupo: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Ludo King a Rent Party
 
@@ -1810,10 +1832,10 @@ Ludo King funciona mejor para eso: amigos a un toque de distancia en Android o i
 
 ### Datos con fecha​
 
-Última revisión: 27 de noviembre de 2026. Comprueba Ludo King por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Ludo King por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Ludo King
-PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app27 de noviembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes27 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app10 de diciembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes10 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1824,7 +1846,7 @@ Para otra noche de fiesta con una pantalla compartida, mira The Jackbox Party Pa
 
 Una partida más larga para una noche más larga: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Quadropoly a Rent Party
 
@@ -1858,10 +1880,10 @@ Si buscas ocho niveles de IA, cientos de reglas de la casa y repeticiones de los
 
 Las páginas de Quadropoly no decían si tiene pasar y jugar, turnos durante días, pausas, estilos para coleccionar, crear tu propio tablero, juego en el navegador o aplicación iOS. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Quadropoly por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Quadropoly por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Quadropoly
-PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app27 de noviembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes27 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app10 de diciembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes10 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1872,7 +1894,7 @@ Si estás eligiendo entre juegos de propiedades contra la CPU, Business Tour es 
 
 Elige un rival con nombre: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Rento a Rent Party
 
@@ -1904,10 +1926,10 @@ Sigue con Rento. Rent Party no tiene versión para consolas ni aplicación iOS; 
 
 ### Rento y Rent Party, con fecha​
 
-Última revisión: 27 de noviembre de 2026. Comprueba Rento por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Rento por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Rento
-PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app y publicidad27 de noviembre de 2026NO ADS SubscriptionUSD 1.99Suscripción; la ficha muestra el precio sin su periodo27 de noviembre de 2026Rento Deep BoardUSD 1.99Compra dentro de la app; los paquetes de monedas van de 10 Coins por USD 0.99 a 160 Coins por USD 8.9927 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app y publicidad10 de diciembre de 2026NO ADS SubscriptionUSD 1.99Suscripción; la ficha muestra el precio sin su periodo10 de diciembre de 2026Rento Deep BoardUSD 1.99Compra dentro de la app; los paquetes de monedas van de 10 Coins por USD 0.99 a 160 Coins por USD 8.9910 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1918,7 +1940,7 @@ Para otra mesa de propiedades en el navegador, lee Richup.io; Get Rent lleva la 
 
 La mesa estará lista cuando lo esté tu grupo: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Richup.io a Rent Party
 
@@ -1950,10 +1972,10 @@ Quédate en Richup.io si quieres una mesa pública inmediata o una tienda de map
 
 Las páginas de Richup.io no decían si tiene partidas clasificatorias, pasar y jugar en un solo teléfono, jugadores de computadora, turnos durante días, pausas, crear tu propio tablero o aplicaciones para Android e iOS. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Richup.io por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Richup.io por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Richup.io
-PlanPrecioSu notaConsultadoFreeUSD 0Juego de mesa en línea gratis; una tienda de monedas vende estilos, mapas de tablero, mesas de 7 a 8 jugadores y Remove Ads27 de noviembre de 2026Pile of coinsUSD 3.99100 monedas27 de noviembre de 2026Sack of coinsUSD 9.99250 monedas + 25 de bonificación27 de noviembre de 2026Wallet of coinsUSD 19.99500 monedas + 80 de bonificación; los paquetes más grandes llegan hasta Bank of coins por USD 99.9927 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Juego de mesa en línea gratis; una tienda de monedas vende estilos, mapas de tablero, mesas de 7 a 8 jugadores y Remove Ads10 de diciembre de 2026Pile of coinsUSD 3.99100 monedas10 de diciembre de 2026Sack of coinsUSD 9.99250 monedas + 25 de bonificación10 de diciembre de 2026Wallet of coinsUSD 19.99500 monedas + 80 de bonificación; los paquetes más grandes llegan hasta Bank of coins por USD 99.9910 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1964,7 +1986,7 @@ Si estás comparando juegos de propiedades en el navegador, lee también la guí
 
 Prueba la otra mesa: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Rumble Avenue a Rent Party
 
@@ -1998,10 +2020,10 @@ Entonces Rumble Avenue quizá te convenga más: amigos o jugadores de computador
 
 Rumble Avenue vende aspectos para tableros y fichas. Sus preguntas frecuentes dicen que todavía no tiene versión en tiendas de aplicaciones. Sus páginas no decían si tiene partidas clasificatorias, pasar y jugar, turnos durante días, pausas, crear tu propio tablero o anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Rumble Avenue por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Rumble Avenue por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Rumble Avenue
-PlanPrecioSu notaConsultadoFreeUSD 0Gratis en el navegador; una tienda enlazada desde la página de inicio vende paquetes de tableros y fichas27 de noviembre de 2026Board packUSD 8.99Dos tableros temáticos, USD 8.99 cada uno, en el catálogo que carga la página de la tienda27 de noviembre de 2026Token packUSD 3.99Los paquetes de fichas van de USD 3.99 a USD 5.4927 de noviembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Gratis en el navegador; una tienda enlazada desde la página de inicio vende paquetes de tableros y fichas10 de diciembre de 2026Board packUSD 8.99Dos tableros temáticos, USD 8.99 cada uno, en el catálogo que carga la página de la tienda10 de diciembre de 2026Token packUSD 3.99Los paquetes de fichas van de USD 3.99 a USD 5.4910 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2012,7 +2034,7 @@ Para otra mesa de propiedades en el navegador, Richup.io es una buena comparaci�
 
 Tu asiento te espera: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Tabletop Simulator a Rent Party
 
@@ -2044,10 +2066,10 @@ Sigue con Tabletop Simulator si quieres reunir en una mesa 3D cualquier juego de
 
 Las páginas de Tabletop Simulator no decían si tiene partidas clasificatorias, jugadores de computadora, turnos durante días, estilos para coleccionar, juego en el navegador, aplicaciones Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Tabletop Simulator por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Tabletop Simulator por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Tabletop Simulator
-PlanPrecioSu notaConsultadoTabletop SimulatorUSD 19.99Una compra por jugador; solo el anfitrión necesita un DLC para todos en la mesa27 de noviembre de 2026Tabletop Simulator 4-packUSD 59.99Cuatro copias27 de noviembre de 2026
+PlanPrecioSu notaConsultadoTabletop SimulatorUSD 19.99Una compra por jugador; solo el anfitrión necesita un DLC para todos en la mesa10 de diciembre de 2026Tabletop Simulator 4-packUSD 59.99Cuatro copias10 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2058,7 +2080,7 @@ Para otra mesa virtual, mira cómo Tabletopia organiza una noche de juego.
 
 Sin copias que comprar: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## De Tabletopia a Rent Party
 
@@ -2090,10 +2112,10 @@ Tabletopia te conviene si buscas juegos con licencia en una sola mesa o quieres 
 
 Tabletopia describe el juego pasando un dispositivo móvil y un plazo de devolución de 30 días para planes pagados. Sus páginas no decían si tiene partidas clasificatorias, jugadores de computadora, turnos durante días, estilos para coleccionar ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 27 de noviembre de 2026. Comprueba Tabletopia por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 10 de diciembre de 2026. Comprueba Tabletopia por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Tabletopia
-PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratis, con el plan Bronze gratuito; crear tu propio juego es gratis para un juego con dos configuraciones27 de noviembre de 2026Silver planNo se muestra el precioSolo se cita; un plan mensual de pago para juegos premium, sin precio en las páginas que leímos27 de noviembre de 2026Gold planNo se muestra el precioSolo se cita; un plan mensual de pago que además te deja invitar a jugadores gratuitos a juegos premium, sin precio en las páginas que leímos27 de noviembre de 2026
+PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratis, con el plan Bronze gratuito; crear tu propio juego es gratis para un juego con dos configuraciones10 de diciembre de 2026Silver planNo se muestra el precioSolo se cita; un plan mensual de pago para juegos premium, sin precio en las páginas que leímos10 de diciembre de 2026Gold planNo se muestra el precioSolo se cita; un plan mensual de pago que además te deja invitar a jugadores gratuitos a juegos premium, sin precio en las páginas que leímos10 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2104,7 +2126,7 @@ Si lo que te atrae es una mesa con muchos juegos, compara también Board Game Ar
 
 Deja que el juego aplique las reglas: Empezar una partida.
 Editar esta página
-Última actualización en 4 dic 2026
+Última actualización en 11 dic 2026
 
 ## Rent Party con marca blanca
 
@@ -2401,7 +2423,7 @@ Eliminar requiere un permiso aparte. Leer partidas guardadas no permite que una 
 
 ### ¿Cuánto dura una clave?​
 
-Eliges 30, 90 o 365 días, o Nunca. Una clave que puede eliminar partidas guardadas necesita fecha de vencimiento, así que Nunca queda desactivado mientras esa casilla esté marcada. La lista muestra la fecha de vencimiento de cada clave. Después de esa fecha, todas las solicitudes hechas con ella reciben 401.
+Eliges 30, 90 o 365 días, o Nunca. Una clave que puede eliminar partidas guardadas necesita fecha de vencimiento, así que Nunca queda desactivado mientras esa casilla esté marcada. La lista muestra la fecha de vencimiento de cada clave. Rent Party te envía un correo 7 días antes de que venza una clave, salvo que ya la hayas reemplazado. Después de esa fecha, todas las solicitudes hechas con ella reciben 401.
 
 ### ¿Cómo reemplazas o quitas una clave?​
 
@@ -2463,7 +2485,7 @@ EstadoSuele significar401Falta la clave, es incorrecta o ya se quitó o venció.
 
 La lista completa de códigos está en el archivo OpenAPI.
 Editar esta página
-Última actualización en 5 dic 2026
+Última actualización en 11 dic 2026
 
 ## La API de Rent Party
 
@@ -2736,14 +2758,16 @@ Una entrega que falla los ocho intentos aparece como Sin más intentos en el reg
 
 - Enviar evento de prueba envía webhook.test a la dirección de inmediato, hasta 10 veces por hora.
 
-- Llamadas recientes muestra, en cada dirección, sus entregas más recientes: el evento, el resultado, en qué intento va, la respuesta de tu servidor, cuánto tardó, cuándo salió y cuándo toca el siguiente intento. Se actualiza a medida que ocurren las entregas, sin recargar la página.
+- Llamadas recientes muestra, en cada dirección, sus entregas más recientes: el evento, el resultado, en qué intento va, la respuesta de tu servidor, cuánto tardó, cuándo salió y cuándo toca el siguiente intento. Una llamada que espera porque su dirección está en pausa aparece como En espera. Se actualiza a medida que ocurren las entregas, sin recargar la página.
 
 - Enviar de nuevo vuelve a enviar una entrega, con el mismo webhook-id, tanto si se entregó como si falló o quedó sin más intentos. Funciona 30 veces por hora.
 
-- Pausar detiene los envíos a una dirección hasta que elijas Volver a activar. Los eventos que ocurran mientras está en pausa no se guardan para ella. Las entregas que ya estaban esperando salen cuando la vuelves a activar, salvo que tengan más de 30 días.
+- Enviar de nuevo las llamadas fallidas vuelve a poner en cola todas las entregas que fallaron o quedaron sin más intentos en la última hora, las últimas 24 horas, los últimos 7 días o los últimos 30 días, y las envía de inmediato, empezando por la más antigua, hasta 1,000 a la vez. No incluye los eventos de prueba. Comparte el límite de 30 por hora con Enviar de nuevo.
+
+- Pausar detiene los envíos a una dirección hasta que elijas Volver a activar. Sus llamadas esperan hasta 3 días. Cuando la vuelves a activar, salen de inmediato; las que tengan más de 3 días se descartan y aparecen como Sin más intentos.
 
 Editar esta página
-Última actualización en 5 dic 2026
+Última actualización en 11 dic 2026
 
 ## Verificación en dos pasos
 
@@ -2813,12 +2837,20 @@ Aquí aparecen los cambios de la API, el servidor MCP y los webhooks, empezando 
 
 Los cambios de la documentación se publican en Novedades.
 
+### 11 de diciembre de 2026​
+
+- Pausar detiene los envíos a una dirección hasta que elijas Volver a activar. Sus llamadas esperan hasta 3 días. Cuando la vuelves a activar, salen de inmediato; las que tengan más de 3 días se descartan y aparecen como Sin más intentos.
+
+- Enviar de nuevo las llamadas fallidas vuelve a poner en cola todas las entregas que fallaron o quedaron sin más intentos en la última hora, las últimas 24 horas, los últimos 7 días o los últimos 30 días, y las envía de inmediato, empezando por la más antigua, hasta 1,000 a la vez. No incluye los eventos de prueba.
+
+- Claves de acceso: Rent Party te envía un correo 7 días antes de que venza una clave, salvo que ya la hayas reemplazado.
+
 ### 19 de noviembre de 2026​
 
 - Se añadieron claves de acceso en Ajustes → Otras apps; la API /v1 y su archivo OpenAPI; el servidor MCP para asistentes de IA; webhooks para partidas terminadas, insignias y partidas guardadas; y la verificación en dos pasos en Ajustes → Seguridad.
 
 Editar esta página
-Última actualización en 5 dic 2026
+Última actualización en 11 dic 2026
 
 ## Más de Zaions
 
@@ -3355,12 +3387,40 @@ Editar esta página
 
 Cambios en la documentación de Rent Party, de la más reciente a la más antigua.
 
-### Registros de mesa, monedas, En línea ahora y Comunidad
-26 de octubre de 2026
+### Once rivales, subastas más justas y diez idiomas
+11 de diciembre de 2026
 El equipo de Rent Party
 
-Cinco páginas nuevas explican lo que llegó a Rent Party: registros de mesa, En línea ahora y búsqueda de partidas, reputación y rachas, monedas y publicaciones de la comunidad.
+Llegaron cinco vecinos nuevos y las subastas se volvieron más justas, todo en diez idiomas.
 Leer más
+
+## Once rivales, subastas más justas y diez idiomas
+
+[https://rentparty-docs.aoneahsan.com/es/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/es/blog/table-life-and-ten-languages/)
+
+Novedades de las guías de Rent Party desde octubre: once personajes CPU, todas las pujas a la vista, silencio en la mesa, el sonido de tu turno, bloqueo de ofertas y «No se intercambia», diez idiomas y páginas nuevas, de «Aprender a jugar» a «Desarrolladores».
+
+Once rivales, subastas más justas y diez idiomas
+11 de diciembre de 2026
+El equipo de Rent Party
+
+Llegaron cinco vecinos nuevos y las subastas se volvieron más justas, todo en diez idiomas.
+
+- Personajes CPU: Mr Tock, Dot, Rusty, Professor Hoot y Zuzu se suman a la mesa, y cualquier asiento CPU puede ser «Al azar» o el «Vecino misterioso».
+
+- Subastas: cada asiento muestra su última puja y, en línea, quedarte sin tiempo en una puja cuenta como pasar, nunca como falta.
+
+- Intercambios: bloquea las ofertas de una persona, tómate un descanso de todas o marca una escritura como «No se intercambia».
+
+- Voz en la mesa: silencia a alguien solo para ti o, si organizas la partida, para toda la mesa. El sonido de tu turno te avisa cuando te toca.
+
+- Aprender a jugar, Repeticiones y Tableros de ciudades: una mesa de demostración con guía, la repetición de cada partida terminada y ciudades nuevas donde jugar.
+
+- Desarrolladores: claves de acceso, apps conectadas como Claude y ChatGPT, webhooks y verificación en dos pasos.
+
+- Consigue Rent Party, Es hora de actualizar, Venir a Rent Party, Marca blanca y Más de Zaions completan las páginas nuevas.
+
+Ahora puedes leer todas las páginas en diez idiomas. Elige el tuyo en el menú de idiomas, en la parte superior de cualquier página.
 
 ## Registros de mesa, monedas, En línea ahora y Comunidad
 

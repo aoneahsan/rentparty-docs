@@ -17,12 +17,12 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 - [Page tours and the walkthrough](https://rentparty-docs.aoneahsan.com/tours-and-walkthrough/): the tour button on eight of the game's pages, how to skip, jump or leave a tour, and How Rent Party works, six screens covering one game night
 - [Learn the game](https://rentparty-docs.aoneahsan.com/learn-the-game/): the real game screen on a demo table, a coach through every control in 16 steps, then a practice game against a CPU character
 - [How to play](https://rentparty-docs.aoneahsan.com/how-to-play/): the index of the five how-to-play pages below
-- [The rules](https://rentparty-docs.aoneahsan.com/how-to-play/rules/): turns, buying, auctions, rent, Jail, cards, building, trading, mortgages, bankruptcy and winning
+- [The rules](https://rentparty-docs.aoneahsan.com/how-to-play/rules/): turns, buying, auctions with every seat's latest bid on show, rent, Jail, cards, building, trading (blocking offers and Not for trade), mortgages, bankruptcy and winning
 - [House rules](https://rentparty-docs.aoneahsan.com/how-to-play/house-rules/): the four presets and every optional rule
 - [Pausing a game](https://rentparty-docs.aoneahsan.com/how-to-play/pausing/): pausing, coming back, the final call and leaving a game
-- [CPU characters](https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/): the six computer rivals and their four levels
+- [CPU characters](https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/): the eleven computer rivals, their four levels, and the Random and Mystery neighbor seats
 - [Rent Party names](https://rentparty-docs.aoneahsan.com/how-to-play/names/): what each of the game's own words means
-- [Online play](https://rentparty-docs.aoneahsan.com/online-play/): rooms, game invites, joining with a code or a link, live and over-days games, timers, the 2-minute offline rule, votes, watching, game chat and its alerts, voice at the table (Mic and Speaker), trading on anyone's turn, and rated games
+- [Online play](https://rentparty-docs.aoneahsan.com/online-play/): rooms, game invites, joining with a code or a link, live and over-days games, timers (a bid that runs out is a pass, never a strike), the 2-minute offline rule, votes, watching, game chat and its alerts, voice at the table (Mic, Speaker and mutes), the your-turn sound, trading on anyone's turn, and rated games
 - [Online now and matches](https://rentparty-docs.aoneahsan.com/online-now/): who's online, hiding yourself, challenging a friend, inviting someone to your room, and finding a match at a similar reputation level
 - [Reputation and streaks](https://rentparty-docs.aoneahsan.com/reputation/): what the score counts, the 10 levels, the New label, the daily streak and its badges
 - [Table records](https://rentparty-docs.aoneahsan.com/table-records/): keeping a real-board game's deeds, bucks and box between nights, the edit log, sharing with friends, and bringing it online as an unrated friends' game with no coins

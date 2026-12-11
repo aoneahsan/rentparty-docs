@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rentparty-docs.aoneahsan.com/hi/blog/</id>
     <title>Rent Party गाइड में नया क्या है</title>
-    <updated>2026-10-26T00:00:00.000Z</updated>
+    <updated>2026-12-11T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://rentparty-docs.aoneahsan.com/hi/blog/"/>
     <subtitle>Rent Party गाइड में बदलाव, सबसे नए पहले।</subtitle>
     <icon>https://rentparty-docs.aoneahsan.com/hi/img/logo.svg</icon>
     <rights>Zaions टीम ने प्यार से बनाया</rights>
+    <entry>
+        <title type="html"><![CDATA[ग्यारह प्रतिद्वंद्वी, ज़्यादा निष्पक्ष नीलामी और दस भाषाएँ]]></title>
+        <id>https://rentparty-docs.aoneahsan.com/hi/blog/table-life-and-ten-languages/</id>
+        <link href="https://rentparty-docs.aoneahsan.com/hi/blog/table-life-and-ten-languages/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[अक्टूबर से अब तक Rent Party गाइड में क्या नया आया है। ग्यारह CPU किरदार, हर बोली सबके सामने, म्यूट, आपकी बारी की आवाज़, प्रस्ताव रोकना और “सौदे से बाहर”, दस भाषाएँ, और “खेल सीखें” से डेवलपर तक नए पेज।]]></summary>
+        <content type="html"><![CDATA[<p>पाँच नए पड़ोसी आ बसे हैं और नीलामी पहले से ज़्यादा निष्पक्ष हो गई है, वह भी दस भाषाओं में।</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/how-to-play/cpu-characters/">CPU किरदार</a>: Mr Tock, Dot, Rusty, Professor Hoot और Zuzu मेज़ पर आ गए हैं, और कोई भी CPU सीट रैंडम या रहस्यमय पड़ोसी हो सकती है।</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/how-to-play/rules/#auctions">नीलामी</a>: हर सीट अपनी आखिरी बोली दिखाती है, और ऑनलाइन खेल में बोली का समय खत्म हो जाए तो बोली छूट जाती है; इसे कभी चूक नहीं गिना जाता।</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/how-to-play/rules/#trading">सौदा</a>: किसी एक खिलाड़ी के प्रस्ताव रोकें, सबके प्रस्तावों से ब्रेक लें, या किसी मालिकाना कार्ड को “सौदे से बाहर” कर दें।</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/online-play/#voice">मेज़ पर आवाज़</a>: किसी को सिर्फ़ अपने लिए म्यूट करें, या मेज़बान हों तो पूरी मेज़ के लिए। <a class="" href="https://rentparty-docs.aoneahsan.com/hi/online-play/#turn-sound">आपकी बारी की आवाज़</a> बताती है कि आपकी चाल आ गई है।</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/learn-the-game/">खेल सीखें</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/hi/replays/">खेल की रिकॉर्डिंग</a> और <a class="" href="https://rentparty-docs.aoneahsan.com/hi/city-boards/">शहर वाले बोर्ड</a>: सहायक के साथ अभ्यास की मेज़, हर पूरे हुए खेल की रिकॉर्डिंग, और खेलने के लिए नए शहर।</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/developers/">डेवलपर</a>: पहुँच कुंजियाँ, Claude और ChatGPT जैसे जुड़े हुए ऐप, वेबहुक और दो चरण वाला साइन इन।</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/hi/apps/">Rent Party पाएँ</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/hi/new-versions/">नया संस्करण आ गया है</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/hi/compare/">Rent Party पर आना</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/hi/white-label/">व्हाइट लेबल</a> और <a class="" href="https://rentparty-docs.aoneahsan.com/hi/ecosystem/">Zaions के और उत्पाद</a> के साथ नए पेजों की सूची पूरी होती है।</li>
+</ul>
+<p>अब हर पेज दस भाषाओं में पढ़ा जा सकता है। किसी भी पेज के ऊपर भाषा मेन्यू से अपनी भाषा चुनें।</p>]]></content>
+        <author>
+            <name>Rent Party की टीम</name>
+            <uri>https://rentparty.aoneahsan.com</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[मेज़ के रिकॉर्ड, सिक्के, अभी ऑनलाइन और समुदाय]]></title>
         <id>https://rentparty-docs.aoneahsan.com/hi/blog/table-records-coins-and-community/</id>

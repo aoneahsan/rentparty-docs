@@ -5,9 +5,9 @@
 ## Rent Party
 
 - [Rent Party کی شروعات](https://rentparty-docs.aoneahsan.com/ur/): Rent Party کیا ہے، کھیلنے کے تین طریقے، اور اکاؤنٹ کے ساتھ یا بغیر پہلا کھیل کیسے شروع کریں۔
-- [صفحے کی سیر اور کھیل کا تعارف](https://rentparty-docs.aoneahsan.com/ur/tours-and-walkthrough/): Rent Party سیکھنے کے دو طریقے: موجودہ صفحے کی سیر، اوپر والے بٹن سے؛ اور Rent Party کیسے چلتا ہے، چھ اسکرینوں میں ایک کھیل کی رات۔
+- [صفحے کی سیر اور کھیل کا تعارف](https://rentparty-docs.aoneahsan.com/ur/tours-and-walkthrough/): Rent Party سیکھنے کے دو طریقے: موجودہ صفحے کی سیر، اوپر والے بٹن سے؛ اور Rent Party کیسے چلتا ہے، چھ اسکرینوں میں ایک کھیل والی شام۔
 - [کھیل سیکھیں](https://rentparty-docs.aoneahsan.com/ur/learn-the-game/): Rent Party کی اصل کھیل اسکرین پر مثالی میز، 16 مرحلوں میں ہر کنٹرول کی رہنمائی، پھر CPU کردار کے خلاف مشق کا کھیل۔
-- [آن لائن کھیل](https://rentparty-docs.aoneahsan.com/ur/online-play/): Rent Party آن لائن کھیلنے کا طریقہ: براہِ راست اور کئی دنوں والے کمرے، دعوت اور کوڈ، باری کی مدت اور تنبیہ، 2 منٹ کا آف لائن قاعدہ، خفیہ بولیاں، میز کے ووٹ، اتفاق سے اختتام، تماشائی، چیٹ، آواز، دوسرے کی باری میں سودا اور درجہ بند کھیل۔
+- [آن لائن کھیل](https://rentparty-docs.aoneahsan.com/ur/online-play/): Rent Party آن لائن کھیلنے کا طریقہ: براہِ راست اور کئی دنوں والے کمرے، دعوت اور کوڈ، باری کی مدت اور غیر حاضر باریاں، 2 منٹ کا آف لائن قاعدہ، خفیہ بولیاں، میز کے ووٹ، اتفاق سے اختتام، تماشائی، چیٹ، آواز اور خاموش کرنا، آپ کی باری کی آواز، دوسرے کی باری میں سودا اور درجہ بند کھیل۔
 - [اس وقت آن لائن اور میچ](https://rentparty-docs.aoneahsan.com/ur/online-now/): اس وقت Rent Party پر کون موجود ہے، فہرست سے خود کو چھپانا، دوست کو عام کھیل یا سکوں کے چیلنج کی دعوت دینا، کمرے میں بلانا اور ملتی جلتی ریٹنگ کا میچ ڈھونڈنا۔
 - [ساکھ اور مسلسل دن](https://rentparty-docs.aoneahsan.com/ur/reputation/): Rent Party کی ساکھ کیسے بنتی ہے، اسکور میں کیا شمار ہوتا ہے، 10 سطحیں، نئے کھلاڑی کا نشان، روزانہ کی مسلسل حاضری، اور 7 اور 30 دن کے بیجز۔
 - [میز کے ریکارڈ](https://rentparty-docs.aoneahsan.com/ur/table-records/): کئی راتوں تک چلنے والے حقیقی بورڈ کھیل کا Rent Party ریکارڈ۔ جائیدادیں، کھیل کے پیسے اور ڈبہ درج کریں، تبدیلیوں کی تاریخ پڑھیں، دوستوں سے شیئر کریں، اور کھیل کو دوستوں کے ساتھ آن لائن لے جائیں۔
@@ -21,7 +21,7 @@
 - [نیا ورژن لینے کا وقت ہے](https://rentparty-docs.aoneahsan.com/ur/new-versions/): ابھی اپ ڈیٹ کریں، ورنہ اگلی بار ایپ کھولنے پر Rent Party یاد دلائے گا۔ آپ کے کھیل محفوظ ہیں اور وہیں سے شروع ہوں گے جہاں رکے تھے۔
 - [مدد اور عام سوالات](https://rentparty-docs.aoneahsan.com/ur/help/): سائن اِن، کھیل کہاں محفوظ ہوتے ہیں، آلہ بدلنا، رکے کھیل، پلان خریدنا، باری کی اطلاعات، اکاؤنٹ حذف کرنا، کسی کی رپورٹ اور Rent Party ٹیم سے رابطے کے جواب۔
 - [رازداری اور شرائط](https://rentparty-docs.aoneahsan.com/ur/privacy-and-terms/): Rent Party کی رازداری کی پالیسی، شرائط، اجازتیں اور اکاؤنٹ حذف کرنے کے صفحات کیا بتاتے ہیں، ہر ایک کے لنک کے ساتھ۔ کھیل کے اپنے صفحات ہی لاگو ہوتے ہیں۔
-- [Rent Party کس نے بنایا؟](https://rentparty-docs.aoneahsan.com/ur/about-developer/): Ahsan Mahmood اور Zaions ٹیم نے Rent Party گھر والوں اور دوستوں کے ساتھ کھیل کی رات کے لیے بنایا۔
+- [Rent Party کس نے بنایا؟](https://rentparty-docs.aoneahsan.com/ur/about-developer/): Ahsan Mahmood اور Zaions ٹیم نے Rent Party گھر والوں اور دوستوں کے ساتھ کھیل والی شام کے لیے بنایا۔
 - [Rent Party حاصل کریں](https://rentparty-docs.aoneahsan.com/ur/apps/): Rent Party کہاں دستیاب ہے — براؤزر گیم، Google Play پر Android ایپ، اور یہ رہنمائی۔
 
 ## کھیلنے کا طریقہ
@@ -30,7 +30,7 @@
 - [کھیل کے قواعد](https://rentparty-docs.aoneahsan.com/ur/how-to-play/rules/): Rent Party کا کھیل کیسے چلتا ہے، قاعدہ بہ قاعدہ۔ باریاں، خریداری، نیلامی، کرایہ، جیل، کارڈوں کے دو مجموعے، تعمیر، سودا، رہن، دیوالیہ ہونا اور جیت۔
 - [میز کے اصول](https://rentparty-docs.aoneahsan.com/ur/how-to-play/house-rules/): Rent Party شروع ہونے سے پہلے چننے کے لیے چار تیار مجموعے اور میز کا ہر اصول، شہر کے چوک کی گلک سے خفیہ بولیوں اور فوری تقسیم تک۔
 - [کھیل روکنا](https://rentparty-docs.aoneahsan.com/ur/how-to-play/pausing/): Rent Party میں کھیل روکنے کا طریقہ۔ مقامی اور CPU کھیل کسی بھی وقت رکتے ہیں، آن لائن کھیل پوری میز کی رضا مندی سے، اور رکے ہوئے کھیل میں ہر نشست محفوظ رہتی ہے۔
-- [CPU کردار](https://rentparty-docs.aoneahsan.com/ur/how-to-play/cpu-characters/): Rent Party کے چھ کمپیوٹر حریف، Sunny سے Pip تک، ہر ایک کا موزوں درجہ اور بغیر اکاؤنٹ ان کے خلاف مشق کا طریقہ۔
+- [CPU کردار](https://rentparty-docs.aoneahsan.com/ur/how-to-play/cpu-characters/): Rent Party کے گیارہ کمپیوٹر حریف، ہر ایک کا موزوں درجہ، اتفاقی اور پراسرار پڑوسی والی نشستیں، اور بغیر اکاؤنٹ ان کے خلاف مشق کا طریقہ۔
 - [Rent Party کی اصطلاحات](https://rentparty-docs.aoneahsan.com/ur/how-to-play/names/): Rent Party کے اپنے الفاظ کا مطلب، گلی اور جائیداد سے شہر کے چوک، خوش قسمتی، محلے کی ڈاک، کھیل کے پیسوں، سکوں اور تین قسم کی دعوت تک۔
 
 ## Rent Party کی طرف آئیں
@@ -70,7 +70,7 @@
 ## Zaions کی مزید چیزیں
 
 - [Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/): Rent Party کی میز سے دیکھیے، Zaions ٹیم کے دوسرے کھیل، ایپس اور ٹولز۔
-- [AchatAI · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/achat/): کھیل کی راتوں کے درمیان اپنے پسندیدہ لوگوں سے رابطے میں رہیں، فون نمبر کے بغیر۔
+- [AchatAI · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/achat/): کھیل والی شاموں کے درمیان بھی اپنے چنے ہوئے لوگوں سے رابطے میں رہیں، فون نمبر دیے بغیر۔
 - [CallVault · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/callvault/): جس کال کو سنبھال کر رکھنا چاہیں، اسے اپنے فون پر ڈھونڈیں اور دوبارہ سنیں۔
 - [Capacitor Auth Manager · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager/): کھیل جہاں بھی کھلے، Google سے سائن اِن کا ایک ہی طریقہ۔
 - [ClearHire · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/clearhire/): نوکری کی تلاش کا صاف ریکارڈ رکھیں اور اسی سے ریزیومے بنائیں۔
@@ -95,6 +95,7 @@
 
 ## Rent Party کی رہنمائی میں نیا کیا ہے
 
+- [گیارہ حریف، زیادہ منصفانہ نیلامیاں اور دس زبانیں](https://rentparty-docs.aoneahsan.com/ur/blog/table-life-and-ten-languages/): اکتوبر سے اب تک Rent Party کی رہنمائی میں کیا نیا ہے۔ گیارہ CPU کردار، ہر بولی سب کے سامنے، خاموش کرنا، آپ کی باری کی آواز، پیش کشیں روکنا اور ”سودے سے باہر“، دس زبانیں، اور ”کھیل سیکھیں“ سے ”ڈیولپرز“ تک نئے صفحات۔
 - [میز کے ریکارڈ، سکے، آن لائن دوست اور کمیونٹی](https://rentparty-docs.aoneahsan.com/ur/blog/table-records-coins-and-community/): Rent Party کی رہنمائی میں پانچ نئے صفحات — میز کے ریکارڈ، آن لائن دوست اور مقابلے، درجہ اور سلسلہ، سکے اور کمیونٹی — نیز براہِ راست کھیل میں 2 منٹ آف لائن رہنے کا قاعدہ۔
 - [Rent Party کی رہنمائی آ گئی ہے](https://rentparty-docs.aoneahsan.com/ur/blog/rent-party-docs-are-here/): Rent Party کے اصول، آن لائن کھیل، اکاؤنٹ، پلان اور مدد ایک جگہ؛ ہر صفحے پر تلاش بھی۔
 

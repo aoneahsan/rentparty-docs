@@ -5,11 +5,30 @@
         <title>الجديد في وثائق Rent Party</title>
         <link>https://rentparty-docs.aoneahsan.com/ar/blog/</link>
         <description>تغييرات وثائق Rent Party، من الأحدث إلى الأقدم.</description>
-        <lastBuildDate>Mon, 26 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ar</language>
         <copyright>طوّرها فريق Zaions بمحبة</copyright>
+        <item>
+            <title><![CDATA[أحد عشر خصمًا، ومزادات أعدل، وعشر لغات]]></title>
+            <link>https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/</link>
+            <guid>https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[الجديد في أدلة Rent Party منذ أكتوبر: إحدى عشرة شخصية كمبيوتر، وكل مزايدة ظاهرة للجميع، والكتم، وصوت حلول دورك، وحجب العروض و«ليس للمبادلة»، وعشر لغات، وصفحات جديدة من «تعلّم اللعبة» إلى «Rent Party للمطورين».]]></description>
+            <content:encoded><![CDATA[<p>انتقل إلى الحي خمسة جيران جدد، وصارت المزادات أعدل، وكل ذلك بعشر لغات.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/cpu-characters/">شخصيات الكمبيوتر</a>: ينضم إلى الطاولة Mr Tock وDot وRusty وProfessor Hoot وZuzu، ويمكن لأي مقعد من مقاعد شخصيات الكمبيوتر أن يكون «عشوائي» أو «الجار الغامض».</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/#auctions">المزادات</a>: يعرض كل مقعد آخر مزايدة له، وعبر الإنترنت تُحسب المزايدة التي ينفد وقتك فيها تجاوزًا، لا إنذارًا أبدًا.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/#trading">المبادلة</a>: احجب عروض لاعب واحد، أو خذ استراحة منها كلها، أو ضع علامة «ليس للمبادلة» على صك.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-play/#voice">الصوت على الطاولة</a>: اكتم صوت أحدهم عندك وحدك، أو للطاولة كلها إن كنت المضيف. ويخبرك <a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-play/#turn-sound">صوت حلول دورك</a> بأن دورك قد حان.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/learn-the-game/">تعلّم اللعبة</a> و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/replays/">إعادات اللعب</a> و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/city-boards/">لوحات المدن</a>: طاولة تجريبية مع مرشد، وإعادة لكل لعبة منتهية، ومدن جديدة تلعب فيها.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/developers/">Rent Party للمطورين</a>: مفاتيح الوصول، والتطبيقات المتصلة مثل Claude وChatGPT، وخطافات الويب، والتحقق بخطوتين.</li>
+<li class="">صفحات جديدة أخرى: <a class="" href="https://rentparty-docs.aoneahsan.com/ar/apps/">احصل على Rent Party</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/new-versions/">حان وقت الإصدار الجديد</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/compare/">الانتقال إلى Rent Party</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/white-label/">Rent Party بعلامتك</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/ecosystem/">المزيد من Zaions</a>.</li>
+</ul>
+<p>كل صفحة متاحة الآن بعشر لغات. اختر لغتك من قائمة اللغة في أعلى أي صفحة.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[سجلات الطاولة والعملات والمتصلون الآن والمجتمع]]></title>
             <link>https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/</link>

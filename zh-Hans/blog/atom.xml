@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rentparty-docs.aoneahsan.com/zh-Hans/blog/</id>
     <title>Rent Party 文档更新</title>
-    <updated>2026-10-26T00:00:00.000Z</updated>
+    <updated>2026-12-11T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://rentparty-docs.aoneahsan.com/zh-Hans/blog/"/>
     <subtitle>Rent Party 文档的最新变更，按时间从新到旧排列。</subtitle>
     <icon>https://rentparty-docs.aoneahsan.com/zh-Hans/img/logo.svg</icon>
     <rights>由 Zaions 团队用心开发</rights>
+    <entry>
+        <title type="html"><![CDATA[十一位对手、更公平的拍卖和十种语言]]></title>
+        <id>https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-life-and-ten-languages/</id>
+        <link href="https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-life-and-ten-languages/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Rent Party 文档自 10 月以来的新内容：十一位电脑角色、每次出价一目了然、静音、轮到你的提示音、屏蔽报价和“不参与交易”、十种语言，以及从“学习玩法”到“开发者指南”的一批新页面。]]></summary>
+        <content type="html"><![CDATA[<p>五位新邻居搬了进来，拍卖也更公平了，而且全都能用十种语言阅读。</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/cpu-characters/">电脑角色</a>：托克先生、多特、拉斯蒂、胡特教授和祖祖加入棋桌，任何电脑角色座位都可以选“随机”或“神秘邻居”。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/rules/#auctions">拍卖</a>：每个座位都会显示最近一次出价；在线对局中，出价超时只算放弃，绝不记漏回合。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/rules/#trading">交易</a>：屏蔽某位玩家的报价、暂时不接任何报价，或把地契标为“不参与交易”。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/online-play/#voice">棋桌语音</a>：可以只对自己静音某个人；如果你是房主，还能为全桌静音。<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/online-play/#turn-sound">轮到你的提示音</a>会在该你走棋时响起。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/learn-the-game/">学习玩法</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/replays/">游戏回放</a>和<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/city-boards/">城市棋盘</a>：有教练指导的演示棋桌、每局已结束游戏的回放，以及可以去玩的新城市。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/developers/">开发者指南</a>：访问密钥、Claude 和 ChatGPT 等已连接的应用、Webhook，以及两步登录。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/apps/">获取 Rent Party</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/new-versions/">该更新到新版本了</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/compare/">从其他游戏来到 Rent Party</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/">白标版</a>和 <a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/">Zaions 的其他产品</a>也是这次新增的页面。</li>
+</ul>
+<p>现在每个页面都能用十种语言阅读。在任意页面顶部的语言菜单里，选择你的语言即可。</p>]]></content>
+        <author>
+            <name>Rent Party 团队</name>
+            <uri>https://rentparty.aoneahsan.com</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[游戏桌记录、游戏币、在线玩家与社区]]></title>
         <id>https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-records-coins-and-community/</id>

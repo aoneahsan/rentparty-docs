@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rentparty-docs.aoneahsan.com/fr/blog/</id>
     <title>Nouveautés de la documentation Rent Party</title>
-    <updated>2026-10-26T00:00:00.000Z</updated>
+    <updated>2026-12-11T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://rentparty-docs.aoneahsan.com/fr/blog/"/>
     <subtitle>Les changements de la documentation Rent Party, du plus récent au plus ancien.</subtitle>
     <icon>https://rentparty-docs.aoneahsan.com/fr/img/logo.svg</icon>
     <rights>développé avec amour par l’équipe Zaions</rights>
+    <entry>
+        <title type="html"><![CDATA[Onze adversaires, des enchères plus équitables et dix langues]]></title>
+        <id>https://rentparty-docs.aoneahsan.com/fr/blog/table-life-and-ten-languages/</id>
+        <link href="https://rentparty-docs.aoneahsan.com/fr/blog/table-life-and-ten-languages/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Les nouveautés de la documentation Rent Party depuis octobre : onze personnages CPU, chaque offre affichée, la mise en sourdine, le son de votre tour, le blocage des offres et « Hors échange », dix langues, et de nouvelles pages, de Découvrir le jeu à Développeurs.]]></summary>
+        <content type="html"><![CDATA[<p>Cinq nouveaux voisins ont emménagé et les enchères sont devenues plus équitables, le tout en dix langues.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/how-to-play/cpu-characters/">Personnages CPU</a> : Monsieur Tock, Dot, Rusty, Professeur Hoot et Zuzu rejoignent la table, et chaque place CPU peut être « Au hasard » ou « Voisin mystère ».</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/how-to-play/rules/#auctions">Enchères</a> : chaque place affiche sa dernière offre et, en ligne, si le temps s’écoule pendant une enchère, vous passez, sans jamais recevoir d’avertissement.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/how-to-play/rules/#trading">Échanges</a> : bloquez les offres d’un joueur, mettez toutes les offres en pause ou marquez un titre « Hors échange ».</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/online-play/#voice">La voix à la table</a> : coupez le son de quelqu’un rien que pour vous ou, si vous accueillez la partie, pour toute la table. <a class="" href="https://rentparty-docs.aoneahsan.com/fr/online-play/#turn-sound">Le son de votre tour</a> vous prévient quand c’est à vous.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/learn-the-game/">Découvrir le jeu</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/fr/replays/">Rediffusions</a> et <a class="" href="https://rentparty-docs.aoneahsan.com/fr/city-boards/">Plateaux de ville</a> : une table de démonstration guidée, une rediffusion pour chaque partie terminée et de nouvelles villes où jouer.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/developers/">Développeurs</a> : clés d’accès, applications connectées comme Claude et ChatGPT, webhooks et connexion en deux étapes.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/fr/apps/">Obtenir Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/fr/new-versions/">Une nouvelle version vous attend</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/fr/compare/">Découvrir Rent Party depuis un autre jeu</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/fr/white-label/">Marque blanche</a> et <a class="" href="https://rentparty-docs.aoneahsan.com/fr/ecosystem/">Découvrez Zaions</a> complètent les nouvelles pages.</li>
+</ul>
+<p>Chaque page se lit désormais en dix langues. Choisissez la vôtre dans le menu Langue, en haut de n’importe quelle page.</p>]]></content>
+        <author>
+            <name>L’équipe Rent Party</name>
+            <uri>https://rentparty.aoneahsan.com</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Registres de table, pièces, joueurs en ligne et communauté]]></title>
         <id>https://rentparty-docs.aoneahsan.com/fr/blog/table-records-coins-and-community/</id>

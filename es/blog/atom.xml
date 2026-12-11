@@ -2,12 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://rentparty-docs.aoneahsan.com/es/blog/</id>
     <title>Novedades de la documentación de Rent Party</title>
-    <updated>2026-10-26T00:00:00.000Z</updated>
+    <updated>2026-12-11T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://rentparty-docs.aoneahsan.com/es/blog/"/>
     <subtitle>Cambios en la documentación de Rent Party, de la más reciente a la más antigua.</subtitle>
     <icon>https://rentparty-docs.aoneahsan.com/es/img/logo.svg</icon>
     <rights>desarrollado con cariño por el equipo de Zaions</rights>
+    <entry>
+        <title type="html"><![CDATA[Once rivales, subastas más justas y diez idiomas]]></title>
+        <id>https://rentparty-docs.aoneahsan.com/es/blog/table-life-and-ten-languages/</id>
+        <link href="https://rentparty-docs.aoneahsan.com/es/blog/table-life-and-ten-languages/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Novedades de las guías de Rent Party desde octubre: once personajes CPU, todas las pujas a la vista, silencio en la mesa, el sonido de tu turno, bloqueo de ofertas y «No se intercambia», diez idiomas y páginas nuevas, de «Aprender a jugar» a «Desarrolladores».]]></summary>
+        <content type="html"><![CDATA[<p>Llegaron cinco vecinos nuevos y las subastas se volvieron más justas, todo en diez idiomas.</p>
+<!-- -->
+<ul>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/how-to-play/cpu-characters/">Personajes CPU</a>: Mr Tock, Dot, Rusty, Professor Hoot y Zuzu se suman a la mesa, y cualquier asiento CPU puede ser «Al azar» o el «Vecino misterioso».</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/how-to-play/rules/#auctions">Subastas</a>: cada asiento muestra su última puja y, en línea, quedarte sin tiempo en una puja cuenta como pasar, nunca como falta.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/how-to-play/rules/#trading">Intercambios</a>: bloquea las ofertas de una persona, tómate un descanso de todas o marca una escritura como «No se intercambia».</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/online-play/#voice">Voz en la mesa</a>: silencia a alguien solo para ti o, si organizas la partida, para toda la mesa. <a class="" href="https://rentparty-docs.aoneahsan.com/es/online-play/#turn-sound">El sonido de tu turno</a> te avisa cuando te toca.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/learn-the-game/">Aprender a jugar</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/es/replays/">Repeticiones</a> y <a class="" href="https://rentparty-docs.aoneahsan.com/es/city-boards/">Tableros de ciudades</a>: una mesa de demostración con guía, la repetición de cada partida terminada y ciudades nuevas donde jugar.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/developers/">Desarrolladores</a>: claves de acceso, apps conectadas como Claude y ChatGPT, webhooks y verificación en dos pasos.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/es/apps/">Consigue Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/es/new-versions/">Es hora de actualizar</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/es/compare/">Venir a Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/es/white-label/">Marca blanca</a> y <a class="" href="https://rentparty-docs.aoneahsan.com/es/ecosystem/">Más de Zaions</a> completan las páginas nuevas.</li>
+</ul>
+<p>Ahora puedes leer todas las páginas en diez idiomas. Elige el tuyo en el menú de idiomas, en la parte superior de cualquier página.</p>]]></content>
+        <author>
+            <name>El equipo de Rent Party</name>
+            <uri>https://rentparty.aoneahsan.com</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Registros de mesa, monedas, En línea ahora y Comunidad]]></title>
         <id>https://rentparty-docs.aoneahsan.com/es/blog/table-records-coins-and-community/</id>
