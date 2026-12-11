@@ -1,6 +1,6 @@
 ---
 title: Jogo online
-description: "Como jogar Rent Party online: salas ao vivo e partidas ao longo de dias, convites e códigos de sala, cronômetros e faltas, regra de dois minutos sem conexão, lances secretos, votações da mesa, Terminar por acordo, espectadores, bate-papo, voz à mesa, trocas na vez de qualquer pessoa e partidas classificadas."
+description: "Como jogar Rent Party online: salas ao vivo e partidas ao longo de dias, convites e códigos de sala, cronômetros e faltas, regra de dois minutos sem conexão, lances secretos, votações da mesa, Terminar por acordo, espectadores, bate-papo, voz à mesa e como silenciar alguém, o som da sua vez, trocas na vez de qualquer pessoa e partidas classificadas."
 sidebar_position: 3
 topics: [online]
 ---
@@ -77,7 +77,8 @@ Cada decisão tem seu próprio cronômetro. Quando ele termina:
 |---|---|
 | Seu turno | O jogo realiza o turno com decisões seguras. Conta como falta. |
 | Compra de uma rua | A escritura vai a leilão. Conta como falta. |
-| Um lance | Você passa. Conta como falta. |
+| Um lance | Você passa. Não conta como falta. |
+| Ler a casa em que você parou | A mesa continua. Não conta como falta. |
 | Uma escolha | O jogo faz a escolha segura por você. Conta como falta. |
 | Reunir dinheiro para pagar uma dívida | O jogo obtém o dinheiro: vende construções primeiro e hipoteca escrituras depois. Você só vai à falência se ainda não for suficiente. O fim do prazo conta como falta. |
 | Uma oferta de troca | A oferta é encerrada. Não conta como falta. |
@@ -86,7 +87,7 @@ Perdeu a conexão? Seu cronômetro continua correndo; volte quando puder. Em uma
 
 ## Como funcionam os lances secretos? {#sealed-bids}
 
-Ninguém vê seu lance antes da revelação, nem os espectadores. Ele permanece secreto até todos darem seus lances ou o tempo acabar. Os lances são revelados no prazo final. Se você não tiver dado seu lance até lá, passa, o que conta como uma falta.
+Ninguém vê seu lance antes da revelação, nem os espectadores. Ele permanece secreto até todos darem seus lances ou o tempo acabar. Os lances são revelados no prazo final. Se você não tiver fechado o seu até lá, conta como sem lance. Isso não conta como falta.
 
 ## Como pausar uma partida online? {#pausing}
 
@@ -137,6 +138,12 @@ Sim. Jogadores sentados têm dois botões ao lado do bate-papo:
 | **Alto-falante** | Começa ligado. Toque para parar de ouvir; toque de novo para escutar a mesa. |
 
 É no primeiro toque em Microfone que o navegador ou Android pede acesso ao microfone. Se a voz não estiver funcionando naquele momento, qualquer um dos botões tenta novamente. O som que o navegador bloquear começará após seu próximo toque em qualquer lugar do jogo. Espectadores não participam da conversa por voz. Você nunca ouve alguém que bloqueou ou que bloqueou você. Nada do que você diz é gravado; a página [Privacidade](https://rentparty.aoneahsan.com/privacy) explica o que acontece quando você fala à mesa.
+
+Alguém falando alto demais? Toque no lugar da pessoa e escolha **Silenciar para mim**: você não vai ouvi-la nesta partida, e ninguém mais fica sabendo. O anfitrião também tem **Silenciar para a mesa**, que vale para todos até ele liberar, não importa o que essa pessoa faça com o próprio Microfone. A pessoa silenciada vê que foi o anfitrião quem a silenciou. Os personagens CPU têm as mesmas duas opções para as vozes deles, e o menu **Mais** do anfitrião tem **Silenciar todos os personagens CPU para a mesa**.
+
+## Como saber que é a sua vez? {#turn-sound}
+
+Um som avisa. O Sininho toca quando é a sua vez, mesmo com o jogo em outra aba. O celular também vibra. Em vez dele, você pode escolher Toc-toc, um “Sua vez” falado ou Desligado, em Configurações, na seção Aparência, ou no menu de pausa durante a partida; no jogo online, o menu **Mais** também tem essa opção. Online, o som toca para o seu lugar, nunca enquanto você assiste. Numa partida no mesmo aparelho, ele toca na vez de cada jogador. Sua escolha fica salva neste aparelho e, com a conta conectada, na sua conta.
 
 ## Posso fazer trocas enquanto espero? {#trading-off-turn}
 

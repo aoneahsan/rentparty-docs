@@ -4,7 +4,7 @@ sidebar_position: 5
 description: Os webhooks do Rent Party avisam seu servidor quando uma partida termina, uma conquista é obtida ou uma partida salva é criada ou removida. Assinados conforme Standard Webhooks, com novas tentativas por pouco mais de um dia e exemplos de verificação em Node, Python e PHP.
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 Um webhook é uma solicitação `POST` assinada que o Rent Party envia a um endereço seu assim que algo acontece na sua conta. O último jogador declara falência, e seu servidor recebe a notícia de quem venceu. Adicione o endereço em **Configurações → Outros aplicativos → Webhooks**, escolha os eventos e verifique a assinatura de cada solicitação para confirmar que veio de nós.
@@ -113,6 +113,7 @@ Uma entrega que perde as oito tentativas aparece como **Desistiu** no registro, 
 ## Como testar, enviar novamente e pausar? {#test-and-replay}
 
 - **Enviar evento de teste** envia `webhook.test` ao endereço imediatamente, até dez vezes por hora.
-- **Chamadas recentes**, em cada endereço, lista as entregas mais recentes: o evento, o resultado, em qual tentativa está, a resposta do seu servidor, quanto tempo levou, quando saiu e quando a próxima tentativa está prevista. A lista se atualiza conforme as entregas acontecem, sem precisar recarregar.
+- **Chamadas recentes**, em cada endereço, lista as entregas mais recentes: o evento, o resultado, em qual tentativa está, a resposta do seu servidor, quanto tempo levou, quando saiu e quando a próxima tentativa está prevista. Uma chamada que aguarda um endereço pausado aparece como **Em espera**. A lista se atualiza conforme as entregas acontecem, sem precisar recarregar.
 - **Enviar novamente** envia uma entrega outra vez, com o mesmo `webhook-id`, seja qual for o resultado dela: entregue, com falha ou **Desistiu**. Funciona 30 vezes por hora.
-- **Pausar** interrompe os envios a um endereço até você escolher **Ativar novamente**. Os eventos do período em que ele fica pausado não são guardados para ele. As entregas que já estavam na fila saem quando você o ativa novamente, a menos que tenham mais de 30 dias.
+- **Enviar novamente as chamadas com falha** devolve à fila todas as entregas que falharam ou terminaram em **Desistiu** na última hora, nas últimas 24 horas, nos últimos 7 dias ou nos últimos 30 dias e as envia imediatamente, das mais antigas às mais recentes, até 1.000 por vez. Eventos de teste ficam de fora. Divide com **Enviar novamente** o limite de 30 vezes por hora.
+- **Pausar** interrompe os envios a um endereço até você escolher **Ativar novamente**. As chamadas para ele esperam por até três dias. Quando você o ativa novamente, elas são enviadas imediatamente; as que tiverem mais de três dias são descartadas e aparecem como **Desistiu**.

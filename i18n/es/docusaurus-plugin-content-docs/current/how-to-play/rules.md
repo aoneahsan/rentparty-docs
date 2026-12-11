@@ -45,9 +45,11 @@ Rechazarla no te deja fuera: todavía puedes pujar y quizá comprarla por menos 
 
 Si quien cae en una calle sin dueño no la compra, se subasta de inmediato. Las pujas recorren la mesa desde el siguiente jugador e incluyen a quien la rechazó. Cuando te toque, sube la puja o pasa. Nadie puja dos veces seguidas. La puja más alta gana cuando la ronda vuelve a quien la hizo.
 
+La fila de cada asiento muestra su última puja, y la de quien va al frente dice **Va ganando**, así que con un vistazo sabes quién sigue pujando y hasta dónde llegó cada uno. En una partida en línea, cada puja tiene su propio reloj. Si se te acaba el tiempo, pasas. Nunca es un turno perdido, así que no te cuesta ninguna [falta](../online-play.md#missed-turns).
+
 No puedes ofrecer más billetes de los que tienes. Pasa si el precio se dispara. Si nadie puja, la calle queda en el banco y la próxima persona que caiga allí podrá comprarla o volver a subastarla.
 
-En partidas durante días, las subastas siempre usan pujas selladas: cada persona hace una y gana la más alta. En vivo y en partidas locales, puedes activar las pujas selladas como regla de la casa.
+En partidas durante días, las subastas siempre usan pujas selladas: cada persona hace una y gana la más alta. En vivo y en partidas locales, puedes activar las pujas selladas como regla de la casa. En línea, si vence el plazo y no sellaste tu puja, se considera que no pujaste. Eso tampoco es un turno perdido.
 
 Una calle se ve más atractiva cuando otra persona empieza a pujar por ella.
 
@@ -107,6 +109,10 @@ Puedes intercambiar calles, estaciones, servicios, billetes y pases para salir d
 Mientras debes un pago, solo puedes negociar para reunir lo que debes.
 
 No puedes intercambiar una calle si alguna del mismo grupo tiene edificios. Véndelos al banco primero. Las escrituras hipotecadas también pueden cambiar de dueño; [la sección de hipotecas](#mortgages) explica el 10 % que paga quien las recibe.
+
+¿Te cansaron las ofertas de alguien? Toca su asiento y elige **Bloquear ofertas de Priya**, o de quien sea. Las ofertas de Priya dejan de llegarte. Priya solo ve que ahora no aceptas ofertas, así que un bloqueo no se distingue de un descanso. Para tomarte un descanso de toda la mesa, activa **Sin ofertas por ahora** en el primer paso de la ventana de negociación. Desactívalo cuando quieras volver a negociar.
+
+Algunas calles te las quedas. En **Administrar**, cada escritura y cada pase para salir de la Cárcel que tengas tiene su propio interruptor **No se intercambia**, y toda la mesa ve la etiqueta, así que nadie pregunta. Una escritura marcada sigue cobrando alquiler y se puede seguir construyendo en ella; solo desaparece de la ventana de negociación. Si cambia de dueño de otra forma, por ejemplo en una quiebra, la marca se quita sola.
 
 Los mejores tratos empiezan con esa calle que alguien necesita para completar un grupo de color y con toda la mesa sabiendo cuánto la desea.
 

@@ -5,7 +5,7 @@ sidebar_position: 2
 description: How your own code proves it may read your Rent Party records. Access keys and their scopes, the 10-minute rule for seeing one again, end dates, OAuth for apps, rate limits and the error shape.
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 An access key is a long secret your code sends with every request, as `Authorization: Bearer <key>`. You make it under **Settings → Other apps**, tick what it can see, choose when it stops working, and remove it whenever you like. An app that connects for you uses OAuth instead, so you never hand it a key.
@@ -46,7 +46,7 @@ There’s no scope that changes a game, a profile or a result. The exact scope n
 
 ## How long does a key last? {#expiry}
 
-You choose **30, 90 or 365 days**, or **Never**. A key that can remove saved games needs an end date, so **Never** is off while that box is ticked. The list shows each key’s end date. After that date, every request with it answers `401`.
+You choose **30, 90 or 365 days**, or **Never**. A key that can remove saved games needs an end date, so **Never** is off while that box is ticked. The list shows each key’s end date. Rent Party emails you 7 days before a key ends, unless you’ve already replaced it. After that date, every request with it answers `401`.
 
 ## How do you replace or remove a key? {#rotate-and-revoke}
 

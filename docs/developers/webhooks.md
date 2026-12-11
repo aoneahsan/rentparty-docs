@@ -4,7 +4,7 @@ sidebar_position: 5
 description: Rent Party webhooks tell your own server when a game finishes, a badge is earned or a saved game comes and goes. Signed with Standard Webhooks, retried for just over a day, with checking code for Node, Python and PHP.
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 A webhook is a signed `POST` from Rent Party to an address you own, sent the moment something happens on your account. The last bankruptcy lands, and your server hears who won. Add the address under **Settings → Other apps → Webhooks**, pick its events, and check the signature on every request so you know it really came from us.
@@ -113,6 +113,7 @@ A delivery that misses all eight attempts shows **Gave up** in the log, and the 
 ## How do you test, send again and pause? {#test-and-replay}
 
 - **Send a test event** sends `webhook.test` to the address now, up to 10 times an hour.
-- **Recent calls** on each address lists its latest deliveries: the event, the result, which attempt it’s on, your server’s answer, how long it took, when it went out and when the next try is due. It updates as deliveries happen, no reload needed.
+- **Recent calls** on each address lists its latest deliveries: the event, the result, which attempt it’s on, your server’s answer, how long it took, when it went out and when the next try is due. A call waiting for a paused address shows **Waiting**. It updates as deliveries happen, no reload needed.
 - **Send again** sends one delivery again, with the same `webhook-id`, whether it was delivered, failed or gave up. It works 30 times an hour.
-- **Pause** stops sends to an address until you choose **Turn back on**. Events from while it’s paused aren’t kept for it. Deliveries that were already waiting go out when you turn it back on, unless they’re more than 30 days old.
+- **Send failed calls again** puts every delivery that failed or gave up in the last hour, 24 hours, 7 days or 30 days back in the queue and sends it now, oldest first, up to 1,000 at once. Test events aren’t included. It shares the 30 an hour with **Send again**.
+- **Pause** stops sends to an address until you choose **Turn back on**. Calls for it wait for up to 3 days. When you turn it back on, they go out at once; any older than 3 days are dropped and show **Gave up**.

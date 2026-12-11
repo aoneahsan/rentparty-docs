@@ -518,7 +518,7 @@
     "message": "iOS 应用内购买；商店页面没有标明周期"
   },
   "docs.compare.data.business-tour.note.Rare lootbox": {
-    "message": "iOS 应用内购买；金币包售价 US$0.99 到 US$9.99 不等"
+    "message": "iOS 应用内购买；所列金币包售价 US$0.99 到 US$3.99 不等"
   },
   "docs.compare.data.quadropoly.what": {
     "message": "Clever Mind Games 出品的 Android 3D 地产桌游，核心是八个等级、经过训练的 AI 对手，可线上或离线玩。"
@@ -569,10 +569,10 @@
     "message": "免费账号；只有 Premium 会员才能为 Premium 游戏开桌"
   },
   "docs.compare.data.board-game-arena.note.Premium monthly": {
-    "message": "按 2025 年 7 月 1 日的价格调整，每月 US$5 或 5€；2026 年 11 月 27 日，Premium 页面显示为每月 5 €"
+    "message": "按 2025 年 7 月 1 日的价格调整，每月 US$5 或 5€；2026 年 12 月 10 日，Premium 页面没有向我们显示价格（2026 年 11 月 27 日显示为每月 5 €）"
   },
   "docs.compare.data.board-game-arena.note.Premium annual": {
-    "message": "自 2025 年 7 月 1 日起，每年 US$42 或 42€；2026 年 11 月 27 日，Premium 页面显示为 42 €，需预先一次付清"
+    "message": "自 2025 年 7 月 1 日起，每年 US$42 或 42€；2026 年 12 月 10 日，Premium 页面没有向我们显示价格（2026 年 11 月 27 日显示为 42 €，需预先一次付清）"
   },
   "docs.compare.data.tabletopia.what": {
     "message": "浏览器中的授权桌游沙盒，游戏摆在虚拟桌面上，可以免费玩，还能用它的编辑器制作自己的游戏。"
@@ -617,10 +617,10 @@
     "message": "如果你想玩一场围绕街道和租金的长局，每个座位都免费，只用手机就能玩，还能暂停后改天继续，就选 Rent Party。"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "这是标价；第 5 到 12 包标价 US$29.99，第 1 到 4 包标价 US$24.99。2026 年 11 月 27 日，商店显示的促销价为 US$22.49"
+    "message": "这是标价；第 5 到 12 包标价 US$29.99，第 1 到 4 包标价 US$24.99。2026 年 12 月 10 日，商店没有显示促销价"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "第一包的标价；2026 年 11 月 27 日，商店显示的促销价为 US$9.99"
+    "message": "第一包的标价；2026 年 12 月 10 日，商店没有显示促销价"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "Gametion 出品的家庭应用，可以玩 Ludo 和蛇梯棋：和朋友开线上房间、2 到 6 人轮流传机，或对战电脑；有广告。"

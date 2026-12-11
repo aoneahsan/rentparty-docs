@@ -62,11 +62,11 @@ Trois réglages, dans Paramètres → Apparence, déterminent comment vous les e
 | Afficher leurs répliques | Activé | Une bulle apparaît près de leur place pendant environ trois secondes. |
 | Nouvelles répliques à chaque partie | Désactivé | Notre service de rédaction crée des répliques pour la partie. Sinon, les personnages utilisent les textes intégrés à votre appareil. |
 
-Désactivez les deux premiers réglages pour jouer en silence. Pendant une partie, le menu de pause propose **Voix des personnages CPU** : inutile de quitter la table. Avec votre compte, vos réglages vous suivent sur chaque appareil. Sans voix disponible sur le navigateur ou le téléphone, les bulles restent visibles sans son.
+Désactivez les deux premiers réglages pour jouer en silence. Pendant une partie, le menu de pause propose **Voix des personnages CPU** : inutile de quitter la table. Pour ne couper la voix que d'un seul personnage, appuyez sur sa place et choisissez **Couper pour moi**. Ses bulles restent affichées. Avec votre compte, vos réglages vous suivent sur chaque appareil. Sans voix disponible sur le navigateur ou le téléphone, les bulles restent visibles sans son.
 
 La première fois que vous jouez contre des personnages CPU sur un appareil, une petite carte près de la table propose de nouvelles répliques. Choisissez **Activer** ou **Pas maintenant** ; vous pourrez changer d'avis dans Paramètres. Ces répliques utilisent un quota par partie, compté par jour dans les parties à tour de rôle et contre le CPU. Quand le quota est épuisé, les personnages reprennent leurs textes intégrés.
 
-Les six adversaires sont présentés sur la page [Personnages CPU](./how-to-play/cpu-characters.md).
+Les onze adversaires sont présentés sur la page [Personnages CPU](./how-to-play/cpu-characters.md).
 
 ## Comment fonctionnent les enregistrements vocaux ? {#voice}
 

@@ -30,6 +30,8 @@ Os termos próprios do jogo, reunidos em um lugar.
 | Termo no Rent Party | O que significa |
 |---|---|
 | personagens CPU | Os adversários controlados pelo computador, cada um com nome e personalidade. [Conheça todos](./cpu-characters.md). |
+| Aleatório · Vizinho misterioso | Duas escolhas para um lugar de CPU: um personagem sorteado quando a partida começa ou um diferente a cada jogada. [Veja como funcionam](./cpu-characters.md#random-and-mystery). |
+| Fora de troca | Uma escritura ou um passe da Prisão que o dono deixa fora de todas as trocas. Veja mais em [Trocas](./rules.md#trading). |
 | convite para a partida | Um convite para uma sala: link, código QR ou código de 6 caracteres. |
 | convite Family | Um convite enviado por e-mail para ocupar uma vaga no plano Family. |
 | convite de amigo | Um convite para entrar no Rent Party. Convites confirmados rendem moedas, uma medalha e [meses do Pro](../plans-and-pricing.md#friend-invites). |

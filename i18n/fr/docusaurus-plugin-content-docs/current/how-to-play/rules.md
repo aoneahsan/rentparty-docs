@@ -43,9 +43,11 @@ Même après un refus, vous pouvez enchérir. La rue pourrait vous coûter moins
 
 Si le joueur qui arrive sur une rue libre ne l'achète pas, les enchères commencent aussitôt. Les offres circulent autour de la table depuis le joueur suivant, y compris celui qui a refusé l'achat. À votre tour, augmentez l'offre ou passez. Personne n'enchérit deux fois de suite. La plus haute offre gagne lorsqu'on revient à son auteur.
 
+La ligne de chaque place affiche sa dernière offre, et celle du meilleur enchérisseur indique **En tête**. D'un coup d'œil, vous voyez qui est encore en lice et jusqu'où chacun est allé. Dans une partie en ligne, chaque tour d'enchère a son propre délai. Si le temps s'écoule, vous passez. Ce n'est jamais un tour manqué : vous ne recevez donc aucun [avertissement](../online-play.md#missed-turns).
+
 Vous ne pouvez pas offrir plus de billets que vous n'en possédez. Si personne n'enchérit, la rue reste à la banque ; le prochain joueur qui y arrive pourra l'acheter ou relancer les enchères.
 
-Dans une partie sur plusieurs jours, les offres sont toujours secrètes : chacun en soumet une, et la plus haute gagne. Une partie en direct ou locale peut aussi activer cette règle maison.
+Dans une partie sur plusieurs jours, les offres sont toujours secrètes : chacun en soumet une, et la plus haute gagne. Une partie en direct ou locale peut aussi activer cette règle maison. En ligne, si vous n'avez pas scellé d'offre avant l'échéance, c'est comme si vous n'aviez rien proposé. Ce n'est pas non plus un tour manqué.
 
 ## Comment fonctionnent les loyers ? {#rent}
 
@@ -95,6 +97,10 @@ Vous pouvez échanger rues, gares, services publics, billets et laissez-passer d
 Si vous devez un paiement, vous ne pouvez échanger que pour réunir la somme nécessaire.
 
 Une rue ne peut pas être échangée tant qu'une rue de son ensemble de couleur porte des bâtiments. Revendez-les d'abord à la banque. Un titre hypothéqué peut changer de mains ; la [section sur les hypothèques](#mortgages) explique les 10 % dus par son nouveau propriétaire.
+
+Les offres d'un joueur vous lassent ? Appuyez sur sa place et choisissez **Bloquer les offres de Priya**, ou de la personne concernée. Les offres de Priya ne vous parviennent plus. Priya voit seulement que vous n'acceptez pas d'offres pour l'instant : un blocage ressemble donc à une simple pause. Pour suspendre les offres de toute la table, activez **Aucune offre pour l'instant** à la première étape de la fenêtre d'échange. Désactivez cette option quand vous souhaitez reprendre les échanges.
+
+Certaines rues, vous les gardez. Dans **Gérer**, chaque titre et chaque laissez-passer de prison que vous détenez a sa propre option **Hors échange**, et toute la table voit la mention : personne ne vient vous les demander. Un titre gardé rapporte toujours son loyer et peut toujours recevoir des constructions ; il quitte seulement la fenêtre d'échange. S'il change de mains autrement, lors d'une faillite par exemple, la mention disparaît d'elle-même.
 
 Un échange intéressant commence souvent par la rue dont un joueur a besoin pour compléter son ensemble, sous les yeux de toute la table.
 

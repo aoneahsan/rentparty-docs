@@ -4,7 +4,7 @@ sidebar_position: 5
 description: "Les webhooks Rent Party avertissent votre serveur lorsqu'une partie se termine, qu'un badge est gagné ou qu'une sauvegarde change. Signature et reprises automatiques."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 Un webhook est une requête `POST` signée, envoyée par Rent Party à une adresse qui vous appartient lorsqu'un événement se produit sur votre compte. Après la dernière faillite, votre serveur apprend qui a gagné. Ajoutez l'adresse sous **Paramètres → Autres applications → Webhooks**, choisissez les événements et vérifiez la signature de chaque requête pour confirmer son origine.
@@ -113,6 +113,7 @@ Une livraison dont les huit tentatives échouent apparaît avec la mention **Aba
 ## Comment tester, renvoyer et mettre en pause ? {#test-and-replay}
 
 - **Envoyer un événement de test** envoie immédiatement `webhook.test` à l'adresse, jusqu'à 10 fois par heure.
-- **Appels récents**, sur chaque adresse, liste ses dernières livraisons : l'événement, le résultat, le numéro de la tentative, la réponse de votre serveur, la durée, l'heure d'envoi et l'heure de la prochaine tentative. La liste se met à jour au fil des livraisons, sans recharger la page.
+- **Appels récents**, sur chaque adresse, liste ses dernières livraisons : l'événement, le résultat, le numéro de la tentative, la réponse de votre serveur, la durée, l'heure d'envoi et l'heure de la prochaine tentative. Un appel destiné à une adresse en pause affiche **En attente**. La liste se met à jour au fil des livraisons, sans recharger la page.
 - **Renvoyer** envoie de nouveau une livraison, avec le même `webhook-id`, qu'elle ait abouti, échoué ou été abandonnée. Ce bouton fonctionne 30 fois par heure.
-- **Mettre en pause** arrête les envois vers une adresse jusqu'à ce que vous choisissiez **Réactiver**. Les événements survenus pendant la pause ne sont pas conservés pour elle. Les livraisons qui attendaient déjà partent quand vous la réactivez, sauf si elles datent de plus de 30 jours.
+- **Renvoyer les appels échoués** remet en file d'attente toutes les livraisons échouées ou abandonnées au cours de la dernière heure, des 24 dernières heures, des 7 ou des 30 derniers jours, et les envoie aussitôt, les plus anciennes d'abord, jusqu'à 1 000 à la fois. Les événements de test ne sont pas inclus. Ce bouton partage avec **Renvoyer** la limite de 30 fois par heure.
+- **Mettre en pause** arrête les envois vers une adresse jusqu'à ce que vous choisissiez **Réactiver**. Les appels qui lui sont destinés restent en attente jusqu'à 3 jours. Quand vous la réactivez, ils partent aussitôt ; ceux qui ont plus de 3 jours sont écartés et affichent **Abandonné**.

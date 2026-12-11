@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Como seu código comprova que pode ler seus registros do Rent Party: chaves de acesso e seus escopos, a regra de dez minutos para ver uma chave de novo, datas de término, OAuth para aplicativos, limites de solicitações e o formato dos erros."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 Uma chave de acesso é um segredo longo que seu código envia em toda solicitação como `Authorization: Bearer <key>`. Você a cria em **Configurações → Outros aplicativos**, marca o que ela pode ver, escolhe quando ela deixa de funcionar e pode removê-la quando quiser. Um aplicativo conectado por você usa OAuth, então você nunca precisa entregar uma chave a ele.
@@ -46,7 +46,7 @@ Nenhum escopo altera uma partida, perfil ou resultado. Os nomes exatos estão no
 
 ## Por quanto tempo uma chave vale? {#expiry}
 
-Você escolhe **30, 90 ou 365 dias** ou **Nunca**. Uma chave que pode remover partidas salvas precisa de uma data de término; por isso, a opção **Nunca** fica desativada enquanto essa caixa estiver marcada. A lista mostra a data de término de cada chave. Depois dessa data, todas as solicitações feitas com ela recebem `401`.
+Você escolhe **30, 90 ou 365 dias** ou **Nunca**. Uma chave que pode remover partidas salvas precisa de uma data de término; por isso, a opção **Nunca** fica desativada enquanto essa caixa estiver marcada. A lista mostra a data de término de cada chave. O Rent Party envia um e-mail para você sete dias antes da data de término de uma chave, a menos que você já a tenha substituído. Depois dessa data, todas as solicitações feitas com ela recebem `401`.
 
 ## Como substituir ou remover uma chave? {#rotate-and-revoke}
 

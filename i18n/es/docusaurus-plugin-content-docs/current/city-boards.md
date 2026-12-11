@@ -14,7 +14,7 @@ Cada ciudad tiene siete estilos: nombres de calles, tarjetas de escritura, rever
 
 | Estilo | Qué cambia | Quién lo ve |
 |---|---|---|
-| Nombres de calles | Las calles, estaciones y cartas usan nombres de la ciudad. El alquiler y las reglas no cambian. | Toda la mesa cuando eres anfitrión |
+| Nombres de calles | Las calles, estaciones y cartas usan nombres de la ciudad. El alquiler y las reglas no cambian. | Toda la mesa, en las partidas que organizas |
 | Tarjetas de escritura | Tus tarjetas de escritura llevan una banda como una señal de calle y un lugar emblemático de fondo. | Tú, en tu pantalla |
 | Reversos de cartas | El reverso muestra un lugar emblemático de la ciudad. Solo cambia el reverso. | Tú, en tu pantalla |
 | Billetes | Tus billetes de juego llevan el código y símbolo de la moneda del país y un lugar emblemático. Los importes no cambian. | Tú, en tu pantalla |

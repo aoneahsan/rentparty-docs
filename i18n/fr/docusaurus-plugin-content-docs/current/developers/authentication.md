@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Créez et gérez une clé d'accès à vos données Rent Party : permissions, réaffichage pendant 10 minutes, date de fin, OAuth, limites et erreurs."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 Une clé d'accès est un long secret que votre code envoie avec chaque requête, sous la forme `Authorization: Bearer <key>`. Vous la créez dans **Paramètres → Autres applications**, cochez ce qui lui est accessible, choisissez quand elle cesse de fonctionner, et pouvez la retirer à tout moment. Une application qui se connecte à votre place utilise OAuth : vous n'avez donc jamais à lui remettre de clé.
@@ -46,7 +46,7 @@ Aucune permission ne permet de modifier une partie, un profil ou un résultat. L
 
 ## Combien de temps dure une clé ? {#expiry}
 
-Vous choisissez **30, 90 ou 365 jours**, ou **Jamais**. Une clé qui peut supprimer des parties sauvegardées doit avoir une date de fin : **Jamais** est donc indisponible tant que cette case est cochée. La liste indique la date de fin de chaque clé. Passé cette date, chaque requête avec cette clé reçoit `401`.
+Vous choisissez **30, 90 ou 365 jours**, ou **Jamais**. Une clé qui peut supprimer des parties sauvegardées doit avoir une date de fin : **Jamais** est donc indisponible tant que cette case est cochée. La liste indique la date de fin de chaque clé. Rent Party vous envoie un e-mail 7 jours avant la fin d'une clé, sauf si vous l'avez déjà remplacée. Passé cette date, chaque requête avec cette clé reçoit `401`.
 
 ## Comment remplacer ou retirer une clé ? {#rotate-and-revoke}
 

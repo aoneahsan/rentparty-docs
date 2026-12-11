@@ -1,6 +1,6 @@
 ---
 title: Jugar en línea
-description: "Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz e intercambios."
+description: "Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz y silencio en la mesa, el sonido de tu turno e intercambios."
 sidebar_position: 3
 topics: [online]
 ---
@@ -77,7 +77,8 @@ Cada decisión tiene su propio reloj. Cuando se acaba:
 |---|---|
 | Tu turno | El juego juega tu turno con movimientos seguros. Cuenta como falta. |
 | Comprar una calle | La escritura sale a subasta. Cuenta como falta. |
-| Una puja | Pasas. Cuenta como falta. |
+| Una puja | Pasas. Eso no cuenta como falta. |
+| Leer lo que pasó en tu casilla | La mesa continúa. Eso no cuenta como falta. |
 | Una elección | El juego elige la opción segura por ti. Cuenta como falta. |
 | Reunir los billetes que debes | El juego los reúne por ti: primero vende edificios y después hipoteca escrituras. Solo quedas en quiebra si aun así no alcanza. Quedarte sin tiempo cuenta como falta. |
 | Una oferta de intercambio | La oferta se cierra. Eso no cuenta como falta. |
@@ -86,7 +87,7 @@ Cada decisión tiene su propio reloj. Cuando se acaba:
 
 ## ¿Cómo funcionan las pujas selladas? {#sealed-bids}
 
-Nadie ve tu puja antes de que se revele, ni siquiera los espectadores. Tu puja queda sellada hasta que todos pujen o se acabe el tiempo. Las pujas se revelan al cumplirse el plazo y, si para entonces no pujaste, pasas, y eso cuenta como falta.
+Nadie ve tu puja antes de que se revele, ni siquiera los espectadores. Tu puja queda sellada hasta que todos pujen o se acabe el tiempo. Las pujas se revelan al cumplirse el plazo. Si para entonces no sellaste la tuya, se considera que no pujaste. Eso no cuenta como falta.
 
 ## ¿Cómo se pausa una partida en línea? {#pausing}
 
@@ -137,6 +138,12 @@ Sí. Quienes juegan tienen dos botones junto al chat:
 | **Altavoz** | Empieza encendido. Tócalo para dejar de escuchar; tócalo otra vez para oír a la mesa. |
 
 El primer toque en Micrófono es cuando tu navegador, o Android, pide permiso para usar el micrófono. Si la voz no está disponible en ese momento, cualquiera de los dos botones vuelve a intentarlo. El sonido que un navegador retiene empieza con tu siguiente toque en cualquier parte del juego. Los espectadores no entran en la voz, y nunca oyes a alguien que bloqueaste o que te bloqueó. Nada de lo que dices se graba; [Privacidad](https://rentparty.aoneahsan.com/privacy) explica qué pasa cuando hablas en la mesa.
+
+¿Alguien habla demasiado alto? Toca su asiento y elige **Silenciar para mí**: no oirás a esa persona en esta partida, y nadie más se entera. El anfitrión también tiene **Silenciar para la mesa**, que vale para todos hasta que quite el silencio, haga lo que haga esa persona con su propio Micrófono. La persona silenciada ve que la silenció el anfitrión. Los mismos dos controles sirven para las voces de los personajes CPU, y el menú **Más** del anfitrión incluye **Silenciar a todos los personajes CPU para toda la mesa**.
+
+## ¿Cómo sabes que es tu turno? {#turn-sound}
+
+Te avisa un sonido. Suena Campanilla cuando te toca, aunque el juego esté en otra pestaña. El teléfono también vibra. En su lugar puedes elegir Toc toc, una voz que dice «Tu turno» o Desactivado, en Ajustes → Apariencia o, durante la partida, desde el menú de pausa; en línea también está en el menú **Más**. En línea suena para tu propio asiento, nunca mientras solo miras la partida. En una mesa con un solo dispositivo, suena en el turno de cada persona. Tu elección se guarda en este dispositivo y, si inicias sesión, en tu cuenta.
 
 ## ¿Puedes intercambiar mientras esperas? {#trading-off-turn}
 

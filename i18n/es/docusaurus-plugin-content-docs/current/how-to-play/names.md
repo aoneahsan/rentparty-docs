@@ -30,6 +30,8 @@ Todos los nombres propios del juego, en un solo lugar.
 | Término de Rent Party | Qué significa |
 |---|---|
 | Personajes CPU | Los oponentes controlados por la computadora; cada uno tiene nombre y personalidad. [Conócelos](./cpu-characters.md). |
+| Al azar · Vecino misterioso | Dos opciones para un asiento CPU: un personaje sorteado al empezar la partida o uno distinto en cada turno. [Cómo juegan](./cpu-characters.md#random-and-mystery). |
+| No se intercambia | Una escritura o un pase para salir de la Cárcel que su dueño deja fuera de todo intercambio. [Intercambios](./rules.md#trading) lo explica. |
 | invitación a la partida | Una invitación a una sala: un enlace, un código QR o un código de sala de 6 caracteres. |
 | invitación a Family | Una invitación por correo a un lugar en un plan Family. |
 | invitación a un amigo | Una invitación para unirse a Rent Party. Las invitaciones confirmadas dan monedas, una insignia y [meses de Pro](../plans-and-pricing.md#friend-invites). |

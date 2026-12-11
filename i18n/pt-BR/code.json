@@ -518,7 +518,7 @@
     "message": "Compra no app no iOS; a página da loja não mostra o período"
   },
   "docs.compare.data.business-tour.note.Rare lootbox": {
-    "message": "Compra no app no iOS; os pacotes de ouro vão de US$ 0,99 a US$ 9,99"
+    "message": "Compra no app no iOS; os pacotes de ouro listados vão de US$ 0,99 a US$ 3,99"
   },
   "docs.compare.data.quadropoly.what": {
     "message": "O jogo de tabuleiro de imóveis em 3D da Clever Mind Games para Android, construído em torno de oito níveis de adversários de IA treinados, online ou offline."
@@ -569,10 +569,10 @@
     "message": "Contas grátis; só membros Premium podem criar mesas de jogos Premium"
   },
   "docs.compare.data.board-game-arena.note.Premium monthly": {
-    "message": "US$ 5 ou 5 € por mês na atualização de preços de 2025-07-01; a página Premium mostrava 5 € por mês em 2026-11-27"
+    "message": "US$ 5 ou 5 € por mês na atualização de preços de 2025-07-01; a página Premium não nos mostrou nenhum preço em 2026-12-10 (5 € por mês em 2026-11-27)"
   },
   "docs.compare.data.board-game-arena.note.Premium annual": {
-    "message": "US$ 42 ou 42 € por ano desde 2025-07-01; a página Premium mostrava 42 € cobrados adiantado em 2026-11-27"
+    "message": "US$ 42 ou 42 € por ano desde 2025-07-01; a página Premium não nos mostrou nenhum preço em 2026-12-10 (42 € cobrados adiantado em 2026-11-27)"
   },
   "docs.compare.data.tabletopia.what": {
     "message": "Um sandbox no navegador com jogos de tabuleiro licenciados em mesas virtuais, grátis, onde você também pode criar o próprio jogo com o editor."
@@ -617,10 +617,10 @@
     "message": "Escolha Rent Party se você quer uma partida longa de ruas e aluguéis, grátis para cada lugar, que roda só em celulares e pode pausar e continuar outro dia."
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "Preço de tabela; os Packs 5 a 12 custam US$ 29,99 e os Packs 1 a 4, US$ 24,99. A loja mostrava um preço promocional de US$ 22,49 em 2026-11-27"
+    "message": "Preço de tabela; os Packs 5 a 12 custam US$ 29,99 e os Packs 1 a 4, US$ 24,99. A loja não mostrava nenhum preço promocional em 2026-12-10"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "O primeiro pack, preço de tabela; a loja mostrava um preço promocional de US$ 9,99 em 2026-11-27"
+    "message": "O primeiro pack, preço de tabela; a loja não mostrava nenhum preço promocional em 2026-12-10"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "O app de Ludo e Cobras e Escadas da Gametion para famílias: salas online com amigos, partidas no mesmo aparelho para 2 a 6, ou contra o computador, com anúncios."

@@ -518,7 +518,7 @@
     "message": "iOS のアプリ内課金です。掲載ページに期間の記載はありません。"
   },
   "docs.compare.data.business-tour.note.Rare lootbox": {
-    "message": "iOS のアプリ内課金です。ゴールドのパックは $0.99 から $9.99 までです。"
+    "message": "iOS のアプリ内課金です。掲載されているゴールドのパックは $0.99 から $3.99 までです。"
   },
   "docs.compare.data.quadropoly.what": {
     "message": "Clever Mind Games の Android 向け 3D 不動産ボードゲームです。学習済みの AI 対戦相手が8段階あり、オンラインでもオフラインでも遊べます。"
@@ -569,10 +569,10 @@
     "message": "アカウントは無料です。Premium ゲームのテーブルを作れるのは Premium 会員だけです。"
   },
   "docs.compare.data.board-game-arena.note.Premium monthly": {
-    "message": "2025年7月1日の料金改定で月額 $5 または 5€。2026年11月27日には Premium ページに月額 5 € と表示されていました。"
+    "message": "2025年7月1日の料金改定で月額 $5 または 5€。2026年12月10日には Premium ページに料金が表示されていませんでした（2026年11月27日には月額 5 € と表示）。"
   },
   "docs.compare.data.board-game-arena.note.Premium annual": {
-    "message": "2025年7月1日から年額 $42 または 42€。2026年11月27日には Premium ページに 42 € の一括前払いと表示されていました。"
+    "message": "2025年7月1日から年額 $42 または 42€。2026年12月10日には Premium ページに料金が表示されていませんでした（2026年11月27日には 42 € の一括前払いと表示）。"
   },
   "docs.compare.data.tabletopia.what": {
     "message": "仮想テーブルでライセンス済みのボードゲームを遊べるブラウザーのサンドボックスです。無料で遊べ、エディターで自分のゲームも作れます。"
@@ -617,10 +617,10 @@
     "message": "どの席も無料で、スマートフォンだけで遊べて、一時停止して別の日に続けられる、通りと家賃の長い一戦がしたいなら、Rent Party を選んでください。"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "定価です。Pack 5〜12 は $29.99、Pack 1〜4 は $24.99 が定価です。2026年11月27日にはショップにセール価格 $22.49 が表示されていました。"
+    "message": "定価です。Pack 5〜12 は $29.99、Pack 1〜4 は $24.99 が定価です。2026年12月10日にはショップにセール価格は表示されていませんでした。"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "最初のパックの定価です。2026年11月27日にはショップにセール価格 $9.99 が表示されていました。"
+    "message": "最初のパックの定価です。2026年12月10日にはショップにセール価格は表示されていませんでした。"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "Gametion の家族向け Ludo と Snakes and Ladders のアプリです。友達とのオンラインルーム、2〜6人の持ち回りプレイ、コンピューター対戦があり、広告が表示されます。"

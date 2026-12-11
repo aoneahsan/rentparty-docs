@@ -68,7 +68,7 @@ O Rent Party contabiliza o uso anônimo do jogo para melhorá-lo. Os detalhes es
 
 Acesse Configurações ou a [página Apagar conta](https://rentparty.aoneahsan.com/delete-account). Você confirma a ação com Google; a conta é excluída imediatamente e não pode ser restaurada. Enviamos um e-mail quando a exclusão termina. Se quiser guardar seus dados, baixe-os antes.
 
-- **Excluídos imediatamente:** perfil, partidas salvas na nuvem, replays salvos, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, assinaturas de notificações push, gravações de voz e contagens de uso da IA. Um plano pago termina com a conta.
+- **Excluídos imediatamente:** perfil, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
 - **O que permanece:** partidas online concluídas mantêm seu lugar com a identificação “Ex-jogador”. Registros de pagamento ficam apenas pelo tempo exigido pela legislação tributária, sem dados das partidas. Denúncias feitas por você ou contra você mantêm um identificador anônimo. Um resumo solicitado por você permanece com a partida para os demais jogadores, sem vínculo com sua conta.
 
 Partidas online em andamento ou pausadas são consideradas abandonadas por você; os demais jogadores podem continuar. Se você é titular de um plano Family, transfira a titularidade para outro membro antes. Caso contrário, o Family termina com sua conta e os membros voltam aos próprios planos.

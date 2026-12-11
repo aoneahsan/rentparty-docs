@@ -68,7 +68,7 @@ Rent Party cuenta el uso anónimo del juego para mejorarlo. Los detalles están 
 
 Desde Ajustes o la [página Eliminar cuenta](https://rentparty.aoneahsan.com/delete-account). Confirmas con Google; la cuenta se borra de inmediato y no se puede recuperar. Te enviamos un correo al terminar. Si quieres conservar tus datos, descárgalos primero.
 
-- **Se borra de inmediato:** perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de desafíos diarios, suscripciones push, grabaciones de voz y recuentos de uso de IA. Un plan pagado termina con la cuenta.
+- **Se borra de inmediato:** perfil, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de desafíos diarios, suscripciones push, grabaciones de voz, recuentos de uso de IA, y tus claves de acceso, apps conectadas, direcciones de webhook, códigos de recuperación y navegadores de confianza. Un plan pagado termina con la cuenta.
 - **Permanece:** las partidas en línea terminadas conservan tu lugar como «Exjugador». Los registros de pago se conservan solo durante el tiempo exigido por la legislación fiscal, sin datos de juego. Los reportes hechos por ti o sobre ti conservan un identificador anónimo. Un resumen que solicitaste permanece con la partida para el resto de la mesa, sin vincularte a ti.
 
 Las partidas en línea en curso o pausadas cuentan como una renuncia tuya, y el resto de la mesa sigue jugando. Si eres titular de un plan Family, asigna antes la titularidad a otro miembro. De lo contrario, el plan termina con tu cuenta y sus integrantes vuelven a sus propios planes.

@@ -5,7 +5,7 @@ sidebar_position: 2
 description: Cómo demuestra tu código que puede leer tus datos de Rent Party. Las claves de acceso y sus permisos, la regla de 10 minutos para volver a ver una, las fechas de vencimiento, OAuth para apps, los límites de solicitudes y la forma de los errores.
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 Una clave de acceso es un secreto largo que tu código envía en cada solicitud como `Authorization: Bearer <key>`. La creas en **Ajustes → Otras apps**, marcas qué puede ver, eliges cuándo deja de funcionar y la quitas cuando quieras. Una app que se conecta en tu nombre usa OAuth, así que nunca tienes que entregarle una clave.
@@ -46,7 +46,7 @@ Ningún permiso permite cambiar una partida, un perfil o un resultado. Los nombr
 
 ## ¿Cuánto dura una clave? {#expiry}
 
-Eliges **30, 90 o 365 días**, o **Nunca**. Una clave que puede eliminar partidas guardadas necesita fecha de vencimiento, así que **Nunca** queda desactivado mientras esa casilla esté marcada. La lista muestra la fecha de vencimiento de cada clave. Después de esa fecha, todas las solicitudes hechas con ella reciben `401`.
+Eliges **30, 90 o 365 días**, o **Nunca**. Una clave que puede eliminar partidas guardadas necesita fecha de vencimiento, así que **Nunca** queda desactivado mientras esa casilla esté marcada. La lista muestra la fecha de vencimiento de cada clave. Rent Party te envía un correo 7 días antes de que venza una clave, salvo que ya la hayas reemplazado. Después de esa fecha, todas las solicitudes hechas con ella reciben `401`.
 
 ## ¿Cómo reemplazas o quitas una clave? {#rotate-and-revoke}
 

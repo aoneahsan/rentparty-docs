@@ -68,7 +68,7 @@ La page [Confidentialité et conditions d'utilisation](./privacy-and-terms.md) d
 
 Depuis Paramètres ou la [page Supprimer le compte](https://rentparty.aoneahsan.com/delete-account). Vous confirmez avec Google. La suppression est immédiate et irréversible ; nous vous envoyons un e-mail après l'opération. Téléchargez vos données avant si vous souhaitez en conserver une copie.
 
-- **Supprimés immédiatement :** votre profil, sauvegardes cloud, rediffusions enregistrées, amis, blocages, pièces, collection, progression des défis quotidiens, abonnements aux notifications push, enregistrements vocaux et compteurs de quotas IA. Tout abonnement payant se termine avec votre compte.
+- **Supprimés immédiatement :** votre profil, sauvegardes cloud, rediffusions enregistrées, amis, blocages, pièces, collection, progression des défis quotidiens, abonnements aux notifications push, enregistrements vocaux, compteurs de quotas IA, ainsi que vos clés d'accès, applications connectées, adresses de webhook, codes de récupération et navigateurs de confiance. Tout abonnement payant se termine avec votre compte.
 - **Conservés :** les parties en ligne terminées gardent votre place sous « Ancien joueur ». Les données de paiement restent uniquement pendant la durée exigée par la loi fiscale, sans données de jeu. Les signalements envoyés ou reçus conservent un identifiant anonyme. Un résumé que vous avez demandé reste associé à la partie pour les autres joueurs, sans lien vers vous.
 
 Dans les parties en ligne en cours ou en pause, votre départ compte comme un forfait et les autres continuent. Si vous possédez un abonnement Family, désignez d'abord un autre membre comme titulaire ; sinon, Family se termine avec votre compte et ses membres retrouvent leur propre abonnement.

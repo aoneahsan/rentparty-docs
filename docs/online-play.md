@@ -1,6 +1,6 @@
 ---
 title: Online play
-description: Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice at the table, trading on anyone's turn and rated games.
+description: Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice and mutes at the table, the your-turn sound, trading on anyone's turn and rated games.
 sidebar_position: 3
 topics: [online]
 ---
@@ -77,7 +77,8 @@ Each decision has its own timer. When one runs out:
 |---|---|
 | Your turn | The game plays your turn with safe moves. That counts as a strike. |
 | Buying a street | The deed goes to auction. That counts as a strike. |
-| A bid | You pass. That counts as a strike. |
+| A bid | You pass. No strike for that. |
+| Reading what you landed on | The table moves on. No strike for that. |
 | A choice | The game makes the safe choice for you. That counts as a strike. |
 | Raising money you owe | The game raises the money for you: buildings are sold first, then deeds are mortgaged. You’re bankrupt only if that still isn’t enough. Running out of time counts as a strike. |
 | A trade offer | The offer closes. No strike for that. |
@@ -86,7 +87,7 @@ Connection lost? Your timer keeps running, so reconnect when you can. In a live 
 
 ## How do sealed bids work? {#sealed-bids}
 
-Nobody sees your bid before the reveal, not even spectators. Your bid is sealed until everyone has bid or time runs out. Bids are revealed at the deadline, and if you haven’t bid by then, you pass, which counts as a strike.
+Nobody sees your bid before the reveal, not even spectators. Your bid is sealed until everyone has bid or time runs out. Bids are revealed at the deadline. If you haven’t sealed one by then, it counts as no bid. No strike for that.
 
 ## How do you pause an online game? {#pausing}
 
@@ -137,6 +138,12 @@ Yes. Seated players have two buttons beside Chat:
 | **Speaker** | Starts on. Tap to stop listening; tap again to hear the table. |
 
 The first tap on Mic is when your browser, or Android, asks to use the microphone. If voice isn’t on right now, either button tries again. Sound that a browser holds back starts with your next tap anywhere on the game. Spectators don’t join the voice, and you never hear a player you’ve blocked, or who blocked you. Nothing you say is recorded; [Privacy](https://rentparty.aoneahsan.com/privacy) explains what happens when you talk at the table.
+
+Someone too loud? Tap their seat and choose **Mute for me**: you won’t hear them in this game, and nobody else is told. The host also has **Mute for the table**, which holds for everyone until the host lifts it, whatever that player does with their own Mic. The muted player sees that the host muted them. CPU characters take the same two switches for their voices, and the host’s **More** menu has **Mute every CPU for the table**.
+
+## How do you know it’s your turn? {#turn-sound}
+
+A sound tells you. Chime plays when it’s your move, even with the game in another tab. Phones buzz too. You can pick Knock, a spoken “Your turn” or Off instead, in Settings under Appearance or mid-game from the pause menu, and online the **More** menu has it as well. Online it plays for your own seat, never while you’re watching. At a table on one device, it plays for each player’s turn. Your pick stays on this device and, signed in, on your account.
 
 ## Can you trade while you wait? {#trading-off-turn}
 

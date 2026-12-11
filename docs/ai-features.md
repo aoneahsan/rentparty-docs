@@ -62,11 +62,11 @@ Three switches in Settings, under Appearance, decide how you hear them:
 | Show their lines | On | A speech bubble by the character’s seat, for about 3 seconds. |
 | Fresh lines for each game | Off | Our writing service writes new lines for the game. Left off, the characters use their own written lines, all on your device. |
 
-Turn the first two off and the CPU characters play quietly. In a game, the pause menu has a **CPU voices** switch for speaking out loud, so you don’t have to leave the table to quiet them. Signed in, your switches follow you to every device. No voice on your browser or phone? You’ll see the bubbles without sound.
+Turn the first two off and the CPU characters play quietly. In a game, the pause menu has a **CPU voices** switch for speaking out loud, so you don’t have to leave the table to quiet them. To quiet just one, tap its seat and choose **Mute for me**. Its bubbles still show. Signed in, your switches follow you to every device. No voice on your browser or phone? You’ll see the bubbles without sound.
 
 The first time you play CPU characters on a device, a small card beside the table offers fresh lines. Choose **Turn on** or **Not now**; Settings changes it any time. Fresh lines come from an allowance for each game, counted by the day in pass-and-play and CPU games, and when they run out, the characters go back to their own written lines.
 
-The six rivals are on the [CPU characters](./how-to-play/cpu-characters.md) page.
+The eleven rivals are on the [CPU characters](./how-to-play/cpu-characters.md) page.
 
 ## How do voice recordings work? {#voice}
 

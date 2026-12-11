@@ -52,7 +52,7 @@ Es solo una recomendación. Tú decides la oferta, y puedes enviarla sin leer el
 
 ## ¿Cómo funcionan las charlas en la mesa? {#table-talk}
 
-Los personajes CPU hablan cuando sucede algo: una compra, un alquiler, un intercambio o una visita a la cárcel. Si caes en la calle de Bea, te lo hará saber: «¿Caíste en mi calle? Qué gusto».
+Los personajes CPU hablan cuando sucede algo: una compra, un alquiler, un intercambio o una visita a la cárcel. Si caes en la calle de Bea, te lo hará saber: «¿Estás en mi calle? Qué gusto».
 
 En Ajustes → Apariencia hay tres controles:
 
@@ -62,11 +62,11 @@ En Ajustes → Apariencia hay tres controles:
 | Mostrar sus frases | Activado | Muestra un globo junto al asiento del personaje durante unos tres segundos. |
 | Frases nuevas para cada partida | Desactivado | Nuestro servicio de redacción crea frases para esa partida. Si está desactivado, los personajes usan las frases guardadas en tu dispositivo. |
 
-Desactiva los dos primeros si prefieres que jueguen en silencio. Durante una partida, **Voces de la CPU** en el menú de pausa apaga la voz sin que tengas que salir de la mesa. Si inicias sesión, tus ajustes se aplican en todos tus dispositivos. Si el navegador o teléfono no dispone de voz, verás los globos sin sonido.
+Desactiva los dos primeros si prefieres que jueguen en silencio. Durante una partida, **Voces de la CPU** en el menú de pausa apaga la voz sin que tengas que salir de la mesa. Para dejar de oír solo a uno, toca su asiento y elige **Silenciar para mí**. Sus globos seguirán apareciendo. Si inicias sesión, tus ajustes se aplican en todos tus dispositivos. Si el navegador o teléfono no dispone de voz, verás los globos sin sonido.
 
 La primera vez que juegas contra personajes CPU en un dispositivo, una tarjeta junto a la mesa ofrece frases nuevas. Elige **Activar** o **Ahora no**; puedes cambiarlo en Ajustes. Las frases tienen un límite por partida, contado por día en las partidas locales y contra la CPU. Cuando se agotan, los personajes vuelven a sus frases guardadas.
 
-Conoce a los seis rivales en [Personajes CPU](./how-to-play/cpu-characters.md).
+Conoce a los once rivales en [Personajes CPU](./how-to-play/cpu-characters.md).
 
 ## ¿Cómo funcionan las grabaciones de voz? {#voice}
 

@@ -1,6 +1,6 @@
 ---
 title: "Jeu en ligne"
-description: "Salons en direct ou parties sur plusieurs jours dans Rent Party : invitations, délais, absence, enchères secrètes, votes, spectateurs, chat, voix, échanges et classement."
+description: "Salons en direct ou parties sur plusieurs jours dans Rent Party : invitations, délais, absence, enchères secrètes, votes, spectateurs, chat, voix et mise en sourdine, son de votre tour, échanges et classement."
 sidebar_position: 3
 topics: [online]
 ---
@@ -69,24 +69,25 @@ L'hôte peut retirer un joueur, ce qui libère sa place. S'il part, le rôle pas
 
 ## Et si je manque un tour ? {#missed-turns}
 
-Dans les deux modes, le jeu effectue des actions prudentes à votre place. Cela compte comme une pénalité. Trois pénalités consécutives en direct entraînent un forfait ; sur plusieurs jours, deux suffisent.
+Dans les deux modes, le jeu effectue des actions prudentes à votre place. Cela compte comme un avertissement. Trois avertissements consécutifs en direct entraînent un forfait ; sur plusieurs jours, deux suffisent.
 
 Chaque décision possède son propre délai. À son expiration :
 
 | Délai expiré pour | Conséquence |
 |---|---|
-| Votre tour | Le jeu joue prudemment à votre place ; une pénalité est comptée. |
-| L'achat d'une rue | Le titre part aux enchères ; une pénalité est comptée. |
-| Une enchère | Vous passez ; une pénalité est comptée. |
-| Un choix | Le jeu choisit l'option prudente ; une pénalité est comptée. |
-| Trouver l'argent dû | Le jeu vend d'abord les bâtiments, puis hypothèque des titres. Vous ne faites faillite que si cela ne suffit pas. L'expiration compte comme une pénalité. |
-| Une offre d'échange | L'offre se ferme, sans pénalité. |
+| Votre tour | Le jeu joue prudemment à votre place ; un avertissement est compté. |
+| L'achat d'une rue | Le titre part aux enchères ; un avertissement est compté. |
+| Une enchère | Vous passez, sans avertissement. |
+| Lire le résultat de votre case | La table continue, sans avertissement. |
+| Un choix | Le jeu choisit l'option prudente ; un avertissement est compté. |
+| Trouver l'argent dû | Le jeu vend d'abord les bâtiments, puis hypothèque des titres. Vous ne faites faillite que si cela ne suffit pas. L'expiration compte comme un avertissement. |
+| Une offre d'échange | L'offre se ferme, sans avertissement. |
 
 Connexion perdue ? Votre chronomètre continue. Revenez dès que possible. En direct, vous disposez de deux minutes : voir [Que se passe-t-il si quelqu'un perd la connexion ?](#offline).
 
 ## Comment fonctionnent les enchères secrètes ? {#sealed-bids}
 
-Personne ne voit votre offre avant la révélation, pas même les spectateurs. Elle reste scellée jusqu'à ce que tous aient enchéri ou que le délai expire. Les offres sont alors révélées. Sans offre de votre part, vous passez et recevez une pénalité.
+Personne ne voit votre offre avant la révélation, pas même les spectateurs. Elle reste scellée jusqu'à ce que tous aient enchéri ou que le délai expire. Les offres sont alors révélées. Si vous n'avez pas scellé d'offre d'ici là, c'est comme si vous n'aviez rien proposé. Aucun avertissement pour cela.
 
 ## Comment mettre une partie en ligne en pause ? {#pausing}
 
@@ -137,6 +138,12 @@ Oui. Deux boutons apparaissent à côté du chat pour les joueurs assis :
 | **Haut-parleur** | Activé au départ. Appuyez pour ne plus écouter ; appuyez à nouveau pour entendre la table. |
 
 Le navigateur ou Android demande l'accès au microphone lors du premier appui sur Microphone. Si la voix n'est pas disponible à cet instant, l'un ou l'autre bouton réessaie. Si le navigateur retient le son, votre prochain appui dans le jeu le lance. Les spectateurs ne participent pas à la conversation. Vous n'entendez jamais une personne que vous avez bloquée ou qui a bloqué votre compte. Vos paroles ne sont pas enregistrées ; la [politique de confidentialité](https://rentparty.aoneahsan.com/privacy) explique le fonctionnement de la voix à la table.
+
+Quelqu'un parle trop fort ? Appuyez sur sa place et choisissez **Couper pour moi** : vous ne l'entendrez plus dans cette partie, et personne d'autre n'est prévenu. L'hôte dispose aussi de **Couper pour la table**, qui vaut pour tout le monde jusqu'à ce que l'hôte rétablisse le son, quoi que ce joueur fasse de son propre bouton Microphone. La personne concernée voit que l'hôte lui a coupé le son. Les deux mêmes options existent pour la voix des personnages CPU, et le menu **Plus** de l'hôte propose **Couper tous les personnages CPU pour la table**.
+
+## Comment savoir que c'est votre tour ? {#turn-sound}
+
+Un son vous prévient. Le son Carillon retentit quand c'est à vous, même si le jeu est dans un autre onglet. Les téléphones vibrent aussi. Vous pouvez choisir à la place Toc toc, « À vous de jouer » dit à voix haute, ou Désactivé. Ce choix se fait dans Paramètres → Apparence, en cours de partie depuis le menu de pause et, en ligne, dans le menu **Plus**. En ligne, il ne retentit que pour votre place, jamais quand vous regardez une partie. Quand toute la table joue sur un seul appareil, il retentit au tour de chaque joueur. Votre réglage reste sur cet appareil et, si vous vous connectez, sur votre compte.
 
 ## Peut-on échanger pendant le tour d'un autre joueur ? {#trading-off-turn}
 

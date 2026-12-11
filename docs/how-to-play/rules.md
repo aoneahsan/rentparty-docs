@@ -45,9 +45,11 @@ Turning it down isn’t the end of it. You can still bid, and you might get it f
 
 If the player who lands on an unowned street doesn’t buy it, it goes to auction straight away. Bidding goes round the table from the next player, the one who turned it down included: when it’s your go, raise the bid or pass. Nobody bids twice in a row, and the highest bid wins once it comes back round to its bidder.
 
+Every seat’s row shows its latest bid, and the leader’s row says **Leading**, so a glance tells you who’s still in and how far everyone went. In an online game, each bid has its own timer. Run out of time and you pass. It’s never a missed turn, so it costs you no [strike](../online-play.md#missed-turns).
+
 You can’t bid more bucks than you’re holding. Pass when the price gets silly. If nobody bids at all, the street stays with the bank, so the next person to land on it gets the same choice to buy it or send it to auction.
 
-In a game over days, auctions are always sealed bids. One bid each, highest wins. Live and local games can switch sealed bids on as a house rule.
+In a game over days, auctions are always sealed bids. One bid each, highest wins. Live and local games can switch sealed bids on as a house rule. Online, a bid you haven’t sealed by the deadline counts as no bid. That isn’t a missed turn either.
 
 Nothing makes a street look better than somebody else bidding on it.
 
@@ -107,6 +109,10 @@ You can trade streets, stations, utilities, bucks and Jail passes with any playe
 While you owe a payment, you can only trade to raise the money for it.
 
 You can’t trade a street while any street in its color set has buildings. Sell them back to the bank first. Mortgaged deeds can change hands too, and [the mortgage section](#mortgages) explains the 10% the receiver pays.
+
+Tired of one player’s offers? Tap their seat and choose **Block offers from Priya**, or whoever it is. Priya’s offers stop reaching you. All Priya reads is that you’re not taking offers right now, so a block looks just like a break. To take a break from the whole table, switch on **No offers for now** in the trade window’s first step. Switch it off when you’re ready to deal again.
+
+Some streets you keep. In **Manage**, each deed and each Jail pass you hold has its own **Not for trade** switch, and everyone at the table sees the badge, so nobody asks. A kept deed still earns rent and can still be built on; it only leaves the trade window. If it changes hands any other way, through a bankruptcy for one, the mark comes off by itself.
 
 The best deals start with one street that someone needs to finish a color set, and with everyone else at the table knowing exactly how badly.
 

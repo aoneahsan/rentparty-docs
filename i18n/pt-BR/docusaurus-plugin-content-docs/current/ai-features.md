@@ -62,11 +62,11 @@ Três opções em Configurações, na seção Aparência, determinam como você 
 | Mostrar as falas | Ativada | Um balão de fala aparece junto ao lugar do personagem por cerca de três segundos. |
 | Falas novas a cada partida | Desativada | Nosso serviço de escrita cria falas para aquela partida. Desativada, os personagens usam as próprias falas já escritas, que ficam no dispositivo. |
 
-Desative as duas primeiras opções para jogar em silêncio com a CPU. Durante uma partida, o menu de pausa tem **Vozes dos personagens CPU** para silenciar a fala sem sair da mesa. Se você entrou na conta, suas escolhas acompanham você nos outros dispositivos. Não há voz disponível no navegador ou celular? Os balões aparecem sem som.
+Desative as duas primeiras opções para jogar em silêncio com a CPU. Durante uma partida, o menu de pausa tem **Vozes dos personagens CPU** para silenciar a fala sem sair da mesa. Para calar só um deles, toque no lugar do personagem e escolha **Silenciar para mim**. Os balões dele continuam aparecendo. Se você entrou na conta, suas escolhas acompanham você nos outros dispositivos. Não há voz disponível no navegador ou celular? Os balões aparecem sem som.
 
-Na primeira partida contra a CPU em um dispositivo, um pequeno cartão ao lado da mesa oferece falas novas. Escolha **Ativar** ou **Agora não**; você pode mudar isso em Configurações a qualquer momento. As falas novas têm uma cota por partida, contada por dia nos modos Passe o celular e contra a CPU. Quando a cota acaba, os personagens voltam às falas escritas deles.
+Na primeira partida contra a CPU em um dispositivo, um pequeno cartão ao lado da mesa oferece falas novas. Escolha **Ativar** ou **Agora não**; você pode mudar isso em Configurações a qualquer momento. As falas novas têm uma cota por partida, contada por dia nos modos No mesmo aparelho e contra a CPU. Quando a cota acaba, os personagens voltam às falas escritas deles.
 
-Os seis adversários são apresentados na página [Personagens CPU](./how-to-play/cpu-characters.md).
+Os onze adversários são apresentados na página [Personagens CPU](./how-to-play/cpu-characters.md).
 
 ## Como funcionam as gravações de voz? {#voice}
 

@@ -518,7 +518,7 @@
     "message": "Achat intégré sur iOS ; la fiche n’indique pas de période"
   },
   "docs.compare.data.business-tour.note.Rare lootbox": {
-    "message": "Achat intégré sur iOS ; les packs d’or vont de 0,99 $US à 9,99 $US"
+    "message": "Achat intégré sur iOS ; les packs d’or affichés vont de 0,99 $US à 3,99 $US"
   },
   "docs.compare.data.quadropoly.what": {
     "message": "Le jeu de plateau immobilier en 3D de Clever Mind Games pour Android, construit autour de huit niveaux d’adversaires IA entraînés, en ligne ou hors ligne."
@@ -569,10 +569,10 @@
     "message": "Comptes gratuits ; seuls les membres Premium peuvent créer des tables pour les jeux Premium"
   },
   "docs.compare.data.board-game-arena.note.Premium monthly": {
-    "message": "5 $US ou 5 € par mois dans la mise à jour des prix du 2025-07-01 ; la page Premium affichait 5 € par mois le 2026-11-27"
+    "message": "5 $US ou 5 € par mois dans la mise à jour des prix du 2025-07-01 ; la page Premium ne nous a montré aucun prix le 2026-12-10 (5 € par mois le 2026-11-27)"
   },
   "docs.compare.data.board-game-arena.note.Premium annual": {
-    "message": "42 $US ou 42 € par an depuis le 2025-07-01 ; la page Premium affichait 42 € payés d’avance le 2026-11-27"
+    "message": "42 $US ou 42 € par an depuis le 2025-07-01 ; la page Premium ne nous a montré aucun prix le 2026-12-10 (42 € payés d’avance le 2026-11-27)"
   },
   "docs.compare.data.tabletopia.what": {
     "message": "Un bac à sable dans le navigateur avec des jeux de société sous licence sur des tables virtuelles, gratuit, où vous pouvez aussi créer votre propre jeu avec son éditeur."
@@ -617,10 +617,10 @@
     "message": "Choisissez Rent Party si vous voulez une longue partie de rues et de loyers, gratuite pour chaque place, jouable sur téléphones seuls, qu’on peut mettre en pause et reprendre un autre jour."
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "Prix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. La boutique affichait un prix soldé de 22,49 $US le 2026-11-27"
+    "message": "Prix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. La boutique n’affichait aucun prix soldé le 2026-12-10"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "Le premier pack, prix catalogue ; la boutique affichait un prix soldé de 9,99 $US le 2026-11-27"
+    "message": "Le premier pack, prix catalogue ; la boutique n’affichait aucun prix soldé le 2026-12-10"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "L’application de Ludo et de Serpents et échelles de Gametion pour les familles : salons en ligne entre amis, jeu à tour de rôle de 2 à 6, ou contre l’ordinateur, avec des publicités."

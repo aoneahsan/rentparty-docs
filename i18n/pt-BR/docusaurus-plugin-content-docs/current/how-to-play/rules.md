@@ -45,9 +45,11 @@ Recusar não impede você de participar. Ainda pode dar lances e talvez comprar 
 
 Se a pessoa que parou em uma rua sem dono não a comprar, ela vai imediatamente a leilão. Os lances circulam pela mesa a partir da pessoa seguinte, incluindo quem recusou a compra: na sua vez, aumente o lance ou passe. Ninguém dá dois lances seguidos. O maior lance vence quando a vez volta a quem o deu.
 
+A linha de cada lugar mostra o lance mais recente dele, e a de quem lidera diz **Na frente**. Assim, uma olhada basta para ver quem ainda está na disputa e até onde cada um foi. Numa partida online, cada lance tem seu próprio cronômetro. Se o tempo acabar, você passa. Isso nunca é um turno perdido, então não conta como [falta](../online-play.md#missed-turns).
+
 Seu lance não pode passar do dinheiro do jogo que você tem. Passe quando o preço subir demais. Se ninguém der um lance, a rua continua com o banco. A próxima pessoa a parar nela poderá comprá-la ou levá-la a leilão.
 
-Em partidas ao longo de dias, os leilões sempre usam lances secretos. Cada pessoa faz um lance, e vence o maior. Em partidas ao vivo e locais, você pode ativar os lances secretos como regra da casa.
+Em partidas ao longo de dias, os leilões sempre usam lances secretos. Cada pessoa faz um lance, e vence o maior. Em partidas ao vivo e locais, você pode ativar os lances secretos como regra da casa. No jogo online, um lance que você não fechar até o prazo final conta como sem lance. Isso também não é um turno perdido.
 
 Nada torna uma rua tão interessante quanto ver outra pessoa dar um lance por ela.
 
@@ -107,6 +109,10 @@ Você pode trocar ruas, estações, companhias de serviços, dinheiro do jogo e 
 Enquanto dever um pagamento, você só pode fazer trocas para obter o dinheiro necessário.
 
 Não é possível trocar uma rua se alguma rua do mesmo conjunto de cor tiver construções. Venda-as ao banco primeiro. Escrituras hipotecadas também podem mudar de dono, e a [seção de hipotecas](#mortgages) explica os 10% pagos por quem as recebe.
+
+Cansou das ofertas de alguém? Toque no lugar da pessoa e escolha **Bloquear ofertas de Priya**, ou de quem for. As ofertas de Priya param de chegar até você. Tudo o que Priya vê é que você não está aceitando ofertas agora, então um bloqueio parece só uma pausa. Para fazer uma pausa nas ofertas da mesa inteira, ligue a opção **Sem ofertas por enquanto** na primeira etapa da janela de troca. Desligue quando quiser voltar a negociar.
+
+Tem rua que você não troca por nada. Em **Gerenciar**, cada escritura e cada passe da Prisão que você tem ganha a própria opção **Fora de troca**, e toda a mesa vê a etiqueta, então ninguém pede. Uma escritura guardada continua cobrando aluguel e ainda pode receber construções; ela só sai da janela de troca. Se mudar de dono de outro jeito, numa falência, por exemplo, a marcação sai sozinha.
 
 As melhores trocas começam com aquela rua de que alguém precisa para completar um conjunto de cor — e com toda a mesa sabendo o quanto ela é desejada.
 

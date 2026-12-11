@@ -30,6 +30,8 @@ Every name that’s ours, in one place.
 | Rent Party word | What it means |
 |---|---|
 | CPU characters | The computer opponents, each with a name and a personality. [Meet them](./cpu-characters.md). |
+| Random · Mystery neighbor | Two picks for a CPU seat: a character drawn when the game starts, or a different one every turn. [How they play](./cpu-characters.md#random-and-mystery). |
+| Not for trade | A deed or Jail pass its owner keeps out of every trade. [Trading](./rules.md#trading) explains. |
 | game invite | An invite to a game room: a link, a QR code or a 6-character room code. |
 | Family invite | An invite to a seat on a Family plan, sent by email. |
 | friend invite | An invite to Rent Party itself. Confirmed ones earn coins, a badge and [months of Pro](../plans-and-pricing.md#friend-invites). |

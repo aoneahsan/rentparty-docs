@@ -4,7 +4,7 @@ sidebar_position: 5
 description: Los webhooks de Rent Party avisan a tu servidor al terminar una partida, ganar una insignia o crear o borrar una partida guardada. Firma, reintentos y ejemplos de verificación.
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-11
 ---
 
 Un webhook es una solicitud `POST` firmada que Rent Party envía a una dirección tuya cuando sucede algo en tu cuenta. Termina una partida y tu servidor se entera de quién ganó. Añade la dirección en **Ajustes → Otras apps → Webhooks**, elige los eventos y comprueba la firma de cada solicitud para confirmar que procede de Rent Party.
@@ -113,6 +113,7 @@ Una entrega que falla los ocho intentos aparece como **Sin más intentos** en el
 ## ¿Cómo pruebas, envías de nuevo y pausas? {#test-and-replay}
 
 - **Enviar evento de prueba** envía `webhook.test` a la dirección de inmediato, hasta 10 veces por hora.
-- **Llamadas recientes** muestra, en cada dirección, sus entregas más recientes: el evento, el resultado, en qué intento va, la respuesta de tu servidor, cuánto tardó, cuándo salió y cuándo toca el siguiente intento. Se actualiza a medida que ocurren las entregas, sin recargar la página.
+- **Llamadas recientes** muestra, en cada dirección, sus entregas más recientes: el evento, el resultado, en qué intento va, la respuesta de tu servidor, cuánto tardó, cuándo salió y cuándo toca el siguiente intento. Una llamada que espera porque su dirección está en pausa aparece como **En espera**. Se actualiza a medida que ocurren las entregas, sin recargar la página.
 - **Enviar de nuevo** vuelve a enviar una entrega, con el mismo `webhook-id`, tanto si se entregó como si falló o quedó sin más intentos. Funciona 30 veces por hora.
-- **Pausar** detiene los envíos a una dirección hasta que elijas **Volver a activar**. Los eventos que ocurran mientras está en pausa no se guardan para ella. Las entregas que ya estaban esperando salen cuando la vuelves a activar, salvo que tengan más de 30 días.
+- **Enviar de nuevo las llamadas fallidas** vuelve a poner en cola todas las entregas que fallaron o quedaron sin más intentos en la última hora, las últimas 24 horas, los últimos 7 días o los últimos 30 días, y las envía de inmediato, empezando por la más antigua, hasta 1,000 a la vez. No incluye los eventos de prueba. Comparte el límite de 30 por hora con **Enviar de nuevo**.
+- **Pausar** detiene los envíos a una dirección hasta que elijas **Volver a activar**. Sus llamadas esperan hasta 3 días. Cuando la vuelves a activar, salen de inmediato; las que tengan más de 3 días se descartan y aparecen como **Sin más intentos**.

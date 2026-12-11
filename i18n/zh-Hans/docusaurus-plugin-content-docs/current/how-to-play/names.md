@@ -30,6 +30,8 @@ topics: [rules]
 | Rent Party 用语 | 含义 |
 |---|---|
 | 电脑角色 | 有名字、有性格的电脑对手。[认识他们](./cpu-characters.md)。 |
+| 随机 · 神秘邻居 | 电脑角色座位的两个选项：开局时抽出的一位角色，或每回合换一位。[看看怎么玩](./cpu-characters.md#random-and-mystery)。 |
+| 不参与交易 | 持有人保留、不参与任何交易的地契或出狱卡。[交易](./rules.md#trading)一节有说明。 |
 | 游戏邀请 | 邀请朋友加入房间：链接、二维码或六位房间代码。 |
 | 家庭方案邀请 | 通过邮件邀请别人加入家庭方案。 |
 | 好友邀请 | 邀请别人加入 Rent Party。确认成功后可以获得游戏币、徽章和 [Pro 方案月份](../plans-and-pricing.md#friend-invites)。 |
