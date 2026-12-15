@@ -5,6 +5,7 @@ import { seoRedirects } from './plugins/seo-redirects.mts';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, { withLastmod, withLocaleAlternates } from './plugins/site-pages';
 import localeProof from './plugins/locale-proof';
+import faqPage from './plugins/faq-page';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 
 /** The docs site's own address. `static/CNAME` holds the same host for GitHub Pages. */
@@ -148,6 +149,8 @@ const config: Config = {
           // The site speaks as the Rent Party team, so no person's name is shown on a page.
           showLastUpdateAuthor: false,
           onInlineTags: 'throw',
+          // Every Q&A page's questions and answers become its FAQPage data (D-288).
+          remarkPlugins: [faqPage],
           // `exclude` replaces the plugin defaults, so they are restated before the internal files.
           exclude: [
             '**/_*.{js,jsx,ts,tsx,md,mdx}',

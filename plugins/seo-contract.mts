@@ -16,6 +16,8 @@
  * - No Markdown bold reaches a reader as literal `**`, in the text or the description (ISSUE-037).
  * - Every indexable page's description is 25 to 160 characters, the band outside which Bing Webmaster Tools
  *   reports "Meta Description too long or too short" and cuts the snippet (ISSUE-088).
+ * - A docs page whose own section headings are mostly questions carries one FAQPage asking exactly those questions,
+ *   in order, each with an answer; no other page carries one (D-288, `plugins/faq-page.ts`).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -72,8 +74,17 @@ export function notFoundProblems(html: string): string[] {
 export function descriptionOf(html: string): string | null {
   const meta = /<meta[^>]+name=["']?description["']?[^>]*\scontent=(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i.exec(html);
   const raw = meta?.slice(1).find((value) => value !== undefined);
-  if (raw === undefined) return null;
-  return raw.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (reference, name: string) => {
+  return raw === undefined ? null : decodeReferences(raw);
+}
+
+/**
+ * Decodes the character references a minifier leaves in text or an attribute: numeric ones and the few named ones.
+ *
+ * @param text - text as it stands in the HTML
+ * @returns the text a reader gets
+ */
+function decodeReferences(text: string): string {
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (reference, name: string) => {
     if (name.startsWith('#')) {
       const code = /^#x/i.test(name) ? Number.parseInt(name.slice(2), 16) : Number.parseInt(name.slice(1), 10);
       return Number.isInteger(code) && code >= 0 && code <= 0x10ffff ? String.fromCodePoint(code) : reference;
@@ -114,6 +125,88 @@ export function leakedBold(html: string): string[] {
   return [...`${description}\n${text}`.matchAll(/.{0,12}\*\*.{0,12}/g)].map(([excerpt]) => excerpt.replace(/\s+/g, ' ').trim());
 }
 
+/** A heading that asks: a Latin, full-width or Arabic question mark at its end, as `plugins/faq-page.ts` reads one. */
+const QUESTION_END = /[?？؟]$/u;
+
+/** One line as a reader gets it: runs of spaces and line breaks closed up, a French narrow space kept. */
+const oneLine = (text: string): string => text.replace(/[ \t\r\n]+/g, ' ').trim();
+
+/** A heading's text as a reader gets it: tags out, references decoded, the hash link's zero-width space gone. */
+const headingText = (html: string): string => oneLine(decodeReferences(html.replace(/<[^>]+>/g, '')).replace(/\u200b/g, ''));
+
+/** One schema.org FAQPage as this contract reads it. */
+interface FaqPageData {
+  mainEntity?: unknown;
+}
+
+/**
+ * The FAQPage nodes among a page's JSON-LD blocks, at the top level or in a `@graph`. A block that does not parse is
+ * the page check's own problem, so it is skipped here.
+ *
+ * @param html - a built page
+ * @returns every FAQPage node found
+ */
+function faqPages(html: string): FaqPageData[] {
+  const found: FaqPageData[] = [];
+  for (const [, json = ''] of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
+    let data: unknown;
+    try {
+      data = JSON.parse(json);
+    } catch {
+      continue;
+    }
+    const top = Array.isArray(data) ? data : [data];
+    const graph = top.flatMap((node) => {
+      const inner = (node as {'@graph'?: unknown} | null)?.['@graph'];
+      return Array.isArray(inner) ? inner : [];
+    });
+    for (const node of [...top, ...graph]) {
+      if (node !== null && typeof node === 'object' && (node as {'@type'?: unknown})['@type'] === 'FAQPage') found.push(node as FaqPageData);
+    }
+  }
+  return found;
+}
+
+/**
+ * Holds a docs page's FAQPage data to its own question headings (D-288). Only the article's headings count, the ones
+ * Docusaurus gives an anchor: the More from Zaions band's heading below the article is not the page's. A page whose
+ * headings are mostly questions carries exactly one FAQPage asking exactly those questions in order, each answered;
+ * any other page carries none.
+ *
+ * @param html - a built page
+ * @returns the problems found, empty when the data matches the page or the page is not a doc
+ */
+export function faqProblems(html: string): string[] {
+  if (!/<html[^>]*\bdocs-doc-page\b/.test(html)) return [];
+  const start = html.indexOf('theme-doc-markdown');
+  if (start === -1) return [];
+  const end = html.indexOf('theme-doc-footer', start);
+  const article = html.slice(start, end === -1 ? undefined : end);
+  const headings = [...article.matchAll(/<h2\b[^>]*\bclass=["']?anchor\b[^>]*>([\s\S]*?)<\/h2>/g)].map(([, inner = '']) => headingText(inner));
+  const questions = headings.filter((heading) => QUESTION_END.test(heading));
+  const faqs = faqPages(html);
+  if (questions.length === 0 || questions.length * 2 <= headings.length) {
+    return faqs.length === 0 ? [] : ['a FAQPage on a page whose headings are not mostly questions'];
+  }
+  if (faqs.length !== 1) return [`${faqs.length} FAQPage blocks on a Q&A page, not 1`];
+  const entries = Array.isArray(faqs[0]?.mainEntity) ? (faqs[0].mainEntity as unknown[]) : [];
+  const asked = entries.map((entry) => {
+    const name = (entry as {name?: unknown} | null)?.name;
+    return typeof name === 'string' ? oneLine(name) : '';
+  });
+  const problems: string[] = [];
+  const differs = Math.max(asked.length, questions.length);
+  const at = Array.from({length: differs}, (_, index) => index).find((index) => asked[index] !== questions[index]);
+  if (at !== undefined) {
+    problems.push(`its FAQPage asks ${asked.length} question(s) and the page ${questions.length}; first difference "${asked[at] ?? '(none)'}" against "${questions[at] ?? '(none)'}"`);
+  }
+  entries.forEach((entry, index) => {
+    const text = (entry as {acceptedAnswer?: {text?: unknown}} | null)?.acceptedAnswer?.text;
+    if (typeof text !== 'string' || text.trim() === '') problems.push(`its FAQPage answer to "${asked[index] ?? ''}" is empty`);
+  });
+  return problems;
+}
+
 /**
  * Checks one built page against the contract.
  *
@@ -147,6 +240,7 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
   if (band !== null) problems.push(band);
   const leaks = leakedBold(html);
   if (leaks.length > 0) problems.push(`${leaks.length} literal ** run(s), the first "${leaks[0]}"`);
+  problems.push(...faqProblems(html));
   return problems.map((problem) => `${file}: ${problem}`);
 }
 

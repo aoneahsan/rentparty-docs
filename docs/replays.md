@@ -26,11 +26,11 @@ Drag back to the auction everyone’s still talking about.
 
 ## Who can watch an online game’s replay? {#online}
 
-Anyone who played in it or watched it. An online replay comes from the server and carries a fair-dice line once the game’s revealed seed has been checked against the commitment it started with: *Fair dice: this game’s seed matches the commitment published when it started.*
+Anyone who played in it or watched it. Anyone with the link to its game page can watch it there too, while the page shows it. An online replay comes from the server and carries a fair-dice line once the game’s revealed seed has been checked against the commitment it started with: *Fair dice: this game’s seed matches the commitment published when it started.*
 
 ## Where is the recap of an online game? {#recap}
 
-If you played in it, it’s under **How it went** on the game’s results page and on its replay. That is the game recap: one short story of how it went. [AI features and voice](./ai-features.md#recaps) has the rest.
+If you played in it, it’s under **How it went** on the game’s results page and on its replay. That is the game recap: one short story of how it went. [AI features and voice](./ai-features.md#recaps) has the rest. It shows on the game’s page as well, while everyone who played shares. [Sharing a game](./sharing-a-game.md#what-it-shows) has the rest.
 
 ## How long is an online replay kept? {#kept}
 
