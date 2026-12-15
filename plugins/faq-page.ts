@@ -2,7 +2,9 @@
  * The FAQPage data of every Q&A page (D-288). A docs page whose second-level headings are mostly questions gets one
  * schema.org FAQPage, built while the page compiles from what its reader sees: each question heading, and the answer
  * under it up to the next heading of that level. The words are the page's own, in the page's language, so the data
- * never says what the page doesn't, and a page nobody marks by hand still gets it.
+ * never says what the page doesn't, and a page nobody marks by hand still gets it. The More from Zaions pages
+ * (`topics: [ecosystem]`) are left out: they advertise the owner's other products, and Google's FAQ guidelines bar
+ * FAQPage for advertising.
  *
  * `src/components/FAQPage` writes the data into the page's head, through `src/theme/MDXComponents`;
  * `plugins/seo-contract.mts` holds every built page to its own headings.
@@ -17,6 +19,11 @@ export interface MarkdownNode {
   name?: string | null;
   children?: MarkdownNode[];
   attributes?: { type: string; name?: string; value?: unknown }[];
+}
+
+/** The page being compiled, as far as this plugin reads it: Docusaurus puts its front matter on `data`. */
+export interface PageFile {
+  data?: { frontMatter?: { topics?: unknown } };
 }
 
 /** One question and its answer, in schema.org's words. */
@@ -121,14 +128,26 @@ export function faqEntries(blocks: readonly MarkdownNode[]): FaqEntry[] | null {
 }
 
 /**
+ * Whether a page is one of the More from Zaions pages, which advertise the owner's other products.
+ *
+ * @param file - the page being compiled
+ * @returns true when its front matter lists the `ecosystem` topic
+ */
+export function isHouseAd(file: PageFile): boolean {
+  const topics = file.data?.frontMatter?.topics;
+  return Array.isArray(topics) && topics.includes('ecosystem');
+}
+
+/**
  * The remark plugin, registered on the docs only (`docusaurus.config.ts`). It runs after Docusaurus's own plugins, so
  * heading ids are already out of the heading text and notes are in place, and it appends `<FAQPage questions="…"/>`
  * to a Q&A page.
  *
  * @returns the transformer
  */
-export default function faqPage(): (tree: MarkdownNode) => void {
-  return (tree) => {
+export default function faqPage(): (tree: MarkdownNode, file: PageFile) => void {
+  return (tree, file) => {
+    if (isHouseAd(file)) return;
     const entries = faqEntries(tree.children ?? []);
     if (entries === null) return;
     tree.children?.push({

@@ -17,7 +17,10 @@
  * - Every indexable page's description is 25 to 160 characters, the band outside which Bing Webmaster Tools
  *   reports "Meta Description too long or too short" and cuts the snippet (ISSUE-088).
  * - A docs page whose own section headings are mostly questions carries one FAQPage asking exactly those questions,
- *   in order, each with an answer; no other page carries one (D-288, `plugins/faq-page.ts`).
+ *   in order, each with an answer; no other page carries one, nor does a More from Zaions page, which advertises
+ *   another product. A question and answer marked on one page of a language is marked on no other: Google's FAQ
+ *   guidelines bar FAQPage for advertising and ask that repeated FAQ content be marked once (D-288,
+ *   `plugins/faq-page.ts`).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -171,7 +174,7 @@ function faqPages(html: string): FaqPageData[] {
  * Holds a docs page's FAQPage data to its own question headings (D-288). Only the article's headings count, the ones
  * Docusaurus gives an anchor: the More from Zaions band's heading below the article is not the page's. A page whose
  * headings are mostly questions carries exactly one FAQPage asking exactly those questions in order, each answered;
- * any other page carries none.
+ * any other page carries none, and so does every page under `ecosystem/`, whose questions are about another product.
  *
  * @param html - a built page
  * @returns the problems found, empty when the data matches the page or the page is not a doc
@@ -185,6 +188,9 @@ export function faqProblems(html: string): string[] {
   const headings = [...article.matchAll(/<h2\b[^>]*\bclass=["']?anchor\b[^>]*>([\s\S]*?)<\/h2>/g)].map(([, inner = '']) => headingText(inner));
   const questions = headings.filter((heading) => QUESTION_END.test(heading));
   const faqs = faqPages(html);
+  if (/<html[^>]*\bdocs-doc-id-ecosystem\//.test(html)) {
+    return faqs.length === 0 ? [] : ['a FAQPage on a More from Zaions page, which advertises another product'];
+  }
   if (questions.length === 0 || questions.length * 2 <= headings.length) {
     return faqs.length === 0 ? [] : ['a FAQPage on a page whose headings are not mostly questions'];
   }
@@ -205,6 +211,22 @@ export function faqProblems(html: string): string[] {
     if (typeof text !== 'string' || text.trim() === '') problems.push(`its FAQPage answer to "${asked[index] ?? ''}" is empty`);
   });
   return problems;
+}
+
+/**
+ * Every question and answer a built page's FAQPage data marks, each as one string, so a locale can be checked for a
+ * question and answer marked on two pages.
+ *
+ * @param html - a built page
+ * @returns the question, a line break and the answer, once per marked question
+ */
+export function faqItems(html: string): string[] {
+  return faqPages(html).flatMap((faq) =>
+    (Array.isArray(faq.mainEntity) ? faq.mainEntity : []).map((entry: unknown) => {
+      const {name, acceptedAnswer} = (entry ?? {}) as {name?: unknown; acceptedAnswer?: {text?: unknown}};
+      return `${oneLine(String(name ?? ''))}\n${String(acceptedAnswer?.text ?? '')}`;
+    }),
+  );
 }
 
 /**
@@ -271,12 +293,18 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
     if (entry.isDirectory()) return skip.has(entry.name) ? [] : htmlFiles(path.join(outDir, entry.name), outDir);
     return entry.name.endsWith('.html') ? [entry.name] : [];
   });
+  const marked = new Map<string, string[]>();
   for (const file of files) {
     const relative = file.split(path.sep).join('/');
     if (!relative.endsWith('index.html') && !PAGE_EXCEPTIONS.has(relative)) {
       problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
-    problems.push(...pageProblems(readFileSync(path.join(outDir, file), 'utf8'), relative, siteUrl));
+    const html = readFileSync(path.join(outDir, file), 'utf8');
+    problems.push(...pageProblems(html, relative, siteUrl));
+    for (const item of faqItems(html)) marked.set(item, [...(marked.get(item) ?? []), relative]);
+  }
+  for (const [item, pages] of marked) {
+    if (pages.length > 1) problems.push(`${pages.join(' and ')}: both mark the FAQ question "${item.split('\n')[0]}" with the same answer; mark it once`);
   }
   for (const name of ['llms.txt', 'llms-full.txt', 'pricing.md']) {
     const file = path.join(outDir, name);

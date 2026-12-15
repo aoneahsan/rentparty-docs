@@ -80,7 +80,7 @@ This repository uses Yarn only. Please don't commit a `package-lock.json` or `pn
 | `docs/intro.md` | Getting started, the site's home page. |
 | `docs/how-to-play/` | The rules, house rules, pausing, the CPU characters and the names list. `_category_.json` sets the folder's label, position and index page. |
 | `docs/*.md` | Online play, Online now, reputation, table records, coins, community, your account, plans and pricing, AI features, page tours, help, and privacy and terms. |
-| `docs/tags.yml` | Every tag a page may use. |
+| `docs/topics.yml` | Every topic a page may use, with the label `/sitemap` shows for it. |
 | `docs/MANUAL-TASKS.md` | The maintainers' checklist of publishing steps. The site's settings leave it out of the build, so it is never a page. |
 | `blog/` | What's-new posts. Every post is signed by `team` from `blog/authors.yml`. |
 | `src/css/custom.css` | The theme. |
@@ -99,14 +99,15 @@ Every page starts with front matter like this:
 title: How sealed bids work
 description: One or two sentences that say what the page answers. This is the search snippet and the page's description.
 sidebar_position: 3
-tags: [online]
+topics: [online]
 ---
 ```
 
 - **`title` and `description` are required.** Without them a page has no useful search snippet.
-- **`tags` come from `docs/tags.yml` only.** The build fails on a tag that isn't defined there; add it to the file first if a new one is needed.
+- **`topics` come from `docs/topics.yml`.** They label the page's chips on `/sitemap`, and a topic missing from the file shows as its bare key, so add a new one to the file first.
 - **Headings are the questions players ask**, in sentence case: "How does Jail work?", not "Jail mechanics". Never skip a level.
 - **Every second-level heading carries an explicit id**, like `## How does Jail work? {#jail}`, so links to it survive when the wording changes.
+- **A page whose headings are mostly questions gets FAQPage data by itself** (`plugins/faq-page.ts`): each question and the text under it, in the page's own language. There is nothing to add by hand, and the build fails a page whose data no longer matches its headings. The More from Zaions pages (`topics: [ecosystem]`) never get it, because they advertise other products. Don't copy a question and its answer onto a second page; link to it instead, or the build fails.
 - **Answer first.** The first sentence under a heading answers it; the detail follows.
 - **Link between docs pages with relative file links**, like `[Jail](./rules.md#jail)`, so the build can check them. Link into the game with its full address, like `https://rentparty.aoneahsan.com/help`.
 - **Numbers the team can change stay on the game's pages.** Prices and plan limits are never copied here; link to [Pricing](https://rentparty.aoneahsan.com/pricing) instead. A page that quotes a game setting, such as a turn timer, carries the "Numbers on this page" note that links to the game's own page.

@@ -26,11 +26,11 @@ Revenez à l’enchère dont tout le monde parle encore.
 
 ## Qui peut voir la rediffusion d’une partie en ligne ? {#online}
 
-Toute personne qui y a joué ou l’a regardée. La rediffusion en ligne vient du serveur et affiche une mention de dés équitables lorsque la graine révélée correspond à l’engagement publié au début de la partie : *Dés équitables : la graine de cette partie correspond à l’engagement publié à son lancement.*
+Toute personne qui y a joué ou l’a regardée. Toute personne qui a le lien de la page de la partie peut aussi la regarder sur cette page, tant qu’elle l’affiche. La rediffusion en ligne vient du serveur et affiche une mention de dés équitables lorsque la graine révélée correspond à l’engagement publié au début de la partie : *Dés équitables : la graine de cette partie correspond à l’engagement publié à son lancement.*
 
 ## Où trouver le récapitulatif d’une partie en ligne ? {#recap}
 
-Si vous y avez joué, il figure sous **Le récit de la partie** sur la page de résultats et dans la rediffusion. C’est un court récit de la partie. La page [Fonctions IA et voix](./ai-features.md#recaps) en dit plus.
+Si vous y avez joué, il figure sous **Le récit de la partie** sur la page de résultats et dans la rediffusion. C’est un court récit de la partie. La page [Fonctions IA et voix](./ai-features.md#recaps) en dit plus. Il apparaît aussi sur la page de la partie, tant que toutes les personnes qui ont joué partagent. La page [Partager une partie](./sharing-a-game.md#what-it-shows) en dit plus.
 
 ## Combien de temps une rediffusion en ligne est-elle conservée ? {#kept}
 

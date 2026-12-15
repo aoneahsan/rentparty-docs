@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { useDoc } from '@docusaurus/plugin-content-docs/client';
+import { servedHref } from '@site/plugins/served-href';
 
 /**
  * A Q&A page's FAQPage data (D-288), written into the page's head; nothing here is visible. `plugins/faq-page.ts`
@@ -16,7 +17,7 @@ export default function FAQPage({ questions }: { questions: string }): ReactNode
   const data = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    url: new URL(metadata.permalink, siteConfig.url).href,
+    url: servedHref(metadata.permalink, siteConfig.url),
     inLanguage: i18n.currentLocale,
     mainEntity: JSON.parse(questions) as unknown,
   };

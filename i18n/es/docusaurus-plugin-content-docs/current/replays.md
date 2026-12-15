@@ -26,11 +26,11 @@ Vuelve a aquella subasta de la que todavía hablan todos.
 
 ## ¿Quién puede ver la repetición de una partida en línea? {#online}
 
-Quienes jugaron o la observaron. La repetición llega del servidor e incluye una línea sobre los dados justos cuando se comprueba que la semilla revelada coincide con el compromiso publicado al inicio: *Dados justos: la semilla de esta partida coincide con el compromiso publicado al comenzar.*
+Quienes jugaron o la observaron. Cualquiera con el enlace a la página de la partida también puede verla allí, mientras la página la muestre. La repetición llega del servidor e incluye una línea sobre los dados justos cuando se comprueba que la semilla revelada coincide con el compromiso publicado al inicio: *Dados justos: la semilla de esta partida coincide con el compromiso publicado al comenzar.*
 
 ## ¿Dónde está el resumen de una partida en línea? {#recap}
 
-Si participaste, aparece bajo **Así terminó** en los resultados y en la repetición. Es un relato breve de la partida. [Funciones de IA y voz](./ai-features.md#recaps) explica más.
+Si participaste, aparece bajo **Así terminó** en los resultados y en la repetición. Es un relato breve de la partida. [Funciones de IA y voz](./ai-features.md#recaps) explica más. También aparece en la página de la partida, mientras compartan todos los que jugaron. [Compartir una partida](./sharing-a-game.md#what-it-shows) explica más.
 
 ## ¿Cuánto se conserva una repetición en línea? {#kept}
 

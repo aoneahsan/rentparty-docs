@@ -26,11 +26,11 @@ Volte ao leilão de que todos ainda estão falando.
 
 ## Quem pode assistir à gravação de uma partida online? {#online}
 
-Qualquer pessoa que participou ou assistiu à partida. A gravação de uma partida online vem do servidor e mostra uma mensagem sobre dados justos depois que a semente revelada é conferida com o compromisso publicado no início: *Dados justos: a semente desta partida corresponde ao compromisso publicado quando ela começou.*
+Qualquer pessoa que participou ou assistiu à partida. Quem tiver o link da página da partida também pode assistir à gravação lá, enquanto a página a mostrar. A gravação de uma partida online vem do servidor e mostra uma mensagem sobre dados justos depois que a semente revelada é conferida com o compromisso publicado no início: *Dados justos: a semente desta partida corresponde ao compromisso publicado quando ela começou.*
 
 ## Onde está o resumo de uma partida online? {#recap}
 
-Se você participou, ele aparece em **Como foi a partida** na página de resultados e na gravação. Esse resumo é uma história curta da partida. Veja mais em [Recursos de IA e voz](./ai-features.md#recaps).
+Se você participou, ele aparece em **Como foi a partida** na página de resultados e na gravação. Esse resumo é uma história curta da partida. Veja mais em [Recursos de IA e voz](./ai-features.md#recaps). Ele também aparece na página da partida, enquanto todos que jogaram compartilham. Veja mais em [Compartilhar uma partida](./sharing-a-game.md#what-it-shows).
 
 ## Por quanto tempo a gravação de uma partida online fica guardada? {#kept}
 
