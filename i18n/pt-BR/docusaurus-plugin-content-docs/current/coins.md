@@ -1,7 +1,7 @@
 ---
 title: "Moedas: pacotes, mesas e transferências"
 sidebar_label: Moedas
-description: De onde vêm as moedas do Rent Party, pacotes no site, mesas com moedas e como as taxas de mesa são acertadas, desafios entre amigos e envio de moedas a outro jogador.
+description: De onde vêm as moedas do Rent Party, pacotes no site, mesas com moedas e como as taxas são acertadas, desafios com moedas e envio a outro jogador.
 sidebar_position: 3.8
 topics: [coins, online]
 ---

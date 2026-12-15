@@ -1,7 +1,7 @@
 ---
 title: AI features and voice
 sidebar_label: AI features and voice
-description: "Rent Party’s help assistant, game recaps, trade reads, table talk and voice recordings: where each one is, what each sends, the AI levels and allowances, how to switch the CPU voices off, and what happens when AI is resting."
+description: "Rent Party’s help assistant, game recaps, trade reads, table talk and voice recordings: where each is, what it sends, AI levels, allowances and CPU voices."
 sidebar_position: 5.5
 topics: [help]
 ---

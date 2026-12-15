@@ -1,7 +1,7 @@
 ---
 title: Actualizaciones y renovaciones
 sidebar_label: Actualizaciones y renovaciones
-description: Qué actualizaciones incluye una licencia de marca blanca o una compra del código fuente, qué se considera una actualización y cómo renovar con tu clave de licencia.
+description: Las actualizaciones que incluye una licencia de marca blanca o una compra total, qué cuenta como actualización y cómo renovar con tu clave de licencia.
 topics: [white-label]
 sidebar_position: 4
 last_update:

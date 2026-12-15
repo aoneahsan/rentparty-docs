@@ -2,7 +2,7 @@
 title: Rent Party para desenvolvedores
 sidebar_label: Visão geral
 sidebar_position: 1
-description: Três maneiras de usar seus registros do Rent Party em outro lugar — um script com chave de acesso, um assistente de IA por MCP ou seu servidor por webhooks — e o que nenhuma delas pode fazer.
+description: "Três formas de levar seus dados do Rent Party: um script com chave de acesso, um assistente de IA por MCP ou seu servidor por webhooks, e o que nenhuma faz."
 topics: [account]
 last_update:
   date: 2026-12-05

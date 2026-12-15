@@ -1,7 +1,7 @@
 ---
 title: "Découvrir le jeu"
 sidebar_label: "Découvrir le jeu"
-description: "Découvrir le jeu, dans Rent Party : le vrai écran de jeu sur une table de démonstration, un guide de 16 étapes pour chaque commande, puis une partie d’entraînement contre un personnage CPU."
+description: "Découvrir le jeu de Rent Party : le vrai écran sur une table de démo, un guide de chaque commande en 16 étapes, puis une partie d’entraînement contre le CPU."
 sidebar_position: 1.6
 topics: [help]
 ---

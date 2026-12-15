@@ -1,6 +1,6 @@
 ---
 title: Las reglas
-description: "Cómo se juega una partida de Rent Party, regla por regla: turnos, compras, subastas, alquiler, la Cárcel, los dos mazos de cartas, construir, intercambios, hipotecas, quiebra y victoria."
+description: "Cómo se juega Rent Party, regla por regla: turnos, compras, subastas, alquiler, Cárcel, los dos mazos, construir, intercambios, hipotecas, quiebra y victoria."
 sidebar_position: 1
 topics: [rules]
 ---

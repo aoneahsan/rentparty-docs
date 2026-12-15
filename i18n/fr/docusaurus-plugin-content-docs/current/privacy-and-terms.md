@@ -1,6 +1,6 @@
 ---
 title: Confidentialité et conditions d'utilisation
-description: Ce que couvrent les pages de Rent Party consacrées à la confidentialité, aux conditions d'utilisation, aux autorisations et à la suppression du compte, avec un lien vers chacune. Les textes du jeu font foi.
+description: Ce que disent les pages confidentialité, conditions, autorisations et suppression du compte de Rent Party, avec leurs liens. Les textes du jeu font foi.
 sidebar_position: 7
 topics: [legal]
 ---

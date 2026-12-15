@@ -1,6 +1,6 @@
 ---
 title: "Mettre une partie en pause"
-description: "Les parties à tour de rôle et contre le CPU se mettent en pause à tout moment ; en ligne, toute la table doit être d’accord. Chaque place reste gardée pendant la pause."
+description: "La pause dans Rent Party : parties locales et contre le CPU à tout moment, en ligne si toute la table est d’accord, et la partie attend, chaque place gardée."
 sidebar_position: 3
 topics: [rules, online]
 ---

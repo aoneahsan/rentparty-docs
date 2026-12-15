@@ -14,6 +14,8 @@
  * - Every own link in `llms.txt` is slashed (or names a file) and exists in the output, so none answers 301 (F-DISC-07).
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  * - No Markdown bold reaches a reader as literal `**`, in the text or the description (ISSUE-037).
+ * - Every indexable page's description is 25 to 160 characters, the band outside which Bing Webmaster Tools
+ *   reports "Meta Description too long or too short" and cuts the snippet (ISSUE-088).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -21,6 +23,11 @@ import {fileURLToPath} from 'node:url';
 import {type Redirect, seoRedirects} from './seo-redirects.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
+
+/** The band a search description must fall in, in characters (ISSUE-088). */
+export const DESCRIPTION_BAND = {min: 25, max: 160} as const;
+
+const ENTITIES: Readonly<Record<string, string>> = {amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: '\u00a0'};
 
 function htmlFiles(dir: string, base = dir): string[] {
   return readdirSync(dir, {withFileTypes: true}).flatMap((entry) => {
@@ -55,18 +62,51 @@ export function notFoundProblems(html: string): string[] {
 }
 
 /**
+ * Reads a built page's search description as a reader gets it. The minifier drops the quotes around a description
+ * with no space in it, as most Japanese and Chinese ones are, so all three attribute forms are read, and character
+ * references are decoded.
+ *
+ * @param html - a built page
+ * @returns the description, or null when the page has none
+ */
+export function descriptionOf(html: string): string | null {
+  const meta = /<meta[^>]+name=["']?description["']?[^>]*\scontent=(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i.exec(html);
+  const raw = meta?.slice(1).find((value) => value !== undefined);
+  if (raw === undefined) return null;
+  return raw.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (reference, name: string) => {
+    if (name.startsWith('#')) {
+      const code = /^#x/i.test(name) ? Number.parseInt(name.slice(2), 16) : Number.parseInt(name.slice(1), 10);
+      return Number.isInteger(code) && code >= 0 && code <= 0x10ffff ? String.fromCodePoint(code) : reference;
+    }
+    return ENTITIES[name.toLowerCase()] ?? reference;
+  });
+}
+
+/**
+ * Measures a built page's description against the band, in characters, never UTF-16 units (ISSUE-088).
+ *
+ * @param html - a built page
+ * @returns the problem, or null when the description fits (a missing one is the description count's problem)
+ */
+export function descriptionBandProblem(html: string): string | null {
+  const description = descriptionOf(html);
+  if (description === null) return null;
+  const length = [...description].length;
+  if (length >= DESCRIPTION_BAND.min && length <= DESCRIPTION_BAND.max) return null;
+  return `its description is ${length} characters, outside ${DESCRIPTION_BAND.min} to ${DESCRIPTION_BAND.max}: "${description}"`;
+}
+
+/**
  * Finds Markdown bold that reached the reader as literal asterisks (ISSUE-037). CommonMark closes `**` after
  * punctuation only when a space or more punctuation follows it, and opens one before punctuation only after a space or
  * punctuation. Japanese and Chinese put no space around `。`, `：` or a code span, so `**全員が別の街にいる。**ログイン`
- * prints its asterisks. Scripts, styles and code are left out: an asterisk there is meant. The minifier drops the
- * quotes around a description with no space in it, as most Japanese and Chinese ones are, so all three forms are read.
+ * prints its asterisks. Scripts, styles and code are left out: an asterisk there is meant.
  *
  * @param html - a built page
  * @returns a short excerpt around each leaked run, empty when the text and the description carry none
  */
 export function leakedBold(html: string): string[] {
-  const meta = /<meta[^>]+name=["']?description["']?[^>]*\scontent=(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i.exec(html);
-  const description = meta?.slice(1).find((value) => value !== undefined) ?? '';
+  const description = descriptionOf(html) ?? '';
   const text = html
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<(script|style|pre|code|kbd|textarea)\b[\s\S]*?<\/\1>/gi, ' ')
@@ -103,6 +143,8 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
       problems.push('a JSON-LD block does not parse');
     }
   }
+  const band = descriptionBandProblem(html);
+  if (band !== null) problems.push(band);
   const leaks = leakedBold(html);
   if (leaks.length > 0) problems.push(`${leaks.length} literal ** run(s), the first "${leaks[0]}"`);
   return problems.map((problem) => `${file}: ${problem}`);

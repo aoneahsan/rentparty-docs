@@ -2,7 +2,7 @@
 title: Chaves de acesso e login para aplicativos
 sidebar_label: Chaves de acesso
 sidebar_position: 2
-description: "Como seu código comprova que pode ler seus registros do Rent Party: chaves de acesso e seus escopos, a regra de dez minutos para ver uma chave de novo, datas de término, OAuth para aplicativos, limites de solicitações e o formato dos erros."
+description: "Como seu código prova que pode ler seus registros do Rent Party: chaves de acesso e escopos, a regra dos 10 minutos, datas de término, OAuth, limites e erros."
 topics: [account]
 last_update:
   date: 2026-12-11

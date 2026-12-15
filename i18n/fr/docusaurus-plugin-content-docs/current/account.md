@@ -1,6 +1,6 @@
 ---
 title: "Votre compte"
-description: "Connexion Google à Rent Party, profil, classement, boîte de réception, notifications, amis, téléchargement des données, blocage, signalement et suppression du compte."
+description: Connexion avec Google, votre nom, pion et profil Rent Party, le classement, les alertes, vos données, le blocage, le signalement et la suppression du compte.
 sidebar_position: 4
 topics: [account]
 ---

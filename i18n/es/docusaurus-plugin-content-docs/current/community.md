@@ -1,6 +1,6 @@
 ---
 title: Comunidad
-description: Publicaciones de la comunidad de Rent Party. Cómo escribir, elegir quién ve una publicación, reaccionar y comentar, reportar o bloquear, y qué hacer si una publicación no se envía.
+description: "La comunidad de Rent Party: escribir una publicación, elegir quién la ve, me gusta y comentarios, reportar y bloquear, y por qué una puede no publicarse."
 sidebar_position: 4.5
 topics: [community]
 ---

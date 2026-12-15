@@ -1,7 +1,7 @@
 ---
 title: "Fonctions IA et voix"
 sidebar_label: "Fonctions IA et voix"
-description: "Assistant d'aide, résumés de partie, analyses d'échanges, répliques et enregistrements vocaux dans Rent Party : fonctionnement, données envoyées, niveaux et limites."
+description: "Assistant d’aide, résumés, analyses d’échange, répliques et enregistrements vocaux : où les trouver, ce qu’ils envoient, niveaux d’IA, quotas et voix CPU."
 sidebar_position: 5.5
 topics: [help]
 ---

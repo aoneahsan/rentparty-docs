@@ -1,6 +1,6 @@
 ---
 title: Help and FAQ
-description: Answers about signing in, where games are saved, switching devices, paused games, buying a plan, turn alerts, deleting an account and reporting someone, plus how to reach the Rent Party team.
+description: "Rent Party help: signing in, saved games, switching devices, paused games, plans, turn alerts, deleting an account, reporting someone and reaching the team."
 sidebar_position: 6
 topics: [help]
 ---

@@ -1,6 +1,6 @@
 ---
 title: Pausar una partida
-description: Cómo funciona la pausa en Rent Party. Las partidas locales y contra la CPU se detienen en cualquier momento; las partidas en línea requieren el acuerdo de toda la mesa.
+description: "La pausa en Rent Party: locales y contra la CPU, cuando quieras; en línea, si toda la mesa acepta. La partida pausada espera con cada asiento guardado."
 sidebar_position: 3
 topics: [rules, online]
 ---

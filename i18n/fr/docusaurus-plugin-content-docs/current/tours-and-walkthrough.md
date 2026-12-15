@@ -1,7 +1,7 @@
 ---
 title: "Visites des pages et présentation du jeu"
 sidebar_label: "Visites et présentation"
-description: "Deux façons de découvrir Rent Party : une visite de la page ouverte depuis l’en-tête et Comment fonctionne Rent Party, six écrans pour parcourir une soirée de jeu."
+description: "Deux façons d’apprendre : la visite de la page ouverte, par le bouton de l’en-tête, et « Comment fonctionne Rent Party », six écrans sur une soirée de jeu."
 sidebar_position: 1.5
 topics: [help]
 ---

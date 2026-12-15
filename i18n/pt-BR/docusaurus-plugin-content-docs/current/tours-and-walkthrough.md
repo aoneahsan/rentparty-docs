@@ -1,7 +1,7 @@
 ---
 title: Tours das páginas e apresentação do jogo
 sidebar_label: Tours e apresentação
-description: "As duas formas de conhecer o Rent Party: um tour da página atual, iniciado pelo botão no cabeçalho, e Como Rent Party funciona, com seis telas sobre uma noite de jogos."
+description: "As duas formas de conhecer o Rent Party: um tour da página atual, pelo botão no cabeçalho, e Como Rent Party funciona, seis telas sobre uma noite de jogos."
 sidebar_position: 1.5
 topics: [help]
 ---

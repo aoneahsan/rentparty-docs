@@ -1,7 +1,7 @@
 ---
 title: Recursos de IA e voz
 sidebar_label: Recursos de IA e voz
-description: "Assistente de ajuda, resumos de partidas, análises de troca, conversas à mesa e gravações de voz no Rent Party: onde encontrar cada recurso, quais dados são enviados, níveis e cotas de IA, como silenciar a CPU e o que acontece quando a IA está em pausa."
+description: "Assistente de ajuda, resumos, análises de troca, conversa à mesa e gravações de voz no Rent Party: onde ficam, o que enviam, níveis de IA, cotas e vozes CPU."
 sidebar_position: 5.5
 topics: [help]
 ---

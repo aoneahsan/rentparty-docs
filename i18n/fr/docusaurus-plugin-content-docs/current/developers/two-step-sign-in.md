@@ -1,7 +1,7 @@
 ---
 title: "Connexion en deux étapes"
 sidebar_position: 6
-description: "Protégez votre compte Rent Party avec une application d'authentification, des codes de récupération et, si vous le souhaitez, un navigateur de confiance pendant 7 jours."
+description: "Connexion en deux étapes avec une app d’authentification : codes de récupération, navigateur de confiance 7 jours et que faire si vous perdez votre téléphone."
 topics: [account]
 last_update:
   date: 2026-12-05

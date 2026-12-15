@@ -1,6 +1,6 @@
 ---
 title: "Registres de table"
-description: "Garder entre deux soirées une partie Rent Party sur un vrai plateau. Notez les titres, les billets et le contenu de la boîte, partagez le registre avec vos amis, puis poursuivez en ligne."
+description: "Gardez d’un soir à l’autre une partie sur vrai plateau : titres, billets, contenu de la boîte, historique, partage et passage en ligne entre amis."
 sidebar_position: 3.6
 topics: [basics, online]
 ---

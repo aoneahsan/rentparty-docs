@@ -1,6 +1,6 @@
 ---
 title: Online play
-description: Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice and mutes at the table, the your-turn sound, trading on anyone's turn and rated games.
+description: "Rent Party online: live rooms or games over days, invites, room codes, turn timers and strikes, the 2-minute offline rule, chat, voice and rated games."
 sidebar_position: 3
 topics: [online]
 ---

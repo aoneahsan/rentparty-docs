@@ -1,7 +1,7 @@
 ---
 title: Webhooks
 sidebar_position: 5
-description: Os webhooks do Rent Party avisam seu servidor quando uma partida termina, uma conquista é obtida ou uma partida salva é criada ou removida. Assinados conforme Standard Webhooks, com novas tentativas por pouco mais de um dia e exemplos de verificação em Node, Python e PHP.
+description: "Os webhooks do Rent Party avisam seu servidor do fim de partidas, conquistas e partidas salvas: assinaturas Standard Webhooks e checagem em Node, Python e PHP."
 topics: [account]
 last_update:
   date: 2026-12-11

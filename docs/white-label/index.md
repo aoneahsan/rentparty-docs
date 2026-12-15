@@ -1,7 +1,7 @@
 ---
 title: White-label Rent Party
 sidebar_label: Overview
-description: Run Rent Party under your own name, logo and domain, hosted by the Rent Party team, or buy its source code outright. What a license covers and how it differs from a buyout.
+description: Run Rent Party under your own name, logo and domain, hosted by us, or buy its source code outright. What a license covers, and how a buyout differs.
 slug: /white-label
 topics: [white-label]
 last_update:

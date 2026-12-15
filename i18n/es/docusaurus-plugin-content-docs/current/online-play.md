@@ -1,6 +1,6 @@
 ---
 title: Jugar en línea
-description: "Juega Rent Party en línea: salas en vivo o partidas durante días, invitaciones y códigos, límites de turnos, regla de dos minutos sin conexión, pujas selladas, votaciones, espectadores, chat, voz y silencio en la mesa, el sonido de tu turno e intercambios."
+description: "Rent Party en línea: salas en vivo o de varios días, invitaciones y códigos, tiempo de turno y faltas, la regla de 2 minutos sin conexión, chat, voz y ranking."
 sidebar_position: 3
 topics: [online]
 ---

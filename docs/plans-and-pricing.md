@@ -1,6 +1,6 @@
 ---
 title: Plans and pricing
-description: Rent Party is free to play, start to finish. What the Pro and Family plans add, how buying a plan works, when a plan starts and ends, and how friend invites earn Pro.
+description: Rent Party is free to play, start to finish. What Pro and Family add, how buying a plan works, when a plan starts and ends, and how friend invites earn Pro.
 sidebar_position: 5
 topics: [plans]
 ---

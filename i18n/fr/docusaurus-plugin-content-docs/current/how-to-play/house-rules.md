@@ -1,6 +1,6 @@
 ---
 title: "Règles maison"
-description: "Les quatre préréglages et les règles maison activables avant une partie Rent Party, de la tirelire sur la Place du Village aux offres sous pli fermé et à la distribution rapide."
+description: Les quatre préréglages et chaque règle maison de Rent Party, de la tirelire de la Place du Village aux offres sous pli fermé et à la distribution rapide.
 sidebar_position: 2
 topics: [rules]
 ---

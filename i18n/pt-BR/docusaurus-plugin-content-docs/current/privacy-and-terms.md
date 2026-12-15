@@ -1,6 +1,6 @@
 ---
 title: Privacidade e termos
-description: O que as páginas de Política de Privacidade, Termos, Permissões e Exclusão de conta do Rent Party explicam, com links para cada uma. As páginas do próprio jogo são as que se aplicam.
+description: O que as páginas de privacidade, termos, permissões e exclusão de conta do Rent Party cobrem, com link para cada uma. Valem as páginas do próprio jogo.
 sidebar_position: 7
 topics: [legal]
 ---

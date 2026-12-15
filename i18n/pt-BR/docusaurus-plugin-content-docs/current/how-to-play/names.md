@@ -1,6 +1,6 @@
 ---
 title: Nomes do Rent Party
-description: O significado dos termos do Rent Party, de ruas, escrituras e estações a Praça da Cidade, Boa Sorte, Correio do Bairro, dinheiro do jogo, moedas e três tipos de convite.
+description: O que significam os termos do Rent Party, de ruas, escrituras e estações a Praça da Cidade, Boa Sorte, Correio do Bairro, dinheiro, moedas e os três convites.
 sidebar_position: 5
 topics: [rules]
 ---

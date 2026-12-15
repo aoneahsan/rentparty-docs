@@ -1,6 +1,6 @@
 ---
 title: Pausing a game
-description: How pausing works in Rent Party. Local and CPU games pause any time, online games pause when the whole table agrees, and a paused game waits with every seat saved.
+description: "How pausing works in Rent Party: local and CPU games pause any time, online games when the whole table agrees, and a paused game waits with every seat saved."
 sidebar_position: 3
 topics: [rules, online]
 ---

@@ -1,7 +1,7 @@
 ---
 title: Вебхуки
 sidebar_position: 5
-description: Вебхуки Rent Party сообщают вашему серверу о завершении партии, получении значка и создании или удалении сохранения. Подпись Standard Webhooks, повторы в течение чуть более суток и примеры проверки для Node, Python и PHP.
+description: "Вебхуки Rent Party сообщают серверу о конце партии, новом значке, новом или удалённом сохранении: подписи Standard Webhooks, проверка на Node, Python и PHP."
 topics: [account]
 last_update:
   date: 2026-12-11

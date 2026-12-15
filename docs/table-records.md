@@ -1,6 +1,6 @@
 ---
 title: Table records
-description: Keeping a real-board Rent Party game between nights. Record the deeds, bucks and box, read the edit log, share the record with friends, and bring the game online as a friends’ game.
+description: "Keep a real-board Rent Party game between nights: record deeds, bucks and the box, read the edit log, share it and bring it online as a friends’ game."
 sidebar_position: 3.6
 topics: [basics, online]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Coins: coin packs, coin tables and sending coins"
 sidebar_label: Coins
-description: Where Rent Party coins come from, coin packs on the website, coin tables and how table fees settle, coin challenges with friends, and sending coins to another player.
+description: Where Rent Party coins come from, coin packs on the website, coin tables and how table fees settle, coin challenges and sending coins to another player.
 sidebar_position: 3.8
 topics: [coins, online]
 ---

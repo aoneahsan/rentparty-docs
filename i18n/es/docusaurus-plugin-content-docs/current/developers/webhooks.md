@@ -1,7 +1,7 @@
 ---
 title: Webhooks
 sidebar_position: 5
-description: Los webhooks de Rent Party avisan a tu servidor al terminar una partida, ganar una insignia o crear o borrar una partida guardada. Firma, reintentos y ejemplos de verificación.
+description: "Los webhooks de Rent Party avisan a tu servidor de partidas terminadas, insignias y guardados: firmas Standard Webhooks y verificación en Node, Python y PHP."
 topics: [account]
 last_update:
   date: 2026-12-11

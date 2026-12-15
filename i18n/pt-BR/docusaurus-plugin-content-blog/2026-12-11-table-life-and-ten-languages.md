@@ -1,7 +1,7 @@
 ---
 slug: table-life-and-ten-languages
 title: Onze adversários, leilões mais justos e dez idiomas
-description: Novidades na documentação do Rent Party desde outubro. Onze personagens CPU, todos os lances à vista, opções para silenciar, o som da sua vez, bloqueio de ofertas e Fora de troca, dez idiomas e páginas novas, de Aprender a jogar a Desenvolvedores.
+description: "Novo na documentação do Rent Party desde outubro: onze personagens CPU, lances à vista, silenciar, som da sua vez, Fora de troca, dez idiomas e páginas novas."
 authors:
   - name: "Equipe Rent Party"
     url: https://rentparty.aoneahsan.com

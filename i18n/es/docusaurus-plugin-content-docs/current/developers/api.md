@@ -2,7 +2,7 @@
 title: La API de Rent Party
 sidebar_label: La API
 sidebar_position: 3
-description: Dirección base de la API REST de Rent Party, datos que permite leer, paginación con cursor de 20 filas por defecto y 50 como máximo, y archivo OpenAPI de referencia.
+description: "La API REST de Rent Party: su dirección base, qué lee, paginación con cursor (20 filas por defecto, 50 como máximo) y el archivo OpenAPI de cada ruta y campo."
 topics: [account]
 last_update:
   date: 2026-12-05

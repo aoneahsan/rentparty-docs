@@ -1,7 +1,7 @@
 ---
 title: Verificação em duas etapas
 sidebar_position: 6
-description: Ative a verificação em duas etapas na conta Rent Party usando um aplicativo autenticador, guarde os códigos de recuperação, decida se quer confiar no navegador por sete dias e saiba o que fazer se perder o celular.
+description: "Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 7 dias e o que fazer se perder o celular."
 topics: [account]
 last_update:
   date: 2026-12-05

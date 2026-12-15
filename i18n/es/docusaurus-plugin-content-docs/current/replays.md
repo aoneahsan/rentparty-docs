@@ -1,7 +1,7 @@
 ---
 title: Repeticiones
 sidebar_label: Repeticiones
-description: Todas las partidas terminadas de Rent Party tienen repetición. Dónde abrirla, qué muestra, cómo usar los controles y cuánto tiempo se conserva una repetición en línea.
+description: Toda partida terminada de Rent Party tiene repetición. Dónde abrirla, qué muestra, los controles y cuánto se guarda una repetición en línea.
 sidebar_position: 3.7
 topics: [basics, online]
 ---

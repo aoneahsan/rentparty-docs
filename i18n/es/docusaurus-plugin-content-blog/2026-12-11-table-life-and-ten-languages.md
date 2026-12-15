@@ -1,7 +1,7 @@
 ---
 slug: table-life-and-ten-languages
 title: Once rivales, subastas más justas y diez idiomas
-description: "Novedades de las guías de Rent Party desde octubre: once personajes CPU, todas las pujas a la vista, silencio en la mesa, el sonido de tu turno, bloqueo de ofertas y «No se intercambia», diez idiomas y páginas nuevas, de «Aprender a jugar» a «Desarrolladores»."
+description: "Desde octubre en las guías de Rent Party: once personajes CPU, pujas visibles, silencios, sonido de turno, «No se intercambia», diez idiomas y páginas nuevas."
 authors:
   - name: "El equipo de Rent Party"
     url: https://rentparty.aoneahsan.com

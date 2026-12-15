@@ -1,6 +1,6 @@
 ---
 title: Reglas de la casa
-description: Los cuatro ajustes predefinidos y todas las reglas que puedes activar antes de una partida de Rent Party, desde la alcancía en Plaza del Pueblo hasta las pujas selladas y el reparto rápido.
+description: Los cuatro ajustes y cada regla de la casa que puedes activar en Rent Party, de la alcancía en Plaza del Pueblo a las pujas selladas y el reparto rápido.
 sidebar_position: 2
 topics: [rules]
 ---

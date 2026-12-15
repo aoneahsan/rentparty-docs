@@ -1,6 +1,6 @@
 ---
 title: Comunidade
-description: "O feed da comunidade do Rent Party: publicar, escolher quem vê, curtir e comentar, denunciar ou bloquear alguém e entender por que uma publicação pode ser recusada."
+description: "O feed da comunidade do Rent Party: publicar, escolher quem vê, curtir e comentar, denunciar ou bloquear e por que uma publicação pode ser recusada."
 sidebar_position: 4.5
 topics: [community]
 ---

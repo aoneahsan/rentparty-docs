@@ -2,7 +2,7 @@
 title: Claves de acceso e inicio de sesión para apps
 sidebar_label: Claves de acceso
 sidebar_position: 2
-description: Cómo demuestra tu código que puede leer tus datos de Rent Party. Las claves de acceso y sus permisos, la regla de 10 minutos para volver a ver una, las fechas de vencimiento, OAuth para apps, los límites de solicitudes y la forma de los errores.
+description: "Cómo prueba tu código que puede leer tus datos de Rent Party: claves de acceso y permisos, la regla de 10 minutos, vencimientos, OAuth, límites y errores."
 topics: [account]
 last_update:
   date: 2026-12-11

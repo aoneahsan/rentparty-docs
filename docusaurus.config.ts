@@ -166,6 +166,9 @@ const config: Config = {
           blogTitle: 'What’s new in the Rent Party docs',
           blogDescription: 'Changes to the Rent Party docs, newest first.',
           blogSidebarTitle: 'Recent posts',
+          // No archive page: it listed the posts /blog already lists, linked from nowhere, with a one-word description
+          // (ISSUE-088). Its address leads to /blog (plugins/seo-redirects.mts), as the tag and author pages do.
+          archiveBasePath: null,
           showReadingTime: false,
           // A post's last update comes from git: shown under the post, and its sitemap lastmod. No name is shown.
           showLastUpdateTime: true,
@@ -198,7 +201,7 @@ const config: Config = {
           priority: null,
           filename: 'sitemap.xml',
           // Slashed forms too: under `trailingSlash: true` routes end in `/`.
-          ignorePatterns: ['/tags/**', '/blog/tags/**', '/blog/archive', '/blog/archive/', '/blog/authors/**', '/search', '/search/'],
+          ignorePatterns: ['/tags/**', '/blog/tags/**', '/blog/authors/**', '/search', '/search/'],
           // A page git cannot date (the blog list, a category index, /sitemap, /feed) takes the newest date it lists.
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) =>
             withLocaleAlternates(withLastmod(await defaultCreateSitemapItems(params), BLOG_PATH)),

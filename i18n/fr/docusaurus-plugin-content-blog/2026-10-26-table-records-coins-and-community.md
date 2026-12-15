@@ -1,7 +1,7 @@
 ---
 slug: table-records-coins-and-community
 title: "Registres de table, pièces, joueurs en ligne et communauté"
-description: "Cinq nouvelles pages Rent Party : registres de table, joueurs en ligne et défis, réputation et séries, pièces et fil de communauté, ainsi que la règle de déconnexion de 2 minutes en direct."
+description: "Cinq nouvelles pages : registres de table, joueurs en ligne et rencontres, réputation et séries, pièces, fil de la communauté et règle des 2 minutes hors ligne."
 authors:
   - name: "L’équipe Rent Party"
     url: https://rentparty.aoneahsan.com

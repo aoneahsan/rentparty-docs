@@ -1,7 +1,7 @@
 ---
 title: Webhooks
 sidebar_position: 5
-description: Rent Party webhooks tell your own server when a game finishes, a badge is earned or a saved game comes and goes. Signed with Standard Webhooks, retried for just over a day, with checking code for Node, Python and PHP.
+description: "Rent Party webhooks call your server when a game ends, a badge is earned or a save comes or goes: Standard Webhooks signatures, Node, Python and PHP checks."
 topics: [account]
 last_update:
   date: 2026-12-11

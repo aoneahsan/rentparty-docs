@@ -1,6 +1,6 @@
 ---
 title: As regras
-description: "Como funciona uma partida de Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória."
+description: "Como se joga Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória."
 sidebar_position: 1
 topics: [rules]
 ---

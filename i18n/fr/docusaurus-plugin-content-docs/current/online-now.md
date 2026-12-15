@@ -1,6 +1,6 @@
 ---
 title: "En ligne maintenant et rencontres"
-description: "Voyez qui est sur Rent Party, masquez votre présence, défiez un ami pour une partie amicale ou un défi avec pièces, invitez quelqu'un dans votre salon et trouvez une partie à un niveau de réputation proche."
+description: Qui joue sur Rent Party en ce moment, vous masquer, défier un ami (partie amicale ou défi en pièces), invitations de salon et rencontres à réputation proche.
 sidebar_position: 3.2
 topics: [online]
 ---

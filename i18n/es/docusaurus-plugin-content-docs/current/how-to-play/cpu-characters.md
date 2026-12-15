@@ -1,6 +1,6 @@
 ---
 title: Personajes CPU
-description: Los once rivales controlados por la computadora en Rent Party, el nivel ideal de cada uno, los asientos «Al azar» y «Vecino misterioso», y cómo practicar contra ellos sin una cuenta.
+description: "Los once rivales de la computadora en Rent Party, el nivel ideal de cada uno, los asientos «Al azar» y «Vecino misterioso», y cómo practicar sin cuenta."
 sidebar_position: 4
 topics: [rules]
 ---

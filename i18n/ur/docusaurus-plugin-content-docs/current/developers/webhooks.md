@@ -1,7 +1,7 @@
 ---
 title: ویب ہکس
 sidebar_position: 5
-description: Rent Party ویب ہکس آپ کے سرور کو کھیل ختم ہونے، بیج ملنے، یا محفوظ کھیل کے بننے اور ہٹنے پر بتاتے ہیں۔ Standard Webhooks دستخط، ایک دن سے کچھ زیادہ کی دوبارہ کوششیں، اور Node، Python اور PHP میں جانچ کا کوڈ۔
+description: "Rent Party ویب ہکس کھیل ختم ہونے، بیج ملنے یا محفوظ کھیل بننے اور ہٹنے پر آپ کے سرور کو بتاتے ہیں: Standard Webhooks دستخط، Node، Python اور PHP میں جانچ۔"
 topics: [account]
 last_update:
   date: 2026-12-11

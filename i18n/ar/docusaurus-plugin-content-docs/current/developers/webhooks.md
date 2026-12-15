@@ -1,7 +1,7 @@
 ---
 title: خطافات الويب
 sidebar_position: 5
-description: تُبلغ خطافات الويب في Rent Party خادمك عند انتهاء لعبة أو الحصول على شارة أو إنشاء لعبة محفوظة أو حذفها. تُوقَّع وفق معيار Standard Webhooks ويُعاد إرسالها لمدة تزيد قليلًا على يوم، مع أمثلة للتحقق في Node وPython وPHP.
+description: "تُبلغ خطافات الويب في Rent Party خادمك عند انتهاء لعبة أو نيل شارة أو حفظ لعبة أو حذفها: توقيعات Standard Webhooks، والتحقق في Node وPython وPHP."
 topics: [account]
 last_update:
   date: 2026-12-11

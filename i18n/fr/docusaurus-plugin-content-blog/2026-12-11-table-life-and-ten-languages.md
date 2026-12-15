@@ -1,7 +1,7 @@
 ---
 slug: table-life-and-ten-languages
 title: "Onze adversaires, des enchères plus équitables et dix langues"
-description: "Les nouveautés de la documentation Rent Party depuis octobre : onze personnages CPU, chaque offre affichée, la mise en sourdine, le son de votre tour, le blocage des offres et « Hors échange », dix langues, et de nouvelles pages, de Découvrir le jeu à Développeurs."
+description: "Depuis octobre dans la doc Rent Party : onze personnages CPU, enchères visibles, sourdine, son de votre tour, « Hors échange », dix langues et nouvelles pages."
 authors:
   - name: "L’équipe Rent Party"
     url: https://rentparty.aoneahsan.com

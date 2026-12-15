@@ -1,6 +1,6 @@
 ---
 title: Registros de mesa
-description: Guarde uma partida do Rent Party em tabuleiro físico entre noites de jogos. Registre escrituras, dinheiro do jogo e peças da caixa, confira o histórico de alterações, compartilhe com amigos e leve a partida para o jogo online entre amigos.
+description: "Guarde uma partida de tabuleiro físico entre noites: registre escrituras, dinheiro e a caixa, veja o histórico, compartilhe e leve-a online entre amigos."
 sidebar_position: 3.6
 topics: [basics, online]
 ---

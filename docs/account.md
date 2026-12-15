@@ -1,6 +1,6 @@
 ---
 title: Your account
-description: Signing in to Rent Party with Google, setting up your name and token, your profile and the leaderboard, your inbox and notifications, downloading your data, blocking and reporting, and deleting your account.
+description: Signing in with Google, your Rent Party name, token and profile, the leaderboard, alerts, your data, blocking, reporting and deleting your account.
 sidebar_position: 4
 topics: [account]
 ---

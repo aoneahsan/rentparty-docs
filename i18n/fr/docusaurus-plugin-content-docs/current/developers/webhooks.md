@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 sidebar_position: 5
-description: "Les webhooks Rent Party avertissent votre serveur lorsqu'une partie se termine, qu'un badge est gagné ou qu'une sauvegarde change. Signature et reprises automatiques."
+description: "Les webhooks Rent Party signalent à votre serveur fins de partie, badges et sauvegardes : signatures Standard Webhooks, vérification en Node, Python et PHP."
 topics: [account]
 last_update:
   date: 2026-12-11

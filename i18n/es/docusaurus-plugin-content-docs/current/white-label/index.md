@@ -1,7 +1,7 @@
 ---
 title: Rent Party con marca blanca
 sidebar_label: Descripción general
-description: Ofrece Rent Party con tu nombre, logotipo y dominio, alojado por nuestro equipo, o compra su código fuente. Qué incluye una licencia y cómo se diferencia de la compra.
+description: Usa Rent Party bajo tu nombre, logotipo y dominio, alojado por nosotros, o compra su código fuente. Qué cubre una licencia y en qué difiere una compra total.
 slug: /white-label
 topics: [white-label]
 last_update:

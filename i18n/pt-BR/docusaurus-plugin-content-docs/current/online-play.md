@@ -1,6 +1,6 @@
 ---
 title: Jogo online
-description: "Como jogar Rent Party online: salas ao vivo e partidas ao longo de dias, convites e códigos de sala, cronômetros e faltas, regra de dois minutos sem conexão, lances secretos, votações da mesa, Terminar por acordo, espectadores, bate-papo, voz à mesa e como silenciar alguém, o som da sua vez, trocas na vez de qualquer pessoa e partidas classificadas."
+description: "Rent Party online: ao vivo ou ao longo de dias, convites e códigos, cronômetro e faltas, a regra dos 2 minutos sem conexão, chat, voz e partidas classificadas."
 sidebar_position: 3
 topics: [online]
 ---

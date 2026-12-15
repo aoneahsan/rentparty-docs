@@ -1,6 +1,6 @@
 ---
 title: Ayuda y preguntas frecuentes
-description: Respuestas sobre inicio de sesión, partidas guardadas, cambio de dispositivo, pausas, compra de planes, avisos, eliminación de cuentas y reportes, y cómo contactar al equipo de Rent Party.
+description: "Ayuda de Rent Party: inicio de sesión, guardados, cambio de dispositivo, pausas, planes, avisos de turno, borrar la cuenta, reportar y contactar al equipo."
 sidebar_position: 6
 topics: [help]
 ---

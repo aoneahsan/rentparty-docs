@@ -1,6 +1,6 @@
 ---
 title: "Abonnements et tarifs"
-description: "Rent Party est entièrement gratuit. Découvrez les limites plus élevées des abonnements Pro et Family, le paiement, la durée des abonnements et les récompenses d'invitation."
+description: Rent Party est gratuit du début à la fin. Ce qu’ajoutent Pro et Family, l’achat d’un abonnement, son début et sa fin, et le Pro gagné en invitant des amis.
 sidebar_position: 5
 topics: [plans]
 ---

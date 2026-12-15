@@ -1,7 +1,7 @@
 ---
 slug: table-records-coins-and-community
 title: Registros de mesa, monedas, En línea ahora y Comunidad
-description: Cinco guías nuevas de Rent Party sobre registros de mesa, En línea ahora y búsqueda de partidas, reputación, monedas y comunidad, más la regla de dos minutos sin conexión.
+description: "Cinco guías nuevas: registros de mesa, En línea ahora y emparejamiento, reputación y rachas, monedas, comunidad y la regla de 2 minutos sin conexión."
 authors:
   - name: "El equipo de Rent Party"
     url: https://rentparty.aoneahsan.com

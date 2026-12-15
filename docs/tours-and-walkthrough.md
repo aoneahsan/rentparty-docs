@@ -1,7 +1,7 @@
 ---
 title: Page tours and the walkthrough
 sidebar_label: Page tours and the walkthrough
-description: "Rent Party’s two ways to learn the game: a tour of the page you’re on, from the button in the header, and How Rent Party works, six screens covering one game night."
+description: "Rent Party’s two ways to learn: a tour of the page you’re on, from the button in the header, and How Rent Party works, six screens covering one game night."
 sidebar_position: 1.5
 topics: [help]
 ---

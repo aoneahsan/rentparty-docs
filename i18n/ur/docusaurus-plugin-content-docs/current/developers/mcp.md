@@ -2,7 +2,7 @@
 title: AI معاون منسلک کریں (MCP)
 sidebar_label: AI معاونین (MCP)
 sidebar_position: 4
-description: Claude، ChatGPT، Claude Code یا Cursor کو MCP سرور سے اپنے Rent Party ریکارڈ سے جوڑیں۔ پتہ، اجازت کے صفحے کے سوالات، محفوظ کھیل ہٹانے کی تصدیق اور رابطہ منقطع کرنے کا طریقہ۔
+description: "Claude، ChatGPT، Claude Code یا Cursor کو MCP سے اپنے Rent Party ریکارڈ سے جوڑیں: پتہ، اجازت کا صفحہ، ہٹانے کی تصدیق اور رابطہ منقطع کرنا۔"
 topics: [account]
 last_update:
   date: 2026-12-05

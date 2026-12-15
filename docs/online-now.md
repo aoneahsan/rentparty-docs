@@ -1,6 +1,6 @@
 ---
 title: Online now and matches
-description: Who’s on Rent Party right now, hiding yourself from the list, challenging a friend to a friendly game or a coin challenge, inviting someone to your room, and finding a match at a similar reputation level.
+description: Who’s on Rent Party now, hiding yourself, challenging a friend to a friendly game or a coin challenge, room invites and matches at a similar reputation level.
 sidebar_position: 3.2
 topics: [online]
 ---

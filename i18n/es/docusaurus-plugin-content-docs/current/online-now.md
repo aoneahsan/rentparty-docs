@@ -1,6 +1,6 @@
 ---
 title: En línea ahora y búsqueda de partidas
-description: Quién está jugando en Rent Party ahora, cómo ocultarte de la lista, desafiar a un amigo, invitar a una sala y encontrar un rival con un nivel de reputación parecido.
+description: Quién está en Rent Party ahora, cómo ocultarte, retar a un amigo a una partida amistosa o de monedas, invitar a una sala y rivales de reputación parecida.
 sidebar_position: 3.2
 topics: [online]
 ---

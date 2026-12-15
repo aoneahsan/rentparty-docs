@@ -2,7 +2,7 @@
 title: Rent Party para desarrolladores
 sidebar_label: Descripción general
 sidebar_position: 1
-description: Tres formas de llevar tus datos de Rent Party a otro lugar, con un script y una clave de acceso, con un asistente de IA mediante MCP o con tu propio servidor mediante webhooks, y lo que ninguna de ellas puede hacer.
+description: "Tres vías para sacar tus datos de Rent Party: un script con clave de acceso, un asistente de IA por MCP o tu servidor con webhooks, y lo que ninguna permite."
 topics: [account]
 last_update:
   date: 2026-12-05

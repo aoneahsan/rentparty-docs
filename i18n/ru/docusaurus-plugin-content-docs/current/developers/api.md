@@ -2,7 +2,7 @@
 title: API Rent Party
 sidebar_label: API
 sidebar_position: 3
-description: REST API Rent Party — базовый адрес, доступные данные, постраничная выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями.
+description: "REST API Rent Party: базовый адрес, что он читает, выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями."
 topics: [account]
 last_update:
   date: 2026-12-05

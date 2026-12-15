@@ -1,6 +1,6 @@
 ---
 title: Tu cuenta
-description: Cómo iniciar sesión en Rent Party con Google, elegir nombre y ficha, consultar tu perfil y la tabla de posiciones, recibir avisos, descargar datos, bloquear y reportar, o eliminar la cuenta.
+description: Iniciar sesión con Google, tu nombre, ficha y perfil en Rent Party, la tabla de posiciones, avisos, tus datos, bloquear, reportar y eliminar tu cuenta.
 sidebar_position: 4
 topics: [account]
 ---

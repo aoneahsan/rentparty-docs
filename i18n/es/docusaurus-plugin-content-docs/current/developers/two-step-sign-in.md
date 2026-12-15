@@ -1,7 +1,7 @@
 ---
 title: Verificación en dos pasos
 sidebar_position: 6
-description: Activa la verificación en dos pasos de Rent Party con una app de autenticación, guarda tus códigos de recuperación y decide si confiar en este navegador durante siete días.
+description: "Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 7 días y qué hacer si pierdes el teléfono."
 topics: [account]
 last_update:
   date: 2026-12-05

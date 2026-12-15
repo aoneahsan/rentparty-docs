@@ -1,7 +1,7 @@
 ---
 title: Rent Party com marca própria
 sidebar_label: Visão geral
-description: Ofereça o Rent Party com seu nome, logotipo e domínio, hospedado pela equipe do jogo, ou compre todo o código-fonte. Veja o que a licença cobre e como ela difere da compra integral.
+description: Ofereça o Rent Party com seu nome, logotipo e domínio, hospedado por nós, ou compre o código-fonte. O que a licença cobre e como difere da compra integral.
 slug: /white-label
 topics: [white-label]
 last_update:

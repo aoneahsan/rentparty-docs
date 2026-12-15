@@ -1,7 +1,7 @@
 ---
 title: "Plateaux de ville"
 sidebar_label: "Plateaux de ville"
-description: "Emmenez votre table dans une autre ville. Rues et cartes portent des noms locaux ; les règles restent les mêmes. Les pièces changent l’apparence, jamais la chance."
+description: Emmenez votre table dans une autre ville. Rues et cartes y portent des noms locaux, avec les mêmes règles. Les pièces changent l’apparence, jamais la chance.
 sidebar_position: 3.9
 topics: [coins, online]
 ---

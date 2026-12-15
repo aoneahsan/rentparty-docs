@@ -1,6 +1,6 @@
 ---
 title: Como pausar uma partida
-description: Como funciona a pausa no Rent Party. Partidas locais e contra a CPU podem ser pausadas a qualquer momento; partidas online pausam com a concordância de toda a mesa, preservando todos os lugares.
+description: "A pausa no Rent Party: partidas locais e contra a CPU pausam a qualquer hora; online, se toda a mesa concordar, e a partida espera com cada lugar salvo."
 sidebar_position: 3
 topics: [rules, online]
 ---

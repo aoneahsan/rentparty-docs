@@ -1,6 +1,6 @@
 ---
 title: Sua conta
-description: Como entrar no Rent Party com Google, escolher nome e peça, consultar perfil e classificação, receber alertas, baixar seus dados, bloquear e denunciar pessoas e apagar a conta.
+description: Entrar com Google, seu nome, peça e perfil no Rent Party, a classificação, alertas, seus dados, bloquear, denunciar e apagar a conta.
 sidebar_position: 4
 topics: [account]
 ---

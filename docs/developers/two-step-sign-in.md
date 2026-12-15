@@ -1,7 +1,7 @@
 ---
 title: Two-step sign-in
 sidebar_position: 6
-description: Turn on two-step sign-in for your Rent Party account with an authenticator app, keep your recovery codes safe, choose whether to trust a browser for 7 days, and what to do if you lose your phone.
+description: "Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 7 days, and what to do if you lose your phone."
 topics: [account]
 last_update:
   date: 2026-12-05

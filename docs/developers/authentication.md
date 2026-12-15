@@ -2,7 +2,7 @@
 title: Access keys and sign-in for apps
 sidebar_label: Access keys
 sidebar_position: 2
-description: How your own code proves it may read your Rent Party records. Access keys and their scopes, the 10-minute rule for seeing one again, end dates, OAuth for apps, rate limits and the error shape.
+description: "How your code proves it may read your Rent Party records: access keys and scopes, the 10-minute rule, end dates, OAuth, rate limits and errors."
 topics: [account]
 last_update:
   date: 2026-12-11

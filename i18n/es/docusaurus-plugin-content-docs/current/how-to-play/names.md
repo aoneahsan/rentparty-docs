@@ -1,6 +1,6 @@
 ---
 title: Nombres de Rent Party
-description: Qué significan los términos de Rent Party, desde calles, escrituras y estaciones hasta Plaza del Pueblo, Golpe de suerte, Correo del barrio, billetes, monedas y los tres tipos de invitación.
+description: "El vocabulario de Rent Party: calles, escrituras, estaciones, Plaza del Pueblo, Golpe de suerte, Correo del barrio, billetes, monedas y las tres invitaciones."
 sidebar_position: 5
 topics: [rules]
 ---

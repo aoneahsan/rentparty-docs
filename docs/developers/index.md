@@ -2,7 +2,7 @@
 title: Rent Party for developers
 sidebar_label: Overview
 sidebar_position: 1
-description: Three ways to take your Rent Party record somewhere else, from a script with an access key, an AI assistant through MCP, or your own server through webhooks, and what none of them can ever do.
+description: "Three ways to take your Rent Party record elsewhere: a script with an access key, an AI assistant over MCP or your server via webhooks, and what none can do."
 topics: [account]
 last_update:
   date: 2026-12-05

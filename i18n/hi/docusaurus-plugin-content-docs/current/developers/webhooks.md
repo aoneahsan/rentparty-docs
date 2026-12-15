@@ -1,7 +1,7 @@
 ---
 title: वेबहुक
 sidebar_position: 5
-description: Rent Party वेबहुक आपके सर्वर को खेल खत्म होने, बैज मिलने या सेव किए खेल के बनने और हटने की खबर देते हैं। Standard Webhooks हस्ताक्षर, एक दिन से अधिक समय तक दोबारा कोशिश और Node, Python व PHP में जाँच का कोड।
+description: "Rent Party वेबहुक खेल खत्म होने, बैज मिलने या सेव बनने-हटने पर आपके सर्वर को बताते हैं: Standard Webhooks हस्ताक्षर, Node, Python और PHP में जाँच।"
 topics: [account]
 last_update:
   date: 2026-12-11

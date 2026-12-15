@@ -1,7 +1,7 @@
 ---
 slug: table-life-and-ten-languages
 title: Eleven rivals, fairer auctions and ten languages
-description: What’s new in the Rent Party docs since October. Eleven CPU characters, every bid on show, mutes, the your-turn sound, trade blocks and Not for trade, ten languages, and new pages from Learn the game to Developers.
+description: "New in the Rent Party docs since October: eleven CPU characters, every bid on show, mutes, the your-turn sound, Not for trade, ten languages and new pages."
 authors:
   - name: "The Rent Party team"
     url: https://rentparty.aoneahsan.com

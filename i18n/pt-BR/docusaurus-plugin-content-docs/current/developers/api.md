@@ -2,7 +2,7 @@
 title: API do Rent Party
 sidebar_label: API
 sidebar_position: 3
-description: "A API REST do Rent Party: endereço base, dados disponíveis, paginação por cursor com 20 linhas por padrão e 50 no máximo, e o arquivo OpenAPI que descreve todas as rotas e campos."
+description: "A API REST do Rent Party: endereço base, o que ela lê, paginação por cursor (20 linhas por padrão, 50 no máximo) e o arquivo OpenAPI de cada rota e campo."
 topics: [account]
 last_update:
   date: 2026-12-05

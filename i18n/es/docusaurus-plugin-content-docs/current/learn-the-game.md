@@ -1,7 +1,7 @@
 ---
 title: Aprender a jugar
 sidebar_label: Aprender a jugar
-description: "Aprender a jugar, de Rent Party: la pantalla real del juego en una mesa de demostración, una guía de 16 pasos por cada control y, después, una partida de práctica contra un personaje CPU."
+description: "Aprender a jugar en Rent Party: la pantalla real en una mesa de demostración, una guía de 16 pasos por cada control y una partida de práctica contra la CPU."
 sidebar_position: 1.6
 topics: [help]
 ---

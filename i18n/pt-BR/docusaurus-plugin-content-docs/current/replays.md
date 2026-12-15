@@ -1,7 +1,7 @@
 ---
 title: Gravações das partidas
 sidebar_label: Gravações das partidas
-description: "Toda partida concluída do Rent Party tem uma gravação. Saiba onde abri-la, o que ela mostra, como usar os controles e por quanto tempo a gravação de uma partida online fica guardada."
+description: Toda partida concluída do Rent Party tem uma gravação. Onde abri-la, o que mostra, os controles e por quanto tempo a gravação online fica guardada.
 sidebar_position: 3.7
 topics: [basics, online]
 ---

@@ -2,7 +2,7 @@
 title: Подключение ИИ-помощника (MCP)
 sidebar_label: ИИ-помощники (MCP)
 sidebar_position: 4
-description: Как подключить Claude, ChatGPT, Claude Code или Cursor к своим записям Rent Party через сервер MCP — адрес, согласие, подтверждение удаления сохранения и отключение.
+description: "Подключите Claude, ChatGPT, Claude Code или Cursor к записям Rent Party через MCP: адрес, страница согласия, подтверждение удаления и отключение."
 topics: [account]
 last_update:
   date: 2026-12-05

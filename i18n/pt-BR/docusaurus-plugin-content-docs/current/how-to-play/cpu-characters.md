@@ -1,6 +1,6 @@
 ---
 title: Personagens CPU
-description: Os onze adversários controlados pelo computador no Rent Party, o nível em que cada um se sai melhor, os lugares Aleatório e Vizinho misterioso e como treinar contra eles sem uma conta.
+description: Os onze adversários do computador no Rent Party, o nível em que cada um brilha, os lugares Aleatório e Vizinho misterioso e como treinar contra eles sem conta.
 sidebar_position: 4
 topics: [rules]
 ---

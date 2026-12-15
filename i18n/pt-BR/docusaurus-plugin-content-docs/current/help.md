@@ -1,6 +1,6 @@
 ---
 title: Ajuda e perguntas frequentes
-description: Respostas sobre login, partidas salvas, troca de dispositivo, pausas, compra de planos, alertas de turno, exclusão de conta e denúncias, além de como falar com a equipe Rent Party.
+description: "Ajuda do Rent Party: login, partidas salvas, troca de dispositivo, pausas, planos, alertas de turno, apagar a conta, denunciar alguém e falar com a equipe."
 sidebar_position: 6
 topics: [help]
 ---

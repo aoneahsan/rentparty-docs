@@ -1,6 +1,6 @@
 ---
 title: Community
-description: Rent Party’s community feed. Writing a post, choosing who sees it, likes and comments, reporting a post or comment, blocking someone, and why a post may not go through.
+description: "Rent Party’s community feed: writing a post, choosing who sees it, likes and comments, reporting and blocking, and why a post may not go through."
 sidebar_position: 4.5
 topics: [community]
 ---

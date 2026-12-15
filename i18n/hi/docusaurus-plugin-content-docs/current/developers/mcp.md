@@ -2,7 +2,7 @@
 title: AI सहायक जोड़ें (MCP)
 sidebar_label: AI सहायक (MCP)
 sidebar_position: 4
-description: MCP सर्वर से Claude, ChatGPT, Claude Code या Cursor को अपने Rent Party रिकॉर्ड से जोड़ें। सर्वर का पता, सहमति पेज, सेव किया खेल हटाने की पुष्टि और कनेक्शन बंद करने का तरीका।
+description: "Claude, ChatGPT, Claude Code या Cursor को MCP से अपने Rent Party रिकॉर्ड से जोड़ें: पता, सहमति पेज, हटाने की पुष्टि और कनेक्शन बंद करना।"
 topics: [account]
 last_update:
   date: 2026-12-11

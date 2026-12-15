@@ -12,7 +12,7 @@
     "description": "The generated-index page title for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.How to play.link.generated-index.description": {
-    "message": "Знакомые правила сделок с собственностью, за которыми следит игра: аукционы, аренда, строительство, залог, тюрьма, банкротство, домашние правила, компьютерные соперники и пауза между игровыми вечерами.",
+    "message": "Знакомые правила сделок с собственностью, за которыми следит игра: аукционы, аренда, дома, залог, тюрьма, банкротство, домашние правила и многодневная пауза.",
     "description": "The generated-index page description for category 'How to play' in sidebar 'docs'"
   },
   "sidebar.docs.category.Moving to Rent Party": {

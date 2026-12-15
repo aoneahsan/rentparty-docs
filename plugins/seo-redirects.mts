@@ -62,7 +62,8 @@ export function seoRedirects(siteDir: string): Redirect[] {
     const home = [...TOPIC_HOMES.map((dir) => `/${dir}/${tag}`), `/${tag}`].find((route) => routes.has(route));
     add(home ?? '/sitemap', `/tags/${tag}`);
   }
-  // The blog's tag and author pages, retired with the docs tags (SA-P32).
-  for (const from of ['/blog/tags', '/blog/tags/basics', '/blog/authors', '/blog/authors/team']) add('/blog', from);
+  // The blog's tag and author pages, retired with the docs tags (SA-P32), and its archive, retired for the same reason
+  // with a one-word description each language's sitemap still listed (ISSUE-088).
+  for (const from of ['/blog/tags', '/blog/tags/basics', '/blog/authors', '/blog/authors/team', '/blog/archive']) add('/blog', from);
   return [...byTarget].map(([to, from]) => ({to, from}));
 }

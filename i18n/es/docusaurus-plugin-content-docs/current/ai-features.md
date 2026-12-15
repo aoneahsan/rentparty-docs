@@ -1,7 +1,7 @@
 ---
 title: Funciones de IA y voz
 sidebar_label: Funciones de IA y voz
-description: "Asistente de ayuda, resúmenes de partidas, análisis de ofertas, charlas en la mesa y grabaciones de voz en Rent Party: cómo funcionan, qué datos envían y cuáles son sus límites."
+description: "Asistente de ayuda, resúmenes, lectura de ofertas, charla en la mesa y notas de voz en Rent Party: dónde están, qué envían, niveles de IA, cupos y voces CPU."
 sidebar_position: 5.5
 topics: [help]
 ---

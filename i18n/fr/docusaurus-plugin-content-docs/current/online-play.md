@@ -1,6 +1,6 @@
 ---
 title: "Jeu en ligne"
-description: "Salons en direct ou parties sur plusieurs jours dans Rent Party : invitations, délais, absence, enchères secrètes, votes, spectateurs, chat, voix et mise en sourdine, son de votre tour, échanges et classement."
+description: "Rent Party en ligne : en direct ou sur des jours, invitations et codes, délais et avertissements, règle des 2 minutes hors ligne, chat, voix, parties classées."
 sidebar_position: 3
 topics: [online]
 ---

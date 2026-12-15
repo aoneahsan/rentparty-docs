@@ -1,7 +1,7 @@
 ---
 title: "Une nouvelle version vous attend"
 sidebar_label: "Nouvelles versions"
-description: "Mettez Rent Party à jour maintenant, ou le jeu vous le demandera à sa prochaine ouverture. Vos parties sont enregistrées : vous les reprendrez là où vous les avez laissées."
+description: "Mettez Rent Party à jour maintenant, ou il vous le demandera à la prochaine ouverture. Vos parties sont enregistrées : vous reprendrez là où vous en étiez."
 sidebar_position: 5.8
 topics: [basics]
 ---

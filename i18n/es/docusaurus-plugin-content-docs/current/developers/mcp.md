@@ -2,7 +2,7 @@
 title: Conectar un asistente de IA (MCP)
 sidebar_label: Asistentes de IA (MCP)
 sidebar_position: 4
-description: Conecta Claude, ChatGPT, Claude Code o Cursor con tus datos de Rent Party mediante MCP. Dirección, consentimiento, confirmación para eliminar partidas guardadas y desconexión.
+description: "Conecta Claude, ChatGPT, Claude Code o Cursor a tus datos de Rent Party por MCP: la dirección, el consentimiento, confirmar un borrado y desconectar."
 topics: [account]
 last_update:
   date: 2026-12-05

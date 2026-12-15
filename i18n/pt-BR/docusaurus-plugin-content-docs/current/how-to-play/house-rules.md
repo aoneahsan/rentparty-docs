@@ -1,6 +1,6 @@
 ---
 title: Regras da casa
-description: Os quatro conjuntos prontos e todas as regras da casa que você pode ativar antes de uma partida de Rent Party, do cofrinho na Praça da Cidade a lances secretos e partidas rápidas.
+description: Os quatro conjuntos prontos e cada regra da casa que você pode ativar no Rent Party, do cofrinho na Praça da Cidade a lances secretos e partidas rápidas.
 sidebar_position: 2
 topics: [rules]
 ---

@@ -1,6 +1,6 @@
 ---
 title: Online agora e partidas
-description: Veja quem está no Rent Party, oculte sua presença, desafie um amigo para uma partida amigável ou com moedas, convide alguém para sua sala e encontre jogadores com nível de reputação semelhante.
+description: Quem está no Rent Party agora, ocultar sua presença, desafiar um amigo a uma partida amigável ou com moedas, convites de sala e rivais de reputação parecida.
 sidebar_position: 3.2
 topics: [online]
 ---
