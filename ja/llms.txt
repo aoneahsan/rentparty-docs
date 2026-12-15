@@ -12,6 +12,7 @@
 - [評判と連続記録](https://rentparty-docs.aoneahsan.com/ja/reputation/): Rent Partyの評判スコアの内訳、10段階のレベル、「新人」表示、毎日の連続記録、7日・30日連続のバッジを説明します。
 - [テーブルの記録](https://rentparty-docs.aoneahsan.com/ja/table-records/): 実物のボードを使ったRent Partyを別の日に続ける方法。権利書、バックス、箱の中身、編集履歴、友達との共有、オンラインへの移行を説明します。
 - [リプレイ](https://rentparty-docs.aoneahsan.com/ja/replays/): Rent Partyの終了したゲームはすべてリプレイできます。開き方、表示内容、操作方法、オンラインリプレイの保存期間を説明します。
+- [ゲーム共有のしくみ](https://rentparty-docs.aoneahsan.com/ja/sharing-a-game/): 共有したRent Partyのゲームに表示される内容、表示される名前、「自分のゲームを共有」をオフにする方法、グラフとリプレイが残る期間を説明します。
 - [コイン：パック、テーブル、送金](https://rentparty-docs.aoneahsan.com/ja/coins/): Rent Partyのコインの入手方法、ウェブサイトのコインパック、コインのテーブルと参加料の分配、友達とのコイン対戦、ほかのプレイヤーへの送金を説明します。
 - [都市ボード](https://rentparty-docs.aoneahsan.com/ja/city-boards/): テーブルを新しい都市へ。通りやカードにはその街の名前が付きますが、ルールは同じ。コインで変わるのは見た目だけです。
 - [アカウント](https://rentparty-docs.aoneahsan.com/ja/account/): Googleでのログイン、名前とコマ、プロフィールとランキング、受信箱と通知、データのダウンロード、ブロックと通報、アカウント削除を説明します。
@@ -74,11 +75,11 @@
 - [CallVault · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/): 残しておきたい通話を、スマートフォンで探して聞き返せます。
 - [Capacitor Auth Manager · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/): ゲームを行き来する画面で、Google ログインを一つの方法にまとめます。
 - [ClearHire · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/): 仕事探しの記録を整理し、そこから履歴書を作れます。
-- [Eat This · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/): 栄養素や一日の時間帯から、食事を選べます。
+- [Eat This · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/): Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
 - [Empora · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/): 店舗のオーナーが、必要な WooCommerce モジュールを選べます。
 - [HabitForge · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/): 習慣が続く様子を、記録を重ねるたびに太くなる縄で見られます。
-- [LabFlow · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/): 検体を、依頼から確認済みの結果まで追えます。
-- [LifeWell · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/): 睡眠や水分など、毎日の習慣を記録できます。
+- [LabFlow · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/): LabFlowなら、検体を依頼から確認済みの結果まで追えます。
+- [LifeWell · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/): LifeWellで、睡眠や水分など毎日の習慣を記録できます。
 - [linux-cleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/): Linux のファイルを削除する前に、対象の一覧を確認できます。
 - [macleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/): 個人フォルダーを保護しながら、実行前の結果を確認できます。
 - [Native Update · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/native-update/): ストアの審査を待つ間も、Capacitor のバンドル更新を届けられます。
@@ -88,7 +89,7 @@
 - [Strata Storage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/strata-storage/): ウェブとネイティブの保存処理を一つのインターフェースにまとめます。
 - [Tilawah · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/): 録画された講義を自分のペースで進め、ライブ朗誦にも参加できます。
 - [Trizlink · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/): 短いリンクの行き先を決め、クリックを確認できます。
-- [Video Controls Plus · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/): 動画を一コマずつでも、自分のペースで見られます。
+- [Video Controls Plus · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/): Video Controls Plusなら、動画を一コマずつでも自分のペースで見られます。
 - [Waylock · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/): 選んだ立ち寄り先を固定し、残りの経路を変えられます。
 - [windowsweep · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/): Windows の整理対象を一つずつ確認してから、削除するものを決められます。
 - [ZTools · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/): 入力を外に送らずに、ブラウザーで使えるツールを開けます。

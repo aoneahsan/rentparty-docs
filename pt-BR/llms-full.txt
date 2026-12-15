@@ -67,6 +67,7 @@ Quando a página Começar uma partida oferecer Instalar Rent Party, escolha Inst
 - Desenvolvedores, para usar suas estatísticas e resultados no próprio código ou em um assistente de IA.
 
 Prefere aprender jogando? Treinar contra um personagem CPU.
+
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -74,7 +75,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/tours-and-walkthrough/](https://rentparty-docs.aoneahsan.com/pt-BR/tours-and-walkthrough/)
 
-As duas formas de conhecer o Rent Party: um tour da página atual, iniciado pelo botão no cabeçalho, e Como Rent Party funciona, com seis telas sobre uma noite de jogos.
+As duas formas de conhecer o Rent Party: um tour da página atual, pelo botão no cabeçalho, e Como Rent Party funciona, seis telas sobre uma noite de jogos.
 
 Nesta página
 Tours das páginas e apresentação do jogo
@@ -111,14 +112,15 @@ Uma apresentação rápida do jogo em seis telas:
 Abra essa apresentação pelo link Como Rent Party funciona no rodapé do site ou no menu da conta. Ela também aparece na última etapa da configuração inicial: É sua primeira vez em Rent Party? Veja como funciona.
 
 Tudo pronto para jogar? Começar uma partida.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Aprender a jogar
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/learn-the-game/](https://rentparty-docs.aoneahsan.com/pt-BR/learn-the-game/)
 
-Aprender a jogar, do Rent Party: a tela real da partida numa mesa de demonstração, um guia por todos os controles em 16 etapas e, depois, uma partida de treino contra um personagem CPU.
+Aprender a jogar, do Rent Party: a tela real numa mesa de demonstração, um guia por todos os controles em 16 etapas e uma partida de treino contra a CPU.
 
 Nesta página
 Aprender a jogar
@@ -185,14 +187,15 @@ Não. Domingo à noite é uma demonstração com Noor, Maya, Sam e Pip, o person
 Jogar uma partida de treino leva você a preparar uma partida de treino contra um personagem CPU, em que o próximo lançamento conta.
 
 Quando quiser, é só abrir: Aprender a jogar.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Jogo online
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/online-play/](https://rentparty-docs.aoneahsan.com/pt-BR/online-play/)
 
-Como jogar Rent Party online: salas ao vivo e partidas ao longo de dias, convites e códigos de sala, cronômetros e faltas, regra de dois minutos sem conexão, lances secretos, votações da mesa, Terminar por acordo, espectadores, bate-papo, voz à mesa e como silenciar alguém, o som da sua vez, trocas na vez de qualquer pessoa e partidas classificadas.
+Rent Party online: ao vivo ou ao longo de dias, convites e códigos, cronômetro e faltas, a regra dos 2 minutos sem conexão, chat, voz e partidas classificadas.
 
 Nesta página
 Jogo online
@@ -324,14 +327,15 @@ Um vencedor, um cartão de resultado e um toque para revanche. Quando o anfitri�
 ### E se o jogo online estiver ocupado?​
 
 Se o Rent Party disser que o jogo online está cheio naquele momento, as partidas locais ainda funcionam. Se disser que as partidas ao longo de dias estão pausadas, as salas ao vivo continuam disponíveis.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Online agora e partidas
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/online-now/](https://rentparty-docs.aoneahsan.com/pt-BR/online-now/)
 
-Veja quem está no Rent Party, oculte sua presença, desafie um amigo para uma partida amigável ou com moedas, convide alguém para sua sala e encontre jogadores com nível de reputação semelhante.
+Quem está no Rent Party agora, ocultar sua presença, desafiar um amigo a uma partida amigável ou com moedas, convites de sala e rivais de reputação parecida.
 
 Nesta página
 Online agora e partidas
@@ -386,8 +390,9 @@ Uma mesa com moedas pode abrir só a partir de um nível de reputação, e você
 Abra uma sala e compartilhe o link. Jogo online explica salas e convites.
 
 Para conversar entre uma partida e outra, as publicações da Comunidade dão ao seu grupo outro lugar para falar da última mesa.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Reputação e sequências
 
@@ -438,6 +443,7 @@ Suas medalhas ficam em Conquistas.
 Sair das partidas antes do fim e perder a conexão por tempo demais. Em partidas ao vivo, isso também encerra sua participação: Jogo online explica a regra de dois minutos.
 
 Mesas com moedas contam para sua pontuação e reputação como qualquer outra partida online.
+
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -445,7 +451,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/table-records/](https://rentparty-docs.aoneahsan.com/pt-BR/table-records/)
 
-Guarde uma partida do Rent Party em tabuleiro físico entre noites de jogos. Registre escrituras, dinheiro do jogo e peças da caixa, confira o histórico de alterações, compartilhe com amigos e leve a partida para o jogo online entre amigos.
+Guarde uma partida de tabuleiro físico entre noites: registre escrituras, dinheiro e a caixa, veja o histórico, compartilhe e leve-a online entre amigos.
 
 Nesta página
 Registros de mesa
@@ -510,14 +516,15 @@ Escrituras, construções, dinheiro do jogo e peças da caixa entram no jogo onl
 É uma partida entre amigos, sem classificação. Nenhuma moeda é colocada ou distribuída. O restante das regras do jogo online, inclusive pausas e votações, funciona normalmente.
 
 Depois da transferência, o registro mostra Levado para online e fica somente leitura.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Gravações das partidas
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/replays/](https://rentparty-docs.aoneahsan.com/pt-BR/replays/)
 
-Toda partida concluída do Rent Party tem uma gravação. Saiba onde abri-la, o que ela mostra, como usar os controles e por quanto tempo a gravação de uma partida online fica guardada.
+Toda partida concluída do Rent Party tem uma gravação. Onde abri-la, o que mostra, os controles e por quanto tempo a gravação online fica guardada.
 
 Nesta página
 Gravações das partidas
@@ -541,11 +548,11 @@ Volte ao leilão de que todos ainda estão falando.
 
 ### Quem pode assistir à gravação de uma partida online?​
 
-Qualquer pessoa que participou ou assistiu à partida. A gravação de uma partida online vem do servidor e mostra uma mensagem sobre dados justos depois que a semente revelada é conferida com o compromisso publicado no início: Dados justos: a semente desta partida corresponde ao compromisso publicado quando ela começou.
+Qualquer pessoa que participou ou assistiu à partida. Quem tiver o link da página da partida também pode assistir à gravação lá, enquanto a página a mostrar. A gravação de uma partida online vem do servidor e mostra uma mensagem sobre dados justos depois que a semente revelada é conferida com o compromisso publicado no início: Dados justos: a semente desta partida corresponde ao compromisso publicado quando ela começou.
 
 ### Onde está o resumo de uma partida online?​
 
-Se você participou, ele aparece em Como foi a partida na página de resultados e na gravação. Esse resumo é uma história curta da partida. Veja mais em Recursos de IA e voz.
+Se você participou, ele aparece em Como foi a partida na página de resultados e na gravação. Esse resumo é uma história curta da partida. Veja mais em Recursos de IA e voz. Ele também aparece na página da partida, enquanto todos que jogaram compartilham. Veja mais em Compartilhar uma partida.
 
 ### Por quanto tempo a gravação de uma partida online fica guardada?​
 
@@ -562,14 +569,58 @@ Sim. Uma partida jogada em um dispositivo é reconstruída nele a partir do pró
 Essas gravações não têm Salvar gravação nem a mensagem sobre dados justos. São cópias do próprio dispositivo, onde os dados foram lançados.
 
 Quer outra partida para assistir depois? Treinar contra um personagem CPU.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
+
+## Como funciona o compartilhamento de uma partida?
+
+[https://rentparty-docs.aoneahsan.com/pt-BR/sharing-a-game/](https://rentparty-docs.aoneahsan.com/pt-BR/sharing-a-game/)
+
+O que mostra uma partida compartilhada do Rent Party, quais nomes aparecem, como desligar Compartilhar minhas partidas e quanto duram o gráfico e a gravação.
+
+Nesta página
+Como funciona o compartilhamento de uma partida?
+Toda partida concluída pode ter uma página própria para os amigos que não estavam na mesa.
+
+### Posso compartilhar uma partida concluída?​
+
+Sim. Compartilhar, na página de resultados, envia um link público que qualquer pessoa pode abrir sem entrar na conta. Abrir a página da partida, ao lado, mostra o que as pessoas vão ver.
+
+### O que uma partida compartilhada mostra?​
+
+Quem venceu, e a posição e o patrimônio líquido de cada lugar na mesa. Por um tempo, também Patrimônio líquido por rodada e a gravação. O resumo só aparece enquanto todos que jogaram compartilham. Nunca o nome da partida, o bate-papo da mesa, as moedas, as medalhas ou as mudanças na pontuação.
+
+### Quem pode ver meu nome em uma partida compartilhada?​
+
+Qualquer pessoa com o link, enquanto Compartilhar minhas partidas estiver ligado para você. Ele já vem ligado. Desligue e você aparece como sua peça; cada um dos outros segue a própria opção, e os personagens CPU sempre aparecem pelo nome.
+
+### Como paro de compartilhar?​
+
+Desligue Compartilhar minhas partidas em qualquer página de resultados ou em Configurações, em Online e moedas. Se outra pessoa que jogou ainda compartilha, a página continua aberta e mostra você como sua peça; se ninguém compartilha, ela fecha e mostra Esta partida não está mais compartilhada. Ligue de novo e os mesmos links voltam a funcionar.
+
+### Quanto tempo o gráfico e a gravação ficam?​
+
+Enquanto as jogadas da partida forem guardadas. Uma partida online as guarda por um número definido de dias depois de terminar, ou mais, se alguém que jogou salvou a gravação. Uma partida no mesmo aparelho ou contra a CPU, enquanto seu plano guardar gravações. Depois, fica a classificação final.
+
+### Posso compartilhar uma partida no mesmo aparelho ou contra a CPU?​
+
+Sim, depois de entrar na conta. Ela vai para suas partidas salvas na nuvem, e a página dela funciona a partir de lá. Nomes digitados naquela mesa nunca aparecem nela, então todo mundo aparece como sua peça, inclusive você. Sem espaço para salvar? Apague uma em Partidas ou veja os planos; a página não abre até haver espaço. Sem entrar na conta, Compartilhar envia a página inicial do Rent Party.
+
+### Mecanismos de busca podem encontrar uma partida compartilhada?​
+
+Sim, depois que o link dela é publicado abertamente. As páginas das partidas nunca entram no nosso mapa do site.
+
+Acabou de jogar? Abra seus resultados e toque em Compartilhar.
+
+Editar esta página
+Última atualização em 15 de dez. de 2026
 
 ## Moedas: pacotes, mesas e transferências
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/coins/](https://rentparty-docs.aoneahsan.com/pt-BR/coins/)
 
-De onde vêm as moedas do Rent Party, pacotes no site, mesas com moedas e como as taxas de mesa são acertadas, desafios entre amigos e envio de moedas a outro jogador.
+De onde vêm as moedas do Rent Party, pacotes no site, mesas com moedas e como as taxas são acertadas, desafios com moedas e envio a outro jogador.
 
 Nesta página
 Moedas: pacotes, mesas e transferências
@@ -657,8 +708,9 @@ Você não pode enviar moedas a alguém que bloqueou ou que bloqueou você, nem 
 Em Configurações, na seção Online e moedas, escolha Definir PIN. Use de quatro a seis dígitos e não use sua data de nascimento. Se você não entrou na conta recentemente, precisará entrar novamente primeiro.
 
 O PIN confirma cada transferência que você enviar. Muitas tentativas incorretas o bloqueiam por um tempo; ainda é possível entrar novamente na conta para confirmar uma transferência. Você pode alterar ou remover o PIN no mesmo lugar. Sem PIN, o Rent Party pede um novo login.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Tabuleiros de cidades
 
@@ -679,6 +731,7 @@ VisualO que mudaQuem vêNomes das ruasRuas, estações e cartas recebem os nomes
 O anfitrião escolhe a cidade para toda a mesa online. Todos veem suas ruas e cartas.
 
 Ao completar o conjunto, você paga apenas pelos itens visuais que ainda faltam.
+
 Editar esta página
 Última atualização em 28 de nov. de 2026
 
@@ -686,7 +739,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/account/](https://rentparty-docs.aoneahsan.com/pt-BR/account/)
 
-Como entrar no Rent Party com Google, escolher nome e peça, consultar perfil e classificação, receber alertas, baixar seus dados, bloquear e denunciar pessoas e apagar a conta.
+Entrar com Google, seu nome, peça e perfil no Rent Party, a classificação, alertas, seus dados, bloquear, denunciar e apagar a conta.
 
 Nesta página
 Sua conta
@@ -754,19 +807,20 @@ Acesse Configurações ou a página Apagar conta. Você confirma a ação com Go
 
 - Excluídos imediatamente: perfil, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
 
-- O que permanece: partidas online concluídas mantêm seu lugar com a identificação “Ex-jogador”. Registros de pagamento ficam apenas pelo tempo exigido pela legislação tributária, sem dados das partidas. Denúncias feitas por você ou contra você mantêm um identificador anônimo. Um resumo solicitado por você permanece com a partida para os demais jogadores, sem vínculo com sua conta.
+- O que permanece: partidas online concluídas mantêm seu lugar com a identificação “Ex-jogador”. Registros de pagamento ficam apenas pelo tempo exigido pela legislação tributária, sem dados das partidas. Denúncias feitas por você ou contra você mantêm um identificador anônimo. Um resumo solicitado por você permanece com a partida para os demais jogadores, sem vínculo com sua conta. A página compartilhada de uma partida online concluída continua aberta enquanto outra pessoa que jogou a compartilhar, e mostra seu lugar apenas como uma peça.
 
 Partidas online em andamento ou pausadas são consideradas abandonadas por você; os demais jogadores podem continuar. Se você é titular de um plano Family, transfira a titularidade para outro membro antes. Caso contrário, o Family termina com sua conta e os membros voltam aos próprios planos.
 
 A página Apagar conta lista tudo o que é removido e tudo o que permanece.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Comunidade
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/community/](https://rentparty-docs.aoneahsan.com/pt-BR/community/)
 
-O feed da comunidade do Rent Party: publicar, escolher quem vê, curtir e comentar, denunciar ou bloquear alguém e entender por que uma publicação pode ser recusada.
+O feed da comunidade do Rent Party: publicar, escolher quem vê, curtir e comentar, denunciar ou bloquear e por que uma publicação pode ser recusada.
 
 Nesta página
 Comunidade
@@ -809,14 +863,15 @@ Seu texto continua na caixa, com o motivo logo abaixo:
 MensagemMotivoVocê publicou muitas vezes nesta hora.Há um limite de publicações e comentários por hora. Tente novamente um pouco mais tarde.A publicação não foi enviada. Tente outras palavras.O texto contém uma palavra que o Rent Party não permite.Publicações e comentários ficam indisponíveis enquanto seu bate-papo estiver silenciado.O silêncio também se aplica às publicações até a data indicada.Publicações ficam indisponíveis enquanto sua conta estiver suspensa.Uma conta suspensa não pode publicar.Esta publicação não está mais aqui.Ela foi excluída enquanto você escrevia.
 
 Amigos, bloqueios e denúncias explica como bloquear e denunciar nas outras áreas do jogo.
+
 Editar esta página
-Última atualização em 28 de nov. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Planos e preços
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/plans-and-pricing/](https://rentparty-docs.aoneahsan.com/pt-BR/plans-and-pricing/)
 
-Rent Party é grátis do começo ao fim. Veja o que Pro e Family acrescentam, como comprar um plano, quando ele começa e termina e como convites de amigos rendem Pro.
+Rent Party é grátis do começo ao fim. O que Pro e Family acrescentam, como comprar um plano, quando ele começa e termina e como convites de amigos rendem Pro.
 
 Nesta página
 Planos e preços
@@ -903,14 +958,15 @@ Sua conta volta ao Free, e enviamos um e-mail antes disso. Nada é excluído na 
 Sim. Convites de amigos confirmados rendem meses de Pro, até um limite dentro de cada período de 365 dias. A página de Preços mostra os números atuais. Cada convite também rende moedas e uma medalha. Ele conta quando seu amigo cria uma conta e confirma o endereço de e-mail. Se você já está no Pro ou Family, a recompensa prolonga seu plano.
 
 Comece no Free e escolha Pro quando precisar de mais espaço. Comparar planos.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Recursos de IA e voz
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ai-features/](https://rentparty-docs.aoneahsan.com/pt-BR/ai-features/)
 
-Assistente de ajuda, resumos de partidas, análises de troca, conversas à mesa e gravações de voz no Rent Party: onde encontrar cada recurso, quais dados são enviados, níveis e cotas de IA, como silenciar a CPU e o que acontece quando a IA está em pausa.
+Assistente de ajuda, resumos, análises de troca, conversa à mesa e gravações de voz no Rent Party: onde ficam, o que enviam, níveis de IA, cotas e vozes CPU.
 
 Nesta página
 Recursos de IA e voz
@@ -1055,8 +1111,9 @@ Desative Os personagens CPU falam em voz alta em Configurações, Aparência, ou
 Para bloquear o microfone, desative a permissão do Rent Party nas configurações do celular ou navegador. A página de permissões explica quando o microfone é usado.
 
 Tem uma pergunta agora? Pergunte ao assistente de ajuda.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Hora de instalar uma nova versão
 
@@ -1085,14 +1142,19 @@ No navegador, Atualizar agora carrega a versão mais nova do site. No Android, o
 ### E se a atualização não começar?​
 
 Confira sua conexão e toque em Atualizar agora de novo. No Android, use Abrir o Google Play se a atualização dentro do aplicativo não conseguir começar. Se a tela continuar voltando, fale com a equipe Rent Party e informe os dois números de versão que aparecem nela. O histórico de alterações para desenvolvedores registra as mudanças na API, no servidor MCP e nos webhooks, e é separado do aviso de versão do jogo.
+
+### E se o aplicativo Android não conseguir se atualizar sozinho?​
+
+De vez em quando, uma atualização não termina em um celular. Se o aplicativo continuar abaixo da versão de que o Rent Party precisa, ele tenta a atualização de novo sempre que você o abre, e um aviso faz a contagem regressiva das próximas três vezes que você o abrir. Atualizar agora abre a página do Rent Party no Google Play; Depois esconde o aviso até a próxima vez que você abrir o aplicativo. Na terceira vez, o Rent Party avisa que a nova versão já é necessária e envia ao nosso serviço de atualização um relatório curto sobre como foram as tentativas de atualização, sem nome nem conta. Suas partidas estão salvas.
+
 Editar esta página
-Última atualização em 28 de nov. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Ajuda e perguntas frequentes
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/help/](https://rentparty-docs.aoneahsan.com/pt-BR/help/)
 
-Respostas sobre login, partidas salvas, troca de dispositivo, pausas, compra de planos, alertas de turno, exclusão de conta e denúncias, além de como falar com a equipe Rent Party.
+Ajuda do Rent Party: login, partidas salvas, troca de dispositivo, pausas, planos, alertas de turno, apagar a conta, denunciar alguém e falar com a equipe.
 
 Nesta página
 Ajuda e perguntas frequentes
@@ -1152,14 +1214,15 @@ Você também pode ditar a mensagem. Escolha Perguntar por voz na página Ajuda 
 Vai escrever sobre um pagamento ou erro? Inclua a referência do e-mail ou da tela de erro. Com a conta aberta, qualquer resposta chegará à Caixa de entrada e ao seu e-mail.
 
 Encontrou um erro nesta documentação? Abra uma issue no repositório.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Privacidade e termos
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/privacy-and-terms/](https://rentparty-docs.aoneahsan.com/pt-BR/privacy-and-terms/)
 
-O que as páginas de Política de Privacidade, Termos, Permissões e Exclusão de conta do Rent Party explicam, com links para cada uma. As páginas do próprio jogo são as que se aplicam.
+O que as páginas de privacidade, termos, permissões e exclusão de conta do Rent Party cobrem, com link para cada uma. Valem as páginas do próprio jogo.
 
 Nesta página
 Privacidade e termos
@@ -1229,7 +1292,7 @@ Abra a página Excluir conta.
 
 Para assuntos de privacidade e questões legais, a página de privacidade informa o endereço de contato. Para os demais assuntos, escreva pela página Ajuda.
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Quem criou o Rent Party?
 
@@ -1267,6 +1330,7 @@ Veja todos os produtos da Zaions · Projetos de Ahsan · GitHub · LinkedIn
 ### Precisa de ajuda na mesa?​
 
 Peça ajuda à equipe Rent Party.
+
 Editar esta página
 Última atualização em 27 de nov. de 2026
 
@@ -1291,16 +1355,16 @@ Começar uma partida (abre em uma nova aba)
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/)
 
-As regras clássicas de negociação de propriedades, aplicadas pelo jogo: leilões, aluguel, construções, hipotecas, Prisão, falência, regras da casa, personagens CPU e pausas para terminar uma partida dias depois.
+Regras de negociação de propriedades, aplicadas pelo jogo: leilões, aluguel, construções, hipotecas, Prisão, falência, regras da casa e pausas que duram dias.
 
 ### 📄️As regras
-Como funciona uma partida de Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória.
+Como se joga Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória.
 
 ## As regras
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/rules/](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/rules/)
 
-Como funciona uma partida de Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória.
+Como se joga Rent Party, regra por regra: turnos, compras, leilões, aluguel, Prisão, dois baralhos, construções, trocas, hipotecas, falência e vitória.
 
 Nesta página
 As regras
@@ -1438,14 +1502,15 @@ Ninguém precisa ficar acordado até 1h da manhã para descobrir quem venceu. Co
 Quer saber quais regras outro jogo resolve por você? Os guias jogo a jogo colocam o Rent Party ao lado de outras onze mesas.
 
 Prefere aprender jogando? Treinar contra um personagem CPU.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Regras da casa
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/house-rules/](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/house-rules/)
 
-Os quatro conjuntos prontos e todas as regras da casa que você pode ativar antes de uma partida de Rent Party, do cofrinho na Praça da Cidade a lances secretos e partidas rápidas.
+Os quatro conjuntos prontos e cada regra da casa que você pode ativar no Rent Party, do cofrinho na Praça da Cidade a lances secretos e partidas rápidas.
 
 Nesta página
 Regras da casa
@@ -1467,14 +1532,15 @@ Se sua família sempre juntava os impostos no meio do tabuleiro e entregava tudo
 ### Quais regras podem ser usadas em uma partida classificada?​
 
 Apenas Oficial ou Torneio. Uma partida online classificada conta para sua pontuação quando todos os lugares são ocupados por pessoas. Jogo online explica a pontuação.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Como pausar uma partida
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/pausing/](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/pausing/)
 
-Como funciona a pausa no Rent Party. Partidas locais e contra a CPU podem ser pausadas a qualquer momento; partidas online pausam com a concordância de toda a mesa, preservando todos os lugares.
+A pausa no Rent Party: partidas locais e contra a CPU pausam a qualquer hora; online, se toda a mesa concordar, e a partida espera com cada lugar salvo.
 
 Nesta página
 Como pausar uma partida
@@ -1514,14 +1580,15 @@ Se ninguém iniciar a chamada final, a partida termina sem classificação após
 Sair de uma partida online conta como desistência, esteja ela pausada ou não: as escrituras da pessoa voltam ao banco, vão a leilão e os demais continuam jogando. Se alguém sair de uma partida pausada, suas escrituras serão leiloadas quando o jogo recomeçar.
 
 Se precisar se afastar, peça à mesa uma pausa. Um amigo que apenas deixa de jogar seus turnos segue a regra de turnos perdidos.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Personagens CPU
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/cpu-characters/)
 
-Os onze adversários controlados pelo computador no Rent Party, o nível em que cada um se sai melhor, os lugares Aleatório e Vizinho misterioso e como treinar contra eles sem uma conta.
+Os onze adversários do computador no Rent Party, o nível em que cada um brilha, os lugares Aleatório e Vizinho misterioso e como treinar contra eles sem conta.
 
 Nesta página
 Personagens CPU
@@ -1552,14 +1619,15 @@ EscolhaO que aconteceAleatórioQualquer personagem que ainda não esteja na sua 
 O lugar mostra quem está jogando agora, por exemplo “Vizinho misterioso, como Pip nesta jogada”, para você saber com que manias está lidando. Ele nunca usa um rosto que já esteja no tabuleiro, então não há duas peças iguais. E mantém o nível que você escolheu. Numa sala online, o anfitrião preenche os lugares de CPU no saguão, onde um lugar Aleatório aparece como Aleatório até a partida começar.
 
 Jogue uma rodada antes da próxima noite de jogos. Treinar contra um personagem CPU.
+
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Nomes do Rent Party
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/names/](https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/names/)
 
-O significado dos termos do Rent Party, de ruas, escrituras e estações a Praça da Cidade, Boa Sorte, Correio do Bairro, dinheiro do jogo, moedas e três tipos de convite.
+O que significam os termos do Rent Party, de ruas, escrituras e estações a Praça da Cidade, Boa Sorte, Correio do Bairro, dinheiro, moedas e os três convites.
 
 Nesta página
 Nomes do Rent Party
@@ -1574,7 +1642,7 @@ Termo no Rent PartyO que significaruaUma propriedade de um conjunto de cor. É o
 Termo no Rent PartyO que significapersonagens CPUOs adversários controlados pelo computador, cada um com nome e personalidade. Conheça todos.Aleatório · Vizinho misteriosoDuas escolhas para um lugar de CPU: um personagem sorteado quando a partida começa ou um diferente a cada jogada. Veja como funcionam.Fora de trocaUma escritura ou um passe da Prisão que o dono deixa fora de todas as trocas. Veja mais em Trocas.convite para a partidaUm convite para uma sala: link, código QR ou código de 6 caracteres.convite FamilyUm convite enviado por e-mail para ocupar uma vaga no plano Family.convite de amigoUm convite para entrar no Rent Party. Convites confirmados rendem moedas, uma medalha e meses do Pro.
 
 Editar esta página
-Última atualização em 5 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Vindo de outro jogo para o Rent Party
 
@@ -1586,7 +1654,7 @@ Nesta página
 Vindo de outro jogo para o Rent Party
 Nenhum dado é transferido. Para experimentar o Rent Party, basta reunir as pessoas à mesa. Cada guia abaixo mostra como começar e para quem o jogo anterior ainda faz mais sentido.
 
-Todos os preços e recursos foram consultados nas páginas oficiais de cada jogo. Última verificação em 27 de novembro de 2026. Para comparar os jogos lado a lado, veja Comparar no site do Rent Party.
+Todos os preços e recursos foram consultados nas páginas oficiais de cada jogo. Última verificação em 10 de dezembro de 2026. Para comparar os jogos lado a lado, veja Comparar no site do Rent Party.
 
 ### De qual jogo você está vindo?​
 
@@ -1617,14 +1685,15 @@ Todos os preços e recursos foram consultados nas páginas oficiais de cada jogo
 É melhor saber por nós: ainda não há editor de tabuleiro nem aplicativo para iOS. No iPhone, você joga pelo navegador. O Rent Party está no Google Play para Android. Não há anúncios de terceiros, mas um pequeno painel apresenta nossos outros aplicativos em algumas páginas.
 
 Quando quiser começar: Começar uma partida.
+
 Editar esta página
-Última atualização em 11 de dez. de 2026
+Última atualização em 15 de dez. de 2026
 
 ## Vindo do Board Game Arena para o Rent Party
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/board-game-arena/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/board-game-arena/)
 
-O Board Game Arena tem centenas de jogos, e o Rent Party tem um. Veja quando este é a escolha certa, como começar uma partida que dura dias e os fatos datados sobre ambos.
+O Board Game Arena tem centenas de jogos e o Rent Party tem um. Quando este é a escolha certa, como começar uma partida de dias e fatos datados dos dois.
 
 Nesta página
 Vindo do Board Game Arena para o Rent Party
@@ -1672,7 +1741,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/business-tour/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/business-tour/)
 
-O Business Tour tem editor de mapas; o Rent Party ainda não. Veja o que fica no jogo anterior, como começar uma partida no navegador e os fatos datados sobre ambos.
+O Business Tour tem editor de mapas; o Rent Party ainda não. O que você deixa para trás, como montar uma mesa no navegador e os fatos datados dos dois.
 
 Nesta página
 Vindo do Business Tour para o Rent Party
@@ -1762,7 +1831,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/jackbox-party-packs/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/jackbox-party-packs/)
 
-Os pacotes Jackbox têm rodadas rápidas em uma tela compartilhada; o Rent Party é uma partida longa. Guarde ambos para noites diferentes. Veja como começar e os fatos datados.
+Os pacotes Jackbox são rodadas rápidas numa tela compartilhada; o Rent Party é uma partida longa. Um para cada noite. Como começar e fatos datados.
 
 Nesta página
 Vindo de um Jackbox Party Pack para o Rent Party
@@ -1808,7 +1877,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/ludo-king/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/ludo-king/)
 
-O Ludo King é uma corrida de dez minutos com anúncios; o Rent Party ocupa uma noite maior entre escrituras. Veja como ensinar a família, começar e conferir os fatos datados sobre ambos.
+O Ludo King é uma corrida de dez minutos com anúncios; o Rent Party, uma noite maior de escrituras. Como ensinar a família, começar e fatos datados dos dois.
 
 Nesta página
 Vindo do Ludo King para o Rent Party
@@ -1852,7 +1921,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/quadropoly/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/quadropoly/)
 
-O Quadropoly é voltado para partidas individuais com oito níveis de IA. Veja o que os personagens CPU do Rent Party oferecem, como chamar amigos e os fatos datados sobre os dois jogos.
+O Quadropoly gira em torno de jogar solo com oito níveis de IA. O que os personagens CPU do Rent Party oferecem, como chamar amigos e fatos datados dos dois.
 
 Nesta página
 Vindo do Quadropoly para o Rent Party
@@ -1900,7 +1969,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/rento/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/rento/)
 
-Nenhum dado do Rento é transferido, e você não precisa disso para jogar. Veja como reunir sua turma em uma mesa do Rent Party no navegador e confira os fatos datados sobre os dois jogos.
+Nada é transferido do Rento, e nem precisa. Como levar sua turma do Rento a uma mesa do Rent Party no navegador, com fatos datados dos dois jogos.
 
 Nesta página
 Vindo do Rento para o Rent Party
@@ -1946,7 +2015,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/richup-io/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/richup-io/)
 
-Ambos abrem no navegador, então basta um link para experimentar o Rent Party. Veja o que fica no Richup.io, como criar uma sala para amigos e os fatos datados sobre os dois jogos.
+Os dois abrem no navegador, então sair do Richup.io leva um link. O que fica para trás, como criar uma sala para amigos e fatos datados dos dois.
 
 Nesta página
 Vindo do Richup.io para o Rent Party
@@ -2040,7 +2109,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/compare/tabletop-simulator/](https://rentparty-docs.aoneahsan.com/pt-BR/compare/tabletop-simulator/)
 
-Tabletop Simulator é um ambiente de criação livre para PC comprado por cada jogador. Rent Party abre no navegador com as regras integradas. Veja o que muda, como começar e os fatos datados.
+Tabletop Simulator é um sandbox para PC que cada jogador compra. Rent Party abre no navegador, com regras integradas. O que muda, como começar e fatos datados.
 
 Nesta página
 Vindo do Tabletop Simulator para o Rent Party
@@ -2132,7 +2201,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/white-label/](https://rentparty-docs.aoneahsan.com/pt-BR/white-label/)
 
-Ofereça o Rent Party com seu nome, logotipo e domínio, hospedado pela equipe do jogo, ou compre todo o código-fonte. Veja o que a licença cobre e como ela difere da compra integral.
+Ofereça o Rent Party com seu nome, logotipo e domínio, hospedado por nós, ou compre o código-fonte. O que a licença cobre e como difere da compra integral.
 
 Nesta página
 Rent Party com marca própria
@@ -2165,6 +2234,7 @@ Sim. Uma regra da casa exclusiva, um tabuleiro para sua cidade ou um recurso que
 A licença em linguagem simples é a versão resumida. Os Termos de Serviço contêm o acordo completo.
 
 Atualizações e renovações explica o que acontece depois do período de atualizações incluído.
+
 Editar esta página
 Última atualização em 13 de nov. de 2026
 
@@ -2197,6 +2267,7 @@ Seu nome, logotipo e cores aparecem no lugar dos elementos do Rent Party, e seu 
 A licença não inclui o código-fonte; apenas uma compra integral inclui. Serviços pagos que você escolher adicionar e seu domínio são despesas suas.
 
 Atualizações e renovações explica os seis meses incluídos em qualquer uma das compras e o que vem depois deles.
+
 Editar esta página
 Última atualização em 13 de nov. de 2026
 
@@ -2233,6 +2304,7 @@ Assim que seu domínio estiver respondendo e a marca tiver sido aplicada, public
 ### E se eu quiser mudanças durante a configuração?​
 
 Alterações feitas apenas para você são trabalho personalizado, com orçamento separado. Envie a solicitação pela página de trabalho personalizado e responderemos por e-mail.
+
 Editar esta página
 Última atualização em 13 de nov. de 2026
 
@@ -2261,6 +2333,7 @@ Escolha uma opção na página de atualizações e informe sua chave de licença
 ### Quando a renovação começa?​
 
 Na data que vier depois: hoje ou o fim do seu período atual de atualizações. Renovar antecipadamente nunca reduz o tempo que você já tem.
+
 Editar esta página
 Última atualização em 13 de nov. de 2026
 
@@ -2330,6 +2403,7 @@ Sua instalação inclui a chave de licença, que qualquer pessoa pode verificar.
 ### Onde estão os termos de pagamento?​
 
 Licenças, renovações e compras integrais são pagas por transferência Wise. Emitimos a licença após confirmar o recebimento. Os termos completos estão nos Termos de Serviço e na Política de Privacidade.
+
 Editar esta página
 Última atualização em 13 de nov. de 2026
 
@@ -2337,7 +2411,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/developers/](https://rentparty-docs.aoneahsan.com/pt-BR/developers/)
 
-Três maneiras de usar seus registros do Rent Party em outro lugar — um script com chave de acesso, um assistente de IA por MCP ou seu servidor por webhooks — e o que nenhuma delas pode fazer.
+Três formas de levar seus dados do Rent Party: um script com chave de acesso, um assistente de IA por MCP ou seu servidor por webhooks, e o que nenhuma faz.
 
 Nesta página
 Rent Party para desenvolvedores
@@ -2378,6 +2452,7 @@ Ativar a verificação em duas etapas também protege esses acessos: para mostra
 ### O que mudou recentemente?​
 
 Todas as alterações da API, do servidor MCP e dos webhooks aparecem no histórico de alterações para desenvolvedores.
+
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2385,7 +2460,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/developers/authentication/](https://rentparty-docs.aoneahsan.com/pt-BR/developers/authentication/)
 
-Como seu código comprova que pode ler seus registros do Rent Party: chaves de acesso e seus escopos, a regra de dez minutos para ver uma chave de novo, datas de término, OAuth para aplicativos, limites de solicitações e o formato dos erros.
+Como seu código prova que pode ler seus registros do Rent Party: chaves de acesso e escopos, a regra dos 10 minutos, datas de término, OAuth, limites e erros.
 
 Nesta página
 Chaves de acesso e login para aplicativos
@@ -2484,6 +2559,7 @@ Trate code no seu programa. message é para pessoas e pode mudar. Vai nos escrev
 StatusGeralmente significa401Chave ausente, incorreta, removida ou vencida403A chave não tem um escopo necessário (details informa qual) ou é preciso entrar novamente404Não existe um registro com esse identificador nos seus dados, inclusive quando ele pertence a outra pessoa429Limite de solicitações atingido. Veja Retry-After
 
 A lista completa de códigos está no arquivo OpenAPI.
+
 Editar esta página
 Última atualização em 11 de dez. de 2026
 
@@ -2491,7 +2567,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/developers/api/](https://rentparty-docs.aoneahsan.com/pt-BR/developers/api/)
 
-A API REST do Rent Party: endereço base, dados disponíveis, paginação por cursor com 20 linhas por padrão e 50 no máximo, e o arquivo OpenAPI que descreve todas as rotas e campos.
+A API REST do Rent Party: endereço base, o que ela lê, paginação por cursor (20 linhas por padrão, 50 no máximo) e o arquivo OpenAPI de cada rota e campo.
 
 Nesta página
 API do Rent Party
@@ -2548,6 +2624,7 @@ Um cursor é um marcador de posição, não um número de página. Se uma partid
 ### E os limites e erros?​
 
 São iguais em todas as rotas e estão na página Chaves de acesso.
+
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2555,7 +2632,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/developers/mcp/](https://rentparty-docs.aoneahsan.com/pt-BR/developers/mcp/)
 
-Conecte Claude, ChatGPT, Claude Code ou Cursor aos seus registros do Rent Party pelo servidor MCP. Veja o endereço, as permissões da página de consentimento, a confirmação para remover uma partida salva e como desconectar.
+Conecte Claude, ChatGPT, Claude Code ou Cursor aos seus dados do Rent Party por MCP: o endereço, o consentimento, confirmar uma remoção e desconectar.
 
 Nesta página
 Conectar um assistente de IA (MCP)
@@ -2652,7 +2729,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/developers/webhooks/](https://rentparty-docs.aoneahsan.com/pt-BR/developers/webhooks/)
 
-Os webhooks do Rent Party avisam seu servidor quando uma partida termina, uma conquista é obtida ou uma partida salva é criada ou removida. Assinados conforme Standard Webhooks, com novas tentativas por pouco mais de um dia e exemplos de verificação em Node, Python e PHP.
+Os webhooks do Rent Party avisam seu servidor do fim de partidas, conquistas e partidas salvas: assinaturas Standard Webhooks e checagem em Node, Python e PHP.
 
 Nesta página
 Webhooks
@@ -2773,7 +2850,7 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/developers/two-step-sign-in/](https://rentparty-docs.aoneahsan.com/pt-BR/developers/two-step-sign-in/)
 
-Ative a verificação em duas etapas na conta Rent Party usando um aplicativo autenticador, guarde os códigos de recuperação, decida se quer confiar no navegador por sete dias e saiba o que fazer se perder o celular.
+Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 7 dias e o que fazer se perder o celular.
 
 Nesta página
 Verificação em duas etapas
@@ -2822,6 +2899,7 @@ Escreva para nós pela página de Ajuda. Antes de desativar a verificação em d
 ### Administradores precisam usar a verificação?​
 
 Sim. Ninguém acessa as telas de administração do Rent Party sem informar um código na sessão atual. Um navegador confiável não substitui essa exigência.
+
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -3398,7 +3476,7 @@ Ler mais
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-life-and-ten-languages/)
 
-Novidades na documentação do Rent Party desde outubro. Onze personagens CPU, todos os lances à vista, opções para silenciar, o som da sua vez, bloqueio de ofertas e Fora de troca, dez idiomas e páginas novas, de Aprender a jogar a Desenvolvedores.
+Novo na documentação do Rent Party desde outubro: onze personagens CPU, lances à vista, silenciar, som da sua vez, Fora de troca, dez idiomas e páginas novas.
 
 Onze adversários, leilões mais justos e dez idiomas
 11 de dezembro de 2026
@@ -3426,7 +3504,7 @@ Agora, todas as páginas estão em dez idiomas. Escolha o seu no menu de idiomas
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-records-coins-and-community/](https://rentparty-docs.aoneahsan.com/pt-BR/blog/table-records-coins-and-community/)
 
-Cinco páginas novas na documentação do Rent Party sobre registros de mesa, Online agora e partidas, reputação e sequências, moedas e o feed da comunidade, além da regra de dois minutos sem conexão em partidas ao vivo.
+Cinco páginas novas: registros de mesa, Online agora e partidas, reputação e sequências, moedas e o feed da comunidade, e a regra dos 2 minutos sem conexão.
 
 Registros de mesa, moedas, Online agora e Comunidade
 26 de outubro de 2026

@@ -6,51 +6,52 @@
 
 - [Начало игры в Rent Party](https://rentparty-docs.aoneahsan.com/ru/): Что такое Rent Party, три способа играть и как начать первую игру с аккаунтом или без него.
 - [Подсказки по страницам и знакомство с игрой](https://rentparty-docs.aoneahsan.com/ru/tours-and-walkthrough/): Два способа освоить Rent Party: подсказки по текущей странице из кнопки в шапке и «Как работает Rent Party» — шесть экранов одного игрового вечера.
-- [Как играть](https://rentparty-docs.aoneahsan.com/ru/learn-the-game/): Раздел Rent Party «Как играть»: настоящий экран партии с демонстрационным столом, подсказки по каждому элементу за 16 шагов, затем тренировочная партия против компьютерного соперника.
-- [Игра онлайн](https://rentparty-docs.aoneahsan.com/ru/online-play/): Как играть в Rent Party онлайн. Живые и многодневные комнаты, приглашения и коды, таймеры и пропуски хода, правило двух минут без связи, закрытые ставки, голосование, завершение по соглашению, зрители, чат, голос за столом и его выключение, звук вашего хода, сделки в чужой ход и рейтинговые игры.
-- [Кто сейчас онлайн и поиск соперника](https://rentparty-docs.aoneahsan.com/ru/online-now/): Кто сейчас в Rent Party, как скрыться из списка, вызвать друга на дружескую игру или игру с монетами, пригласить человека в комнату и найти соперника с похожим уровнем репутации.
+- [Как играть](https://rentparty-docs.aoneahsan.com/ru/learn-the-game/): «Как играть» в Rent Party: настоящий экран партии на демонстрационном столе, подсказки по каждому элементу за 16 шагов и тренировочная партия с компьютером.
+- [Игра онлайн](https://rentparty-docs.aoneahsan.com/ru/online-play/): Rent Party онлайн: живые и многодневные комнаты, приглашения и коды, таймеры и пропуски хода, правило двух минут без связи, чат, голос и рейтинговые игры.
+- [Кто сейчас онлайн и поиск соперника](https://rentparty-docs.aoneahsan.com/ru/online-now/): Кто сейчас в Rent Party, как скрыться, вызвать друга на дружескую игру или игру на монеты, приглашения в комнату и соперники с похожей репутацией.
 - [Репутация и серии](https://rentparty-docs.aoneahsan.com/ru/reputation/): Как работает репутация Rent Party: что учитывает оценка, десять уровней, отметка «Новичок», ежедневная серия и значки за 7 и 30 дней подряд.
-- [Записи настольных партий](https://rentparty-docs.aoneahsan.com/ru/table-records/): Как сохранить настоящую настольную игру Rent Party между вечерами: записывать собственность, баксы и содержимое коробки, читать журнал правок, делиться записью с друзьями и переносить игру онлайн.
+- [Записи настольных партий](https://rentparty-docs.aoneahsan.com/ru/table-records/): Партия на настоящем поле между вечерами: записывайте собственность, баксы и коробку, читайте журнал правок, делитесь записью и продолжайте онлайн с друзьями.
 - [Повторы](https://rentparty-docs.aoneahsan.com/ru/replays/): У каждой завершённой игры Rent Party есть повтор. Где его открыть, что в нём видно, как им управлять и сколько хранится онлайн-повтор.
+- [Как делиться партиями?](https://rentparty-docs.aoneahsan.com/ru/sharing-a-game/): Что видно в партии Rent Party, которой поделились, чьи имена показаны, как выключить «Делиться моими партиями» и сколько хранятся график и повтор.
 - [Монеты: наборы, столы и переводы](https://rentparty-docs.aoneahsan.com/ru/coins/): Откуда берутся монеты Rent Party, наборы на сайте, столы на монеты и распределение взносов, вызовы на монеты и перевод монет другому игроку.
 - [Поля городов](https://rentparty-docs.aoneahsan.com/ru/city-boards/): Перенесите свой стол в другой город. Улицы и карты получат местные названия, а правила останутся прежними. Монеты покупают оформление, а не удачу.
-- [Ваш аккаунт](https://rentparty-docs.aoneahsan.com/ru/account/): Вход в Rent Party через Google, выбор имени и фишки, профиль и таблица лидеров, входящие сообщения и уведомления, загрузка данных, блокировка и жалобы, удаление аккаунта.
-- [Сообщество](https://rentparty-docs.aoneahsan.com/ru/community/): Лента сообщества Rent Party. Как написать запись, выбрать читателей, поставить отметку «Нравится», комментировать, пожаловаться, заблокировать человека и почему публикация может не пройти.
-- [Планы и цены](https://rentparty-docs.aoneahsan.com/ru/plans-and-pricing/): В Rent Party можно играть бесплатно от начала до конца. Что дают планы Pro и Family, как купить план, когда он начинается и заканчивается и как приглашения друзей приносят Pro.
-- [Возможности ИИ и голос](https://rentparty-docs.aoneahsan.com/ru/ai-features/): Помощник Rent Party, обзоры партий, разбор сделок, реплики за столом и голосовые записи: где их найти, какие данные они отправляют, уровни ИИ и лимиты, как выключить голоса компьютерных соперников и что происходит, когда ИИ временно недоступен.
+- [Ваш аккаунт](https://rentparty-docs.aoneahsan.com/ru/account/): Вход через Google, ваше имя, фишка и профиль в Rent Party, таблица лидеров, уведомления, ваши данные, блокировка, жалобы и удаление аккаунта.
+- [Сообщество](https://rentparty-docs.aoneahsan.com/ru/community/): Лента сообщества Rent Party: как написать запись и выбрать читателей, отметки и комментарии, жалобы и блокировка, и почему запись может не пройти.
+- [Планы и цены](https://rentparty-docs.aoneahsan.com/ru/plans-and-pricing/): Rent Party бесплатна от начала до конца. Что дают Pro и Family, как купить план, когда он начинается и заканчивается и как приглашения друзей приносят Pro.
+- [Возможности ИИ и голос](https://rentparty-docs.aoneahsan.com/ru/ai-features/): Помощник, обзоры партий, разбор сделок, реплики за столом и голосовые записи в Rent Party: где их найти, что отправляют, уровни ИИ, лимиты и голоса соперников.
 - [Пора обновить игру](https://rentparty-docs.aoneahsan.com/ru/new-versions/): Обновите Rent Party сейчас или при следующем открытии. Ваши игры сохранены: вы продолжите с того же места.
-- [Помощь и вопросы](https://rentparty-docs.aoneahsan.com/ru/help/): Ответы о входе, хранении игр, смене устройства, паузе, покупке плана, уведомлениях о ходе, удалении аккаунта и жалобах, а также способах связаться с командой Rent Party.
+- [Помощь и вопросы](https://rentparty-docs.aoneahsan.com/ru/help/): Справка Rent Party: вход, сохранённые игры, смена устройства, пауза, планы, уведомления о ходе, удаление аккаунта, жалобы и связь с командой.
 - [Конфиденциальность и условия](https://rentparty-docs.aoneahsan.com/ru/privacy-and-terms/): Кратко о политике конфиденциальности Rent Party, условиях, разрешениях и удалении аккаунта, со ссылками на действующие страницы игры.
 - [Кто создал Rent Party?](https://rentparty-docs.aoneahsan.com/ru/about-developer/): Ahsan Mahmood и команда Zaions создали Rent Party для вечеров с семьёй и друзьями.
 - [Получить Rent Party](https://rentparty-docs.aoneahsan.com/ru/apps/): Все выпущенные версии Rent Party — игра в браузере, Android-приложение в Google Play и эта справка.
 
 ## Правила игры
 
-- [Правила игры в Rent Party](https://rentparty-docs.aoneahsan.com/ru/how-to-play/): Знакомые правила сделок с собственностью, за которыми следит игра: аукционы, аренда, строительство, залог, тюрьма, банкротство, домашние правила, компьютерные соперники и пауза между игровыми вечерами.
+- [Правила игры в Rent Party](https://rentparty-docs.aoneahsan.com/ru/how-to-play/): Знакомые правила сделок с собственностью, за которыми следит игра: аукционы, аренда, дома, залог, тюрьма, банкротство, домашние правила и многодневная пауза.
 - [Правила](https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/): Как проходит партия в Rent Party — ходы, покупки, аукционы, аренда, тюрьма, две колоды карт, строительство, сделки, залог, банкротство и победа.
 - [Домашние правила](https://rentparty-docs.aoneahsan.com/ru/how-to-play/house-rules/): Четыре готовых набора и все домашние правила перед игрой Rent Party: от копилки на Городской площади до закрытых ставок и быстрой раздачи.
-- [Пауза в игре](https://rentparty-docs.aoneahsan.com/ru/how-to-play/pausing/): Как работает пауза в Rent Party. Локальные игры и игры против компьютера останавливаются в любое время; онлайн-игры — по согласию всего стола, сохраняя места игроков.
+- [Пауза в игре](https://rentparty-docs.aoneahsan.com/ru/how-to-play/pausing/): Пауза в Rent Party: локальные игры и игры с компьютером — в любой момент, онлайн — по согласию всего стола, а партия ждёт, сохранив все места.
 - [Компьютерные соперники](https://rentparty-docs.aoneahsan.com/ru/how-to-play/cpu-characters/): Одиннадцать компьютерных соперников Rent Party, подходящий каждому уровень, места «Случайный» и «Таинственный сосед» и тренировка без аккаунта.
-- [Названия Rent Party](https://rentparty-docs.aoneahsan.com/ru/how-to-play/names/): Что означают слова Rent Party: улицы, карточки собственности, станции, Городская площадь, Счастливый случай, Письма соседей, баксы, монеты и три вида приглашений.
+- [Названия Rent Party](https://rentparty-docs.aoneahsan.com/ru/how-to-play/names/): Словарь Rent Party: улицы, карточки собственности, станции, Городская площадь, Счастливый случай, Письма соседей, баксы, монеты и три вида приглашений.
 
 ## Переход в Rent Party
 
-- [Переход в Rent Party из другой игры](https://rentparty-docs.aoneahsan.com/ru/compare/): Чем Rent Party отличается от одиннадцати других игр, что останется в прежней игре и как собрать друзей за новым столом. У каждой цены и строки есть дата и источник.
+- [Переход в Rent Party из другой игры](https://rentparty-docs.aoneahsan.com/ru/compare/): Чем Rent Party отличается от одиннадцати других игр, что останется в прежней игре и как собрать друзей за столом. У каждой цены и строки есть дата и источник.
 - [Переход из Board Game Arena в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/board-game-arena/): В Board Game Arena сотни игр, а Rent Party предлагает одну. Когда стоит выбрать именно её, как начать многодневную игру и где проверить факты об обеих.
 - [Переход из Business Tour в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/business-tour/): В Business Tour есть редактор карт, а в Rent Party пока нет. Что вы оставите, как начать игру в браузере и где проверить сведения об обеих играх.
 - [Переход из Get Rent в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/get-rent/): Поле Get Rent — реальный мир, а поле Rent Party — общий стол с друзьями. Это разные игры. Рассказываем, что изменится и как начать, с датами проверки фактов.
-- [Переход из Jackbox Party Pack в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/jackbox-party-packs/): Наборы Jackbox — короткие раунды на общем экране, а Rent Party — одна долгая игра. Оставьте обе для разных вечеров. Как начать, с проверенными фактами об обеих играх.
+- [Переход из Jackbox Party Pack в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/jackbox-party-packs/): Наборы Jackbox — короткие раунды на общем экране, а Rent Party — одна долгая игра. Оставьте обе для разных вечеров. Как начать и датированные факты об обеих.
 - [Переход из Ludo King в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/ludo-king/): Ludo King — быстрая гонка с рекламой, а Rent Party — более длинный вечер с собственностью. Как объяснить игру семье, начать и проверить сведения об обеих играх.
-- [Переход из Quadropoly в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/quadropoly/): Quadropoly рассчитана на одиночную игру с восемью уровнями ИИ. Что предлагают компьютерные соперники Rent Party, как позвать друзей и где проверить сведения об обеих играх.
-- [Переход из Rento в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/rento/): Данные из Rento не переносятся, да это и не нужно. Как собрать свою компанию из Rento за столом Rent Party в браузере и где проверить датированные факты об обеих играх.
-- [Переход из Richup.io в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/richup-io/): Обе игры открываются в браузере, поэтому для перехода из Richup.io нужна одна ссылка. Что останется там, как открыть комнату для друзей и где проверить сведения об обеих играх.
+- [Переход из Quadropoly в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/quadropoly/): Quadropoly рассчитана на одиночную игру с 8 уровнями ИИ. Что предлагают компьютерные соперники Rent Party, как позвать друзей и датированные факты об обеих.
+- [Переход из Rento в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/rento/): Данные из Rento не переносятся, да это и не нужно. Как собрать свою компанию из Rento за столом Rent Party в браузере и датированные факты об обеих играх.
+- [Переход из Richup.io в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/richup-io/): Обе игры открываются в браузере, так что из Richup.io переходят по одной ссылке. Что останется, как открыть комнату для друзей и датированные факты об обеих.
 - [Переход из Rumble Avenue в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/rumble-avenue/): Rumble Avenue не требует аккаунта; Rent Party просит войти только для игры онлайн. Как открыть стол и где проверить сведения об обеих играх.
-- [Переход из Tabletop Simulator в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/tabletop-simulator/): Tabletop Simulator — игровая площадка для ПК, которую покупает каждый участник. Rent Party работает в браузере и сама применяет правила. Как начать и что изменится, с проверенными фактами.
+- [Переход из Tabletop Simulator в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/tabletop-simulator/): Tabletop Simulator — песочница для ПК, её покупает каждый игрок. Rent Party — в браузере, правила встроены. Что изменится, как начать и датированные факты.
 - [Переход из Tabletopia в Rent Party](https://rentparty-docs.aoneahsan.com/ru/compare/tabletopia/): В Tabletopia игроки двигают фигуры и сами следят за правилами. В Rent Party это делает игра. Что вы оставите, как начать и где проверить сведения об обеих.
 
 ## Ваш бренд и лицензия
 
-- [Rent Party под вашим брендом](https://rentparty-docs.aoneahsan.com/ru/white-label/): Запустите Rent Party под собственным именем, логотипом и доменом на хостинге команды или полностью выкупите исходный код. Что покрывает лицензия и чем она отличается от выкупа.
+- [Rent Party под вашим брендом](https://rentparty-docs.aoneahsan.com/ru/white-label/): Rent Party под вашим именем, логотипом и доменом на нашем хостинге или полный выкуп исходного кода. Что покрывает лицензия и чем отличается выкуп.
 - [Что входит в каждую платформу](https://rentparty-docs.aoneahsan.com/ru/white-label/delivered/): Что включает версия Rent Party под вашим брендом в интернете, на Android и iOS и что остаётся таким же, как в самой игре.
 - [Настройка вашей версии Rent Party](https://rentparty-docs.aoneahsan.com/ru/white-label/setup/): Что происходит от оплаты лицензии версии под вашим брендом до запуска вашей Rent Party, шаг за шагом.
 - [Обновления и продления](https://rentparty-docs.aoneahsan.com/ru/white-label/updates-and-renewals/): Какие обновления входят в лицензию Rent Party под вашим брендом или полный выкуп, что считается обновлением и как продлить срок по ключу лицензии.
@@ -59,11 +60,11 @@
 
 ## Разработчикам
 
-- [Rent Party для разработчиков](https://rentparty-docs.aoneahsan.com/ru/developers/): Три способа работать с данными Rent Party за пределами игры — через API с ключом доступа, MCP для ИИ-помощника или вебхуки для своего сервера, — и границы доступа каждого способа.
-- [Ключи доступа и вход для приложений](https://rentparty-docs.aoneahsan.com/ru/developers/authentication/): Как дать своему коду доступ к записям Rent Party — ключи доступа и их разрешения, правило десяти минут для повторного показа, даты окончания, OAuth для приложений, лимиты запросов и формат ошибок.
-- [API Rent Party](https://rentparty-docs.aoneahsan.com/ru/developers/api/): REST API Rent Party — базовый адрес, доступные данные, постраничная выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями.
-- [Подключение ИИ-помощника (MCP)](https://rentparty-docs.aoneahsan.com/ru/developers/mcp/): Как подключить Claude, ChatGPT, Claude Code или Cursor к своим записям Rent Party через сервер MCP — адрес, согласие, подтверждение удаления сохранения и отключение.
-- [Вебхуки](https://rentparty-docs.aoneahsan.com/ru/developers/webhooks/): Вебхуки Rent Party сообщают вашему серверу о завершении партии, получении значка и создании или удалении сохранения. Подпись Standard Webhooks, повторы в течение чуть более суток и примеры проверки для Node, Python и PHP.
+- [Rent Party для разработчиков](https://rentparty-docs.aoneahsan.com/ru/developers/): Три способа вынести данные Rent Party за пределы игры: скрипт с ключом доступа, ИИ-помощник через MCP или ваш сервер через вебхуки, и чего не может ни один.
+- [Ключи доступа и вход для приложений](https://rentparty-docs.aoneahsan.com/ru/developers/authentication/): Как ваш код доказывает право читать записи Rent Party: ключи доступа и разрешения, правило 10 минут, сроки действия, OAuth, лимиты запросов и ошибки.
+- [API Rent Party](https://rentparty-docs.aoneahsan.com/ru/developers/api/): REST API Rent Party: базовый адрес, что он читает, выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями.
+- [Подключение ИИ-помощника (MCP)](https://rentparty-docs.aoneahsan.com/ru/developers/mcp/): Подключите Claude, ChatGPT, Claude Code или Cursor к записям Rent Party через MCP: адрес, страница согласия, подтверждение удаления и отключение.
+- [Вебхуки](https://rentparty-docs.aoneahsan.com/ru/developers/webhooks/): Вебхуки Rent Party сообщают серверу о конце партии, новом значке, новом или удалённом сохранении: подписи Standard Webhooks, проверка на Node, Python и PHP.
 - [Двухэтапный вход](https://rentparty-docs.aoneahsan.com/ru/developers/two-step-sign-in/): Как включить двухэтапный вход в Rent Party, сохранить резервные коды, запомнить браузер на семь дней и восстановить доступ при потере телефона.
 - [Изменения для разработчиков](https://rentparty-docs.aoneahsan.com/ru/developers/changelog/): Изменения API Rent Party, сервера MCP и вебхуков, начиная с последних.
 
@@ -95,7 +96,7 @@
 
 ## Что нового в справке Rent Party
 
-- [Одиннадцать соперников, более честные аукционы и десять языков](https://rentparty-docs.aoneahsan.com/ru/blog/table-life-and-ten-languages/): Что нового в документации Rent Party с октября. Одиннадцать компьютерных соперников, все ставки на виду, выключение голосов, звук вашего хода, блокировка предложений и «Не для обмена», десять языков и новые страницы — от «Как играть» до раздела для разработчиков.
+- [Одиннадцать соперников, более честные аукционы и десять языков](https://rentparty-docs.aoneahsan.com/ru/blog/table-life-and-ten-languages/): С октября в документации Rent Party: 11 компьютерных соперников, ставки на виду, выключение голосов, звук хода, «Не для обмена», 10 языков и новые страницы.
 - [Записи настольных партий, монеты, игроки онлайн и сообщество](https://rentparty-docs.aoneahsan.com/ru/blog/table-records-coins-and-community/): Пять новых разделов о записях настольных партий, игроках онлайн, репутации, монетах и сообществе, а также правило двух минут без связи в сетевой партии.
 - [Документация Rent Party открыта](https://rentparty-docs.aoneahsan.com/ru/blog/rent-party-docs-are-here/): Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party собраны в одном месте. Поиск доступен на каждой странице.
 

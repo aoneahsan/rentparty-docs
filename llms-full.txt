@@ -67,6 +67,7 @@ When the Start a game page offers Install Rent Party, choosing Install adds it t
 - Developers, to pull your stats and results into your own code or an AI assistant.
 
 Rather learn by playing? Practice against a CPU character.
+
 Edit this page
 Last updated on Nov 28, 2026
 
@@ -74,7 +75,7 @@ Last updated on Nov 28, 2026
 
 [https://rentparty-docs.aoneahsan.com/tours-and-walkthrough/](https://rentparty-docs.aoneahsan.com/tours-and-walkthrough/)
 
-Rent Party’s two ways to learn the game: a tour of the page you’re on, from the button in the header, and How Rent Party works, six screens covering one game night.
+Rent Party’s two ways to learn: a tour of the page you’re on, from the button in the header, and How Rent Party works, six screens covering one game night.
 
 On this page
 Page tours and the walkthrough
@@ -111,8 +112,9 @@ A quick walk through the game, six screens long:
 Open it from How Rent Party works in the site footer or in your account menu. It’s also on the last step of onboarding: New to Rent Party? See how it works.
 
 Ready to play? Start a game.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
 
 ## Learn the game
 
@@ -185,6 +187,7 @@ No. Sunday night is a demo with Noor, Maya, Sam and Pip the CPU character at the
 Play a practice game takes you to set up a practice game against a CPU character, where the next roll counts.
 
 Ready when you are. Learn the game.
+
 Edit this page
 Last updated on Nov 28, 2026
 
@@ -192,7 +195,7 @@ Last updated on Nov 28, 2026
 
 [https://rentparty-docs.aoneahsan.com/online-play/](https://rentparty-docs.aoneahsan.com/online-play/)
 
-Playing Rent Party online. Live rooms and games over days, game invites and room codes, turn timers and strikes, the 2-minute offline rule, sealed bids, table votes, End by agreement, watching, chat, voice and mutes at the table, the your-turn sound, trading on anyone's turn and rated games.
+Rent Party online: live rooms or games over days, invites, room codes, turn timers and strikes, the 2-minute offline rule, chat, voice and rated games.
 
 On this page
 Online play
@@ -324,14 +327,15 @@ One winner, one result card, one tap to rematch. When the host offers a rematch,
 ### What if online play is busy?​
 
 If Rent Party says online play is full right now, your local games still work. If it says games over days are paused right now, live rooms still work.
+
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 15, 2026
 
 ## Online now and matches
 
 [https://rentparty-docs.aoneahsan.com/online-now/](https://rentparty-docs.aoneahsan.com/online-now/)
 
-Who’s on Rent Party right now, hiding yourself from the list, challenging a friend to a friendly game or a coin challenge, inviting someone to your room, and finding a match at a similar reputation level.
+Who’s on Rent Party now, hiding yourself, challenging a friend to a friendly game or a coin challenge, room invites and matches at a similar reputation level.
 
 On this page
 Online now and matches
@@ -386,8 +390,9 @@ A coin table can open at a set reputation level, and you need enough coins for i
 Start a room and share the link. Online play covers rooms and invites.
 
 For a conversation between games, Community posts give your group another place to talk about the last table.
+
 Edit this page
-Last updated on Dec 5, 2026
+Last updated on Dec 15, 2026
 
 ## Reputation and streaks
 
@@ -438,6 +443,7 @@ Your badges are on Achievements.
 Leaving games early and dropping out of them. A live game also ends for you if you’re offline too long: Online play has the 2-minute rule.
 
 Coin tables count toward your rating and reputation, like any other online game.
+
 Edit this page
 Last updated on Nov 27, 2026
 
@@ -445,7 +451,7 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/table-records/](https://rentparty-docs.aoneahsan.com/table-records/)
 
-Keeping a real-board Rent Party game between nights. Record the deeds, bucks and box, read the edit log, share the record with friends, and bring the game online as a friends’ game.
+Keep a real-board Rent Party game between nights: record deeds, bucks and the box, read the edit log, share it and bring it online as a friends’ game.
 
 On this page
 Table records
@@ -510,8 +516,9 @@ The deeds, buildings, bucks and box come online as recorded. The start screen sh
 It’s a friends’ game, and it’s unrated. No coins go in and none come out. The rest of online play works as usual, pausing and votes included.
 
 Once the game is online, the record shows Moved online and is read-only.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
 
 ## Replays
 
@@ -541,11 +548,11 @@ Drag back to the auction everyone’s still talking about.
 
 ### Who can watch an online game’s replay?​
 
-Anyone who played in it or watched it. An online replay comes from the server and carries a fair-dice line once the game’s revealed seed has been checked against the commitment it started with: Fair dice: this game’s seed matches the commitment published when it started.
+Anyone who played in it or watched it. Anyone with the link to its game page can watch it there too, while the page shows it. An online replay comes from the server and carries a fair-dice line once the game’s revealed seed has been checked against the commitment it started with: Fair dice: this game’s seed matches the commitment published when it started.
 
 ### Where is the recap of an online game?​
 
-If you played in it, it’s under How it went on the game’s results page and on its replay. That is the game recap: one short story of how it went. AI features and voice has the rest.
+If you played in it, it’s under How it went on the game’s results page and on its replay. That is the game recap: one short story of how it went. AI features and voice has the rest. It shows on the game’s page as well, while everyone who played shares. Sharing a game has the rest.
 
 ### How long is an online replay kept?​
 
@@ -562,14 +569,58 @@ Yes. A game played on one device is rebuilt on that device from its own record: 
 These replays have no Save replay and no fair-dice line. The replay is the device’s own copy, and its dice were rolled on the device.
 
 Want another one to watch back? Practice against a CPU character.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
+
+## How does sharing a game work?
+
+[https://rentparty-docs.aoneahsan.com/sharing-a-game/](https://rentparty-docs.aoneahsan.com/sharing-a-game/)
+
+What a shared Rent Party game shows, whose names appear, turning Share my games off, and how long its graph and replay stay.
+
+On this page
+How does sharing a game work?
+Every finished game can have its own page for friends who weren’t at the table.
+
+### Can I share a finished game?​
+
+Yes. Share on the results page sends a public link anyone can open without signing in. Open game page, beside it, shows what they’ll see.
+
+### What does a shared game show?​
+
+Who won, and each seat’s place and net worth. For a while, also Net worth by round and the replay. A recap shows only while everyone who played shares. Never the game’s name, table chat, coins, badges or rating changes.
+
+### Who can see my name on a shared game?​
+
+Anyone with the link, while your Share my games is on. It starts on. Switch it off and you show as your token; everyone else follows their own switch, and CPU characters always show by name.
+
+### How do I stop sharing?​
+
+Switch off Share my games on any results page, or in Settings, under Online and coins. If someone else who played still shares, the page stays open and shows you as your token; if nobody does, it closes and reads This game isn’t shared anymore. Switch it back on and the same links work.
+
+### How long do the graph and replay stay?​
+
+While the game’s moves are kept. An online game keeps them a set number of days after it ends, or longer if someone who played saved the replay. A pass-and-play or CPU game, as long as your plan keeps replays. Then the standings stay.
+
+### Can I share a pass-and-play or CPU game?​
+
+Yes, once you’re signed in. It goes to your cloud saves, and its page works from there. Names typed at that table never show on it, so everyone shows as their token, you included. Saves full? Delete one in Games or see the plans; the page can’t open until there’s room. Signed out, Share sends Rent Party’s home page.
+
+### Can search engines find a shared game?​
+
+Yes, once its link is posted publicly. Game pages are never in our sitemap.
+
+Just finished? Open your results and press Share.
+
+Edit this page
+Last updated on Dec 15, 2026
 
 ## Coins: coin packs, coin tables and sending coins
 
 [https://rentparty-docs.aoneahsan.com/coins/](https://rentparty-docs.aoneahsan.com/coins/)
 
-Where Rent Party coins come from, coin packs on the website, coin tables and how table fees settle, coin challenges with friends, and sending coins to another player.
+Where Rent Party coins come from, coin packs on the website, coin tables and how table fees settle, coin challenges and sending coins to another player.
 
 On this page
 Coins: coin packs, coin tables and sending coins
@@ -657,8 +708,9 @@ You can’t send coins to someone you’ve blocked or who blocked you, or while 
 In Settings, under Online and coins, choose Set a PIN. Use 4 to 6 digits, and don’t use your birthday. If your last sign-in isn’t recent, you sign in again first.
 
 The PIN confirms every coin transfer you send. Too many wrong tries locks it for a while, and you can still sign in again to confirm a transfer. You can change or remove it in the same place. Without a PIN, Rent Party asks you to sign in again.
+
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 15, 2026
 
 ## City boards
 
@@ -679,6 +731,7 @@ LookWhat it changesWho sees itStreet namesStreets, stations and cards get the ci
 The host picks the city for the whole online table. Everyone sees its streets and cards.
 
 Complete the set charges only for the looks still missing.
+
 Edit this page
 Last updated on Nov 27, 2026
 
@@ -686,7 +739,7 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/account/](https://rentparty-docs.aoneahsan.com/account/)
 
-Signing in to Rent Party with Google, setting up your name and token, your profile and the leaderboard, your inbox and notifications, downloading your data, blocking and reporting, and deleting your account.
+Signing in with Google, your Rent Party name, token and profile, the leaderboard, alerts, your data, blocking, reporting and deleting your account.
 
 On this page
 Your account
@@ -754,19 +807,20 @@ From Settings, or on the Delete account page. You confirm with Google, and the a
 
 - Deleted at once: your profile, cloud saves, saved replays, friends, blocks, coins, collection, daily-challenge progress and push subscriptions, voice recordings, AI allowance counts, and your access keys, connected apps, webhook addresses, recovery codes and trusted browsers. A paid plan ends with the account.
 
-- What stays: finished online games keep your seat as “Former player”. Payment records stay only as long as tax law requires, with no game data. Reports you made or received keep an anonymous id. A recap you asked for stays with its game for the rest of the table, with no link to you.
+- What stays: finished online games keep your seat as “Former player”. Payment records stay only as long as tax law requires, with no game data. Reports you made or received keep an anonymous id. A recap you asked for stays with its game for the rest of the table, with no link to you. A shared page of a finished online game stays open while someone else who played shares it, and shows your seat only as a token.
 
 Online games still running or paused count as a forfeit for you, and the rest of the table plays on. If you own a Family plan, make another member its owner first, or the Family ends with your account and its members go back to their own plans.
 
 The Delete account page lists everything that’s deleted and everything that stays.
+
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 15, 2026
 
 ## Community
 
 [https://rentparty-docs.aoneahsan.com/community/](https://rentparty-docs.aoneahsan.com/community/)
 
-Rent Party’s community feed. Writing a post, choosing who sees it, likes and comments, reporting a post or comment, blocking someone, and why a post may not go through.
+Rent Party’s community feed: writing a post, choosing who sees it, likes and comments, reporting and blocking, and why a post may not go through.
 
 On this page
 Community
@@ -809,14 +863,15 @@ Your words stay in the box with the reason under it:
 You seeWhyYou’ve posted a lot this hour.There’s an hourly limit on posts and comments. Try again a little later.That didn’t go through. Try different words.It has a word Rent Party doesn’t allow.Posting and comments are off while your chat is muted.A mute covers posts too, until the date shown.Posting is off while your account is suspended.A suspended account can’t post.That post isn’t here any more.It was deleted while you were writing.
 
 Friends, blocks and reports covers blocking and reporting everywhere else in the game.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
 
 ## Plans and pricing
 
 [https://rentparty-docs.aoneahsan.com/plans-and-pricing/](https://rentparty-docs.aoneahsan.com/plans-and-pricing/)
 
-Rent Party is free to play, start to finish. What the Pro and Family plans add, how buying a plan works, when a plan starts and ends, and how friend invites earn Pro.
+Rent Party is free to play, start to finish. What Pro and Family add, how buying a plan works, when a plan starts and ends, and how friend invites earn Pro.
 
 On this page
 Plans and pricing
@@ -903,14 +958,15 @@ Your account moves to Free, and we email you before that happens. Nothing is del
 Yes. Confirmed friend invites earn you months of Pro, up to a set number of months in any 365 days, and the Pricing page shows the current numbers. Each invite also earns coins and a badge. An invite counts once your friend has an account and their email address is confirmed. If you’re on Pro or Family already, the reward extends your plan.
 
 Start on Free, and choose Pro when you need more room. Compare plans.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
 
 ## AI features and voice
 
 [https://rentparty-docs.aoneahsan.com/ai-features/](https://rentparty-docs.aoneahsan.com/ai-features/)
 
-Rent Party’s help assistant, game recaps, trade reads, table talk and voice recordings: where each one is, what each sends, the AI levels and allowances, how to switch the CPU voices off, and what happens when AI is resting.
+Rent Party’s help assistant, game recaps, trade reads, table talk and voice recordings: where each is, what it sends, AI levels, allowances and CPU voices.
 
 On this page
 AI features and voice
@@ -1055,8 +1111,9 @@ To quiet the CPU characters, turn off CPU characters speak out loud in Settings,
 To block the microphone, switch it off for Rent Party in your phone’s or browser’s settings, and the permissions page says when the microphone is used.
 
 Got a question right now? Ask the help assistant.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
 
 ## Time for a new version
 
@@ -1085,14 +1142,19 @@ In a browser, Update loads the newer site build. On Android, the app applies a n
 ### What if the update does not start?​
 
 Check your connection and press Update again. On Android, use Open Google Play if the in-app update could not start. If the screen keeps returning, ask the Rent Party team and include the two version numbers shown on it. The developer changelog records changes to the API, MCP server and webhooks; it is separate from the game version notice.
+
+### What if the Android app can’t update itself?​
+
+Now and then an update doesn’t finish on a phone. If the app is still below the version Rent Party needs, it tries the update again each time you open it, and a notice counts down your next three openings. Update now opens Rent Party’s page on Google Play; Later puts the notice away until you next open the app. At the third, Rent Party says the new version is needed now and sends our update service one short report of how the update attempts went, with no name or account. Your games are saved.
+
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 15, 2026
 
 ## Help and FAQ
 
 [https://rentparty-docs.aoneahsan.com/help/](https://rentparty-docs.aoneahsan.com/help/)
 
-Answers about signing in, where games are saved, switching devices, paused games, buying a plan, turn alerts, deleting an account and reporting someone, plus how to reach the Rent Party team.
+Rent Party help: signing in, saved games, switching devices, paused games, plans, turn alerts, deleting an account, reporting someone and reaching the team.
 
 On this page
 Help and FAQ
@@ -1152,8 +1214,9 @@ You can say it, too. Choose Ask by voice on the Help page and tell us what you�
 Writing about a payment or an error? Paste the reference from the email or the error screen. Signed in, any reply comes to your Inbox and to your email.
 
 Spotted a mistake in these docs? Open an issue on the docs repository.
+
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 15, 2026
 
 ## Privacy and terms
 
@@ -1267,6 +1330,7 @@ See all products from Zaions · Ahsan’s projects · GitHub · LinkedIn
 ### Need a hand at the table?​
 
 Ask the Rent Party team for help.
+
 Edit this page
 Last updated on Nov 27, 2026
 
@@ -1291,7 +1355,7 @@ Start a game (opens in a new tab)
 
 [https://rentparty-docs.aoneahsan.com/how-to-play/](https://rentparty-docs.aoneahsan.com/how-to-play/)
 
-The classic property-trading rules, applied for you. Auctions, rent, building, mortgages, Jail, bankruptcy, house rules, the CPU characters, and pausing a game to finish it over days.
+Classic property-trading rules, applied for you: auctions, rent, building, mortgages, Jail, bankruptcy, house rules and pausing a game to finish it over days.
 
 ### 📄️The rules
 How a Rent Party game plays, rule by rule. Turns, buying, auctions, rent, Jail, the two card decks, building, trading, mortgages, bankruptcy and winning.
@@ -1438,8 +1502,9 @@ Nobody has to stay up till 1 a.m. to see who wins anymore. Pausing a game shows 
 Wondering which rules another game handles for you? The game-by-game guides put Rent Party beside eleven other tables.
 
 Rather learn by playing? Practice against a CPU character.
+
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 11, 2026
 
 ## House rules
 
@@ -1467,6 +1532,7 @@ If your family always piled the taxes in the middle of the board and handed the 
 ### Which rules can a rated game use?​
 
 Only Official or Tournament. A rated online game counts toward your rating when every seat is a person. Online play explains ratings.
+
 Edit this page
 Last updated on Nov 27, 2026
 
@@ -1474,7 +1540,7 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/how-to-play/pausing/](https://rentparty-docs.aoneahsan.com/how-to-play/pausing/)
 
-How pausing works in Rent Party. Local and CPU games pause any time, online games pause when the whole table agrees, and a paused game waits with every seat saved.
+How pausing works in Rent Party: local and CPU games pause any time, online games when the whole table agrees, and a paused game waits with every seat saved.
 
 On this page
 Pausing a game
@@ -1514,8 +1580,9 @@ If nobody starts a final call, the game closes, unrated, after 21 days.
 Leaving an online game counts as a forfeit, paused or not: their deeds go back to the bank and are auctioned, and the rest of the table plays on. Leave a paused game and your deeds go to auction when play resumes.
 
 If you need to step away, ask the table for a pause instead. A friend who just stops taking turns falls under the missed-turn rule.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 15, 2026
 
 ## CPU characters
 
@@ -1552,8 +1619,9 @@ PickWhat happensRandomAny character not already at your table, picked when the g
 The seat tells you who’s playing right now, such as “Mystery neighbor, as Pip this turn,” so you know whose habits you’re up against. It never wears a face that’s already on the board, so no two tokens look alike. It keeps the level you picked. In an online room, the host fills the CPU seats in the lobby, where a Random seat reads Random until the game starts.
 
 Get a round in before game night. Practice against a CPU character.
+
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 11, 2026
 
 ## Rent Party names
 
@@ -1574,7 +1642,7 @@ Rent Party wordWhat it meansstreetA deed in a color set. Houses and hotels go he
 Rent Party wordWhat it meansCPU charactersThe computer opponents, each with a name and a personality. Meet them.Random · Mystery neighborTwo picks for a CPU seat: a character drawn when the game starts, or a different one every turn. How they play.Not for tradeA deed or Jail pass its owner keeps out of every trade. Trading explains.game inviteAn invite to a game room: a link, a QR code or a 6-character room code.Family inviteAn invite to a seat on a Family plan, sent by email.friend inviteAn invite to Rent Party itself. Confirmed ones earn coins, a badge and months of Pro.
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 11, 2026
 
 ## Moving to Rent Party from another game
 
@@ -1586,7 +1654,7 @@ On this page
 Moving to Rent Party from another game
 Nothing moves. A board game keeps no records you'd need to carry over, so moving to Rent Party means getting your people to a table. Each guide below says how, and who's better off staying put.
 
-Every price and feature row was read on the other game's own pages. Last checked November 27, 2026. For the side-by-side view with both games' deeds, see Compare on the Rent Party site.
+Every price and feature row was read on the other game's own pages. Last checked December 10, 2026. For the side-by-side view with both games' deeds, see Compare on the Rent Party site.
 
 ### Which game are you coming from?​
 
@@ -1617,8 +1685,9 @@ Every price and feature row was read on the other game's own pages. Last checked
 Better you hear it from us. There's no board editor or iOS app; on an iPhone you play in the browser. Rent Party is on Google Play for Android. There are no third-party ads, but a small panel promotes our other apps on some pages.
 
 Then start where you like: Start a game.
+
 Edit this page
-Last updated on Dec 11, 2026
+Last updated on Dec 15, 2026
 
 ## Moving from Board Game Arena to Rent Party
 
@@ -1716,7 +1785,7 @@ Last updated on Dec 11, 2026
 
 [https://rentparty-docs.aoneahsan.com/compare/get-rent/](https://rentparty-docs.aoneahsan.com/compare/get-rent/)
 
-Get Rent's board is the real world and Rent Party's is one table with friends. They're different games, so here's what changes and how to start, with dated facts.
+Get Rent's board is the real world; Rent Party's is one table with friends. Different games, so here's what changes and how to start, with dated facts.
 
 On this page
 Moving from Get Rent to Rent Party
@@ -2040,7 +2109,7 @@ Last updated on Dec 11, 2026
 
 [https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator/](https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator/)
 
-Tabletop Simulator is a PC sandbox every player buys. Rent Party opens in a browser with the rules built in. What changes, how to start, and dated facts on both.
+Tabletop Simulator is a PC sandbox each player buys. Rent Party opens in a browser, rules built in. What changes, how to start, and dated facts on both.
 
 On this page
 Moving from Tabletop Simulator to Rent Party
@@ -2132,7 +2201,7 @@ Last updated on Dec 11, 2026
 
 [https://rentparty-docs.aoneahsan.com/white-label/](https://rentparty-docs.aoneahsan.com/white-label/)
 
-Run Rent Party under your own name, logo and domain, hosted by the Rent Party team, or buy its source code outright. What a license covers and how it differs from a buyout.
+Run Rent Party under your own name, logo and domain, hosted by us, or buy its source code outright. What a license covers, and how a buyout differs.
 
 On this page
 White-label Rent Party
@@ -2165,6 +2234,7 @@ Yes. A house rule of your own, a board for your city or a feature nobody else ha
 The license in plain words is the short version, and the Terms of Service are the full agreement.
 
 Updates and renewals explains what happens after the included update period.
+
 Edit this page
 Last updated on Nov 28, 2026
 
@@ -2197,6 +2267,7 @@ Your name, logo and colors appear where Rent Party's are now, and your domain re
 A license doesn't include the source code; only a buyout does. Paid services you choose to add, and your domain, are yours to pay for.
 
 Updates and renewals explains the six months included with either purchase and what follows them.
+
 Edit this page
 Last updated on Nov 28, 2026
 
@@ -2233,6 +2304,7 @@ Once your domain answers and your brand is applied, we deploy it and tell you it
 ### What if I want changes during setup?​
 
 Changes made only for you are custom work, quoted on their own. Send them from the custom work page and we'll reply by email.
+
 Edit this page
 Last updated on Nov 28, 2026
 
@@ -2261,6 +2333,7 @@ Pick a renewal plan on the updates page, then enter your license key and the ema
 ### When does a renewal start?​
 
 From whichever is later: today, or the day your current updates end. Renewing early never shortens what you already have.
+
 Edit this page
 Last updated on Nov 13, 2026
 
@@ -2330,6 +2403,7 @@ Your deployment carries its license key, and anyone can check it.
 ### Where are the terms for payments?​
 
 Licenses, renewals and buyouts are paid by Wise transfer, and a license is issued once we've confirmed the transfer. The full terms are in the Terms of Service and the Privacy Policy.
+
 Edit this page
 Last updated on Nov 28, 2026
 
@@ -2337,7 +2411,7 @@ Last updated on Nov 28, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/](https://rentparty-docs.aoneahsan.com/developers/)
 
-Three ways to take your Rent Party record somewhere else, from a script with an access key, an AI assistant through MCP, or your own server through webhooks, and what none of them can ever do.
+Three ways to take your Rent Party record elsewhere: a script with an access key, an AI assistant over MCP or your server via webhooks, and what none can do.
 
 On this page
 Rent Party for developers
@@ -2378,6 +2452,7 @@ Turning on two-step sign-in guards all of it: showing a key again or approving a
 ### What changed lately?​
 
 Every change to the API, the MCP server and webhooks goes in the developer changelog.
+
 Edit this page
 Last updated on Dec 5, 2026
 
@@ -2385,7 +2460,7 @@ Last updated on Dec 5, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/authentication/](https://rentparty-docs.aoneahsan.com/developers/authentication/)
 
-How your own code proves it may read your Rent Party records. Access keys and their scopes, the 10-minute rule for seeing one again, end dates, OAuth for apps, rate limits and the error shape.
+How your code proves it may read your Rent Party records: access keys and scopes, the 10-minute rule, end dates, OAuth, rate limits and errors.
 
 On this page
 Access keys and sign-in for apps
@@ -2484,6 +2559,7 @@ Program against code. The message is for people and may change its wording. Writ
 StatusUsually means401No key, a wrong one, or one that’s removed or expired403The key lacks a scope (details names it), or a fresh sign-in is needed404Nothing with that id in your record, and that includes anything that’s someone else’s429Rate limit reached. See Retry-After
 
 The full list of codes is in the OpenAPI file.
+
 Edit this page
 Last updated on Dec 11, 2026
 
@@ -2491,7 +2567,7 @@ Last updated on Dec 11, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/api/](https://rentparty-docs.aoneahsan.com/developers/api/)
 
-The Rent Party REST API. Its base address, what it reads, cursor pagination at 20 rows by default and 50 at most, and the OpenAPI file that describes every route and field.
+The Rent Party REST API: its base address, what it reads, cursor pagination (20 rows by default, 50 at most) and the OpenAPI file for every route and field.
 
 On this page
 The Rent Party API
@@ -2548,6 +2624,7 @@ A cursor is a bookmark, not a page number. Finish a game while your script is ha
 ### What about limits and errors?​
 
 They’re the same on every route, and they live on the Access keys page.
+
 Edit this page
 Last updated on Dec 5, 2026
 
@@ -2555,7 +2632,7 @@ Last updated on Dec 5, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/mcp/](https://rentparty-docs.aoneahsan.com/developers/mcp/)
 
-Connect Claude, ChatGPT, Claude Code or Cursor to your Rent Party records through the MCP server. The address, what the consent page asks, how removing a saved game is confirmed, and how to disconnect.
+Connect Claude, ChatGPT, Claude Code or Cursor to your Rent Party records over MCP: the address, the consent page, confirming a removal and disconnecting.
 
 On this page
 Connect an AI assistant (MCP)
@@ -2652,7 +2729,7 @@ Last updated on Dec 5, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/webhooks/](https://rentparty-docs.aoneahsan.com/developers/webhooks/)
 
-Rent Party webhooks tell your own server when a game finishes, a badge is earned or a saved game comes and goes. Signed with Standard Webhooks, retried for just over a day, with checking code for Node, Python and PHP.
+Rent Party webhooks call your server when a game ends, a badge is earned or a save comes or goes: Standard Webhooks signatures, Node, Python and PHP checks.
 
 On this page
 Webhooks
@@ -2773,7 +2850,7 @@ Last updated on Dec 11, 2026
 
 [https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in/](https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in/)
 
-Turn on two-step sign-in for your Rent Party account with an authenticator app, keep your recovery codes safe, choose whether to trust a browser for 7 days, and what to do if you lose your phone.
+Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 7 days, and what to do if you lose your phone.
 
 On this page
 Two-step sign-in
@@ -2822,6 +2899,7 @@ Write to us from Help. Before switching two-step off on an account, the team che
 ### Do admins have to use it?​
 
 Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a trusted browser doesn’t count there.
+
 Edit this page
 Last updated on Dec 5, 2026
 
@@ -3398,7 +3476,7 @@ Read more
 
 [https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/)
 
-What’s new in the Rent Party docs since October. Eleven CPU characters, every bid on show, mutes, the your-turn sound, trade blocks and Not for trade, ten languages, and new pages from Learn the game to Developers.
+New in the Rent Party docs since October: eleven CPU characters, every bid on show, mutes, the your-turn sound, Not for trade, ten languages and new pages.
 
 Eleven rivals, fairer auctions and ten languages
 December 11, 2026
@@ -3426,7 +3504,7 @@ Every page now reads in ten languages. Pick yours from the language menu at the 
 
 [https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/](https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/)
 
-Five new pages in the Rent Party docs, for table records, Online now and matches, reputation and streaks, coins and the community feed, plus the 2-minute offline rule for live games.
+Five new Rent Party docs pages: table records, Online now and matches, reputation and streaks, coins and the community feed, plus the 2-minute offline rule.
 
 Table records, coins, Online now and Community
 October 26, 2026
