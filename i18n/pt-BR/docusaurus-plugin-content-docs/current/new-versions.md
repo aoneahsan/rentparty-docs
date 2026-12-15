@@ -5,7 +5,7 @@ description: "Atualize agora. Se deixar para depois, o Rent Party vai pedir na p
 sidebar_position: 5.8
 topics: [basics]
 last_update:
-  date: 2026-11-28
+  date: 2026-12-15
 ---
 
 O Rent Party guarda sua mesa sem terminar enquanto o próprio jogo muda. Uma versão nova pode atualizar o jogo no navegador ou o aplicativo Android, e o aviso diz qual versão está pronta e por que a equipe a publicou.
@@ -27,3 +27,7 @@ No navegador, **Atualizar agora** carrega a versão mais nova do site. No Androi
 ## E se a atualização não começar? {#store}
 
 Confira sua conexão e toque em **Atualizar agora** de novo. No Android, use **Abrir o Google Play** se a atualização dentro do aplicativo não conseguir começar. Se a tela continuar voltando, [fale com a equipe Rent Party](./help.md) e informe os dois números de versão que aparecem nela. O [histórico de alterações para desenvolvedores](./developers/changelog.md) registra as mudanças na API, no servidor MCP e nos webhooks, e é separado do aviso de versão do jogo.
+
+## E se o aplicativo Android não conseguir se atualizar sozinho? {#stuck}
+
+De vez em quando, uma atualização não termina em um celular. Se o aplicativo continuar abaixo da versão de que o Rent Party precisa, ele tenta a atualização de novo sempre que você o abre, e um aviso faz a contagem regressiva das próximas três vezes que você o abrir. **Atualizar agora** abre a página do Rent Party no Google Play; **Depois** esconde o aviso até a próxima vez que você abrir o aplicativo. Na terceira vez, o Rent Party avisa que a nova versão já é necessária e envia ao nosso serviço de atualização um relatório curto sobre como foram as tentativas de atualização, sem nome nem conta. Suas partidas estão salvas.

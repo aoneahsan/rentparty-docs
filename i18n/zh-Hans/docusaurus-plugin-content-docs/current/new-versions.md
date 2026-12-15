@@ -5,7 +5,7 @@ description: "现在更新，或者下次打开 Rent Party 时再按提示更新
 sidebar_position: 5.8
 topics: [basics]
 last_update:
-  date: 2026-11-28
+  date: 2026-12-15
 ---
 
 游戏本身更新时，Rent Party 会保留你还没打完的那一桌。新版本可能更新浏览器游戏，也可能更新 Android 应用；提示会告诉你哪个版本已经准备好，以及团队发布它的原因。
@@ -27,3 +27,7 @@ last_update:
 ## 更新没有开始怎么办？ {#store}
 
 检查网络连接，再按一次**立即更新**。在 Android 上，如果应用内更新无法开始，可以选择**打开 Google Play**。如果这个画面一直出现，请[联系 Rent Party 团队](./help.md)，并附上画面上显示的两个版本号。[开发者更新记录](./developers/changelog.md)记录 API、MCP 服务器和 Webhook 的变更，与游戏版本提示无关。
+
+## Android 应用无法自动更新怎么办？ {#stuck}
+
+有时，手机上的更新没能完成。如果应用仍低于 Rent Party 所需的版本，每次打开时它都会再次尝试更新，提示也会为你接下来的三次打开倒数。**立即更新**会打开 Rent Party 在 Google Play 上的页面；**稍后**会收起提示，直到你下次打开应用。到第三次时，Rent Party 会提示现在必须安装新版本，并向我们的更新服务发送一份简短报告，说明各次更新尝试的情况，报告不含姓名或账号。你的游戏进度已经保存。
