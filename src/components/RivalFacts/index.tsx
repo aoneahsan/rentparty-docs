@@ -116,6 +116,15 @@ function Out({ href, children }: { href: string; children: ReactNode }) {
  * The prices and the rows for one rival, with their sources and the day they were read. `hideNotStated` drops the
  * side-by-side rows their pages did not state; the guide then says once which those were.
  */
+/**
+ * The day the hub's facts were last read, in the page's language: the data file's own `lastChecked`, the oldest
+ * rival's check. The "Other games" page prints it here rather than typing it, so a refresh cannot leave it behind.
+ */
+export function HubChecked(): ReactNode {
+  const tag = useIntlTag();
+  return <time dateTime={facts.lastChecked}>{printed(tag, facts.lastChecked)}</time>;
+}
+
 export default function RivalFacts({
   slug,
   hideNotStated = false,
