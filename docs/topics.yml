@@ -1,44 +1,156 @@
+# Every topic a page or a post may have, by its key, with the words for it in each language: the chips on /sitemap and
+# the categories in the feeds. A page names its topics in its front matter, a post in blog/topics.yml.
 basics:
-  label: Basics
-  permalink: /basics
-  description: Where to start with Rent Party.
+  en: Basics
+  zh-Hans: 入门
+  hi: शुरुआत
+  es: Primeros pasos
+  ar: الأساسيات
+  fr: Premiers pas
+  pt-BR: Primeiros passos
+  ru: С чего начать
+  ja: はじめに
+  ur: ابتدائی باتیں
 rules:
-  label: Rules
-  permalink: /rules
-  description: How Rent Party plays, rule by rule.
+  en: Rules
+  zh-Hans: 规则
+  hi: नियम
+  es: Reglas
+  ar: القواعد
+  fr: Règles
+  pt-BR: Regras
+  ru: Правила
+  ja: ルール
+  ur: قواعد
 online:
-  label: Online play
-  permalink: /online
-  description: Playing Rent Party with friends online.
+  en: Online play
+  zh-Hans: 在线游戏
+  hi: ऑनलाइन खेल
+  es: Juego en línea
+  ar: اللعب عبر الإنترنت
+  fr: Jeu en ligne
+  pt-BR: Jogo online
+  ru: Игра онлайн
+  ja: オンライン対戦
+  ur: آن لائن کھیل
 coins:
-  label: Coins
-  permalink: /coins
-  description: Coins, coin packs, coin tables and sending coins.
+  en: Coins
+  zh-Hans: 游戏币
+  hi: सिक्के
+  es: Monedas
+  ar: العملات
+  fr: Pièces
+  pt-BR: Moedas
+  ru: Монеты
+  ja: コイン
+  ur: سکے
 community:
-  label: Community
-  permalink: /community
-  description: The community feed, likes, comments and reports.
+  en: Community
+  zh-Hans: 社区
+  hi: समुदाय
+  es: Comunidad
+  ar: المجتمع
+  fr: Communauté
+  pt-BR: Comunidade
+  ru: Сообщество
+  ja: コミュニティ
+  ur: برادری
 account:
-  label: Account
-  permalink: /account
-  description: Signing in, your profile and your settings.
+  en: Account
+  zh-Hans: 账号
+  hi: खाता
+  es: Cuenta
+  ar: الحساب
+  fr: Compte
+  pt-BR: Conta
+  ru: Аккаунт
+  ja: アカウント
+  ur: اکاؤنٹ
 plans:
-  label: Plans
-  permalink: /plans
-  description: The Free, Pro and Family plans.
+  en: Plans
+  zh-Hans: 方案
+  hi: प्लान
+  es: Planes
+  ar: الخطط
+  fr: Abonnements
+  pt-BR: Planos
+  ru: Планы
+  ja: プラン
+  ur: پلان
 help:
-  label: Help
-  permalink: /help
-  description: Answers, and ways to reach the Rent Party team.
+  en: Help
+  zh-Hans: 帮助
+  hi: मदद
+  es: Ayuda
+  ar: المساعدة
+  fr: Aide
+  pt-BR: Ajuda
+  ru: Помощь
+  ja: ヘルプ
+  ur: مدد
 legal:
-  label: Legal
-  permalink: /legal
-  description: Privacy, terms, permissions and deleting an account.
+  en: Legal
+  zh-Hans: 法律信息
+  hi: कानूनी
+  es: Información legal
+  ar: الشؤون القانونية
+  fr: Mentions légales
+  pt-BR: Informações legais
+  ru: Документы
+  ja: 規約
+  ur: قانونی
 compare:
-  label: Compare
-  permalink: /compare-tag
-  description: How Rent Party differs from other games, and how to get a table going.
+  en: Compare
+  zh-Hans: 比较
+  hi: तुलना
+  es: Comparaciones
+  ar: مقارنة
+  fr: Comparaisons
+  pt-BR: Comparações
+  ru: Сравнение
+  ja: 比較
+  ur: موازنہ
 white-label:
-  label: White-label
-  permalink: /white-label-tag
-  description: Running Rent Party under your own brand, the source buyout, updates and checking a license.
+  en: White-label
+  zh-Hans: 品牌授权
+  hi: व्हाइट-लेबल
+  es: Marca blanca
+  ar: العلامة الخاصة
+  fr: Marque blanche
+  pt-BR: Licenciamento com sua marca
+  ru: Белая марка
+  ja: ホワイトラベル
+  ur: وائٹ لیبل
+ecosystem:
+  en: More from Zaions
+  zh-Hans: Zaions 的其他产品
+  hi: Zaions के और उत्पाद
+  es: Más de Zaions
+  ar: المزيد من Zaions
+  fr: Plus de Zaions
+  pt-BR: Mais da Zaions
+  ru: Другие продукты Zaions
+  ja: Zaionsのほかのプロダクト
+  ur: Zaions کی مزید چیزیں
+zaions:
+  en: Zaions
+  zh-Hans: Zaions
+  hi: Zaions
+  es: Zaions
+  ar: Zaions
+  fr: Zaions
+  pt-BR: Zaions
+  ru: Zaions
+  ja: Zaions
+  ur: Zaions
+developer:
+  en: Developer
+  zh-Hans: 开发者
+  hi: डेवलपर
+  es: Desarrollo
+  ar: المطوّر
+  fr: Développeur
+  pt-BR: Desenvolvedor
+  ru: Разработчик
+  ja: 開発者
+  ur: ڈیولپر

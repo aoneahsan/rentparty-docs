@@ -80,7 +80,8 @@ This repository uses Yarn only. Please don't commit a `package-lock.json` or `pn
 | `docs/intro.md` | Getting started, the site's home page. |
 | `docs/how-to-play/` | The rules, house rules, pausing, the CPU characters and the names list. `_category_.json` sets the folder's label, position and index page. |
 | `docs/*.md` | Online play, Online now, reputation, table records, coins, community, your account, plans and pricing, AI features, page tours, help, and privacy and terms. |
-| `docs/topics.yml` | Every topic a page may use, with the label `/sitemap` shows for it. |
+| `docs/topics.yml` | Every topic a page or a post may have, with its word in each language: `/sitemap`'s chips and the feeds' categories. |
+| `blog/topics.yml` | What each post is about, by its file's name. |
 | `docs/MANUAL-TASKS.md` | The maintainers' checklist of publishing steps. The site's settings leave it out of the build, so it is never a page. |
 | `blog/` | What's-new posts. Every post is signed by `team` from `blog/authors.yml`. |
 | `src/css/custom.css` | The theme. |
@@ -104,7 +105,9 @@ topics: [online]
 ```
 
 - **`title` and `description` are required.** Without them a page has no useful search snippet.
-- **`topics` come from `docs/topics.yml`.** They label the page's chips on `/sitemap`, and a topic missing from the file shows as its bare key, so add a new one to the file first.
+- **`topics` come from `docs/topics.yml`.** They label the page's chips on `/sitemap`. A new one goes into the file first, with a word in all ten languages, or the build stops.
+- **A post's topics go in `blog/topics.yml`, not in the post.** One line covers every language. A post is dated by its file's last change, so a topic added to the post itself would print an update nobody made.
+- **A new page gets a line in `static/llms.txt`,** in English, with its own title and description. The other languages' files are built from the pages.
 - **Headings are the questions players ask**, in sentence case: "How does Jail work?", not "Jail mechanics". Never skip a level.
 - **Every second-level heading carries an explicit id**, like `## How does Jail work? {#jail}`, so links to it survive when the wording changes.
 - **A page whose headings are mostly questions gets FAQPage data by itself** (`plugins/faq-page.ts`): each question and the text under it, in the page's own language. There is nothing to add by hand, and the build fails a page whose data no longer matches its headings. The More from Zaions pages (`topics: [ecosystem]`) never get it, because they advertise other products. Don't copy a question and its answer onto a second page; link to it instead, or the build fails.

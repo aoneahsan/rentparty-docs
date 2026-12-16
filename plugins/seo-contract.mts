@@ -12,6 +12,9 @@
  *   language alternate, which would point search engines at `/404.html/` (F-DISC-03).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
  * - Every own link in `llms.txt` is slashed (or names a file) and exists in the output, so none answers 301 (F-DISC-07).
+ * - Every English page in `sitemap.xml` is in the English `llms.txt`, which is written by hand; the other languages'
+ *   files are built from the pages themselves (SA-RENTPARTY-013).
+ * - Every item of `feed.xml`, and of the blog's own RSS feed it is copied from, carries a category (SA-RENTPARTY-014).
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  * - No Markdown bold reaches a reader as literal `**`, in the text or the description (ISSUE-037).
  * - Every indexable page's description is 25 to 160 characters, the band outside which Bing Webmaster Tools
@@ -230,6 +233,33 @@ export function faqItems(html: string): string[] {
 }
 
 /**
+ * The pages a language's sitemap lists and its `llms.txt` leaves out (SA-RENTPARTY-013).
+ *
+ * @param params.sitemap - the sitemap's XML
+ * @param params.llms - the text of `llms.txt`
+ * @param params.skip - top-level folders that belong to other locales, which the root sitemap lists too
+ * @returns the addresses left out, in the sitemap's order
+ */
+export function pagesLlmsLacks({sitemap, llms, skip}: {sitemap: string; llms: string; skip: ReadonlySet<string>}): string[] {
+  const linked = new Set([...llms.matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)].map(([, href = '']) => href));
+  return [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map(([, loc = '']) => loc)
+    .filter((loc) => !skip.has(new URL(loc).pathname.split('/')[1] ?? '') && !linked.has(loc));
+}
+
+/**
+ * The items of an RSS feed that carry no category (SA-RENTPARTY-014).
+ *
+ * @param feed - the feed's XML
+ * @returns each such item's address
+ */
+export function itemsWithoutCategory(feed: string): string[] {
+  return [...feed.matchAll(/<item>([\s\S]*?)<\/item>/g)]
+    .filter(([, item = '']) => !/<category>\s*[^\s<]/.test(item))
+    .map(([, item = '']) => /<link>([^<]+)<\/link>/.exec(item)?.[1] ?? 'an item with no link');
+}
+
+/**
  * Checks one built page against the contract.
  *
  * @param html - the page's HTML
@@ -328,7 +358,19 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
       else if (!existsSync(servedFile(outDir, own))) problems.push(`llms.txt: ${href} has no page in the output`);
     }
   }
+  for (const name of ['feed.xml', 'blog/rss.xml']) {
+    const file = path.join(outDir, name);
+    if (!existsSync(file)) continue;
+    for (const item of itemsWithoutCategory(readFileSync(file, 'utf8'))) {
+      problems.push(`${name}: ${item} has no <category>; name its post's topics in blog/topics.yml`);
+    }
+  }
   const sitemap = path.join(outDir, 'sitemap.xml');
+  if (prefix === '' && existsSync(sitemap) && existsSync(llms)) {
+    for (const loc of pagesLlmsLacks({sitemap: readFileSync(sitemap, 'utf8'), llms: readFileSync(llms, 'utf8'), skip})) {
+      problems.push(`llms.txt: ${loc} is in the sitemap and not in static/llms.txt; add it with its own title and description`);
+    }
+  }
   if (existsSync(sitemap)) {
     for (const [, loc = ''] of readFileSync(sitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
       if (!loc.startsWith(siteUrl)) continue;
