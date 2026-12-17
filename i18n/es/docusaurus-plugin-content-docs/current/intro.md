@@ -9,7 +9,7 @@ topics: [basics]
 
 Rent Party es un juego de mesa de compraventa de propiedades para amigos y familias. Juega en línea, pasa un celular alrededor de la mesa o enfréntate a personajes CPU sin crear una cuenta. Cualquier partida puede pausarse y retomarse días después.
 
-**Consigue Rent Party:** [juega en tu navegador](https://rentparty.aoneahsan.com/play) desde un celular, una tableta o una computadora · [todas las aplicaciones](/apps)
+**Obtén Rent Party:** [juega en tu navegador](https://rentparty.aoneahsan.com/play) desde un celular, una tableta o una computadora · [todas las aplicaciones](/apps)
 
 Lanza dos dados, compra las calles libres donde caigas, intercambia para completar grupos de color y construye casas y hoteles para subir el alquiler. El juego lleva el banco. Gana quien quede en pie cuando las demás personas se hayan quedado sin fondos.
 

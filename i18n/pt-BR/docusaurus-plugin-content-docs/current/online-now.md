@@ -13,7 +13,7 @@ topics: [online]
 
 Jogadores com conta conectada que estão online: amigos primeiro, depois os demais. Quando a lista é longa, ela mostra apenas a parte inicial, sempre priorizando os amigos.
 
-Cada cartão mostra a peça da pessoa, o nome dela, que abre o perfil, e o [nível de reputação](./reputation.md). No cartão, você pode **Desafiar** ou **Adicionar amigo**.
+Cada cartão mostra o avatar da pessoa, o nome dela, que abre o perfil, e o [nível de reputação](./reputation.md). No cartão, você pode **Desafiar** ou **Adicionar amigo**.
 
 ## Como ocultar minha presença? {#hide}
 

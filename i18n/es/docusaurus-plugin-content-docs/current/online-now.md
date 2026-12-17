@@ -13,7 +13,7 @@ Necesitas iniciar sesión para usar En línea ahora.
 
 Las personas que iniciaron sesión y están conectadas: primero tus amigos y después los demás. Si la lista es larga, muestra solo la primera parte, siempre con tus amigos primero.
 
-Cada tarjeta muestra la ficha de la persona, su [nivel de reputación](./reputation.md) y su nombre, que abre su perfil. Desde una tarjeta puedes **Retar** o **Agregar amigo**.
+Cada tarjeta muestra el avatar de la persona, su [nivel de reputación](./reputation.md) y su nombre, que abre su perfil. Desde una tarjeta puedes **Retar** o **Agregar amigo**.
 
 ## ¿Cómo te ocultas? {#hide}
 

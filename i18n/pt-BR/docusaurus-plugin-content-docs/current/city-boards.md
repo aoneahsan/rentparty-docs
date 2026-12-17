@@ -18,7 +18,7 @@ Cada cidade oferece sete itens visuais: nomes de ruas, cartas de escritura, vers
 | Cartas de escritura | Suas escrituras ganham uma faixa inspirada nas placas de rua da cidade e a marca d'água de um ponto turístico. | Aparecem na sua tela |
 | Versos das cartas | Os versos mostram um ponto turístico da cidade. Apenas o verso muda. | Aparecem na sua tela |
 | Cédulas | Seu dinheiro do jogo aparece em cédulas com o código e o símbolo da moeda do país e um ponto turístico da cidade. Os valores não mudam. | Aparecem na sua tela |
-| Avatar | Sua foto recebe uma moldura da cidade e um ponto turístico no distintivo. | Todos na mesa veem |
+| Avatar | Seu avatar recebe uma moldura da cidade, com o ponto turístico dela no distintivo. | Todos na mesa veem |
 | Dados | Dados nas cores da cidade, com um ponto turístico na face um. Todos os lançamentos continuam justos. | Todos na mesa veem |
 | Peça | Sua peça no tabuleiro recebe a marca da cidade. | Todos na mesa veem |
 

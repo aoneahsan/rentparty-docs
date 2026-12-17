@@ -17,6 +17,7 @@ Alguns pontos dessa página:
 - Partidas no mesmo aparelho e contra a CPU ficam salvas apenas no seu dispositivo. A equipe não recebe essas partidas salvas.
 - Rent Party é para pessoas de 13 anos ou mais, e o conteúdo do próprio jogo é adequado para a família.
 - Gravações de voz e as palavras reconhecidas nelas são excluídas em até 24 horas ou imediatamente pela janela de gravação. Outros jogadores nunca as ouvem.
+- Uma imagem que você adiciona ao avatar passa antes por uma verificação por IA. Só pessoas com a conta conectada a veem, e você pode retirá-la quando quiser.
 - Publicações da Comunidade chegam apenas às pessoas com quem você as compartilha. Uma publicação ou comentário excluído é apagado definitivamente 30 dias depois. Em Configurações, você decide se aparece em Online agora.
 - Os recursos de IA enviam apenas o que cada um precisa e somente quando você solicita. A página de privacidade explica [o que cada recurso envia e para onde](https://rentparty.aoneahsan.com/privacy#ai-features), e [Recursos de IA e voz](./ai-features.md#what-is-sent) resume o fluxo.
 
@@ -32,7 +33,7 @@ Esses são os termos de uso do Rent Party no site rentparty.aoneahsan.com e no a
 - qual é o valor do dinheiro do jogo e das moedas e o que os convites de amigos rendem;
 - como funcionam os recursos de IA e o que cada plano inclui;
 - jogo justo, saída das partidas e turnos perdidos;
-- o que pode ser dito em nomes, salas, bate-papo e publicações da Comunidade, e como funcionam denúncias e bloqueios;
+- o que pode ser dito em nomes, salas, bate-papo e publicações da Comunidade, quais imagens você pode adicionar, e como funcionam denúncias e bloqueios;
 - o que acontece quando alguém viola essas regras;
 - quem é dono do jogo e se ele pode mudar ou ficar indisponível;
 - quem responde se algo der errado e qual legislação se aplica;

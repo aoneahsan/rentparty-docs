@@ -22,7 +22,7 @@ Toque em **Fazer um tour por esta página** no cabeçalho. No celular, o botão 
 | [Jogar online](https://rentparty.aoneahsan.com/online) | Abrir uma sala, entrar com um código e salas públicas |
 | [Loja](https://rentparty.aoneahsan.com/shop) | Peças, tabuleiros, dados e molduras comprados com moedas ganhas ao jogar |
 | [Classificação](https://rentparty.aoneahsan.com/leaderboard) | Sua posição e como funciona a pontuação |
-| [Perfil](https://rentparty.aoneahsan.com/profile) | Seu nome na mesa, itens equipados e estatísticas |
+| [Perfil](https://rentparty.aoneahsan.com/profile) | Seu nome na mesa, seu avatar, itens equipados e estatísticas |
 | [Configurações](https://rentparty.aoneahsan.com/settings) | Conta, alertas, aparência do jogo e seus dados |
 
 ## Posso pular etapas ou sair do tour? {#controls}

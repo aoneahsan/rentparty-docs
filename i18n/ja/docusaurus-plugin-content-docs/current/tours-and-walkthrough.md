@@ -22,7 +22,7 @@ Rent Partyには、ページごとのツアーと、ゲーム全体を6画面で
 | [オンラインで遊ぶ](https://rentparty.aoneahsan.com/online) | ルームの作成、コードでの参加、公開ルーム |
 | [ショップ](https://rentparty.aoneahsan.com/shop) | プレイで得たコインで買えるコマ、ボード、サイコロ、フレーム |
 | [ランキング](https://rentparty.aoneahsan.com/leaderboard) | 自分の順位とレーティングの仕組み |
-| [プロフィール](https://rentparty.aoneahsan.com/profile) | テーブルでの名前、装備中の見た目、プレイ記録 |
+| [プロフィール](https://rentparty.aoneahsan.com/profile) | テーブルでの名前、アバター、装備中の見た目、プレイ記録 |
 | [設定](https://rentparty.aoneahsan.com/settings) | アカウント、お知らせ、見た目、データ |
 
 ## 手順を飛ばしたり、途中で閉じたりできますか？ {#controls}

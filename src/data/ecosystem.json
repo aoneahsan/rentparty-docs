@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "b2a229e33460717e923f69498c2559f4f9e03923",
-  "vendored": "2026-11-27",
+  "sourceCommit": "97dfb6fbc561fd6d025642ce0100c3edf7a6f69f",
+  "vendored": "2026-12-16",
   "currentProductId": "rentparty",
   "products": [
     {
@@ -91,13 +91,13 @@
         },
         {
           "id": "capacitor-auth-manager-3",
-          "text": "Google is the only enabled provider in version 3.x.",
-          "source": "https://github.com/aoneahsan/capacitor-auth-manager/ (README, checked 2026-11-25)",
-          "checked": "2026-11-25"
+          "text": "Google is the only enabled provider in version 4.x.",
+          "source": "https://www.npmjs.com/package/capacitor-auth-manager (README of 4.0.0, published 2026-12-01, checked 2026-12-02)",
+          "checked": "2026-12-02"
         }
       ],
       "primaryLocale": null,
-      "angle": "One Google sign-in path across the screens a game might travel between",
+      "angle": "One Google sign-in for your web, Android and iOS builds",
       "logo": "/ecosystem/capacitor-auth-manager.svg"
     },
     {
@@ -111,32 +111,32 @@
       },
       "facts": [
         {
-          "text": "Build a sharper resume and get discovered.",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "clearhire-1"
+          "id": "clearhire-1",
+          "text": "Career tools, a resume builder, and employment history a named company can confirm, in one place.",
+          "source": "clearhire.aoneahsan.com (home, llms.txt)",
+          "checked": "2026-12-16"
         },
         {
+          "id": "clearhire-2",
           "text": "ATS-friendly resume builder with structured profiles",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "clearhire-2"
+          "checked": "2026-11-10"
         },
         {
+          "id": "clearhire-3",
           "text": "50+ career tools — from bullet writing to ATS checks",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "clearhire-3"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Verified-employment workflows that add trust",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "clearhire-4"
+          "id": "clearhire-4",
+          "text": "A past employer can confirm the company, the job title and the dates, and the answer shows beside that line",
+          "source": "clearhire.aoneahsan.com (home)",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "Give a job search its own clear record and a resume built from it",
+      "angle": "Have a past employer confirm the job, then put it on your resume",
       "logo": "/ecosystem/clearhire.svg"
     },
     {
@@ -198,7 +198,7 @@
         }
       ],
       "primaryLocale": null,
-      "angle": "A shop owner chooses the WooCommerce modules they need",
+      "angle": "Switch on only the WooCommerce modules your shop needs",
       "logo": "/ecosystem/empora.svg"
     },
     {
@@ -212,28 +212,28 @@
       },
       "facts": [
         {
+          "id": "habitforge-1",
           "text": "Turns consistency into a rope you can see.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "habitforge-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "habitforge-2",
           "text": "A rope that thickens with every check-in and frays where you stopped",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "habitforge-2"
+          "checked": "2026-11-10"
         },
         {
+          "id": "habitforge-3",
           "text": "Friends, challenges and a leaderboard you can leave",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "habitforge-3"
+          "checked": "2026-11-10"
         },
         {
+          "id": "habitforge-4",
           "text": "Web and Android, from one account",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "habitforge-4"
+          "checked": "2026-11-10"
         }
       ],
       "primaryLocale": null,
@@ -251,28 +251,28 @@
       },
       "facts": [
         {
+          "id": "labflow-1",
           "text": "Run your diagnostic lab end to end.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "labflow-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "labflow-2",
           "text": "Patients, orders, samples and results in one system",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "labflow-2"
+          "checked": "2026-11-10"
         },
         {
+          "id": "labflow-3",
           "text": "Validation workflow from draft to released",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "labflow-3"
+          "checked": "2026-11-10"
         },
         {
+          "id": "labflow-4",
           "text": "Billing, inventory and quality control built in",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "labflow-4"
+          "checked": "2026-11-10"
         }
       ],
       "primaryLocale": null,
@@ -290,32 +290,32 @@
       },
       "facts": [
         {
-          "text": "Track your health, your way.",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "lifewell-1"
+          "id": "lifewell-1",
+          "text": "The people and moments of your life, in one place.",
+          "source": "lifewell.aoneahsan.com (home)",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Vitals, water, meds, sleep and nutrition in one app",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "lifewell-2"
+          "id": "lifewell-2",
+          "text": "A page for each person who matters: what they told you and what they like",
+          "source": "lifewell.aoneahsan.com (home)",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Periods, fertility and baby milestones included",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "lifewell-3"
+          "id": "lifewell-3",
+          "text": "A family tree that grows across generations, and photos and notes kept with their people and days",
+          "source": "lifewell.aoneahsan.com (home)",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Works on web and Android, syncs across devices",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "lifewell-4"
+          "id": "lifewell-4",
+          "text": "The everyday, health, mind and life stages are there if you want them, on the web and Android",
+          "source": "lifewell.aoneahsan.com (home; llms.txt: \"It is not a health tracker\")",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "Keep a record of sleep, water and the rest of the daily routine",
+      "angle": "Remember what your friends told you, long after game night",
       "logo": "/ecosystem/lifewell.svg"
     },
     {
@@ -358,7 +358,7 @@
         }
       ],
       "primaryLocale": null,
-      "angle": "Inspect a cleanup list before any Linux file is removed",
+      "angle": "Make room on your Linux machine once you’ve read the whole list",
       "logo": "/ecosystem/linux-cleanup.svg"
     },
     {
@@ -370,32 +370,32 @@
       "platforms": {},
       "facts": [
         {
-          "text": "Safe-by-default macOS cleanup and maintenance.",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "macleanup-1"
+          "id": "macleanup-1",
+          "text": "A Mac cleanup in 28 numbered sections you can look at before you run one.",
+          "source": "macleanup.aoneahsan.com (home)",
+          "checked": "2026-12-16"
         },
         {
+          "id": "macleanup-2",
           "text": "The same section catalogue, for macOS",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "macleanup-2"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Refuses personal folders unconditionally",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "macleanup-3"
+          "id": "macleanup-3",
+          "text": "Sections that delete files ask first by default; some move files to the Trash and some delete for good",
+          "source": "macleanup.aoneahsan.com (home); github.com/aoneahsan/macleanup README",
+          "checked": "2026-12-16"
         },
         {
-          "text": "A real dry-run before anything is removed",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "macleanup-4"
+          "id": "macleanup-4",
+          "text": "A dry run shows what would go and deletes nothing",
+          "source": "macleanup.aoneahsan.com (home: \"0 deletions in dry-run\")",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "See the dry run while personal folders stay protected",
+      "angle": "Rehearse a Mac cleanup before you do it for real",
       "logo": "/ecosystem/macleanup.svg"
     },
     {
@@ -405,36 +405,44 @@
       "liveUrl": "https://nativeupdate.aoneahsan.com",
       "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
       "platforms": {
-        "npm": "https://www.npmjs.com/package/native-update"
+        "npm": "https://www.npmjs.com/package/native-update",
+        "pubDev": "https://pub.dev/packages/native_update",
+        "npmReactNative": "https://www.npmjs.com/package/native-update-react-native"
       },
       "facts": [
         {
+          "id": "native-update-1",
           "text": "Ship Capacitor app updates without the store wait.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "native-update-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "native-update-2",
           "text": "Live over-the-air bundle updates",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "native-update-2"
+          "checked": "2026-11-10"
         },
         {
+          "id": "native-update-3",
           "text": "In-app store-update and review prompts",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "native-update-3"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Self-hostable backend, open-source",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "native-update-4"
+          "id": "native-update-4",
+          "text": "Updates come from the hosted service or from your own server that implements the documented HTTP contract.",
+          "source": "nativeupdate-docs /backend/overview and llms.txt; the package is proprietary since 4.1.2 (LICENSE)",
+          "checked": "2026-12-11"
+        },
+        {
+          "id": "native-update-5",
+          "text": "A Flutter SDK updates images and config over the air on Android, and a React Native SDK updates the JavaScript bundle.",
+          "source": "nativeupdate-docs llms.txt; pub.dev native_update 1.2.0; npm native-update-react-native 1.2.0",
+          "checked": "2026-12-11"
         }
       ],
       "primaryLocale": null,
-      "angle": "Send a Capacitor bundle update while a store release takes its own time",
+      "angle": "Send a fix to your Capacitor app while the store takes its time",
       "logo": "/ecosystem/native-update.svg"
     },
     {
@@ -465,7 +473,7 @@
         }
       ],
       "primaryLocale": null,
-      "angle": "Set one Android app offline without taking the whole phone offline",
+      "angle": "Take a noisy app offline for game night and keep your phone online",
       "logo": "/ecosystem/netcage.svg"
     },
     {
@@ -479,28 +487,28 @@
       },
       "facts": [
         {
+          "id": "pregnancypal-1",
           "text": "A calm companion through every week.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "pregnancypal-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "pregnancypal-2",
           "text": "Week-by-week tracking with nutrition and exercise",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "pregnancypal-2"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Log vitals, symptoms, mood and appointments",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "pregnancypal-3"
+          "id": "pregnancypal-3",
+          "text": "Log blood pressure, symptoms, kicks and visits",
+          "source": "pregnancypal.aoneahsan.com (home)",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Doctor-friendly PDF export",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "pregnancypal-4"
+          "id": "pregnancypal-4",
+          "text": "A one-page doctor-visit report and PDF record on the Plus and Family plans",
+          "source": "pregnancypal.aoneahsan.com/pricing.md",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
@@ -518,32 +526,32 @@
       },
       "facts": [
         {
-          "text": "Send SMS at scale from your own Android device.",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "smsapp-1"
+          "id": "smsapp-1",
+          "text": "Send one text to many ordinary Pakistani mobile numbers from your own Android phone.",
+          "source": "smsapp.aoneahsan.com/llms.txt",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Single, batch and scheduled messages",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "smsapp-2"
+          "id": "smsapp-2",
+          "text": "Build a job from your contacts, a CSV file or typed numbers; nothing sends until you release it",
+          "source": "smsapp.aoneahsan.com/llms.txt",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Device registration and volunteer-pool management",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "smsapp-3"
+          "id": "smsapp-3",
+          "text": "The phone leaves gaps between messages, and you can pause, resume or cancel",
+          "source": "smsapp.aoneahsan.com/llms.txt",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Android-native and privacy-first",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "smsapp-4"
+          "id": "smsapp-4",
+          "text": "An Android app with a web dashboard",
+          "source": "smsapp.aoneahsan.com/llms.txt",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "Send a planned batch from the Android device you control",
+      "angle": "Send one text to a whole list of Pakistani numbers, from your own phone",
       "logo": "/ecosystem/smsapp.svg"
     },
     {
@@ -557,32 +565,32 @@
       },
       "facts": [
         {
+          "id": "strata-storage-1",
           "text": "One storage API over localStorage, IndexedDB, cookies and native.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "strata-storage-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "strata-storage-2",
           "text": "Zero dependencies, web plus iOS and Android",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "strata-storage-2"
+          "checked": "2026-11-10"
         },
         {
+          "id": "strata-storage-3",
           "text": "One interface over every storage layer",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "strata-storage-3"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Keychain and Keystore on native",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "strata-storage-4"
+          "id": "strata-storage-4",
+          "text": "The iOS Keychain and Android's encrypted preferences for secure values",
+          "source": "npm strata-storage 4.0.1 README (Keychain / EncryptedSharedPreferences)",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "Give web and native saves one storage interface",
+      "angle": "Save data one way, on the web and in native apps",
       "logo": "/ecosystem/strata-storage.svg"
     },
     {
@@ -613,7 +621,7 @@
         }
       ],
       "primaryLocale": null,
-      "angle": "Move through recorded lessons at your pace, with live recitation available",
+      "angle": "Learn Quran recitation at your own pace, or live with a teacher",
       "logo": "/ecosystem/tilawah.svg"
     },
     {
@@ -627,32 +635,32 @@
       },
       "facts": [
         {
+          "id": "trizlink-1",
           "text": "Short links, link-in-bio and click analytics.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "trizlink-1"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Branded short links with custom slugs",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "trizlink-2"
+          "id": "trizlink-2",
+          "text": "Short links with a slug you choose; change where one goes and the link stays the same",
+          "source": "trizlink.com (home)",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Link-in-bio pages and custom domains",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "trizlink-3"
+          "id": "trizlink-3",
+          "text": "Link-in-bio pages, and drafts of social posts; publishing a post isn't switched on",
+          "source": "trizlink.com (home)",
+          "checked": "2026-12-16"
         },
         {
-          "text": "50+ built-in utilities",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "trizlink-4"
+          "id": "trizlink-4",
+          "text": "A QR code on every link, and its own best-effort click count",
+          "source": "trizlink.com (home)",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "Give one short link a place to lead and a way to see its clicks",
+      "angle": "Shorten a link, then watch the clicks come in",
       "logo": "/ecosystem/trizlink.svg"
     },
     {
@@ -666,28 +674,28 @@
       },
       "facts": [
         {
+          "id": "video-controls-plus-1",
           "text": "Take complete control of any HTML5 video.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "video-controls-plus-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "video-controls-plus-2",
           "text": "Speed 0.1×–16×, A–B loop and frame-step",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "video-controls-plus-2"
+          "checked": "2026-11-10"
         },
         {
+          "id": "video-controls-plus-3",
           "text": "Audio boost to 400%, filters and color correction",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "video-controls-plus-3"
+          "checked": "2026-11-10"
         },
         {
+          "id": "video-controls-plus-4",
           "text": "Screenshots, timestamped notes and 40+ shortcuts",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "video-controls-plus-4"
+          "checked": "2026-11-10"
         }
       ],
       "primaryLocale": null,
@@ -704,21 +712,21 @@
       "facts": [
         {
           "id": "waylock-1",
-          "text": "Waylock is an Android planning layer over Google Maps for drivers and couriers.",
-          "source": "production-projects/all-projects-brand-kits/waylock/what-is-waylock.md",
-          "checked": "2026-11-25"
+          "text": "Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It is in internal testing, with no public install yet.",
+          "source": "waylock.aoneahsan.com (home, llms.txt)",
+          "checked": "2026-12-16"
         },
         {
           "id": "waylock-2",
-          "text": "A driver can hold chosen stops in place and order the rest around them.",
-          "source": "production-projects/all-projects-brand-kits/waylock/what-is-waylock.md",
-          "checked": "2026-11-25"
+          "text": "A planned control holds a chosen stop in place while the others are reordered around it.",
+          "source": "waylock.aoneahsan.com (home: \"planned stop lock\")",
+          "checked": "2026-12-16"
         },
         {
           "id": "waylock-3",
-          "text": "After a wrong turn, the chosen route stays visible beside the option to return or take a new route.",
-          "source": "production-projects/all-projects-brand-kits/waylock/what-is-waylock.md",
-          "checked": "2026-11-25"
+          "text": "After a wrong turn, the plan is for the chosen route to stay on the map beside the option to return to it or take a new one.",
+          "source": "waylock.aoneahsan.com (home: \"planned off-route view\")",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
@@ -734,32 +742,32 @@
       "platforms": {},
       "facts": [
         {
+          "id": "windowsweep-1",
           "text": "Windows cleanup CLI: dry-run first, personal files chosen row by row, zero install via npx.",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "windowsweep-1"
+          "checked": "2026-11-10"
         },
         {
+          "id": "windowsweep-2",
           "text": "Names every path before it touches one",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "windowsweep-2"
+          "checked": "2026-11-10"
         },
         {
-          "text": "30 sections, a real dry-run, and no network calls",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "windowsweep-3"
+          "id": "windowsweep-3",
+          "text": "33 numbered sections, a dry run that removes nothing, and no network calls from the cleanup itself",
+          "source": "windowsweep.aoneahsan.com (home, /privacy)",
+          "checked": "2026-12-16"
         },
         {
+          "id": "windowsweep-4",
           "text": "Runs as npx windowsweep or as a Windows desktop app",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "windowsweep-4"
+          "checked": "2026-11-10"
         }
       ],
       "primaryLocale": null,
-      "angle": "Name every Windows cleanup path before deciding what leaves",
+      "angle": "Know every path a Windows cleanup will touch before it starts",
       "logo": "/ecosystem/windowsweep.svg"
     },
     {
@@ -774,32 +782,32 @@
       },
       "facts": [
         {
-          "text": "A toolbox of developer and creator utilities, one click away.",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "ztools-1"
+          "id": "ztools-1",
+          "text": "Useful digital tools in one place.",
+          "source": "ztools.zaions.com (home)",
+          "checked": "2026-12-16"
         },
         {
+          "id": "ztools-2",
           "text": "Formatters, converters, encoders and generators in one place",
           "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "ztools-2"
+          "checked": "2026-11-10"
         },
         {
-          "text": "Everything runs in your browser — nothing is uploaded",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "ztools-3"
+          "id": "ztools-3",
+          "text": "Many tools run in your browser; others send your file or text to a server, and each tool says which",
+          "source": "ztools.zaions.com/llms.txt and /walkthrough",
+          "checked": "2026-12-16"
         },
         {
-          "text": "Searchable, dark-mode-first, works offline",
-          "source": "rules/ecosystem-products.json (2026-11-10)",
-          "checked": "2026-11-10",
-          "id": "ztools-4"
+          "id": "ztools-4",
+          "text": "On the web, on Google Play and in the Chrome Web Store",
+          "source": "ztools.zaions.com; its platforms in this row",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "Reach a browser-local utility without sending the input away",
+      "angle": "One toolbox for the small jobs, from resizing a photo to splitting a PDF",
       "logo": "/ecosystem/ztools.svg"
     }
   ]

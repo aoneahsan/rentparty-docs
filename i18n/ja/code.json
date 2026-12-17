@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "ゲームを行き来する画面で、Google ログインを一つの方法にまとめます",
+    "message": "Web、Android、iOS のどのビルドにも、Google ログインを一つだけ",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "仕事探しの記録を整理し、そこから履歴書を作れます",
+    "message": "以前の勤め先に職歴を確認してもらい、それから履歴書に載せる",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "店舗のオーナーが、必要な WooCommerce モジュールを選べます",
+    "message": "お店に必要な WooCommerce モジュールだけをオンに",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "睡眠や水分など、毎日の習慣を記録できます",
+    "message": "友達が話してくれたことを、ゲームの夜がとうに過ぎても覚えておく",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "Linux のファイルを削除する前に、対象の一覧を確認できます",
+    "message": "一覧をすべて読んでから、Linux マシンの空きを作る",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "個人フォルダーを保護しながら、実行前の結果を確認できます",
+    "message": "本番の前に、Mac の掃除をリハーサルする",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "ストアの審査を待つ間も、Capacitor のバンドル更新を届けられます",
+    "message": "ストアがゆっくりしている間に、Capacitor アプリへ修正を届ける",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "スマートフォン全体の接続を切らずに、選んだ Android アプリだけをオフラインにできます",
+    "message": "ゲームの夜は騒がしいアプリだけをオフラインに。スマートフォンはつながったまま",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "自分が管理する Android 端末から、計画した一括送信を行えます",
+    "message": "パキスタンの番号のリスト全員に、自分のスマートフォンから同じ SMS を送る",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "ウェブとネイティブの保存処理を一つのインターフェースにまとめます",
+    "message": "Web でもネイティブアプリでも、同じ書き方でデータを保存",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "録画された講義を自分のペースで進め、ライブ朗誦にも参加できます",
+    "message": "クルアーンの朗誦を、自分のペースで、または先生とライブで学ぶ",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "短いリンクの行き先を決め、クリックを確認できます",
+    "message": "リンクを短くして、クリックが入ってくるのを見守る",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Windows の整理対象を一つずつ確認してから、削除するものを決められます",
+    "message": "Windows の掃除が触れるパスを、始まる前にすべて知っておく",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "入力を外に送らずに、ブラウザーで使えるツールを開けます",
+    "message": "写真のリサイズから PDF の分割まで、小さな用事はこの道具箱一つで",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

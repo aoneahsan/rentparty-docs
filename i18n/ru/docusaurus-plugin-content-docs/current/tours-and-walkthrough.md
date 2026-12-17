@@ -22,7 +22,7 @@ topics: [help]
 | [Играть онлайн](https://rentparty.aoneahsan.com/online) | Создание комнаты, вход по коду и открытые комнаты |
 | [Магазин](https://rentparty.aoneahsan.com/shop) | Фишки, поля, кубики и рамки за заработанные монеты |
 | [Таблица лидеров](https://rentparty.aoneahsan.com/leaderboard) | Ваше место и правила рейтинга |
-| [Профиль](https://rentparty.aoneahsan.com/profile) | Имя за столом, выбранное оформление и статистика |
+| [Профиль](https://rentparty.aoneahsan.com/profile) | Имя за столом, аватар, выбранное оформление и статистика |
 | [Настройки](https://rentparty.aoneahsan.com/settings) | Аккаунт, оповещения, внешний вид игры и ваши данные |
 
 ## Можно пропустить шаги или выйти? {#controls}

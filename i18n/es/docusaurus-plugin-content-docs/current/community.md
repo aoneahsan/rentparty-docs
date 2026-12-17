@@ -1,6 +1,6 @@
 ---
 title: Comunidad
-description: "La comunidad de Rent Party: escribir una publicación, elegir quién la ve, me gusta y comentarios, reportar y bloquear, y por qué una puede no publicarse."
+description: "La comunidad de Rent Party: escribir una publicación, elegir quién la ve, me gusta y comentarios, denunciar y bloquear, y por qué una puede no publicarse."
 sidebar_position: 4.5
 topics: [community]
 ---
@@ -30,11 +30,11 @@ Elige **Me gusta** en una publicación. Con **Comentar** puedes leer los comenta
 
 Puedes eliminar tus publicaciones y comentarios. Si borras una publicación, aparece **Deshacer**.
 
-## ¿Cómo reportas una publicación o bloqueas a alguien? {#report-block}
+## ¿Cómo denuncias una publicación o bloqueas a alguien? {#report-block}
 
 Abre el menú de la publicación con el botón **Más** y elige:
 
-- **Reportar** si una publicación o un comentario incumple los [Términos](https://rentparty.aoneahsan.com/terms). Elige un motivo y añade detalles si quieres.
+- **Denunciar** si una publicación o un comentario incumple los [Términos](https://rentparty.aoneahsan.com/terms). Elige un motivo y añade detalles si quieres.
 - **Bloquear** para impedir que aparezcan aquí las publicaciones de una persona. La opción muestra su nombre.
 
 Si el equipo oculta una de tus publicaciones, verás el motivo en ella y solo tú podrás verla.
@@ -51,4 +51,4 @@ El texto queda en el cuadro y debajo aparece el motivo:
 | No puedes publicar mientras tu cuenta esté suspendida. | Una cuenta suspendida no puede publicar. |
 | Esa publicación ya no está aquí. | Se eliminó mientras escribías. |
 
-[Amigos, bloqueos y reportes](./account.md#friends-and-safety) explica cómo bloquear y reportar en otras partes del juego.
+[Amigos, bloqueos y denuncias](./account.md#friends-and-safety) explica cómo bloquear y denunciar en otras partes del juego.

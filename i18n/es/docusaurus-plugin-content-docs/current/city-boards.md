@@ -18,7 +18,7 @@ Cada ciudad tiene siete estilos: nombres de calles, tarjetas de escritura, rever
 | Tarjetas de escritura | Tus tarjetas de escritura llevan una banda como una señal de calle y un lugar emblemático de fondo. | Tú, en tu pantalla |
 | Reversos de cartas | El reverso muestra un lugar emblemático de la ciudad. Solo cambia el reverso. | Tú, en tu pantalla |
 | Billetes | Tus billetes de juego llevan el código y símbolo de la moneda del país y un lugar emblemático. Los importes no cambian. | Tú, en tu pantalla |
-| Avatar | Tu imagen lleva un marco de la ciudad y su lugar emblemático en la insignia. | Toda la mesa |
+| Avatar | Tu avatar lleva un marco de la ciudad, con su lugar emblemático en la insignia. | Toda la mesa |
 | Dados | Dados con los colores de la ciudad y su lugar emblemático en la cara del uno. Cada tirada sigue siendo justa. | Toda la mesa |
 | Ficha | Tu ficha en el tablero, marcada para esa ciudad. | Toda la mesa |
 

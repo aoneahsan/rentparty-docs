@@ -22,7 +22,7 @@ Pulsa **Recorrer esta página** en el encabezado. En el teléfono está en la ba
 | [Jugar en línea](https://rentparty.aoneahsan.com/online) | Abre una sala, Entrar con un código y las salas públicas. |
 | [Tienda](https://rentparty.aoneahsan.com/shop) | Fichas, tableros, dados y marcos que compras con las monedas ganadas jugando. |
 | [Tabla de posiciones](https://rentparty.aoneahsan.com/leaderboard) | Tu lugar y cómo funciona la puntuación. |
-| [Perfil](https://rentparty.aoneahsan.com/profile) | Tu nombre en la mesa, tus accesorios y tus estadísticas. |
+| [Perfil](https://rentparty.aoneahsan.com/profile) | Tu nombre en la mesa, tu avatar, tus accesorios y tus estadísticas. |
 | [Ajustes](https://rentparty.aoneahsan.com/settings) | Tu cuenta, alertas, apariencia del juego y datos. |
 
 ## ¿Puedo saltar pasos o salir? {#controls}

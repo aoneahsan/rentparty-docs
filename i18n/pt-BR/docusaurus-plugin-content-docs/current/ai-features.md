@@ -82,7 +82,7 @@ Escolha **Parar e conferir**; sua gravação se transforma em uma destas opçõe
 
 Nada é enviado até você tocar no botão de envio.
 
-Prefere digitar? Se o microfone estiver bloqueado ou a gravação falhar, **Digitar em vez disso** leva à versão escrita.
+Prefere digitar? Se o microfone estiver bloqueado ou a gravação falhar, **Digitar** leva à versão escrita.
 
 ## As gravações de voz são guardadas? {#voice-kept}
 
@@ -93,7 +93,7 @@ Por pouco tempo. Em **O que ouvimos**, **Excluir esta gravação** a remove imed
 Apenas o necessário para aquele recurso e somente quando você solicita. Nosso servidor faz cada pedido, não o seu dispositivo. Nenhum deles inclui seu nome, endereço de e-mail ou identificador aleatório da conta.
 
 - **Assistente de ajuda:** sua pergunta e o texto das páginas da documentação mais próximas dela.
-- **Resumo de partida:** os resultados, como posição de cada jogador, patrimônio líquido e aluguel pago e recebido. Os lugares aparecem como “Jogador 1”, “Jogador 2” ou o nome do personagem CPU, nunca o nome de exibição de uma pessoa.
+- **Resumo de partida:** os resultados, como posição de cada jogador, patrimônio líquido e aluguel pago e recebido. Os lugares aparecem como “Jogador 1”, “Jogador 2” ou o nome do personagem CPU, nunca o nome exibido de uma pessoa.
 - **Análise de troca:** os itens da troca e o dinheiro do jogo de cada lado antes e depois. Nenhum dado sobre os dados lançados ou os baralhos.
 - **Novas falas:** os nomes dos personagens e descrições curtas, além do acontecimento e do lugar em cada momento. Sem valores ou nomes de jogadores.
 - **Gravação de voz:** o áudio vai ao nosso serviço de transcrição. Depois, o texto reconhecido por ele, o texto reconhecido pelo navegador e a página da gravação vão ao nosso serviço de escrita. No site, onde as palavras aparecem enquanto você fala, o serviço de reconhecimento de fala do navegador também escuta. O aplicativo Android não usa esse serviço do navegador.
@@ -101,6 +101,8 @@ Apenas o necessário para aquele recurso e somente quando você solicita. Nosso 
 Antes da exclusão, a gravação fica como arquivo privado no nosso serviço de arquivos e e-mail. As falas lidas em voz alta usam apenas uma voz do seu dispositivo. Nada é enviado para ler uma fala; navegadores e celulares sem voz própria mostram os balões sem som.
 
 Não guardamos sua pergunta, a resposta nem uma análise de troca. O resumo permanece com a partida. A página de privacidade identifica cada serviço e explica exatamente o fluxo dos dados: [Quais dados os recursos de IA enviam e para onde?](https://rentparty.aoneahsan.com/privacy#ai-features). [Privacidade e termos](./privacy-and-terms.md#privacy) resume essa página.
+
+Uma imagem que você adiciona ao avatar também passa por uma verificação por IA. Ela recebe o quadradinho que você recortou, e mais nada sobre você. O resto está em [Posso usar uma imagem minha?](./account.md#own-picture)
 
 ## Quais são os níveis de IA? {#levels}
 
@@ -146,6 +148,7 @@ Os recursos de IA usam um crédito gratuito. Quando ele acaba, entram em pausa. 
 - o resumo espera, porque as jogadas permanecem registradas;
 - sua oferta de troca ainda pode ser enviada, sem análise;
 - gravações de voz aguardam, e você pode digitar;
+- uma imagem que você adiciona espera a verificação, e todo mundo vê sua peça até lá;
 - personagens CPU usam as falas já escritas deles.
 
 ## Como silenciar as vozes dos personagens CPU? {#settings}

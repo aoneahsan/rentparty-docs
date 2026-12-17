@@ -22,7 +22,7 @@ topics: [help]
 | [线上玩](https://rentparty.aoneahsan.com/online) | 创建房间、用代码加入、公开房间 |
 | [商店](https://rentparty.aoneahsan.com/shop) | 用玩游戏赚得的游戏币购买棋子、棋盘、骰子和边框 |
 | [排行榜](https://rentparty.aoneahsan.com/leaderboard) | 你的名次以及评分方式 |
-| [个人资料](https://rentparty.aoneahsan.com/profile) | 棋桌上的名字、已装备物品和统计数据 |
+| [个人资料](https://rentparty.aoneahsan.com/profile) | 棋桌上的名字、头像、已装备物品和统计数据 |
 | [设置](https://rentparty.aoneahsan.com/settings) | 账号、提醒、游戏外观和你的数据 |
 
 ## 可以跳过步骤或退出导览吗？ {#controls}

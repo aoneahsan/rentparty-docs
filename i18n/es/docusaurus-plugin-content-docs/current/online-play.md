@@ -124,7 +124,7 @@ Sí, cuando el anfitrión lo permite. Los espectadores entran con el enlace para
 
 ## ¿Cómo funciona el chat? {#chat}
 
-Habla con la mesa con mensajes escritos, chat rápido y reacciones. Si el chat escrito está desactivado, el chat rápido y las reacciones siguen funcionando. Elige **Reportar mensaje** en cualquier mensaje que incumpla las reglas de chat de los [Términos](https://rentparty.aoneahsan.com/terms).
+Habla con la mesa con mensajes escritos, chat rápido y reacciones. Si el chat escrito está desactivado, el chat rápido y las reacciones siguen funcionando. Elige **Denunciar mensaje** en cualquier mensaje que incumpla las reglas de chat de los [Términos](https://rentparty.aoneahsan.com/terms).
 
 Los mensajes escritos se conservan con la partida hasta que se elimine. Mientras el chat está cerrado, un contador en el botón **Chat de la partida** muestra cuántos mensajes nuevos te esperan, y el más reciente aparece con **Leer**. Quien está sentado a la mesa pero no tiene la partida abierta recibe una alerta, y una notificación push donde las alertas están activadas, para que nadie se pierda lo que se dice en la mesa.
 

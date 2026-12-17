@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "Um único caminho para entrar com Google nas diferentes telas por onde o jogo passa",
+    "message": "Um só login do Google para suas versões web, Android e iOS",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "Organize sua busca de emprego e monte um currículo a partir das informações reunidas",
+    "message": "Faça um antigo empregador confirmar o cargo e coloque isso no currículo",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "Quem administra uma loja escolhe os módulos do WooCommerce de que precisa",
+    "message": "Ligue só os módulos do WooCommerce de que sua loja precisa",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "Reúna os registros de sono, água e outras partes da rotina diária",
+    "message": "Lembre o que seus amigos contaram, muito depois da noite de jogo",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "Confira a lista de limpeza antes que qualquer arquivo do Linux seja removido",
+    "message": "Abra espaço na sua máquina Linux depois de ler a lista inteira",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "Veja a simulação enquanto as pastas pessoais continuam protegidas",
+    "message": "Ensaie a limpeza de um Mac antes de fazer de verdade",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "Envie uma atualização do pacote Capacitor enquanto a publicação na loja segue seu próprio ritmo",
+    "message": "Envie uma correção para seu app Capacitor enquanto a loja leva o tempo dela",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "Desconecte um aplicativo Android sem tirar o restante do celular da internet",
+    "message": "Deixe um app barulhento sem rede na noite de jogo e mantenha o celular online",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "Envie um lote programado pelo dispositivo Android que você controla",
+    "message": "Envie um SMS para uma lista inteira de números do Paquistão, do seu próprio celular",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "Use uma interface de armazenamento para dados salvos na web e no aplicativo nativo",
+    "message": "Salve dados de um jeito só, na web e em apps nativos",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "Avance pelas aulas gravadas no seu ritmo, com recitação ao vivo disponível",
+    "message": "Aprenda a recitar o Alcorão no seu ritmo, ou ao vivo com um professor",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "Dê a um link curto um destino e acompanhe seus cliques",
+    "message": "Encurte um link e veja os cliques chegando",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Veja todos os caminhos de limpeza do Windows antes de decidir o que remover",
+    "message": "Saiba cada caminho que uma limpeza do Windows vai tocar antes de ela começar",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "Acesse uma ferramenta local no navegador sem enviar seus dados para fora",
+    "message": "Uma caixa de ferramentas para as tarefas pequenas, de redimensionar uma foto a dividir um PDF",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

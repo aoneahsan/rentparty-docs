@@ -18,7 +18,7 @@ Every city is a set of seven looks: street names, deed cards, card backs, bankno
 | Deed cards | Your deed cards get the city's street-sign band, with its landmark as a watermark. | Shows on your screen |
 | Card backs | Card backs show the city's landmark. Only the back changes. | Shows on your screen |
 | Banknotes | Your bucks print as notes with the country's currency code and symbol and the city's landmark. The amounts don't change. | Shows on your screen |
-| Avatar | Your picture wears a city frame, with the city's landmark on its badge. | Everyone at the table sees it |
+| Avatar | Your avatar wears a city frame, with the city’s landmark on its badge. | Everyone at the table sees it |
 | Dice | Dice in the city's colors, with its landmark on the one. Every roll stays fair. | Everyone at the table sees it |
 | Token | Your token on the board, stamped for the city. | Everyone at the table sees it |
 

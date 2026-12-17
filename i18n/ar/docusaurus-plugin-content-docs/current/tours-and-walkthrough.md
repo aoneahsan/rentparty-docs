@@ -22,7 +22,7 @@ topics: [help]
 | [العب عبر الإنترنت](https://rentparty.aoneahsan.com/online) | فتح غرفة، والانضمام برمز، والغرف العامة |
 | [المتجر](https://rentparty.aoneahsan.com/shop) | القطع واللوحات والنرد والإطارات التي تشتريها بالعملات المكتسبة من اللعب |
 | [لوحة المتصدرين](https://rentparty.aoneahsan.com/leaderboard) | مركزك وكيف يعمل التصنيف |
-| [الملف الشخصي](https://rentparty.aoneahsan.com/profile) | اسمك على الطاولة ومظهرك المجهز وإحصاءاتك |
+| [الملف الشخصي](https://rentparty.aoneahsan.com/profile) | اسمك على الطاولة وصورتك الرمزية ومظهرك المجهز وإحصاءاتك |
 | [الإعدادات](https://rentparty.aoneahsan.com/settings) | حسابك والتنبيهات ومظهر اللعبة وبياناتك |
 
 ## هل يمكنني تخطي خطوات أو مغادرة الجولة؟ {#controls}

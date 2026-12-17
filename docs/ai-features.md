@@ -102,6 +102,8 @@ Until it’s deleted, a recording waits as a private file with our own email and
 
 We don’t keep your question, its answer or a trade read. A recap stays with its game. The privacy page names each service and lists exactly what goes where: [What do the AI features send, and where?](https://rentparty.aoneahsan.com/privacy#ai-features) [Privacy and terms](./privacy-and-terms.md#privacy) sums up the privacy page.
 
+A picture you add to your avatar goes through an AI check too. The check gets the small square you cropped, and nothing else about you. [Can you use a picture of your own?](./account.md#own-picture) has the rest.
+
 ## What are the AI levels? {#levels}
 
 Spark, Pulse and Surge are the three AI levels, and yours sets how much thought goes into help answers, recaps and trade reads. Spark is quick. Pulse goes deeper. Surge goes deepest.
@@ -146,6 +148,7 @@ The AI features run on a free AI credit. When it’s used up, they rest. Nothing
 - a recap waits, because the game’s moves are kept;
 - your trade offer still sends, without a read;
 - voice recordings wait, and you can type;
+- a picture you add waits for its check, and everyone else sees your token until then;
 - the CPU characters talk from their own written lines.
 
 ## How do you turn the CPU voices off? {#settings}

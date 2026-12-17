@@ -1,6 +1,6 @@
 ---
 title: Ayuda y preguntas frecuentes
-description: "Ayuda de Rent Party: inicio de sesión, guardados, cambio de dispositivo, pausas, planes, avisos de turno, borrar la cuenta, reportar y contactar al equipo."
+description: "Ayuda de Rent Party: inicio de sesión, guardados, cambio de dispositivo, pausas, planes, avisos de turno, borrar la cuenta, denunciar y contactar al equipo."
 sidebar_position: 6
 topics: [help]
 ---
@@ -41,9 +41,9 @@ Para recibir una notificación push, debes permitirla en el dispositivo y activa
 
 Desde Ajustes o la [página Eliminar cuenta](https://rentparty.aoneahsan.com/delete-account). Confirmas con Google; la cuenta se borra inmediatamente y no se puede recuperar. Te enviamos un correo al terminar. Esa página enumera los datos borrados y los que permanecen.
 
-## ¿Cómo reporto a alguien? {#report}
+## ¿Cómo denuncio a alguien? {#report}
 
-Puedes reportar un perfil, mensaje de chat o sala. Selecciona Reportar, elige un motivo y añade detalles si quieres. El reporte es privado para ambas partes: la otra persona no sabrá quién la reportó y tú no verás el resultado. También puedes bloquearla desde su perfil.
+Puedes denunciar un perfil, un mensaje de chat o una sala. Selecciona **Denunciar**, elige un motivo y añade detalles si quieres. La denuncia es privada para ambas partes: la otra persona no sabrá quién la denunció y tú no verás el resultado. También puedes bloquearla desde su perfil.
 
 ## ¿Hay una aplicación? {#app}
 

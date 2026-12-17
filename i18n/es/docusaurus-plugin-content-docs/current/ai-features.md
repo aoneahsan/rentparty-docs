@@ -93,7 +93,7 @@ No por mucho tiempo. Bajo **Lo que entendimos**, **Eliminar esta grabación** la
 Solo los que necesita, y solo cuando la usas. Nuestro servidor envía las solicitudes; tu dispositivo no las envía directamente. Por eso no incluyen tu nombre, correo ni el identificador aleatorio de tu cuenta.
 
 - **Asistente de ayuda:** tu pregunta y el texto de las guías más cercanas al tema.
-- **Resumen:** resultados como el lugar de cada asiento, el patrimonio neto y el alquiler que pagó y cobró. Los asientos se llaman «Jugador 1», «Jugador 2» o por el nombre del personaje CPU; nunca se envía un nombre de pantalla.
+- **Resumen:** resultados como el lugar de cada asiento, el patrimonio neto y el alquiler que pagó y cobró. Los asientos se llaman «Jugador 1», «Jugador 2» o por el nombre del personaje CPU; nunca se envía un nombre visible.
 - **Análisis de oferta:** lo incluido en la oferta y los billetes de ambas partes antes y después. Nada de dados ni mazos.
 - **Frases nuevas:** nombres y descripciones breves de los personajes, y qué ocurrió y en qué asiento en cada momento. Sin cantidades ni nombres de jugadores.
 - **Grabación de voz:** el audio llega a nuestro servicio de transcripción. Después, lo que este reconoció, lo que reconoció el navegador y la página donde grabaste llegan al servicio de redacción. En el sitio web, donde las palabras aparecen mientras hablas, también escucha el servicio de voz del navegador. La aplicación de Android no utiliza ese servicio.
@@ -101,6 +101,8 @@ Solo los que necesita, y solo cuando la usas. Nuestro servidor envía las solici
 Hasta que se borra, la grabación permanece como archivo privado en nuestro servicio de archivos y correo. Las frases leídas en voz alta usan una voz del dispositivo: no se envía nada para leerlas. Si no hay voz disponible, se muestran los globos sin sonido.
 
 No conservamos tu pregunta, la respuesta ni el análisis de un intercambio. El resumen permanece con la partida. La página de privacidad identifica los servicios y los datos enviados: [¿Qué datos envían las funciones de IA y adónde?](https://rentparty.aoneahsan.com/privacy#ai-features). [Privacidad y términos](./privacy-and-terms.md#privacy) resume esa página.
+
+Una imagen que añades a tu avatar también pasa por una revisión con IA. La revisión recibe el cuadrado pequeño que recortaste y nada más sobre ti. El resto está en [¿Puedes usar una imagen propia?](./account.md#own-picture)
 
 ## ¿Cuáles son los niveles de IA? {#levels}
 
@@ -146,6 +148,7 @@ Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No 
 - el resumen espera, porque se conservan los movimientos;
 - tu oferta de intercambio se envía sin análisis;
 - las grabaciones esperan, pero puedes escribir;
+- una imagen que añades espera su revisión, y los demás ven tu ficha hasta entonces;
 - los personajes CPU usan sus frases guardadas.
 
 ## ¿Cómo apagas las voces CPU? {#settings}

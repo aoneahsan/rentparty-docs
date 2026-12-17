@@ -22,7 +22,7 @@ Press **Take a tour of this page** in the header. On a phone it’s in the bar a
 | [Play online](https://rentparty.aoneahsan.com/online) | Start a room, join with a code, public rooms |
 | [Shop](https://rentparty.aoneahsan.com/shop) | Tokens, boards, dice and frames, bought with the coins you earn playing |
 | [Leaderboard](https://rentparty.aoneahsan.com/leaderboard) | Where you stand, and how ratings work |
-| [Profile](https://rentparty.aoneahsan.com/profile) | Your table name, what you have equipped, your stats |
+| [Profile](https://rentparty.aoneahsan.com/profile) | Your table name, your avatar, what you have equipped, your stats |
 | [Settings](https://rentparty.aoneahsan.com/settings) | Your account, alerts, how the game looks, and your data |
 
 ## Can I skip steps or leave the tour? {#controls}

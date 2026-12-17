@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "Una misma forma de iniciar sesión con Google en las pantallas por las que pasa tu juego",
+    "message": "Un solo inicio de sesión con Google para tus versiones web, Android e iOS",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "Dale a tu búsqueda de empleo un registro claro y un currículum construido a partir de él",
+    "message": "Haz que un empleador anterior confirme el puesto y ponlo en tu currículum",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "Quien lleva una tienda elige los módulos de WooCommerce que necesita",
+    "message": "Activa solo los módulos de WooCommerce que tu tienda necesita",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "Lleva un registro del sueño, el agua y el resto de tu rutina diaria",
+    "message": "Recuerda lo que te contaron tus amigos, mucho después de la noche de juego",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "Revisa qué se limpiará antes de borrar cualquier archivo de Linux",
+    "message": "Haz espacio en tu equipo Linux cuando hayas leído toda la lista",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "Revisa la simulación mientras tus carpetas personales siguen protegidas",
+    "message": "Ensaya la limpieza de un Mac antes de hacerla de verdad",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "Envía una actualización del paquete de Capacitor mientras la publicación en la tienda sigue su curso",
+    "message": "Envía un arreglo a tu app Capacitor mientras la tienda se toma su tiempo",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "Deja una aplicación Android sin conexión mientras el resto del teléfono sigue en línea",
+    "message": "Deja sin conexión una app ruidosa en la noche de juego y mantén tu teléfono en línea",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "Envía un lote programado desde el dispositivo Android que controlas",
+    "message": "Envía un mensaje a toda una lista de números de Pakistán, desde tu propio teléfono",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "Usa una sola interfaz de almacenamiento para las partidas guardadas en la web y en dispositivos nativos",
+    "message": "Guarda datos de una sola manera, en la web y en apps nativas",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "Avanza por las lecciones grabadas a tu ritmo, con recitación en vivo cuando la necesites",
+    "message": "Aprende a recitar el Corán a tu ritmo, o en vivo con un profesor",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "Dale a un enlace corto un destino y una forma de consultar sus clics",
+    "message": "Acorta un enlace y mira cómo llegan los clics",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Conoce cada ruta de limpieza de Windows antes de decidir qué borrar",
+    "message": "Conoce cada ruta que tocará una limpieza de Windows antes de que empiece",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "Abre una herramienta en tu navegador sin enviar lo que escribes a otro lugar",
+    "message": "Una caja de herramientas para los trabajos pequeños, desde cambiar el tamaño de una foto hasta dividir un PDF",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

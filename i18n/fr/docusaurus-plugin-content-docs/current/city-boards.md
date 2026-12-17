@@ -18,7 +18,7 @@ Chaque ville propose sept apparences : noms de rues, titres de propriété, do
 | Titres de propriété | Vos cartes portent les couleurs des rues de la ville et son monument en filigrane. | Sur votre écran |
 | Dos des cartes | Le monument de la ville figure au dos. Seul le dos change. | Sur votre écran |
 | Billets | Vos billets portent le code et le symbole de la devise du pays, ainsi que le monument de la ville. Les montants restent les mêmes. | Sur votre écran |
-| Avatar | Votre portrait prend un cadre de ville, avec son monument sur l’insigne. | Toute la table |
+| Avatar | Votre avatar prend un cadre de ville, avec son monument sur l’insigne. | Toute la table |
 | Dés | Des dés aux couleurs de la ville, avec son monument sur la face un. Chaque lancer reste équitable. | Toute la table |
 | Pion | Votre pion sur le plateau porte la marque de la ville. | Toute la table |
 

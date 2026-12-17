@@ -22,7 +22,7 @@ Touchez **Visiter cette page** dans l’en-tête. Sur téléphone, le bouton se 
 | [Jouer en ligne](https://rentparty.aoneahsan.com/online) | Ouvrir un salon, rejoindre avec un code, salons publics |
 | [Boutique](https://rentparty.aoneahsan.com/shop) | Pions, plateaux, dés et cadres achetés avec les pièces gagnées en jouant |
 | [Classement](https://rentparty.aoneahsan.com/leaderboard) | Votre place et le fonctionnement des cotes |
-| [Profil](https://rentparty.aoneahsan.com/profile) | Votre nom à la table, les objets équipés et vos statistiques |
+| [Profil](https://rentparty.aoneahsan.com/profile) | Votre nom à la table, votre avatar, les objets équipés et vos statistiques |
 | [Paramètres](https://rentparty.aoneahsan.com/settings) | Votre compte, les alertes, l’apparence du jeu et vos données |
 
 ## Peut-on sauter des étapes ou quitter la visite ? {#controls}

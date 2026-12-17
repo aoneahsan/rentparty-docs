@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "مسار واحد لتسجيل الدخول بحساب Google عبر الشاشات التي ينتقل بينها التطبيق",
+    "message": "تسجيل دخول واحد عبر Google لإصدارات الويب وAndroid وiOS",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "احتفظ بسجل واضح للبحث عن وظيفة وأنشئ منه سيرتك الذاتية",
+    "message": "اطلب من صاحب عمل سابق أن يؤكد الوظيفة، ثم ضعها في سيرتك الذاتية",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "يختار صاحب المتجر وحدات WooCommerce التي يحتاجها",
+    "message": "فعّل من وحدات WooCommerce ما يحتاج إليه متجرك فقط",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "احتفظ بسجل للنوم والماء وبقية روتينك اليومي",
+    "message": "تذكّر ما أخبرك به أصدقاؤك بعد ليلة اللعب بزمن طويل",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "افحص قائمة التنظيف قبل إزالة أي ملف على Linux",
+    "message": "وفّر مساحة على جهاز Linux بعد أن تقرأ القائمة كلها",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "راجع التجربة الجافة مع بقاء مجلداتك الشخصية محمية",
+    "message": "تدرّب على تنظيف Mac قبل أن تنفّذه فعلًا",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "أرسل تحديثًا لحزمة Capacitor بينما يأخذ إصدار المتجر وقته",
+    "message": "أرسل إصلاحًا إلى تطبيق Capacitor بينما يأخذ المتجر وقته",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "افصل تطبيق Android واحدًا عن الشبكة مع إبقاء بقية الهاتف متصلًا",
+    "message": "افصل تطبيقًا مزعجًا عن الشبكة في ليلة اللعب، وأبقِ هاتفك متصلًا",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "أرسل دفعة رسائل خططت لها من جهاز Android الذي تتحكم به",
+    "message": "أرسل رسالة نصية واحدة إلى قائمة كاملة من الأرقام الباكستانية، من هاتفك أنت",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "واجهة تخزين واحدة للمحفوظات على الويب والأجهزة الأصلية",
+    "message": "احفظ البيانات بطريقة واحدة، على الويب وفي التطبيقات الأصلية",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "تقدم في الدروس المسجلة بوتيرتك، مع إتاحة التلاوة المباشرة",
+    "message": "تعلّم تلاوة القرآن على وتيرتك، أو مباشرة مع معلّم",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "اجعل للرابط القصير وجهة واضحة وطريقة لمعرفة نقراته",
+    "message": "اختصر رابطًا، ثم راقب النقرات وهي تتوالى",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "اعرف مسار كل ملف قد يُنظف في Windows قبل أن تقرر حذفه",
+    "message": "اعرف كل مسار سيلمسه تنظيف Windows قبل أن يبدأ",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "استخدم أداة محلية في المتصفح دون إرسال مدخلاتك إلى الخارج",
+    "message": "صندوق أدوات واحد للمهام الصغيرة، من تغيير حجم صورة إلى تقسيم ملف PDF",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

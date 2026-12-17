@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "Un seul parcours de connexion Google sur les écrans entre lesquels un jeu peut circuler",
+    "message": "Une seule connexion Google pour vos versions web, Android et iOS",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "Donnez à votre recherche d’emploi un dossier clair et un CV construit à partir de celui-ci",
+    "message": "Faites confirmer un poste par un ancien employeur, puis mettez-le sur votre CV",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "Le propriétaire d’une boutique choisit les modules WooCommerce dont il a besoin",
+    "message": "N’activez que les modules WooCommerce dont votre boutique a besoin",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "Gardez une trace du sommeil, de l’eau et des autres gestes du quotidien",
+    "message": "Souvenez-vous de ce que vos amis vous ont dit, bien après la soirée de jeu",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "Examinez la liste des éléments à nettoyer avant qu’un fichier Linux soit supprimé",
+    "message": "Faites de la place sur votre machine Linux une fois toute la liste lue",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "Consultez la simulation pendant que vos dossiers personnels restent protégés",
+    "message": "Répétez le nettoyage d’un Mac avant de le faire pour de vrai",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "Envoyez une mise à jour de l’application Capacitor pendant que la publication en magasin suit son cours",
+    "message": "Envoyez un correctif à votre application Capacitor pendant que la boutique prend son temps",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "Mettez une seule application Android hors ligne tout en gardant le téléphone connecté",
+    "message": "Coupez le réseau d’une application bruyante pour la soirée et gardez votre téléphone en ligne",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "Envoyez une série de messages programmés depuis l’appareil Android que vous contrôlez",
+    "message": "Envoyez un SMS à toute une liste de numéros pakistanais, depuis votre propre téléphone",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "Utilisez la même interface pour les sauvegardes web et natives",
+    "message": "Enregistrez vos données d’une seule façon, sur le web et dans les applications natives",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "Avancez à votre rythme dans les leçons enregistrées, avec une récitation en direct également disponible",
+    "message": "Apprenez la récitation du Coran à votre rythme, ou en direct avec un professeur",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "Donnez à un lien court une destination et suivez ses clics",
+    "message": "Raccourcissez un lien, puis regardez les clics arriver",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Voyez le nom de chaque chemin Windows à nettoyer avant de décider ce qui part",
+    "message": "Sachez quels chemins un nettoyage de Windows va toucher avant qu’il commence",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "Accédez à un outil local dans votre navigateur sans envoyer vos données ailleurs",
+    "message": "Une boîte à outils pour les petites tâches, de la photo à redimensionner au PDF à découper",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {
@@ -698,7 +698,7 @@
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "Fil d'Ariane",
+    "message": "Fil d’Ariane",
     "description": "The ARIA label for the breadcrumbs"
   },
   "theme.docs.paginator.navAriaLabel": {
@@ -729,7 +729,7 @@
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
-    "message": "Ceci est la documentation de {siteTitle} {versionLabel}, qui n'est plus activement maintenue.",
+    "message": "Ceci est la documentation de {siteTitle} {versionLabel}, qui n’est plus activement maintenue.",
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
@@ -825,7 +825,7 @@
     "description": "The label for the mobile language switcher dropdown"
   },
   "theme.NotFound.p1": {
-    "message": "Nous n'avons pas trouvé ce que vous recherchez.",
+    "message": "Nous n’avons pas trouvé ce que vous recherchez.",
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
@@ -865,7 +865,7 @@
     "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
-    "message": "Page d'accueil",
+    "message": "Page d’accueil",
     "description": "The ARIA label for the home page in the breadcrumbs"
   },
   "theme.docs.sidebar.collapseButtonTitle": {
@@ -972,7 +972,7 @@
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "Cette page n'est pas répertoriée. Les moteurs de recherche ne l'indexeront pas, et seuls les utilisateurs ayant un lien direct peuvent y accéder.",
+    "message": "Cette page n’est pas répertoriée. Les moteurs de recherche ne l’indexeront pas, et seuls les utilisateurs ayant un lien direct peuvent y accéder.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {

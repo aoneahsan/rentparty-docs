@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "让 Google 登录在游戏可能使用的各个平台上走同一条路",
+    "message": "网页、Android 和 iOS 版本，共用一个 Google 登录",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "给求职过程留一份清楚的记录，再从中整理简历",
+    "message": "请以前的雇主确认那份工作，再写进简历",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "店主可以自行挑选需要的 WooCommerce 模块",
+    "message": "只开启你的商店用得上的 WooCommerce 模块",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "把睡眠、饮水和其他日常习惯记在一起",
+    "message": "朋友告诉你的事，游戏夜过去很久也还记得",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "删除任何 Linux 文件前，先看清清理清单",
+    "message": "看完整份清单，再给 Linux 电脑腾出空间",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "个人文件夹受到保护，清理前可以先试运行",
+    "message": "真正清理 Mac 之前，先彩排一遍",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "应用商店版本还在准备时，也能发送 Capacitor 资源包更新",
+    "message": "商店慢慢来，修复先送到你的 Capacitor 应用",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "只让某个 Android 应用离线，手机其他部分仍可联网",
+    "message": "游戏夜让吵闹的应用断网，手机照样在线",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "从你自己掌控的 Android 设备发送计划好的批量短信",
+    "message": "用自己的手机，把一条短信发给整份巴基斯坦号码名单",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "网页和原生应用的存档，使用同一个存储接口",
+    "message": "网页和原生应用，用同一种方式保存数据",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "按自己的节奏学习录播课程，也能参与实时诵读",
+    "message": "按自己的节奏学习诵读《古兰经》，或跟老师实时学",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "给短链接设置去处，也能查看点击情况",
+    "message": "缩短一个链接，然后看着点击陆续进来",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "决定清理什么之前，先看清每条 Windows 路径",
+    "message": "Windows 清理开始之前，先知道它会动哪些路径",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "使用在浏览器本地运行的工具，输入内容无需发送出去",
+    "message": "小事都用同一个工具箱，从调整照片尺寸到拆分 PDF",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

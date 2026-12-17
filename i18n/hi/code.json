@@ -112,11 +112,11 @@
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "खेल जिन स्क्रीन पर चले, उन सबके लिए Google से साइन इन का एक रास्ता",
+    "message": "वेब, Android और iOS, तीनों बिल्ड के लिए एक ही Google साइन इन",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "नौकरी की तलाश का साफ़ रिकॉर्ड रखें और उसी से रिज़्यूमे बनाएँ",
+    "message": "पुराने नियोक्ता से नौकरी की पुष्टि करवाएँ, फिर उसे रिज़्यूमे में लिखें",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
@@ -124,7 +124,7 @@
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "दुकान का मालिक अपनी ज़रूरत के WooCommerce मॉड्यूल चुनता है",
+    "message": "सिर्फ़ वही WooCommerce मॉड्यूल चालू करें जो आपकी दुकान को चाहिए",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
@@ -136,23 +136,23 @@
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "नींद, पानी और बाकी रोज़मर्रा की आदतों का रिकॉर्ड रखें",
+    "message": "दोस्तों ने जो बताया, उसे खेल की रात के बहुत बाद तक याद रखें",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "Linux की कोई फ़ाइल हटने से पहले सफ़ाई की सूची जाँचें",
+    "message": "पूरी सूची पढ़ लेने के बाद अपनी Linux मशीन पर जगह बनाएँ",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "निजी फ़ोल्डर सुरक्षित रहते हुए ड्राई रन देखें",
+    "message": "Mac की सफ़ाई सच में करने से पहले उसका अभ्यास कर लें",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "स्टोर रिलीज़ अपने समय पर आए, तब तक Capacitor बंडल का अपडेट भेजें",
+    "message": "स्टोर अपना समय ले, तब तक अपने Capacitor ऐप को सुधार भेज दें",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "पूरा फ़ोन ऑफ़लाइन किए बिना एक Android ऐप को ऑफ़लाइन रखें",
+    "message": "खेल की रात शोर मचाने वाले ऐप को ऑफ़लाइन करें, फ़ोन ऑनलाइन ही रहे",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
@@ -160,19 +160,19 @@
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "आपके नियंत्रण वाले Android डिवाइस से तय समय पर संदेशों का बैच भेजें",
+    "message": "पाकिस्तानी नंबरों की पूरी सूची को एक ही SMS भेजें, अपने ही फ़ोन से",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "वेब और नेटिव ऐप में सहेजने के लिए एक स्टोरेज इंटरफ़ेस",
+    "message": "डेटा एक ही तरीके से सहेजें, वेब पर भी और नेटिव ऐप में भी",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "रिकॉर्ड किए पाठ अपनी गति से पढ़ें; लाइव तिलावत भी उपलब्ध है",
+    "message": "कुरआन की तिलावत अपनी गति से सीखें, या उस्ताद के साथ लाइव",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "एक छोटे लिंक को मंज़िल दें और उसके क्लिक देखें",
+    "message": "लिंक छोटा करें, फिर उस पर क्लिक आते देखें",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
@@ -184,11 +184,11 @@
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "क्या हटेगा तय करने से पहले Windows की हर सफ़ाई का पथ देखें",
+    "message": "Windows की सफ़ाई शुरू होने से पहले जानें कि वह कौन-कौन से पथ छुएगी",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "इनपुट बाहर भेजे बिना ब्राउज़र में ही उपयोगी टूल चलाएँ",
+    "message": "छोटे कामों के लिए औज़ारों की एक ही पेटी, फ़ोटो का आकार बदलने से PDF बाँटने तक",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

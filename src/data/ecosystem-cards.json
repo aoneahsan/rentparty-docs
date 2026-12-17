@@ -20,7 +20,7 @@
     "name": "Capacitor Auth Manager",
     "category": "package",
     "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
-    "angle": "One Google sign-in path across the screens a game might travel between",
+    "angle": "One Google sign-in for your web, Android and iOS builds",
     "logo": "/ecosystem/capacitor-auth-manager.svg"
   },
   {
@@ -28,7 +28,7 @@
     "name": "ClearHire",
     "category": "web-app",
     "liveUrl": "https://clearhire.aoneahsan.com",
-    "angle": "Give a job search its own clear record and a resume built from it",
+    "angle": "Have a past employer confirm the job, then put it on your resume",
     "logo": "/ecosystem/clearhire.svg"
   },
   {
@@ -44,7 +44,7 @@
     "name": "Empora",
     "category": "wordpress-plugin-saas",
     "liveUrl": "https://empora.aoneahsan.com",
-    "angle": "A shop owner chooses the WooCommerce modules they need",
+    "angle": "Switch on only the WooCommerce modules your shop needs",
     "logo": "/ecosystem/empora.svg"
   },
   {
@@ -68,7 +68,7 @@
     "name": "LifeWell",
     "category": "web-app",
     "liveUrl": "https://lifewell.aoneahsan.com",
-    "angle": "Keep a record of sleep, water and the rest of the daily routine",
+    "angle": "Remember what your friends told you, long after game night",
     "logo": "/ecosystem/lifewell.svg"
   },
   {
@@ -76,7 +76,7 @@
     "name": "linux-cleanup",
     "category": "desktop-app-cli",
     "liveUrl": "https://linux-cleanup.aoneahsan.com/",
-    "angle": "Inspect a cleanup list before any Linux file is removed",
+    "angle": "Make room on your Linux machine once you’ve read the whole list",
     "logo": "/ecosystem/linux-cleanup.svg"
   },
   {
@@ -84,7 +84,7 @@
     "name": "macleanup",
     "category": "desktop-app-cli",
     "liveUrl": "https://github.com/aoneahsan/macleanup",
-    "angle": "See the dry run while personal folders stay protected",
+    "angle": "Rehearse a Mac cleanup before you do it for real",
     "logo": "/ecosystem/macleanup.svg"
   },
   {
@@ -92,7 +92,7 @@
     "name": "Native Update",
     "category": "saas-package",
     "liveUrl": "https://nativeupdate.aoneahsan.com",
-    "angle": "Send a Capacitor bundle update while a store release takes its own time",
+    "angle": "Send a fix to your Capacitor app while the store takes its time",
     "logo": "/ecosystem/native-update.svg"
   },
   {
@@ -100,7 +100,7 @@
     "name": "NetCage",
     "category": "mobile-app",
     "liveUrl": "https://netcage.aoneahsan.com",
-    "angle": "Set one Android app offline without taking the whole phone offline",
+    "angle": "Take a noisy app offline for game night and keep your phone online",
     "logo": "/ecosystem/netcage.svg"
   },
   {
@@ -116,7 +116,7 @@
     "name": "SMS App",
     "category": "mobile-app",
     "liveUrl": "https://smsapp.aoneahsan.com",
-    "angle": "Send a planned batch from the Android device you control",
+    "angle": "Send one text to a whole list of Pakistani numbers, from your own phone",
     "logo": "/ecosystem/smsapp.svg"
   },
   {
@@ -124,7 +124,7 @@
     "name": "Strata Storage",
     "category": "package",
     "liveUrl": "https://www.npmjs.com/package/strata-storage",
-    "angle": "Give web and native saves one storage interface",
+    "angle": "Save data one way, on the web and in native apps",
     "logo": "/ecosystem/strata-storage.svg"
   },
   {
@@ -132,7 +132,7 @@
     "name": "Tilawah",
     "category": "web-app",
     "liveUrl": "https://tilawah.aoneahsan.com",
-    "angle": "Move through recorded lessons at your pace, with live recitation available",
+    "angle": "Learn Quran recitation at your own pace, or live with a teacher",
     "logo": "/ecosystem/tilawah.svg"
   },
   {
@@ -140,7 +140,7 @@
     "name": "Trizlink",
     "category": "web-app",
     "liveUrl": "https://trizlink.com",
-    "angle": "Give one short link a place to lead and a way to see its clicks",
+    "angle": "Shorten a link, then watch the clicks come in",
     "logo": "/ecosystem/trizlink.svg"
   },
   {
@@ -164,7 +164,7 @@
     "name": "windowsweep",
     "category": "desktop-app-cli",
     "liveUrl": "https://windowsweep.aoneahsan.com",
-    "angle": "Name every Windows cleanup path before deciding what leaves",
+    "angle": "Know every path a Windows cleanup will touch before it starts",
     "logo": "/ecosystem/windowsweep.svg"
   },
   {
@@ -172,7 +172,7 @@
     "name": "ZTools",
     "category": "web-app",
     "liveUrl": "https://ztools.zaions.com",
-    "angle": "Reach a browser-local utility without sending the input away",
+    "angle": "One toolbox for the small jobs, from resizing a photo to splitting a PDF",
     "logo": "/ecosystem/ztools.svg"
   }
 ]

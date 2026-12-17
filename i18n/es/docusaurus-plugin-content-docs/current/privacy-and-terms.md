@@ -17,6 +17,7 @@ Algunas respuestas que encontrarás allí:
 - Las partidas de pasar y jugar y las partidas contra la CPU se guardan solo en tu dispositivo. El equipo nunca recibe esas partidas guardadas.
 - Rent Party es para personas de 13 años o más y el contenido del juego es apto para la familia.
 - Las grabaciones de voz y el texto reconocido se borran en un máximo de 24 horas, o de inmediato desde la pantalla de grabación. Los demás jugadores nunca las oyen.
+- Una imagen que añades a tu avatar pasa primero por una revisión con IA. Solo la ven las personas con la sesión iniciada, y puedes quitarla cuando quieras.
 - Las publicaciones de la comunidad solo llegan a quienes las compartes. Una publicación o comentario que eliminas desaparece definitivamente 30 días después. En Ajustes decides si apareces en la lista En línea ahora.
 - Las funciones de IA envían solo los datos que necesitan y solo cuando las usas. La página de privacidad detalla [qué envía cada función y adónde](https://rentparty.aoneahsan.com/privacy#ai-features); [Funciones de IA y voz](./ai-features.md#what-is-sent) lo resume.
 
@@ -32,7 +33,7 @@ Los términos son las reglas para usar Rent Party tanto en rentparty.aoneahsan.c
 - qué valor tienen los billetes y las monedas, y qué dan las invitaciones a amigos;
 - cómo funcionan las funciones de IA y qué incluye cada plan;
 - juego limpio, abandono de partidas y turnos perdidos;
-- qué se permite en nombres, salas, chat y publicaciones de la comunidad, y cómo funcionan los reportes y bloqueos;
+- qué se permite en nombres, salas, chat y publicaciones de la comunidad, qué imágenes puedes añadir, y cómo funcionan las denuncias y los bloqueos;
 - qué sucede si alguien incumple las reglas;
 - quién es dueño del juego y si este puede cambiar o quedar fuera de servicio;
 - quién es responsable si algo sale mal y qué legislación se aplica;

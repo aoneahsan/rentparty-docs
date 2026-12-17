@@ -1,6 +1,6 @@
 ---
 title: Sua conta
-description: Entrar com Google, seu nome, peça e perfil no Rent Party, a classificação, alertas, seus dados, bloquear, denunciar e apagar a conta.
+description: Entrar com Google, seu nome, avatar e perfil no Rent Party, a classificação, alertas, seus dados, bloquear, denunciar e apagar a conta.
 sidebar_position: 4
 topics: [account]
 ---
@@ -20,15 +20,35 @@ O Google abre em sua própria janela. Se o navegador bloquear a janela, permita 
 Após o primeiro login, você verá uma configuração curta. Pode pular qualquer etapa por enquanto:
 
 - **Seu nome.** Como a mesa deve chamar você? Ele aparece no tabuleiro, no bate-papo e no seu cartão público.
-- **Sua peça.** É ela que percorre o tabuleiro por você. Outras peças estão na loja e podem ser compradas com moedas ganhas ao jogar.
+- **Seu avatar.** Damos a você um que ninguém mais tem. Fique com ele, lance de novo ou crie o seu.
 - **Notificações.** Ative-as para saber quando chegar sua vez, receber convites e acompanhar votações para pausar a partida.
 - **Código de convite.** O código de um amigo vale se você o inserir até uma hora após criar a conta.
 
 ## O que aparece no seu perfil? {#profile}
 
-Seu nome de exibição, avatar, estatísticas, medalhas, a peça, o tabuleiro, os dados e a moldura equipados, além de um link para seu cartão público. Todos veem seu nome de exibição.
+Seu nome exibido, avatar, estatísticas, medalhas, o tabuleiro, os dados e a moldura equipados, além de um link para seu cartão público. Todos veem seu nome exibido.
 
-**A classificação** fica ativada até você desligá-la. Ela mostra seu nome de exibição, peça, pontos, vitórias, pontuação, posição e número de partidas classificadas a qualquer pessoa, mesmo sem login. Suas partidas rendem pontos de qualquer maneira.
+**A classificação** fica ativada até você desligá-la. Ela mostra seu nome exibido, avatar, pontos, vitórias, pontuação, posição e número de partidas classificadas a qualquer pessoa, mesmo sem login. Quem não entrou na conta vê sua peça, nunca sua imagem. Suas partidas rendem pontos de qualquer maneira.
+
+## Como mudar meu avatar? {#avatar}
+
+Abra seu [perfil](https://rentparty.aoneahsan.com/profile), escolha **Mudar avatar** e pegue uma peça. Pinte do seu jeito e dê a ela um fundo com uma estampa tirada das ruas do tabuleiro. Cada conta vem com 80 peças, e outras esperam na loja.
+
+Duas pessoas nunca usam o mesmo. Se alguém já está com o seu, a página avisa. Mude qualquer parte e ele é seu. Prefere deixar na sorte? **Lançar o dado** entrega outro.
+
+Sua peça também percorre o tabuleiro por você, na mesma cor. Em uma mesa, duas pessoas nunca jogam com a mesma peça; por isso, quem se senta depois recebe outra naquela partida.
+
+## Posso usar uma imagem minha? {#own-picture}
+
+Sim, enquanto as imagens estiverem ligadas. Escolha **Mudar avatar**, depois **Imagem**, e selecione uma em JPG, PNG ou WebP que você possa compartilhar. Arraste-a até encaixar e salve. Uma verificação por IA olha a imagem antes de qualquer outro jogador, e ela é recusada se tiver algo sexual, violento ou de ódio, ou dados privados de alguém.
+
+A linha **Imagem** não aparece? As imagens novas estão desligadas por enquanto, e sua peça continua sua para pintar.
+
+Quando [a IA está em pausa](./ai-features.md#resting), sua imagem espera e todo mundo vê sua peça. Sua caixa de entrada conta o resultado. Uma imagem recusada não é guardada. Acha que a verificação errou? [Escreva para a equipe](./help.md#write-to-the-team).
+
+## Quem pode ver minha imagem? {#who-sees-your-picture}
+
+Todas as pessoas com a conta conectada, depois que ela passa na verificação. As outras veem sua peça, assim como todos na [página de uma partida compartilhada](./sharing-a-game.md). Para tirá-la, abra **Imagem** de novo, escolha **Retirar** e salve. A página de privacidade explica [o que acontece com uma imagem que você adiciona](https://rentparty.aoneahsan.com/privacy#pictures).
 
 ## Para onde vão os alertas? {#inbox-and-notifications}
 
@@ -48,7 +68,7 @@ Quando um amigo cria uma sala para amigos, ela aparece para você em Jogar onlin
 
 **Bloquear** alguém encerra a amizade. Vocês deixam de ver as mensagens um do outro; nenhum dos dois pode entrar em uma sala criada pelo outro nem enviar um pedido de amizade. A pessoa bloqueada também não pode assistir às suas partidas. As partidas em que vocês já estão juntos continuam.
 
-**Denunciar:** você pode denunciar um perfil, uma mensagem de bate-papo ou uma sala. Escolha Denunciar, selecione o motivo e acrescente detalhes se quiser. As denúncias são privadas para ambos os lados: a pessoa não descobre quem a denunciou e você não vê o resultado da análise.
+**Denunciar:** você pode denunciar um perfil, uma mensagem de bate-papo ou uma sala. Escolha **Denunciar**, selecione o motivo e acrescente detalhes se quiser. No caso de uma imagem, denuncie o perfil e escolha **Imagem ofensiva**. As denúncias são privadas para ambos os lados: a pessoa não descobre quem a denunciou e você não vê o resultado da análise.
 
 As [publicações da Comunidade](./community.md) têm os mesmos controles de bloqueio e denúncia quando a conversa continua fora do tabuleiro.
 
@@ -58,7 +78,7 @@ Abra Amigos, escolha Mensagem na linha do seu amigo e diga oi. Só amigos podem 
 
 ## Posso baixar meus dados? {#your-data}
 
-Sim. Em Configurações, na seção Seus dados, **Baixar meus dados** fornece um arquivo com tudo o que está vinculado à sua conta: perfil, configurações, estatísticas, moedas, coleção, medalhas, histórico de planos, pagamentos, amigos, bloqueios, histórico de partidas e mensagens enviadas à equipe.
+Sim. Em Configurações, na seção Seus dados, **Baixar meus dados** fornece um arquivo com tudo o que está vinculado à sua conta: perfil, configurações, estatísticas, moedas, coleção, medalhas, histórico de planos, pagamentos, amigos, bloqueios, histórico de partidas e mensagens enviadas à equipe. Se seu avatar for uma imagem, o arquivo traz o endereço dela na web.
 
 O Rent Party contabiliza o uso anônimo do jogo para melhorá-lo. Os detalhes estão na [Política de Privacidade](https://rentparty.aoneahsan.com/privacy).
 
@@ -68,7 +88,7 @@ O Rent Party contabiliza o uso anônimo do jogo para melhorá-lo. Os detalhes es
 
 Acesse Configurações ou a [página Apagar conta](https://rentparty.aoneahsan.com/delete-account). Você confirma a ação com Google; a conta é excluída imediatamente e não pode ser restaurada. Enviamos um e-mail quando a exclusão termina. Se quiser guardar seus dados, baixe-os antes.
 
-- **Excluídos imediatamente:** perfil, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
+- **Excluídos imediatamente:** perfil e a imagem do seu avatar, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
 - **O que permanece:** partidas online concluídas mantêm seu lugar com a identificação “Ex-jogador”. Registros de pagamento ficam apenas pelo tempo exigido pela legislação tributária, sem dados das partidas. Denúncias feitas por você ou contra você mantêm um identificador anônimo. Um resumo solicitado por você permanece com a partida para os demais jogadores, sem vínculo com sua conta. A página compartilhada de uma partida online concluída continua aberta enquanto outra pessoa que jogou a compartilhar, e mostra seu lugar apenas como uma peça.
 
 Partidas online em andamento ou pausadas são consideradas abandonadas por você; os demais jogadores podem continuar. Se você é titular de um plano Family, transfira a titularidade para outro membro antes. Caso contrário, o Family termina com sua conta e os membros voltam aos próprios planos.

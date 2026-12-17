@@ -13,7 +13,7 @@ Online now needs you to be signed in.
 
 Signed-in players who are online, with friends first and everyone else after. When the list is long, it shows the first part of it, friends always first.
 
-Each card shows the person’s token, their name, which opens their profile, and their [reputation level](./reputation.md). From a card you can **Challenge** or **Add friend**.
+Each card shows the person’s avatar, their name, which opens their profile, and their [reputation level](./reputation.md). From a card you can **Challenge** or **Add friend**.
 
 ## How do you hide yourself? {#hide}
 

@@ -22,7 +22,7 @@ topics: [help]
 | [آن لائن کھیلیں](https://rentparty.aoneahsan.com/online) | کمرہ بنانا، کوڈ سے شامل ہونا، عوامی کمرے |
 | [دکان](https://rentparty.aoneahsan.com/shop) | مہرے، بورڈ، ڈائس اور فریم، کھیل کر کمائے ہوئے سکوں سے خریداری |
 | [لیڈر بورڈ](https://rentparty.aoneahsan.com/leaderboard) | آپ کا مقام اور ریٹنگ کا طریقہ |
-| [پروفائل](https://rentparty.aoneahsan.com/profile) | میز پر آپ کا نام، لگائی ہوئی چیزیں، اعداد و شمار |
+| [پروفائل](https://rentparty.aoneahsan.com/profile) | میز پر آپ کا نام، آپ کا اوتار، لگائی ہوئی چیزیں، اعداد و شمار |
 | [سیٹنگز](https://rentparty.aoneahsan.com/settings) | اکاؤنٹ، اطلاعات، کھیل کی شکل اور آپ کا ڈیٹا |
 
 ## مراحل چھوڑ یا سیر سے باہر جا سکتا ہوں؟ {#controls}
