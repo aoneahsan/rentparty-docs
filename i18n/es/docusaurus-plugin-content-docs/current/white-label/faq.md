@@ -5,7 +5,7 @@ description: "Respuestas sobre licencias de marca blanca de Rent Party y compra 
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 Empieza por la [guía de marca blanca](./index.md) si aún decides entre una licencia alojada y comprar el código fuente. Una vez elegido, la [guía de configuración](./setup.md) explica cómo preparar el dominio y los archivos de marca.

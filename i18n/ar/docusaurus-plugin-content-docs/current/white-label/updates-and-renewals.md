@@ -5,7 +5,7 @@ description: التحديثات التي يشملها ترخيص Rent Party بع
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 يشمل كل ترخيص وشراء ملكية ستة أشهر من التحديثات بدءًا من يوم الشراء. يضيف التجديد مدة أخرى.

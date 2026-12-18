@@ -4,7 +4,7 @@ sidebar_position: 7
 description: "Les changements apportés à l’API Rent Party, au serveur MCP et aux webhooks, du plus récent au plus ancien."
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-17
 ---
 
 Les changements de l’API, du serveur MCP et des webhooks apparaissent ici, du plus récent au plus ancien. La version de l’API figure dans son adresse, `/v1`, et le [fichier OpenAPI](./api.md#reference) décrit toujours la version correspondante.

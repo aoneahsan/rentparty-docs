@@ -5,7 +5,7 @@ description: ما تتضمنه نسخة Rent Party بعلامتك على الو�
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 تشغّل كل منصة ترخّصها لعبة Rent Party نفسها تحت اسمك. القواعد ومحرك اللوحة وأنماط اللعب هي الموجودة اليوم على rentparty.aoneahsan.com.

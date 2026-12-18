@@ -5,7 +5,7 @@ description: ホワイトラベルライセンスの支払いから、あなた�
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-28
+  date: 2026-12-06
 ---
 
 設定は以下の順に進みます。各段階で次に必要なものをお知らせします。

@@ -5,7 +5,7 @@ description: व्हाइट लेबल लाइसेंस का भु
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 सेटअप नीचे दिए क्रम में चलता है। हर कदम पर हम बताते हैं कि अगली कौन-सी चीज़ चाहिए।

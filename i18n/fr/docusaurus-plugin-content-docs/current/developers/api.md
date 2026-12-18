@@ -5,7 +5,7 @@ sidebar_position: 3
 description: "L’API REST Rent Party : adresse de base, données accessibles, pagination par curseur de 20 à 50 lignes et fichier OpenAPI de référence."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-17
 ---
 
 L’API REST Rent Party possède une seule adresse. Elle lit vos propres données et peut supprimer une partie sauvegardée si vous l’avez autorisé. Un fichier OpenAPI décrit toutes les routes et tous les champs : il fait foi. Cette page indique où le trouver et explique les règles de pagination.

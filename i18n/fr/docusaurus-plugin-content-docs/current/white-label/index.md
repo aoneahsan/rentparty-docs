@@ -5,7 +5,7 @@ description: "Proposez Rent Party sous votre nom, avec votre logo et votre domai
 slug: /white-label
 topics: [white-label]
 last_update:
-  date: 2026-11-28
+  date: 2026-12-17
 ---
 
 Une licence en marque blanche place votre nom sur Rent Party. Notre équipe héberge le jeu, le déploie, relie votre domaine et applique votre nom, votre logo et vos couleurs. Vos joueurs profitent du jeu complet : tables en direct, parties étalées sur plusieurs jours, jeu à tour de rôle sur un appareil et personnages CPU.

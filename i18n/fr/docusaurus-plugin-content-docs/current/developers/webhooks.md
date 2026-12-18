@@ -4,7 +4,7 @@ sidebar_position: 5
 description: "Les webhooks Rent Party signalent à votre serveur fins de partie, badges et sauvegardes : signatures Standard Webhooks, vérification en Node, Python et PHP."
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-17
 ---
 
 Un webhook est une requête `POST` signée, envoyée par Rent Party à une adresse qui vous appartient lorsqu’un événement se produit sur votre compte. Après la dernière faillite, votre serveur apprend qui a gagné. Ajoutez l’adresse sous **Paramètres → Autres applications → Webhooks**, choisissez les événements et vérifiez la signature de chaque requête pour confirmer son origine.

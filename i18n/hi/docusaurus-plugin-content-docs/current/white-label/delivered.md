@@ -5,7 +5,7 @@ description: व्हाइट लेबल Rent Party में वेब, And
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 आपके लाइसेंस वाला हर प्लेटफ़ॉर्म आपके नाम के साथ वही खेल चलाता है जो Rent Party चलाता है। नियम, बोर्ड इंजन और खेल के तरीके आज rentparty.aoneahsan.com पर मौजूद हैं।

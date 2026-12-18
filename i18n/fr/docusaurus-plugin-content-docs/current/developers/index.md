@@ -5,7 +5,7 @@ sidebar_position: 1
 description: "Trois façons d’utiliser vos données Rent Party ailleurs : API avec clé d’accès, assistant IA par MCP ou webhooks vers votre serveur, avec leurs limites."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-17
 ---
 
 Vos parties laissent une trace : victoires, classements, badges, sauvegardes de parties inachevées. Cette rubrique vous aide à utiliser ces données ailleurs. Vous pouvez créer un tableau de vos soirées jeux, un bot qui annonce le vainqueur dans votre groupe ou un assistant IA qui résume vos dix dernières parties.

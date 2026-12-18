@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Rent Party REST API 的基本地址、可读取的数据、默认每页 20 条且最多 50 条的游标分页，以及描述全部路由和字段的 OpenAPI 文件。
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 Rent Party API 是一个统一地址的 REST API。它可以读取你自己的记录，并在你授权时删除已保存的游戏。OpenAPI 文件描述了每条路由和每个字段，是完整的参考资料。本页介绍文件地址和所有列表共用的规则。

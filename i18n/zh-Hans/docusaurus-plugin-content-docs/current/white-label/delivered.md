@@ -5,7 +5,7 @@ description: 了解 Rent Party 白标版在网页、Android 和 iOS 上包含什
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-28
+  date: 2026-12-06
 ---
 
 你获得授权的每个平台，都以你的品牌运行与 Rent Party 相同的游戏。规则、棋盘引擎和游戏模式与目前 rentparty.aoneahsan.com 上的版本一致。

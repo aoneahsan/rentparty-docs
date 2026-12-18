@@ -5,7 +5,7 @@ sidebar_position: 4
 description: "Connectez Claude, ChatGPT, Claude Code ou Cursor à vos données Rent Party grâce au serveur MCP. Adresse, consentement, suppression et déconnexion."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-17
 ---
 
 Le serveur MCP Rent Party permet à un assistant IA de lire vos données lorsque vous le lui demandez. *« Combien de mes dix dernières parties ai-je gagnées ? »* *« Quelles sauvegardes n’ai-je pas touchées depuis un mois ? »* Donnez-lui une adresse, connectez-vous à Rent Party et choisissez sur la page de consentement ce qu’il peut consulter. Il fonctionne avec Claude, ChatGPT, Claude Code, Cursor et tout autre assistant compatible MCP.

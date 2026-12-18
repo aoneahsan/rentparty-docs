@@ -5,7 +5,7 @@ description: "Les mises à jour comprises dans une licence ou un rachat de Rent 
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-11-13
+  date: 2026-12-17
 ---
 
 Chaque licence et chaque rachat comprennent six mois de mises à jour à compter de l’achat. Un renouvellement prolonge cette période.

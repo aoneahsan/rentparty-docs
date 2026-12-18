@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Créez et gérez une clé d’accès à vos données Rent Party : permissions, réaffichage pendant 10 minutes, date de fin, OAuth, limites et erreurs."
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-17
 ---
 
 Une clé d’accès est un long secret que votre code envoie avec chaque requête, sous la forme `Authorization: Bearer <key>`. Vous la créez dans **Paramètres → Autres applications**, cochez ce qui lui est accessible, choisissez quand elle cesse de fonctionner, et pouvez la retirer à tout moment. Une application qui se connecte à votre place utilise OAuth : vous n’avez donc jamais à lui remettre de clé.

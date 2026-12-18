@@ -5,7 +5,7 @@ description: ホワイトラベル版Rent Partyのウェブ、Android、iOSで�
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 ライセンスを受けた各プラットフォームでは、あなたのブランド名でRent Partyと同じゲームが動きます。ルール、ボードのエンジン、ゲームモードは、現在rentparty.aoneahsan.comで使えるものです。

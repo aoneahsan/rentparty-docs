@@ -5,7 +5,7 @@ description: "Ce qu’une version en marque blanche de Rent Party comprend sur l
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-28
+  date: 2026-12-17
 ---
 
 Chaque plateforme obtenue sous licence propose le même jeu que Rent Party, sous votre nom. Les règles, le moteur du plateau et les modes de jeu sont ceux disponibles aujourd’hui sur rentparty.aoneahsan.com.

@@ -5,7 +5,7 @@ description: 从支付白标授权费用到你的 Rent Party 上线，每一步�
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-28
+  date: 2026-12-06
 ---
 
 配置按以下顺序进行。每一步我们都会告诉你接下来需要提供什么。

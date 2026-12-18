@@ -5,7 +5,7 @@ description: "Les étapes entre le paiement de votre licence en marque blanche e
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-28
+  date: 2026-12-17
 ---
 
 La mise en place suit les étapes ci-dessous. Nous vous indiquons à chaque fois ce dont nous avons besoin.

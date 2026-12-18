@@ -5,7 +5,7 @@ description: 让 Rent Party 以你的名称、标志和域名运行，由 Rent P
 slug: /white-label
 topics: [white-label]
 last_update:
-  date: 2026-11-28
+  date: 2026-12-06
 ---
 
 白标授权让 Rent Party 换上你的品牌。我们负责托管、部署、连接域名，并应用你的名称、标志和配色；你再把游戏提供给自己的玩家。他们可以玩完整游戏：实时在线棋桌、跨日对局、轮流传机和电脑角色。

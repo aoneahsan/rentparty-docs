@@ -5,7 +5,7 @@ description: ما يحدث بين دفع ثمن ترخيص Rent Party بعلام
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 يمضي الإعداد بالترتيب أدناه. نخبرك في كل خطوة بما نحتاجه بعد ذلك.

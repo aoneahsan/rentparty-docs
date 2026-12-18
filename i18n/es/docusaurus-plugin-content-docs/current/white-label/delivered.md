@@ -5,7 +5,7 @@ description: Qué incluye una versión de Rent Party con marca blanca para web, 
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 Cada plataforma con licencia ofrece el mismo juego que Rent Party bajo tu nombre. Las reglas, el motor del tablero y los modos de juego son los que hoy están en rentparty.aoneahsan.com.

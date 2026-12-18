@@ -4,7 +4,7 @@ sidebar_position: 6
 description: "Connexion en deux étapes avec une app d’authentification : codes de récupération, navigateur de confiance 7 jours et que faire si vous perdez votre téléphone."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-17
 ---
 
 Après votre connexion avec Google, la connexion en deux étapes demande un code à six chiffres produit par une application d’authentification. Même si une autre personne accède à votre compte Google, elle ne pourra pas prendre votre place, vos pièces ou vos sauvegardes sans ce code. Vous choisissez de l’activer pour votre compte. Les comptes administrateurs Rent Party, eux, doivent l’utiliser.

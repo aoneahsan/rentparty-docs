@@ -5,7 +5,7 @@ description: Respostas sobre licenças de marca própria do Rent Party e a compr
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 Comece pela [visão geral da marca própria](./index.md) se você ainda está decidindo entre uma licença hospedada e a compra integral do código-fonte. Depois da escolha, o [guia de configuração](./setup.md) trata do domínio e dos arquivos da marca.

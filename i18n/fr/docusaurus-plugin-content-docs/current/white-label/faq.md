@@ -5,7 +5,7 @@ description: "Réponses sur les licences en marque blanche et le rachat du code 
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-11-28
+  date: 2026-12-17
 ---
 
 Commencez par la [présentation de la marque blanche](./index.md) si vous hésitez encore entre une licence hébergée et le rachat du code source. Une fois votre choix fait, le [guide de mise en place](./setup.md) explique le domaine et les fichiers de votre marque.

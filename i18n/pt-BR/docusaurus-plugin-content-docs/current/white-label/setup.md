@@ -5,7 +5,7 @@ description: O que acontece entre o pagamento de uma licença de marca própria 
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 A configuração segue a ordem abaixo. Em cada etapa, informamos o que precisamos de você.

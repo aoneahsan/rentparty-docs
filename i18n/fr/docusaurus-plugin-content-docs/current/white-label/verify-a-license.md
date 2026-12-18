@@ -5,7 +5,7 @@ description: "Vérifiez la licence d’une version en marque blanche de Rent Par
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-17
 ---
 
 Tout le monde peut vérifier une version en marque blanche de Rent Party sur la [page de vérification des licences](https://rentparty.aoneahsan.com/verify-license). Notre service de licences effectue cette vérification.

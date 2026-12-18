@@ -5,7 +5,7 @@ description: O que o Rent Party com marca própria inclui na web, no Android e n
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 Cada plataforma licenciada oferece o mesmo jogo do Rent Party com a sua marca. As regras, o mecanismo do tabuleiro e os modos são os que estão disponíveis hoje em rentparty.aoneahsan.com.

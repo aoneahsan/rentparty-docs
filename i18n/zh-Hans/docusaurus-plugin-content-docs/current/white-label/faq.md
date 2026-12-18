@@ -5,7 +5,7 @@ description: 解答 Rent Party 白标授权及源代码买断的问题，包括�
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-11-28
+  date: 2026-12-06
 ---
 
 如果你还在托管授权和源代码买断之间犹豫，先看[白标版概览](./index.md)。做出选择后，[配置指南](./setup.md)会介绍域名和品牌文件。

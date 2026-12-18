@@ -5,7 +5,7 @@ description: Что включает версия Rent Party под вашим �
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 Каждая лицензированная платформа запускает ту же игру, что и Rent Party, под вашим именем. Правила, движок поля и режимы такие же, как сегодня на rentparty.aoneahsan.com.

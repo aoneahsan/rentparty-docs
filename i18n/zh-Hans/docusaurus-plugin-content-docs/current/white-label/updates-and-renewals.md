@@ -5,7 +5,7 @@ description: 了解白标授权或买断包含哪些更新、什么算作更新�
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-11-13
+  date: 2026-12-06
 ---
 
 每份授权和买断都从购买当天起包含六个月更新。续期可延长更新期。

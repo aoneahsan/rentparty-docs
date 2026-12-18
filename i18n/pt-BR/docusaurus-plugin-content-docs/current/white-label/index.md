@@ -5,7 +5,7 @@ description: Ofereça o Rent Party com seu nome, logotipo e domínio, hospedado 
 slug: /white-label
 topics: [white-label]
 last_update:
-  date: 2026-11-13
+  date: 2026-12-05
 ---
 
 Uma licença de marca própria coloca sua marca no Rent Party. Nós hospedamos e publicamos o jogo, conectamos seu domínio e aplicamos seu nome, logotipo e cores. Você o oferece aos seus jogadores. Eles recebem o jogo inteiro: mesas ao vivo, partidas que duram dias, partidas no mesmo aparelho e personagens CPU.

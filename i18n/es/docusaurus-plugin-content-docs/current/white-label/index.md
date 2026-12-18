@@ -5,7 +5,7 @@ description: Usa Rent Party bajo tu nombre, logotipo y dominio, alojado por noso
 slug: /white-label
 topics: [white-label]
 last_update:
-  date: 2026-11-28
+  date: 2026-12-05
 ---
 
 Una licencia de marca blanca pone tu nombre en Rent Party. Nosotros alojamos el juego, lo publicamos, conectamos tu dominio y aplicamos tu nombre, logotipo y colores; tú lo ofreces a tus jugadores. Ellos reciben el juego completo: mesas en vivo, partidas que duran días, turnos en un dispositivo y personajes CPU.

@@ -5,7 +5,7 @@ sidebar_position: 3
 description: Rent PartyのREST API。ベースURL、読み取れる情報、初期値20件・最大50件のカーソルページング、全ルートとフィールドを記したOpenAPIファイル。
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 Rent PartyのREST APIは1つのアドレスで提供されます。自分の記録を読み取れ、別途許可した場合は保存ゲームを削除できます。すべてのルートとフィールドはOpenAPIファイルが正式な参照先です。このページでは場所と共通の一覧取得ルールを説明します。
