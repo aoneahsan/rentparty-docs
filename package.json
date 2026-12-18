@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/aoneahsan/rentparty-docs/issues"
   },
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "engines": {
     "node": ">=20.0"
   },
@@ -40,8 +40,10 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/plugin-content-blog": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "@types/lunr": "^2.3.7",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
+    "lunr": "^2.3.9",
     "typescript": "~7.0.2"
   },
   "browserslist": {

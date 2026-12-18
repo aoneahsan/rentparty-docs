@@ -1,0 +1,130 @@
+/* What a finger needs (C-07, 2026-12-17). Up to 1024px, and on any touch screen, every control that stands on its own
+   is at least 44 by 44px: the room around it grows, never the glyph. A link inside a sentence stays as it is. Wider
+   screens with a mouse keep their closer lists. On a phone no text is under 16px. Loaded after custom.css (customCss
+   in docusaurus.config.ts); the navbar's own controls are in navbar-fit.css, where its one row is measured. */
+
+:root {
+  /* What one line of text needs above and below it to reach 44px. `1lh` is the line height of the element that uses it,
+     so the same rule holds for Urdu's tall lines. */
+  --rp-reach: max(0px, (44px - 1lh) / 2);
+}
+
+@media (max-width: 1024px), (pointer: coarse) {
+  /* Links that stand alone: the trail over a page, Edit this page, the footer's lists, a post's title, author and Read
+     more, a search result's title, and .rp-reach, which plugins/lone-links.ts puts on every link of a line or table
+     cell that holds nothing but links. Each is positioned, so the words over and under it, whose own boxes reach far
+     past their line in Urdu, never take its taps. */
+  :is(
+      .breadcrumbs__link,
+      .theme-edit-this-page,
+      .footer__link-item,
+      .avatar__name a,
+      .blog-wrapper main :is(h2, footer) a,
+      article[class*='searchResultItem'] > h2 > a,
+      .rp-reach
+    ):any-link {
+    position: relative;
+    display: inline-block;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    padding-block: var(--rp-reach);
+  }
+
+  /* In a table the reach uses the cell's own padding, so a row of links is no taller than it has to be. */
+  td .rp-reach {
+    margin-block: calc(-1 * var(--ifm-table-cell-padding));
+  }
+
+  /* Rows in a list: "On this page" beside the text and in its box over it, the blog's recent posts, and the lists that
+     open from the bar and the footer. */
+  .dropdown__link,
+  .table-of-contents__link,
+  [class*='tocCollapsibleContent'] a,
+  [class*='sidebarItemLink'] {
+    display: block;
+    padding-block: var(--rp-reach);
+  }
+
+  .table-of-contents li,
+  [class*='tocCollapsibleContent'] ul li,
+  [class*='sidebarItemList'] li {
+    margin-block: 0;
+  }
+
+  /* The guide list, beside the page and in the phone's menu, and the two buttons that fold things away. */
+  .menu__link,
+  .menu__caret,
+  .navbar-sidebar__back,
+  [class*='tocCollapsibleButton'],
+  [class*='collapseSidebarButton'] {
+    min-block-size: 44px;
+  }
+
+  .menu__caret {
+    min-inline-size: 44px;
+  }
+
+  /* The # beside a heading and the cross on the phone's menu are drawn small; the reach of each is a square around it
+     that takes no room, so the site's name beside the cross keeps all of its own. */
+  .hash-link,
+  .navbar-sidebar__close {
+    position: relative;
+  }
+
+  .hash-link::after,
+  .navbar-sidebar__close::after {
+    content: '';
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    inline-size: 44px;
+    block-size: 44px;
+    margin: -22px;
+  }
+
+  /* See all results, under the search list. */
+  .rp-search [class*='hitFooter'] a {
+    display: inline-block;
+    padding-block: var(--rp-reach);
+  }
+
+  /* A code sample's Copy button waits for a pointer, which a finger never brings. It stays in view, on a strip of its
+     own over the sample's first line, which it used to cover. */
+  .theme-code-block [class*='buttonGroup'] button {
+    justify-content: center;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    opacity: 1;
+  }
+
+  .theme-code-block pre > code {
+    padding-block-start: calc(var(--ifm-pre-padding) + 44px);
+  }
+}
+
+/* On a phone every label, note and table reads at 16px or more. --rp-text-small and --rp-text-label are the site's two
+   small sizes (custom.css), which its own pages use; the rest are the theme's. */
+@media (max-width: 576px) {
+  :root {
+    --rp-text-small: max(0.9375rem, 16px);
+    --rp-text-label: max(0.8rem, 16px);
+    --ifm-code-font-size: max(92%, 16px);
+    --ifm-h5-font-size: max(0.875rem, 16px);
+  }
+
+  .markdown table,
+  .breadcrumbs__link,
+  .theme-last-updated,
+  .pagination-nav__sublabel,
+  .navbar-sidebar__back,
+  .dropdown__link,
+  .rp-search [class*='hitTitle'],
+  [class*='tocCollapsibleContent'] > ul,
+  .blog-wrapper main time {
+    font-size: var(--rp-text-small);
+  }
+
+  .button {
+    --ifm-button-size-multiplier: 1.08;
+  }
+}

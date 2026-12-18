@@ -46,7 +46,7 @@
 
 .fileHint {
   display: block;
-  font-size: 0.9375rem;
+  font-size: var(--rp-text-small);
   color: var(--ifm-color-content-secondary);
 }
 
@@ -167,7 +167,7 @@
 
 .cardText {
   margin: 0;
-  font-size: 0.9375rem;
+  font-size: var(--rp-text-small);
   color: var(--ifm-color-content-secondary);
 }
 
@@ -184,7 +184,7 @@
   padding: 0.125rem 0.625rem;
   border-radius: 999px;
   background: color-mix(in srgb, var(--ifm-color-primary) 14%, transparent);
-  font-size: 0.8125rem;
+  font-size: var(--rp-text-label);
   font-weight: 600;
   color: var(--ifm-font-color-base);
 }
@@ -202,7 +202,7 @@
 }
 
 .emptyText {
-  margin-bottom: 1rem;
+  margin: 0 auto 1rem;
 }
 
 .button {

@@ -106,19 +106,24 @@ export default function EcosystemDirectory(): ReactNode {
       </div>
       {view === 'table' ? (
         <div className={styles.tableWrap}>
-          <table className={styles.table}>
-            <thead>
-              <tr>
-                <th scope="col"><Translate id="rentparty.ecosystem.table.product">Product</Translate></th>
-                <th scope="col"><Translate id="rentparty.ecosystem.table.angle">Why take a look</Translate></th>
-                <th scope="col"><Translate id="rentparty.ecosystem.table.open">Open</Translate></th>
+          <table role="table" className={styles.table}>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader"><Translate id="rentparty.ecosystem.table.product">Product</Translate></th>
+                <th scope="col" role="columnheader"><Translate id="rentparty.ecosystem.table.angle">Why take a look</Translate></th>
+                <th scope="col" role="columnheader"><Translate id="rentparty.ecosystem.table.open">Open</Translate></th>
               </tr>
             </thead>
-            <tbody>{cards.map((product) => (
-              <tr key={product.id}>
-                <th scope="row">{product.name}</th>
-                <td>{productLine(product)}</td>
-                <td className={styles.tableActions}><a href={product.liveUrl} target="_blank" rel="noopener"><VisitLabel product={product} /><NewTab /></a> · <Link to={`/ecosystem/${product.id}`}><DetailsLabel /></Link></td>
+            <tbody role="rowgroup">{cards.map((product) => (
+              <tr role="row" key={product.id}>
+                <th scope="row" role="rowheader">{product.name}</th>
+                <td role="cell">{productLine(product)}</td>
+                <td role="cell">
+                  <div className={styles.tableActions}>
+                    <a href={product.liveUrl} target="_blank" rel="noopener" className="rp-reach"><VisitLabel product={product} /><NewTab /></a>
+                    <Link to={`/ecosystem/${product.id}`} className="rp-reach"><DetailsLabel /></Link>
+                  </div>
+                </td>
               </tr>
             ))}</tbody>
           </table>
@@ -171,7 +176,7 @@ export function EcosystemShowcase(): ReactNode {
             <p className={styles.kicker}><Translate id="rentparty.ecosystem.kicker">The table gets bigger</Translate></p>
             <h2 id="docs-ecosystem-heading">{title}</h2>
           </div>
-          <Link to="/ecosystem"><Translate id="rentparty.ecosystem.all">See all products from Zaions</Translate></Link>
+          <Link to="/ecosystem" className="rp-reach"><Translate id="rentparty.ecosystem.all">See all products from Zaions</Translate></Link>
         </div>
         <div className={styles.stage}>{visible.map((product, offset) => <ProductCard key={product.id} product={product} first={offset === 0} />)}</div>
         <div className={styles.controls} role="group" aria-label={title}>

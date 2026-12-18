@@ -55,6 +55,10 @@
 
   --rp-cta-ink: #ffffff;
   --rp-footer-ground: #301a2b;
+
+  /* The two sizes under body text: notes, and the small labels over a title. touch.css lifts both to 16px on a phone. */
+  --rp-text-small: 0.9375rem;
+  --rp-text-label: 0.8rem;
 }
 
 /* in Chinese and Japanese no line starts with a small kana or closing punctuation */
@@ -64,6 +68,26 @@
 :root:lang(ar) { --ifm-font-family-base: 'RP Arabic', 'Atkinson Hyperlegible Next', sans-serif; --ifm-heading-font-family: 'RP Arabic', 'Atkinson Hyperlegible Next', sans-serif; }
 :root:lang(ur) { --ifm-font-family-base: 'RP Nastaliq', 'Atkinson Hyperlegible Next', sans-serif; --ifm-heading-font-family: 'RP Nastaliq', 'Atkinson Hyperlegible Next', sans-serif; --ifm-line-height-base: 2; }
 :root:lang(ru) { --ifm-font-family-base: 'RP Cyrillic', 'Atkinson Hyperlegible Next', sans-serif; --ifm-heading-font-family: 'RP Cyrillic', 'Atkinson Hyperlegible Next', sans-serif; }
+
+/* Urdu's Nastaliq climbs high over its line and hangs deep under it, so its headings and lists stand further apart, as
+   they do in the game. */
+:root:lang(ur) { --ifm-heading-line-height: 1.6; --rp-list-line-height: 1.9; }
+:root:lang(ur) .theme-doc-breadcrumbs { margin-block-end: 1.5rem; }
+
+.menu__link {
+  line-height: var(--rp-list-line-height, 1.25);
+}
+
+/* The theme cuts a sidebar label after its second line, and the same clip took the tops off Hindi and Arabic letters and
+   the dots from under Urdu ones. Every label shows whole. */
+.menu__link[class*='categoryLink'],
+.menu__link > [class*='inkLabel'] {
+  overflow: visible;
+}
+
+.menu__link > [class*='inkLabel'] {
+  display: block;
+}
 
 [data-theme='dark'] {
   --ifm-color-primary: #f39be0;
@@ -90,6 +114,11 @@
   font-family: var(--ifm-heading-font-family);
 }
 
+/* The site's name is cut with an ellipsis when it has no room; the cut leaves space for what hangs under an Urdu line. */
+.navbar__title {
+  padding-block: 0.25em;
+}
+
 /* The one call to action in the navbar: a pill that leaves the docs for the game. */
 .navbar-cta {
   padding: 0.375rem 1rem;
@@ -97,6 +126,11 @@
   background: var(--ifm-color-primary);
   color: var(--rp-cta-ink);
   font-weight: 700;
+}
+
+/* An Urdu line climbs further over its middle than it hangs under it, so in the pill it sits a little lower. */
+:root:lang(ur) .navbar-cta {
+  padding-block: 0.5rem 0.25rem;
 }
 
 .navbar-cta:hover {
@@ -126,6 +160,53 @@
   text-underline-offset: 0.18em;
 }
 
+/* The words a search found, on its results and on the page it opens, in the brand's tint instead of the browser's yellow. */
+mark {
+  --rp-found: color-mix(in srgb, var(--ifm-color-primary) 22%, transparent);
+  border-radius: 0.2em;
+  background: var(--rp-found);
+  color: inherit;
+}
+
+/* An Urdu letter's box is far taller than its line: the tint stays behind the word and off the line above. */
+:where(:root:lang(ur)) mark {
+  background: linear-gradient(var(--rp-found), var(--rp-found)) no-repeat 0 60% / 100% 1.6em;
+}
+
+/* The list that opens under the search field, in the page's own inks. The plugin's grey for where a line was found was
+   2.7:1 on its white row, and its white words on the chosen row were 1.9:1 in dark mode. */
+.rp-search {
+  --search-local-modal-background: var(--ifm-background-surface-color);
+  --search-local-hit-background: var(--ifm-background-color);
+  --search-local-hit-color: var(--ifm-font-color-base);
+  --search-local-muted-color: var(--ifm-color-content-secondary);
+  --search-local-hit-active-color: var(--rp-cta-ink);
+  /* The plugin's rows are 56px tall whatever they hold; a row of two or three lines spilled over the next one. */
+  --search-local-hit-height: auto;
+}
+
+/* Each row is as tall as its lines need, and cuts a long one short at its side only: the plugin's hidden overflow cut
+   Urdu's tall letters and gave every row a scrollbar of its own. */
+.rp-search [class*='suggestion']:has(> [class*='hitWrapper']) {
+  min-height: 3.5rem;
+  padding-block: 0.25rem;
+}
+
+.rp-search :is([class*='hitWrapper'], [class*='hitTitle'], [class*='hitPath']) {
+  overflow: clip visible;
+}
+
+.rp-search :is([class*='hitPath'], [class*='hitFooter']) {
+  font-size: var(--rp-text-label);
+}
+
+/* On a phone the line around the found word takes a second row, because the first often ended before the word. */
+@media (max-width: 576px) {
+  .rp-search [class*='hitTitle'] {
+    white-space: normal;
+  }
+}
+
 /* The active sidebar page carries a visible accent edge, not colour alone. */
 .menu__link--active:not(.menu__link--sublist) {
   box-shadow: inset 3px 0 0 var(--ifm-color-primary);
@@ -135,10 +216,6 @@
 @media (max-width: 576px) {
   :root {
     --ifm-table-cell-padding: 0.375rem;
-  }
-
-  .markdown table {
-    font-size: 0.9375rem;
   }
 }
 

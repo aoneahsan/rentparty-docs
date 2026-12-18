@@ -103,19 +103,18 @@ function amount(tag: string, { amount: value, period }: Price): string {
   return money;
 }
 
-/** A link out to another product: a new tab, no opener or referrer, and never followed. */
-function Out({ href, children }: { href: string; children: ReactNode }) {
+/**
+ * A link out to another product: a new tab, no opener or referrer, and never followed. `alone` marks one that has a
+ * table cell to itself, so a finger gets a full target (src/css/touch.css).
+ */
+function Out({ href, alone = false, children }: { href: string; alone?: boolean; children: ReactNode }) {
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer nofollow">
+    <a href={href} target="_blank" rel="noopener noreferrer nofollow" className={alone ? 'rp-reach' : undefined}>
       {children}
     </a>
   );
 }
 
-/**
- * The prices and the rows for one rival, with their sources and the day they were read. `hideNotStated` drops the
- * side-by-side rows their pages did not state; the guide then says once which those were.
- */
 /**
  * The day the hub's facts were last read, in the page's language: the data file's own `lastChecked`, the oldest
  * rival's check. The "Other games" page prints it here rather than typing it, so a refresh cannot leave it behind.
@@ -125,6 +124,10 @@ export function HubChecked(): ReactNode {
   return <time dateTime={facts.lastChecked}>{printed(tag, facts.lastChecked)}</time>;
 }
 
+/**
+ * The prices and the rows for one rival, with their sources and the day they were read. `hideNotStated` drops the
+ * side-by-side rows their pages did not state; the guide then says once which those were.
+ */
 export default function RivalFacts({
   slug,
   hideNotStated = false,
@@ -164,31 +167,31 @@ export default function RivalFacts({
         </Translate>
       </h3>
       <div className={styles.scroll}>
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">
                 <Translate id="docs.compare.col.plan">Plan</Translate>
               </th>
-              <th scope="col">
+              <th scope="col" role="columnheader">
                 <Translate id="docs.compare.col.price">Price</Translate>
               </th>
-              <th scope="col">
+              <th scope="col" role="columnheader">
                 <Translate id="docs.compare.col.note">Their note</Translate>
               </th>
-              <th scope="col">
+              <th scope="col" role="columnheader">
                 <Translate id="docs.compare.col.read">Read on</Translate>
               </th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {rival.prices.map((price) => (
-              <tr key={price.plan}>
-                <th scope="row">{price.plan}</th>
-                <td>{amount(tag, price)}</td>
-                <td>{factWord(`${slug}.note.${price.plan}`, price.note)}</td>
-                <td>
-                  <Out href={price.source}>{printed(tag, price.checkedOn)}</Out>
+              <tr role="row" key={price.plan}>
+                <th scope="row" role="rowheader">{price.plan}</th>
+                <td role="cell">{amount(tag, price)}</td>
+                <td role="cell">{factWord(`${slug}.note.${price.plan}`, price.note)}</td>
+                <td role="cell">
+                  <Out href={price.source} alone>{printed(tag, price.checkedOn)}</Out>
                 </td>
               </tr>
             ))}
@@ -213,31 +216,31 @@ export default function RivalFacts({
         <Translate id="docs.compare.rows.title">Side by side</Translate>
       </h3>
       <div className={styles.scroll}>
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">
                 <Translate id="docs.compare.rows.at_the_table">At the table</Translate>
               </th>
-              <th scope="col">Rent Party</th>
-              <th scope="col">{name}</th>
-              <th scope="col">
+              <th scope="col" role="columnheader">Rent Party</th>
+              <th scope="col" role="columnheader">{name}</th>
+              <th scope="col" role="columnheader">
                 <Translate id="docs.compare.rows.where">Where we read it</Translate>
               </th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {facts.features.map(({ key, label }) => {
               const theirs = rival.features[key] ?? { status: 'not-stated' };
               if (hideNotStated && theirs.status === 'not-stated') return null;
               return (
-                <tr key={key}>
-                  <th scope="row">{factWord(`feature.${key}`, label)}</th>
-                  <td>{call(OURS[key]?.status ?? 'no')}</td>
-                  <td>{call(theirs.status)}</td>
-                  <td>
+                <tr role="row" key={key}>
+                  <th scope="row" role="rowheader">{factWord(`feature.${key}`, label)}</th>
+                  <td role="cell">{call(OURS[key]?.status ?? 'no')}</td>
+                  <td role="cell">{call(theirs.status)}</td>
+                  <td role="cell">
                     {theirs.source === undefined ? null : (
-                      <Out href={theirs.source}>
+                      <Out href={theirs.source} alone>
                         <Translate id="docs.compare.rows.their_page">Their page</Translate>
                       </Out>
                     )}

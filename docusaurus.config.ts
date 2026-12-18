@@ -6,6 +6,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, { withLastmod, withLocaleAlternates } from './plugins/site-pages';
 import localeProof from './plugins/locale-proof';
 import faqPage from './plugins/faq-page';
+import markLoneLinks from './plugins/lone-links';
+import searchWords from './plugins/search-words';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 
 /** The docs site's own address. `static/CNAME` holds the same host for GitHub Pages. */
@@ -149,8 +151,9 @@ const config: Config = {
           // The site speaks as the Rent Party team, so no person's name is shown on a page.
           showLastUpdateAuthor: false,
           onInlineTags: 'throw',
-          // Every Q&A page's questions and answers become its FAQPage data (D-288).
-          remarkPlugins: [faqPage],
+          // Every Q&A page's questions and answers become its FAQPage data (D-288), and links that stand alone become
+          // touch targets (C-07).
+          remarkPlugins: [faqPage, markLoneLinks],
           // `exclude` replaces the plugin defaults, so they are restated before the internal files.
           exclude: [
             '**/_*.{js,jsx,ts,tsx,md,mdx}',
@@ -169,6 +172,7 @@ const config: Config = {
           blogTitle: 'What’s new in the Rent Party docs',
           blogDescription: 'Changes to the Rent Party docs, newest first.',
           blogSidebarTitle: 'Recent posts',
+          remarkPlugins: [markLoneLinks],
           // No archive page: it listed the posts /blog already lists, linked from nowhere, with a one-word description
           // (ISSUE-088). Its address leads to /blog (plugins/seo-redirects.mts), as the tag and author pages do.
           archiveBasePath: null,
@@ -195,7 +199,13 @@ const config: Config = {
         },
         pages: false,
         theme: {
-          customCss: ['./src/css/custom.css', './src/css/language-control.css', './src/css/navbar-fit.css'],
+          customCss: [
+            './src/css/custom.css',
+            './src/css/reading.css',
+            './src/css/touch.css',
+            './src/css/language-control.css',
+            './src/css/navbar-fit.css',
+          ],
         },
         sitemap: {
           // Every URL carries a truthful lastmod and nothing else: search engines ignore changefreq and priority.
@@ -218,6 +228,7 @@ const config: Config = {
   plugins: [
     localeProof,
     sitePages({ blogPath: BLOG_PATH }),
+    searchWords,
     // Retired tag and author pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build.
     ['@docusaurus/plugin-client-redirects', { redirects: seoRedirects(__dirname) }],
   ],
@@ -227,6 +238,7 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
+        // Read once for all ten languages; plugins/search-words.ts then gives each language's index its own words.
         language: ['en'],
         indexDocs: true,
         indexBlog: true,

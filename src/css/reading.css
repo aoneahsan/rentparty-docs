@@ -1,0 +1,304 @@
+/* How wide the docs read (C-08, 2026-12-17). Running text stops at the game's own measure, so no line passes 80
+   characters (about 40 in Chinese and Japanese); tables, code and cards may go wider. From 1440px a guide, its tables
+   and "On this page" stand as one group beside the sidebar, and on a big screen the type grows a step, so the page
+   fills it at a size people read instead of as a thin strip. Loaded after custom.css (customCss in
+   docusaurus.config.ts). Its neighbours: touch.css (what a finger needs) and navbar-fit.css (the bar's one row). */
+
+:root {
+  /* em, so the cap follows each block's own size. Measured on every page in all ten languages (2026-12-17): 32em, the
+     game's own measure, is 79 characters at its densest, and 33em is already 82. */
+  --rp-measure: 32em;
+  /* A guide's column is its text plus room for a table's labels beside a full line of it. */
+  --rp-guide: calc(var(--rp-measure) + 14rem);
+  --rp-toc: 20rem;
+}
+
+/* Scripts that fit more letters on a line get a shorter one, and the two that use full-width characters get about 40
+   of them. */
+:root:lang(ar) {
+  --rp-measure: 30em;
+}
+
+:root:lang(ur) {
+  --rp-measure: 27em;
+}
+
+:root:lang(hi) {
+  --rp-measure: 25em;
+}
+
+:root:is(:lang(zh-Hans), :lang(ja)) {
+  --rp-measure: 38em;
+}
+
+main :is(p, dd, blockquote),
+.markdown :is(ul, ol, td, .theme-admonition) {
+  max-inline-size: var(--rp-measure);
+}
+
+/* A heading breaks into even lines, and no paragraph ends on a word by itself. */
+:is(h1, h2, h3) {
+  text-wrap: balance;
+}
+
+main :is(p, li, td, dd) {
+  text-wrap: pretty;
+}
+
+/* The arrow on the way to the last or the next page stays on the line of the word beside it. */
+.pagination-nav__link--prev .pagination-nav__label::before {
+  content: '«\a0';
+}
+
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: '\a0»';
+}
+
+/* A column's head stands over its words, not over the middle of them. */
+.markdown th {
+  text-align: start;
+}
+
+/* Chinese and Japanese break a line between any two characters, so a table's first column was squeezed to one or two
+   of them a line ("初/期/状/態"). Japanese headings and labels break between phrases instead of inside a word. */
+:root:is(:lang(zh-Hans), :lang(ja)) .markdown tr > :first-child {
+  min-inline-size: 5em;
+}
+
+:root:lang(ja)
+  :is(h1, h2, h3, h4, th, .pagination-nav__label, .theme-doc-card-title, .breadcrumbs__link, .menu__link, .button) {
+  word-break: auto-phrase;
+}
+
+/* On a phone a table of three or four columns reads as a list of records, where it used to run off the screen: each
+   row's first cell is a line of its own, and the cells after it share the full width under it, in columns that still
+   line up with their heads (subgrid). A guide's four-column table ends on its longest words, which get a line of
+   their own too; a comparison's ends on a short source link, which stays beside the rest until the screen is under
+   360px. In every table a word of ten letters or more may break at a hyphen, and in a page's title one of twelve, so
+   a long Russian word never pushes a column off the screen. The rows keep their table roles (src/theme/MDXComponents).
+   A Chinese or Japanese title is set a little smaller than a Latin one, whose letters fill less of their square: at
+   the Latin size a line held eight characters and most titles broke inside a word. */
+@media (max-width: 576px) {
+  .markdown table:has(tr > :nth-child(3)) {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    border: var(--ifm-table-border-width) solid var(--ifm-table-border-color);
+  }
+
+  .markdown table:has(tr > :nth-child(4)) {
+    grid-template-columns: repeat(3, auto);
+  }
+
+  .markdown > table:has(tr > :nth-child(4)) {
+    grid-template-columns: repeat(2, auto);
+  }
+
+  .markdown table:has(tr > :nth-child(3)) :is(thead, tbody, tr) {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+  }
+
+  .markdown table:has(tr > :nth-child(3)) :is(th, td) {
+    border: 0;
+  }
+
+  .markdown table :is(th, td) {
+    hyphens: auto;
+    hyphenate-limit-chars: 10 4 4;
+  }
+
+  /* A name in code is copied as it is printed, so it never takes a hyphen it doesn't have. */
+  .markdown table code {
+    hyphens: manual;
+  }
+
+  .markdown table:has(tr > :nth-child(3)) tr > :first-child,
+  .markdown > table tr > :nth-child(4) {
+    grid-column: 1 / -1;
+  }
+
+  .markdown table:has(tr > :nth-child(3)) tr > :first-child {
+    padding-block-end: 0;
+    font-weight: 700;
+  }
+
+  .markdown table tr > :empty {
+    padding: 0;
+  }
+
+  h1 {
+    hyphens: auto;
+    hyphenate-limit-chars: 12 5 5;
+  }
+
+  :root:is(:lang(zh-Hans), :lang(ja)) main h1 {
+    font-size: 1.625rem;
+  }
+
+  /* The way to the last and the next page, one above the other: side by side, a long title took five lines. */
+  .pagination-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination-nav__link--next {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 359px) {
+  .markdown table:has(tr > :nth-child(4)) {
+    grid-template-columns: repeat(2, auto);
+  }
+
+  .markdown table tr > :nth-child(4) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* The # beside a heading shows only under a pointer or the keyboard, but it took a line of its own when the heading
+   filled the last one. The word joiner keeps it on the heading's last word, and it hangs in the page's own margin. */
+.hash-link {
+  margin-inline-end: calc(-1 * var(--ifm-spacing-horizontal));
+}
+
+.hash-link::before {
+  content: '\2060#';
+}
+
+/* A section's index page (How to play): its cards say what each page holds in full, as many to a row as fit. The theme
+   holds this page, and a guide with nothing in its "On this page" (Get Rent Party), to 75% with a layered !important,
+   which only an !important in an earlier layer outranks. */
+@layer docusaurus.infima {
+  [class*='generatedIndexPage'],
+  [class*='docItemCol']:only-child {
+    max-width: none !important;
+  }
+}
+
+/* On a phone its title, and the one on a page that isn't there, takes the size every other page's has. */
+@media (max-width: 576px) {
+  [class*='generatedIndexPage'] h1 {
+    --ifm-h1-font-size: 2rem;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+}
+
+[class*='generatedIndexPage'] section.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 1.25rem;
+  margin-inline: 0;
+}
+
+[class*='generatedIndexPage'] section.row > .col {
+  max-inline-size: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Every card carried the same page icon, which told nobody anything. */
+.theme-doc-card-icon {
+  display: none;
+}
+
+.theme-doc-card-title,
+.theme-doc-card-description {
+  overflow: visible;
+  white-space: normal;
+}
+
+.theme-doc-card-description {
+  font-size: var(--rp-text-small);
+}
+
+/* The list of posts: each title stands under the page's own in size, and its way in under its words, where the eye is. */
+.blog-list-page main article > header > h2 {
+  font-size: var(--ifm-h2-font-size);
+}
+
+.blog-list-page main article > footer > .text--right {
+  text-align: start;
+}
+
+/* The search page has no <main>: its results keep the reading measure too, and its own sizes follow the page's. The
+   plugin wrote the field's size as a percentage, which a larger root size would have grown twice. Its stylesheet loads
+   after this one, so each rule here names the element as well. */
+article[class*='searchResultItem'] > p {
+  max-inline-size: var(--rp-measure);
+}
+
+p[class*='searchResultItemPath'] {
+  font-size: var(--rp-text-small);
+}
+
+p[class*='searchResultItemSummary'] {
+  font-style: normal;
+}
+
+input[class*='searchQueryInput'] {
+  max-inline-size: 40rem;
+  min-block-size: 2.75rem;
+  padding: 0.5rem 0.875rem;
+  font: inherit;
+}
+
+@media (min-width: 1440px) {
+  .docs-doc-page main .container:has(> .row > .col--3) {
+    max-inline-size: calc(var(--rp-guide) + var(--rp-toc));
+  }
+
+  /* With the sidebar folded away the theme widens the container; the group stays together in its middle. It never
+     wraps: Chinese and Japanese guides, whose lines are longer, put "On this page" under the guide at 1440px. */
+  .docs-doc-page main .row:has(> .col--3) {
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+
+  .docs-doc-page main .row > .col:has(+ .col--3) {
+    flex: 0 1 var(--rp-guide);
+  }
+
+  .docs-doc-page main .row > .col--3 {
+    --ifm-col-width: var(--rp-toc);
+  }
+
+  .table-of-contents {
+    font-size: 0.9375rem;
+  }
+
+  /* The blog on the same terms: its recent posts and its column in the middle. A post with headings also has an "On this
+     page", and keeps the theme's three columns. */
+  .blog-wrapper .row:has(> main):not(:has(> .col--2)) {
+    justify-content: center;
+  }
+
+  .blog-wrapper .row:not(:has(> .col--2)) > .col--3 {
+    --ifm-col-width: var(--rp-toc);
+  }
+
+  .blog-wrapper .row:not(:has(> .col--2)) > main {
+    --ifm-col-width: var(--rp-guide);
+  }
+}
+
+/* The type steps. Every width on the site is in rem, so the sidebar, the group, the cards and the footer grow with it;
+   the navbar is unfolded in all ten languages long before either step. */
+@media (min-width: 1680px) {
+  :root {
+    --ifm-font-size-base: 112.5%;
+    --ifm-container-width-xl: 84rem;
+    --doc-sidebar-width: 19rem;
+  }
+}
+
+@media (min-width: 2200px) {
+  :root {
+    --ifm-font-size-base: 125%;
+    --ifm-container-width-xl: 88rem;
+    --doc-sidebar-width: 20rem;
+  }
+}

@@ -8,6 +8,11 @@
   flex: none;
 }
 
+/* In the phone's menu the globe stands beside its word. */
+.menu__link:has(> .rp-glyph) {
+  gap: 0.5rem;
+}
+
 .navbar .rp-language {
   display: inline-flex;
   align-items: center;

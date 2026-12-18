@@ -19,15 +19,28 @@
   .navbar__items--right > [class*='navbarSearchContainer']:focus-within {
     position: absolute;
   }
+
+  /* While the field is open over the bar, the site's name beside the logo steps aside instead of showing cut under it. */
+  .navbar__inner:has([class*='navbarSearchContainer']:focus-within) .navbar__brand .navbar__title {
+    visibility: hidden;
+  }
 }
 
 /* A phone's bar (996px and below): every control is a 44px touch target, with a phone's gaps rather than a desktop's.
-   A touch screen wider than that keeps the 44px globe. The site's name leaves the logo by language (the phone steps
-   after step 4 below). */
-@media (max-width: 996px), (pointer: coarse) {
+   The globe and the theme button are 44px up to 1024px and on any touch screen; the theme button's margins give back
+   what it gains. The site's name leaves the logo by language (the phone steps after step 4 below). */
+@media (max-width: 1024px), (pointer: coarse) {
   .navbar .rp-language {
     inline-size: max(2.5rem, 44px);
     block-size: max(2.5rem, 44px);
+  }
+
+  .navbar [class*='toggleButton'] {
+    position: relative;
+    flex: none;
+    inline-size: max(2rem, 44px);
+    block-size: max(2rem, 44px);
+    margin: min(0px, (2rem - 44px) / 2);
   }
 }
 
@@ -58,11 +71,41 @@
   .navbar__items--right .navbar__search-input {
     block-size: 44px;
   }
+
+  /* At this width the keys' hint would lie over the field's own word. */
+  .navbar__items--right [class*='searchHintContainer'] {
+    display: none;
+  }
 }
 
 /* The search field's wrapper (src/theme/SearchBar) exists only to give the field its translated name; it takes no room. */
 .rp-search {
   display: contents;
+}
+
+/* The field follows the page: its words in the page's face, the magnifier where reading starts, the keys at the other
+   end. The plugin draws it left to right in every language and moves three parts by hand for Arabic and Urdu, and the
+   build's own right-to-left flip then moved those back, so the keys sat on the magnifier. Logical sides need neither.
+   The keys themselves always read left to right. */
+.navbar .rp-search .navbar__search {
+  direction: inherit;
+}
+
+.navbar .rp-search .navbar__search .navbar__search-input {
+  padding-inline: 2.25em 0.5em;
+  font-family: inherit;
+}
+
+.navbar .rp-search .navbar__search :is([class*='searchIcon'], [class*='searchBarLoadingRing']) {
+  inset-inline: 0.75rem auto;
+}
+
+.navbar .rp-search .navbar__search :is([class*='searchHintContainer'], [class*='searchClearButton']) {
+  inset-inline: auto 0.75rem;
+}
+
+[dir='rtl'] .rp-search [class*='searchHintContainer'] {
+  flex-direction: row-reverse;
 }
 
 /* The desktop bar keeps every item on one line in every language (sweep of 2026-12-05: ten languages, 997–2560px).
@@ -123,6 +166,35 @@
       var(--rp-search-gap, 16px) + max(var(--rp-search-rest, 12.5rem), 2.75rem) +
         var(--ifm-navbar-item-padding-horizontal)
     );
+  }
+}
+
+/* Up to 1024px, and on any touch screen, the desktop bar's controls are 44px targets as well. The row is as full as its
+   words allow at those widths, so no control may widen it: the labels grow up and down only, and the logo's margins give
+   back what its sides gain. */
+@media (min-width: 997px) and (max-width: 1024px), (min-width: 997px) and (pointer: coarse) {
+  .navbar__items .navbar__link {
+    display: inline-block;
+    min-inline-size: 44px;
+    padding-block: var(--rp-reach);
+    text-align: center;
+  }
+
+  .navbar__brand {
+    min-block-size: 44px;
+    padding-inline: 6px;
+    margin-inline: -6px calc(var(--rp-brand-gap, 1rem) - 6px);
+  }
+
+  .navbar__items--right .navbar__search-input {
+    block-size: 44px;
+  }
+}
+
+/* A tablet has no Ctrl and K to press. */
+@media (min-width: 997px) and (hover: none) and (pointer: coarse) {
+  :root {
+    --rp-search-hint: none;
   }
 }
 

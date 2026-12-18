@@ -12,9 +12,11 @@
  *   language alternate, which would point search engines at `/404.html/` (F-DISC-03).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
  * - Every own link in `llms.txt` is slashed (or names a file) and exists in the output, so none answers 301 (F-DISC-07).
- * - Every English page in `sitemap.xml` is in the English `llms.txt`, which is written by hand; the other languages'
- *   files are built from the pages themselves (SA-RENTPARTY-013).
- * - Every item of `feed.xml`, and of the blog's own RSS feed it is copied from, carries a category (SA-RENTPARTY-014).
+ * - Every page in a language's `sitemap.xml` is in that language's `llms.txt`: the English file is written by hand, the
+ *   others by `plugins/llms-index.ts` (SA-RENTPARTY-013).
+ * - Every post in `feed.xml`, and in the blog's own RSS and Atom feeds, carries a category (SA-RENTPARTY-014).
+ * - Every page's title leaves at least one word in its language's search index, so the search field finds the page by
+ *   its own words in every script (`plugins/search-words.ts`).
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  * - No Markdown bold reaches a reader as literal `**`, in the text or the description (ISSUE-037).
  * - Every indexable page's description is 25 to 160 characters, the band outside which Bing Webmaster Tools
@@ -248,15 +250,44 @@ export function pagesLlmsLacks({sitemap, llms, skip}: {sitemap: string; llms: st
 }
 
 /**
- * The items of an RSS feed that carry no category (SA-RENTPARTY-014).
+ * The posts of a feed that carry no category (SA-RENTPARTY-014). RSS holds a post in an `<item>` and writes the category
+ * as text; Atom holds it in an `<entry>` and writes the category in `term`.
  *
- * @param feed - the feed's XML
- * @returns each such item's address
+ * @param feed - the feed's XML, RSS or Atom
+ * @returns each such post's address
  */
-export function itemsWithoutCategory(feed: string): string[] {
-  return [...feed.matchAll(/<item>([\s\S]*?)<\/item>/g)]
-    .filter(([, item = '']) => !/<category>\s*[^\s<]/.test(item))
-    .map(([, item = '']) => /<link>([^<]+)<\/link>/.exec(item)?.[1] ?? 'an item with no link');
+export function postsWithoutCategory(feed: string): string[] {
+  return [...feed.matchAll(/<(item|entry)>([\s\S]*?)<\/\1>/g)]
+    .filter(([, , post = '']) => !/<category>\s*[^\s<]|<category\b[^>]*\bterm="\s*[^\s"]/.test(post))
+    .map(([, , post = '']) => {
+      const [, rssLink, atomLink] = /<link>([^<]+)<\/link>|<link href="([^"]+)"/.exec(post) ?? [];
+      return rssLink ?? atomLink ?? 'a post with no link';
+    });
+}
+
+/** The titles' part of `search-index.json`: each title's words by their number, then the words themselves. */
+interface TitleIndex {
+  documents: {i: number; t: string}[];
+  index: {fieldVectors: [string, number[]][]; invertedIndex: [string, {_index: number}][]};
+}
+
+/**
+ * The pages a language's search can't find by any word of their title. A word trimmed to nothing is still in the index,
+ * as an empty one that no search can ask for, so it doesn't count.
+ *
+ * @param searchIndex - the text of `search-index.json`, whose first part is the titles
+ * @returns those titles
+ */
+export function titlesSearchMisses(searchIndex: string): string[] {
+  const [titles] = JSON.parse(searchIndex) as TitleIndex[];
+  if (titles === undefined) return ['every page: the index is empty'];
+  const {fieldVectors, invertedIndex} = titles.index;
+  const empty = invertedIndex.find(([word]) => word === '')?.[1]._index;
+  // A title's vector is its words' numbers, each followed by its weight.
+  const found = new Set(
+    fieldVectors.filter(([, vector]) => vector.some((value, at) => at % 2 === 0 && value !== empty)).map(([field]) => field),
+  );
+  return titles.documents.filter(({i}) => !found.has(`t/${i}`)).map(({t}) => t);
 }
 
 /**
@@ -358,17 +389,26 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
       else if (!existsSync(servedFile(outDir, own))) problems.push(`llms.txt: ${href} has no page in the output`);
     }
   }
-  for (const name of ['feed.xml', 'blog/rss.xml']) {
+  for (const name of ['feed.xml', 'blog/rss.xml', 'blog/atom.xml']) {
     const file = path.join(outDir, name);
     if (!existsSync(file)) continue;
-    for (const item of itemsWithoutCategory(readFileSync(file, 'utf8'))) {
-      problems.push(`${name}: ${item} has no <category>; name its post's topics in blog/topics.yml`);
+    for (const post of postsWithoutCategory(readFileSync(file, 'utf8'))) {
+      problems.push(`${name}: ${post} has no <category>; name its topics in blog/topics.yml`);
+    }
+  }
+  const search = path.join(outDir, 'search-index.json');
+  if (!existsSync(search)) problems.push('search-index.json is missing');
+  else {
+    const missed = titlesSearchMisses(readFileSync(search, 'utf8'));
+    if (missed.length > 0) {
+      problems.push(`search-index.json: ${missed.length} title(s) have no word in the index, the first "${missed[0]}"; see plugins/search-words.ts`);
     }
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
-  if (prefix === '' && existsSync(sitemap) && existsSync(llms)) {
+  if (existsSync(sitemap) && existsSync(llms)) {
+    const fix = prefix === '' ? 'add it to static/llms.txt with its own title and description' : 'plugins/llms-index.ts writes this file';
     for (const loc of pagesLlmsLacks({sitemap: readFileSync(sitemap, 'utf8'), llms: readFileSync(llms, 'utf8'), skip})) {
-      problems.push(`llms.txt: ${loc} is in the sitemap and not in static/llms.txt; add it with its own title and description`);
+      problems.push(`llms.txt: ${loc} is in the sitemap and not in this file; ${fix}`);
     }
   }
   if (existsSync(sitemap)) {

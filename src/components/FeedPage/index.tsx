@@ -73,7 +73,7 @@ function CopyFeedLink({ url, words }: { readonly url: string; readonly words: Wo
         {words.rssLinkLabel}
       </span>
       <div className={styles.copyLine}>
-        <Link ref={linkRef} to={`pathname://${FEED_FILE}`} target="_self" className={styles.url}>
+        <Link ref={linkRef} to={`pathname://${FEED_FILE}`} target="_self" className={`rp-reach ${styles.url}`}>
           {url}
         </Link>
         <button type="button" className={styles.button} onClick={copy}>
@@ -106,7 +106,7 @@ function FeedPost({
   return (
     <li className={styles.post}>
       <h2 id={titleId} className={styles.postTitle}>
-        <Link to={post.permalink}>{post.title}</Link>
+        <Link to={post.permalink} className="rp-reach">{post.title}</Link>
       </h2>
       <p className={styles.postDate}>
         <Translate
@@ -154,7 +154,7 @@ export default function FeedPage({ site }: FeedPageProps): ReactNode {
           <p>{words.rssBody}</p>
           <CopyFeedLink url={feedUrl} words={words} />
           <p className={styles.atom}>
-            <Link to={`pathname://${site.blog.permalink}/atom.xml`} target="_self" className={styles.atomLink}>
+            <Link to={`pathname://${site.blog.permalink}/atom.xml`} target="_self" className={`rp-reach ${styles.atomLink}`}>
               {words.atomLabel}
             </Link>{' '}
             <span className={styles.hint}>{words.atomHint}</span>

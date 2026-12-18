@@ -6,23 +6,25 @@
  *   sidebar's order, the posts), writes it once as JSON and adds both routes. Docusaurus prerenders them, so every
  *   card and post is in the built HTML before any script runs.
  * - `postBuild` first fails the build when a client script carries this machine's folders (`./local-paths.ts`), then
- *   gives each item of the blog's RSS feed its post's topics as categories and copies the feed to `/feed.xml` with its
- *   own self link, so the two never disagree.
+ *   writes the text files assistants read (`./llms-full.ts`, `./llms-index.ts`, `pricing.md`) and finishes the blog's
+ *   feeds (`./feed-files.ts`).
  * - `withLastmod` gives every sitemap URL a date; the sitemap plugin's `createSitemapItems` calls it. Languages and
  *   their dates in the root sitemap: `./sitemap-dates.ts`.
  */
-import { access, copyFile, readFile, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { APPS_LASTMOD } from '../src/data/platforms';
+import { feedTopics, finishFeeds, type FeedTopics } from './feed-files';
 import { localizeFeedLinks } from './feed-links';
 import { writeLlmsFull } from './llms-full';
+import { writeLlmsIndex } from './llms-index';
 import { assertNoLocalPaths } from './local-paths';
-import { servedHref } from './served-href';
-import { copyLocaleDates, LOCALE_RELEASE_DAY, localeOf, readWritten } from './sitemap-dates';
-import { pageTopics, postTopics, topicWords } from './topics';
+import { routeKey, servedHref } from './served-href';
+import { copyLocaleDates, LOCALE_RELEASE_DAY, localeOf } from './sitemap-dates';
+import { pageTopics, topicWords } from './topics';
 
 export { withLocaleAlternates } from './sitemap-dates';
 
@@ -73,7 +75,6 @@ type SidebarCategory = Extract<SidebarItem, { type: 'category' }>;
 
 const DOCS_PLUGIN = 'docusaurus-plugin-content-docs';
 const BLOG_PLUGIN = 'docusaurus-plugin-content-blog';
-const ATOM_NAMESPACE = 'http://www.w3.org/2005/Atom';
 
 /**
  * A doc as its card shows it.
@@ -164,21 +165,37 @@ function docsGroups(version: DocsVersion, locale: string): SiteGroup[] {
   return groups.filter((group) => group.pages.length > 0);
 }
 
+/** What the docs and blog plugins loaded: the content both pages list. */
+interface ListedContent {
+  readonly docs: DocsContent;
+  readonly blog: BlogContent;
+}
+
 /**
- * Collects what both pages draw from the docs and blog plugins' content.
+ * Picks the docs and the blog out of every plugin's content.
  *
  * @param allContent - every plugin's loaded content
- * @param blogPermalink - the blog list page's permalink
- * @param locale - the language being built
- * @returns the groups, the blog's list page and the posts, newest first
- * @throws when the docs or blog plugin is off: both pages list their pages
+ * @returns both plugins' content
+ * @throws when either plugin is off: both pages list their pages
  */
-function collect(allContent: AllContent, blogPermalink: string, locale: string): SitePagesData {
+function listedContent(allContent: AllContent): ListedContent {
   const docs = allContent[DOCS_PLUGIN]?.['default'] as DocsContent | undefined;
   const blog = allContent[BLOG_PLUGIN]?.['default'] as BlogContent | undefined;
   if (docs === undefined || blog === undefined) {
     throw new Error('site-pages: /sitemap and /feed list the docs and the blog, so both plugins (id "default") must be on.');
   }
+  return { docs, blog };
+}
+
+/**
+ * Collects what both pages draw from the docs and blog plugins' content.
+ *
+ * @param content - both plugins' content
+ * @param blogPermalink - the blog list page's permalink
+ * @param locale - the language being built
+ * @returns the groups, the blog's list page and the posts, newest first
+ */
+function collect({ docs, blog }: ListedContent, blogPermalink: string, locale: string): SitePagesData {
   const version = docs.loadedVersions.find((loaded) => loaded.isLast) ?? docs.loadedVersions[0];
   const posts = blog.blogPosts
     .filter((post) => !post.metadata.unlisted)
@@ -198,95 +215,6 @@ function collect(allContent: AllContent, blogPermalink: string, locale: string):
 }
 
 /**
- * Whether an error is a missing file's.
- *
- * @param error - anything a file read rejected with
- * @returns true for `ENOENT`
- */
-/**
- * Escapes a value for an XML attribute in double quotes.
- *
- * @param value - the raw value
- * @returns the escaped value
- */
-function escapeXmlAttribute(value: string): string {
-  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-}
-
-/**
- * What each post is about, by its route: the categories its item carries in the feeds.
- *
- * @param allContent - every plugin's loaded content
- * @param locale - the language being built
- * @returns the topics' words by the post's permalink, slashless
- */
-function feedTopics(allContent: AllContent, locale: string): ReadonlyMap<string, readonly string[]> {
-  const blog = allContent[BLOG_PLUGIN]?.['default'] as BlogContent | undefined;
-  return new Map(
-    (blog?.blogPosts ?? []).map(({ metadata }) => [
-      routeKey(metadata.permalink),
-      topicWords({ keys: postTopics(metadata.source), locale }),
-    ])
-  );
-}
-
-/**
- * The blog's RSS feed with each post's topics as its item's categories (SA-RENTPARTY-014). The blog plugin writes
- * categories from tags alone, and the site has none: their pages were retired (SA-P32).
- *
- * @param rss - the blog's `rss.xml`
- * @param topics - each post's topics, by its route
- * @returns the feed, each item ending in one `<category>` per topic
- */
-export function withCategories(rss: string, topics: ReadonlyMap<string, readonly string[]>): string {
-  return rss.replace(/<item>[\s\S]*?<\/item>/g, (item) => {
-    const link = /<link>([^<]+)<\/link>/.exec(item)?.[1];
-    const labels = link === undefined ? [] : (topics.get(routeKey(new URL(link).pathname)) ?? []);
-    const categories = labels.map((label) => `\n            <category>${escapeXmlAttribute(label)}</category>`);
-    return item.replace(/\s*<\/item>$/, () => `${categories.join('')}\n        </item>`);
-  });
-}
-
-/**
- * The blog's RSS feed, made to live at the site root: a stylesheet reference relative to the blog folder (which would
- * miss from the root) made absolute, the Atom namespace declared, and one `atom:link rel="self"` naming the file's
- * own address. Items, dates and categories stay exactly as the blog's feed has them.
- *
- * @param params.rss - the blog's `rss.xml`
- * @param params.selfUrl - the root feed's absolute address
- * @param params.stylesheetDir - the blog folder's path from the site root, ending in `/`
- * @returns the root feed
- * @throws when the feed is not in the shape this copy expects, so a broken `feed.xml` is never written
- */
-export function rootFeed({
-  rss,
-  selfUrl,
-  stylesheetDir,
-}: {
-  readonly rss: string;
-  readonly selfUrl: string;
-  readonly stylesheetDir: string;
-}): string {
-  const selfLink = `<atom:link href="${escapeXmlAttribute(selfUrl)}" rel="self" type="application/rss+xml"/>`;
-  const withStylesheet = rss.replace(
-    /(<\?xml-stylesheet\b[^?]*?\bhref=)(["'])(.*?)\2/g,
-    (_match, head: string, quote: string, href: string) =>
-      `${head}${quote}${/^(?:[a-z][a-z\d+.-]*:|\/)/i.test(href) ? href : stylesheetDir + href}${quote}`
-  );
-  const withNamespace = /<rss\b[^>]*\bxmlns:atom=/.test(withStylesheet)
-    ? withStylesheet
-    : withStylesheet.replace(/<rss\b([^>]*)>/, `<rss$1 xmlns:atom="${ATOM_NAMESPACE}">`);
-  const feed = withNamespace
-    .replace(/\s*<atom:link\b[^>]*\brel="self"[^>]*\/>/g, '')
-    .replace(/<channel>/, `<channel>\n        ${selfLink}`);
-  const selfLinks = feed.match(/<atom:link\b[^>]*\brel="self"/g) ?? [];
-  if (selfLinks.length !== 1 || !feed.includes(selfLink) || !/<rss\b[^>]*\bxmlns:atom=/.test(feed)) {
-    throw new Error('site-pages: the blog RSS feed is not in the shape feed.xml is copied from; feed.xml was not written.');
-  }
-  return feed;
-}
-
-/**
  * Gives every sitemap URL a lastmod. A page dated by git keeps its own date; a page that lists others takes the newest
  * date of what it lists: `/sitemap` every page, `/feed` and the blog's list pages the posts, and any other page (a
  * category index) the pages under its path.
@@ -296,17 +224,6 @@ export function rootFeed({
  * @returns the same entries, each with a lastmod
  * @throws naming the URL, when an entry is still undated
  */
-/**
- * A pathname without its trailing slash (`/` stays `/`): under `trailingSlash: true` sitemap URLs end in `/`, and the
- * date lookups compare routes in this one form.
- *
- * @param pathname - a pathname
- * @returns the same route, slashless
- */
-export function routeKey(pathname: string): string {
-  return pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
-}
-
 export function withLastmod<Item extends { readonly url: string; readonly lastmod?: string | null }>(
   items: readonly Item[],
   blogPath: string
@@ -359,16 +276,17 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
     const base = context.baseUrl.replace(/\/$/, '');
     let hasPosts = false;
     let siteData: SitePagesData | null = null;
-    let topics: ReadonlyMap<string, readonly string[]> = new Map();
+    let topics: FeedTopics = new Map();
     return {
       name: 'site-pages',
 
       async allContentLoaded({ allContent, actions }) {
         const locale = context.i18n.currentLocale;
-        const data = collect(allContent, `${base}${blogPath}`, locale);
+        const content = listedContent(allContent);
+        const data = collect(content, `${base}${blogPath}`, locale);
         siteData = data;
         hasPosts = data.posts.length > 0;
-        topics = feedTopics(allContent, locale);
+        topics = feedTopics(content.blog, locale);
         const dataFile = await actions.createData('site-pages.json', JSON.stringify(data));
         // The route registry ships each module path in the client bundle; an absolute path would publish this
         // machine's folders and give every machine different chunk names, so pass it through the @generated alias.
@@ -410,52 +328,12 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           `- [Rent Party](https://rentparty.aoneahsan.com${base}/pricing.md)`,
           '',
         ].join('\n'), 'utf8');
-        if (context.i18n.currentLocale !== 'en') {
-          const intro = pages.find((page) => routeKey(page.permalink) === (base || '/'));
-          const grouped = siteData.groups.map((group) => [
-            `## ${group.kind === 'category' ? group.label : 'Rent Party'}`,
-            '',
-            ...group.pages.map((page) => `- [${page.title}](${servedHref(page.permalink, siteConfig.url)}): ${page.description}`),
-          ].join('\n')).join('\n\n');
-          const posts = siteData.posts.map((post) => `- [${post.title}](${servedHref(post.permalink, siteConfig.url)}): ${post.description}`).join('\n');
-          await writeFile(path.join(outDir, 'llms.txt'), [
-            '# Rent Party',
-            '',
-            ...(intro === undefined ? [] : [`> ${intro.description}`, '']),
-            grouped,
-            '',
-            `## ${siteData.blog.title}`,
-            '',
-            posts,
-            '',
-            '## llms-full.txt',
-            '',
-            `- [llms-full.txt](${siteConfig.url}${base}/llms-full.txt)`,
-            '',
-          ].join('\n'), 'utf8');
+        const { currentLocale: locale } = context.i18n;
+        if (locale !== 'en') {
+          await writeLlmsIndex({ outDir, base, blogPath, siteUrl: siteConfig.url, data: siteData, words: context.codeTranslations });
         }
-        // With no post the blog writes no feed, so there is nothing to copy.
-        if (!hasPosts) return;
-        const rssPath = path.join(outDir, blogPath, 'rss.xml');
-        const originalRss = await readWritten(rssPath, '</rss>', "The blog's RSS feed (feedOptions.type)");
-        const language = context.i18n.currentLocale === 'en' ? 'en-US' : context.i18n.currentLocale;
-        const inLanguage = originalRss.replace(/<language>[^<]*<\/language>/, `<language>${language}</language>`);
-        if (!inLanguage.includes(`<language>${language}</language>`)) {
-          throw new Error('site-pages: RSS channel has no language field.');
-        }
-        const rss = withCategories(inLanguage, topics);
-        if (rss !== originalRss) await writeFile(rssPath, rss, 'utf8');
-        const feed = rootFeed({
-          rss,
-          selfUrl: new URL(`${base}/feed.xml`, siteConfig.url).href,
-          stylesheetDir: `${base}${blogPath}/`,
-        });
-        await writeFile(path.join(outDir, 'feed.xml'), feed, 'utf8');
-        // The feed's stylesheet loads its CSS by a relative address, which from the root feed reads the root: give it
-        // the blog's copy there, so /feed.xml opened in a browser is styled as /blog/rss.xml is.
-        const css = path.join(outDir, blogPath, 'rss.css');
-        const hasCss = await access(css).then(() => true, () => false);
-        if (hasCss) await copyFile(css, path.join(outDir, 'rss.css'));
+        // With no post the blog writes no feed, so there is nothing to finish.
+        if (hasPosts) await finishFeeds({ outDir, base, blogPath, siteUrl: siteConfig.url, locale, topics });
       },
     };
   };

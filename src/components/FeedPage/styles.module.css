@@ -1,5 +1,6 @@
 /*
- * The feed page: how to follow the posts, then the posts themselves, in one readable column.
+ * The feed page: how to follow the posts, then the posts themselves, in one readable column; from 1200px the two stand
+ * side by side.
  * Colours come from the site's own tokens (src/css/custom.css), so light and dark both hold their contrast.
  */
 
@@ -55,7 +56,7 @@
 .url {
   min-width: 0;
   font-family: var(--ifm-font-family-monospace);
-  font-size: 0.9375rem;
+  font-size: var(--rp-text-small);
   overflow-wrap: anywhere;
 }
 
@@ -98,7 +99,7 @@
 
 .postDate {
   margin-bottom: 0.5rem;
-  font-size: 0.9375rem;
+  font-size: var(--rp-text-small);
   color: var(--ifm-color-content-secondary);
 }
 
@@ -122,7 +123,7 @@
 }
 
 .emptyText {
-  margin: 0;
+  margin: 0 auto;
 }
 
 .button,
@@ -164,6 +165,20 @@
 .buttonOutline:focus-visible {
   outline: 3px solid var(--ifm-color-primary-darkest);
   outline-offset: 2px;
+}
+
+@media (min-width: 1200px) {
+  .page {
+    display: grid;
+    grid-template-columns: 22rem minmax(0, 1fr);
+    align-items: start;
+    column-gap: 2rem;
+    max-width: 66rem;
+  }
+
+  .header {
+    grid-column: 1 / -1;
+  }
 }
 
 .visuallyHidden {
