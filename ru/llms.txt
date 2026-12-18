@@ -15,7 +15,7 @@
 - [Как делиться партиями?](https://rentparty-docs.aoneahsan.com/ru/sharing-a-game/): Что видно в партии Rent Party, которой поделились, чьи имена показаны, как выключить «Делиться моими партиями» и сколько хранятся график и повтор.
 - [Монеты: наборы, столы и переводы](https://rentparty-docs.aoneahsan.com/ru/coins/): Откуда берутся монеты Rent Party, наборы на сайте, столы на монеты и распределение взносов, вызовы на монеты и перевод монет другому игроку.
 - [Поля городов](https://rentparty-docs.aoneahsan.com/ru/city-boards/): Перенесите свой стол в другой город. Улицы и карты получат местные названия, а правила останутся прежними. Монеты покупают оформление, а не удачу.
-- [Ваш аккаунт](https://rentparty-docs.aoneahsan.com/ru/account/): Вход через Google, ваше имя, фишка и профиль в Rent Party, таблица лидеров, уведомления, ваши данные, блокировка, жалобы и удаление аккаунта.
+- [Ваш аккаунт](https://rentparty-docs.aoneahsan.com/ru/account/): Вход через Google, ваше имя, аватар и профиль в Rent Party, таблица лидеров, уведомления, ваши данные, блокировка, жалобы и удаление аккаунта.
 - [Сообщество](https://rentparty-docs.aoneahsan.com/ru/community/): Лента сообщества Rent Party: как написать запись и выбрать читателей, отметки и комментарии, жалобы и блокировка, и почему запись может не пройти.
 - [Планы и цены](https://rentparty-docs.aoneahsan.com/ru/plans-and-pricing/): Rent Party бесплатна от начала до конца. Что дают Pro и Family, как купить план, когда он начинается и заканчивается и как приглашения друзей приносят Pro.
 - [Возможности ИИ и голос](https://rentparty-docs.aoneahsan.com/ru/ai-features/): Помощник, обзоры партий, разбор сделок, реплики за столом и голосовые записи в Rent Party: где их найти, что отправляют, уровни ИИ, лимиты и голоса соперников.
@@ -70,35 +70,42 @@
 
 ## Другие продукты Zaions
 
-- [Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/): Другие игры, приложения и инструменты команды Zaions глазами игроков Rent Party.
+- [Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/): Другие приложения и инструменты команды Zaions — взгляд из-за стола Rent Party.
 - [AchatAI · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/achat/): Оставайтесь на связи с близкими людьми между игровыми вечерами без номера телефона.
 - [CallVault · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/callvault/): Нужный звонок можно найти и прослушать снова прямо на телефоне.
-- [Capacitor Auth Manager · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/): Один способ входа через Google на всех экранах, между которыми переходит игра.
-- [ClearHire · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/clearhire/): Ведите понятную историю поиска работы и создавайте на её основе резюме.
+- [Capacitor Auth Manager · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/): Один вход через Google для веб-, Android- и iOS-версий.
+- [ClearHire · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/clearhire/): Пусть прежний работодатель подтвердит должность, а вы добавьте её в резюме.
 - [Eat This · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/eatthis/): Выбирайте еду по тому, что она даёт организму, или по времени дня.
-- [Empora · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/empora/): Владелец магазина выбирает нужные ему модули WooCommerce.
+- [Empora · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/empora/): Включайте только те модули WooCommerce, которые нужны вашему магазину.
 - [HabitForge · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/habitforge/): Наблюдайте, как привычка становится крепче с каждой отметкой, словно верёвка.
 - [LabFlow · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/labflow/): Проследите путь диагностического образца от заказа до проверенного результата.
-- [LifeWell · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/lifewell/): Храните записи о сне, воде и других повседневных привычках вместе.
-- [linux-cleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/linux-cleanup/): Проверьте список очистки, прежде чем удалять файлы Linux.
-- [macleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/macleanup/): Посмотрите результат пробного запуска, пока личные папки остаются защищёнными.
-- [Native Update · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/native-update/): Отправляйте обновление пакета Capacitor, пока выпуск в магазине идёт своим чередом.
-- [NetCage · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/netcage/): Отключите доступ к сети для одного приложения Android, сохранив связь на остальном телефоне.
+- [LifeWell · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/lifewell/): Помните, что рассказали друзья, и спустя много дней после игрового вечера.
+- [linux-cleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/linux-cleanup/): Освободите место на Linux-машине, когда прочитаете весь список.
+- [macleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/macleanup/): Отрепетируйте уборку на Mac, прежде чем делать её по-настоящему.
+- [Native Update · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/native-update/): Отправьте исправление в приложение на Capacitor, пока магазин не торопится.
+- [NetCage · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/netcage/): Отключите шумному приложению сеть на игровой вечер, а телефон оставьте онлайн.
 - [PregnancyPal · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/pregnancypal/): Храните заметки по неделям вместе перед следующим приёмом у врача.
-- [SMS App · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/smsapp/): Отправляйте запланированную группу сообщений с устройства Android, которым управляете вы.
-- [Strata Storage · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/strata-storage/): Используйте один интерфейс хранения для веб- и нативных сохранений.
-- [Tilawah · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/tilawah/): Проходите записанные уроки в своём темпе; живое чтение также доступно.
-- [Trizlink · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/trizlink/): Пусть короткая ссылка ведёт туда, куда нужно, а вы видите переходы по ней.
+- [SMS App · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/smsapp/): Отправьте одно SMS целому списку пакистанских номеров, со своего телефона.
+- [Strata Storage · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/strata-storage/): Сохраняйте данные одним способом, в вебе и в нативных приложениях.
+- [Tilawah · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/tilawah/): Учитесь читать Коран в своём темпе или вживую с учителем.
+- [Trizlink · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/trizlink/): Сократите ссылку и смотрите, как идут переходы.
 - [Video Controls Plus · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/video-controls-plus/): Смотрите видео в удобном темпе, даже покадрово.
 - [Waylock · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/waylock/): Сохраняйте выбранные остановки, меняя остальную часть автомобильного маршрута.
-- [windowsweep · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/windowsweep/): Посмотрите каждый путь очистки Windows, прежде чем решать, что удалить.
-- [ZTools · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/ztools/): Откройте инструмент в браузере, не отправляя введённые данные наружу.
+- [windowsweep · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/windowsweep/): Узнайте каждый путь, который затронет уборка Windows, ещё до её начала.
+- [ZTools · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/ztools/): Один набор инструментов для мелких дел: от размера фото до разделения PDF.
 
 ## Что нового в справке Rent Party
 
+- [Что нового в справке Rent Party](https://rentparty-docs.aoneahsan.com/ru/blog/): Изменения справки Rent Party, начиная с последних.
 - [Одиннадцать соперников, более честные аукционы и десять языков](https://rentparty-docs.aoneahsan.com/ru/blog/table-life-and-ten-languages/): С октября в документации Rent Party: 11 компьютерных соперников, ставки на виду, выключение голосов, звук хода, «Не для обмена», 10 языков и новые страницы.
 - [Записи настольных партий, монеты, игроки онлайн и сообщество](https://rentparty-docs.aoneahsan.com/ru/blog/table-records-coins-and-community/): Пять новых разделов о записях настольных партий, игроках онлайн, репутации, монетах и сообществе, а также правило двух минут без связи в сетевой партии.
 - [Документация Rent Party открыта](https://rentparty-docs.aoneahsan.com/ru/blog/rent-party-docs-are-here/): Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party собраны в одном месте. Поиск доступен на каждой странице.
+- [Лента](https://rentparty-docs.aoneahsan.com/ru/feed/): Новое в справке Rent Party: свежие записи сначала, со ссылками RSS и Atom для приложения чтения лент.
+- [feed.xml](https://rentparty-docs.aoneahsan.com/ru/feed.xml): Новые записи блога для приложения чтения лент.
+- [Лента RSS](https://rentparty-docs.aoneahsan.com/ru/blog/rss.xml): Те же записи, что в feed.xml, по адресу блога.
+- [Лента Atom](https://rentparty-docs.aoneahsan.com/ru/blog/atom.xml): Те же записи в формате Atom.
+- [Карта сайта](https://rentparty-docs.aoneahsan.com/ru/sitemap/): Все страницы справки Rent Party в одном месте с группировкой и поиском: правила, онлайн-игра, аккаунт, планы, помощь и новости.
+- [sitemap.xml](https://rentparty-docs.aoneahsan.com/ru/sitemap.xml): Тот же список в формате для поисковых систем.
 
 ## llms-full.txt
 

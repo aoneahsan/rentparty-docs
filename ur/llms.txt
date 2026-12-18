@@ -15,7 +15,7 @@
 - [کھیل شیئر کرنا کیسے کام کرتا ہے؟](https://rentparty-docs.aoneahsan.com/ur/sharing-a-game/): شیئر کیے گئے Rent Party کھیل میں کیا دکھتا ہے، کن کے نام آتے ہیں، ”میرے کھیل شیئر کریں“ کیسے بند کریں اور گراف اور ری پلے کتنی دیر رہتے ہیں۔
 - [سکے: پیک، سکوں کی میزیں اور سکے بھیجنا](https://rentparty-docs.aoneahsan.com/ur/coins/): Rent Party میں سکے کہاں سے آتے ہیں، ویب سائٹ پر سکے کے پیک، میز کی فیس کیسے تقسیم ہوتی ہے، دوستوں کو سکوں کا چیلنج اور دوسرے کھلاڑی کو سکے بھیجنا۔
 - [شہری بورڈ](https://rentparty-docs.aoneahsan.com/ur/city-boards/): اپنی میز کسی نئے شہر میں لے جائیں۔ گلیوں اور کارڈوں کے مقامی نام ہوتے ہیں؛ قواعد وہی رہتے ہیں۔ سکے ظاہری انداز خریدتے ہیں، قسمت نہیں۔
-- [آپ کا اکاؤنٹ](https://rentparty-docs.aoneahsan.com/ur/account/): Google سے Rent Party میں سائن اِن، نام اور مہرے کی ترتیب، پروفائل اور درجہ بندی، ان باکس اور اطلاعات، ڈیٹا ڈاؤن لوڈ، بلاک اور رپورٹ، اور اکاؤنٹ حذف کرنا۔
+- [آپ کا اکاؤنٹ](https://rentparty-docs.aoneahsan.com/ur/account/): Google سے Rent Party میں سائن اِن، نام اور اوتار، پروفائل اور لیڈر بورڈ، ان باکس اور اطلاعات، ڈیٹا ڈاؤن لوڈ، بلاک اور رپورٹ، اور اکاؤنٹ حذف کرنا۔
 - [کمیونٹی](https://rentparty-docs.aoneahsan.com/ur/community/): Rent Party کی کمیونٹی: پوسٹ لکھنا، دیکھنے والوں کو چننا، پسند اور تبصرے، پوسٹ یا تبصرہ رپورٹ کرنا، کسی کو بلاک کرنا، اور پوسٹ نہ بھیجے جانے کی وجوہ۔
 - [پلان اور قیمتیں](https://rentparty-docs.aoneahsan.com/ur/plans-and-pricing/): Rent Party شروع سے آخر تک مفت ہے۔ Pro اور Family کیا بڑھاتے ہیں، پلان کیسے خریدیں، کب شروع اور ختم ہوتا ہے، اور دوستوں کی دعوت سے Pro کیسے ملتا ہے۔
 - [AI خصوصیات اور آواز](https://rentparty-docs.aoneahsan.com/ur/ai-features/): Rent Party کا مددگار، کھیل کے خلاصے، سودے کی رائے، میز کی گفتگو اور آواز کی ریکارڈنگ: ہر ایک کہاں ہے، کیا بھیجتا ہے، AI درجے، حدیں اور CPU آوازیں۔
@@ -70,35 +70,42 @@
 
 ## Zaions کی مزید چیزیں
 
-- [Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/): Rent Party کی میز سے دیکھیے، Zaions ٹیم کے دوسرے کھیل، ایپس اور ٹولز۔
+- [Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/): Zaions ٹیم کی دوسری ایپس اور اوزار، Rent Party کی میز سے دیکھیں۔
 - [AchatAI · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/achat/): کھیل والی شاموں کے درمیان بھی اپنے چنے ہوئے لوگوں سے رابطے میں رہیں، فون نمبر دیے بغیر۔
 - [CallVault · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/callvault/): جس کال کو سنبھال کر رکھنا چاہیں، اسے اپنے فون پر ڈھونڈیں اور دوبارہ سنیں۔
-- [Capacitor Auth Manager · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager/): کھیل جہاں بھی کھلے، Google سے سائن اِن کا ایک ہی طریقہ۔
-- [ClearHire · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/clearhire/): نوکری کی تلاش کا صاف ریکارڈ رکھیں اور اسی سے ریزیومے بنائیں۔
+- [Capacitor Auth Manager · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager/): ویب، Android اور iOS، تینوں کے لیے Google سے ایک ہی سائن اِن۔
+- [ClearHire · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/clearhire/): پچھلے آجر سے ملازمت کی تصدیق کروائیں، پھر اسے ریزیومے میں لکھیں۔
 - [Eat This · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/eatthis/): کھانا اس کی غذائیت یا دن کے وقت کے مطابق چنیں۔
-- [Empora · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/empora/): دکان کا مالک اپنی ضرورت کے WooCommerce ماڈیول چنتا ہے۔
+- [Empora · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/empora/): صرف وہی WooCommerce ماڈیول آن کریں جن کی آپ کی دکان کو ضرورت ہے۔
 - [HabitForge · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/habitforge/): ہر اندراج کے ساتھ اپنی روزمرہ عادت کو رسی کی شکل لیتے دیکھیں۔
 - [LabFlow · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/labflow/): تشخیصی نمونے کو آرڈر سے تصدیق شدہ نتیجے تک دیکھیں۔
-- [LifeWell · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/lifewell/): نیند، پانی اور روزمرہ معمول کے باقی حصوں کا ریکارڈ رکھیں۔
-- [linux-cleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/linux-cleanup/): Linux کی کوئی فائل ہٹنے سے پہلے صفائی کی فہرست دیکھیں۔
-- [macleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/macleanup/): ذاتی فولڈرز محفوظ رکھتے ہوئے صفائی کا پیشگی جائزہ دیکھیں۔
-- [Native Update · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/native-update/): اسٹور ریلیز کے انتظار کے دوران Capacitor بنڈل کی اپ ڈیٹ بھیجیں۔
-- [NetCage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/netcage/): پورا فون آف لائن کیے بغیر Android کی ایک ایپ کا انٹرنیٹ بند کریں۔
+- [LifeWell · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/lifewell/): دوستوں نے جو بتایا، اسے کھیل والی شام کے بہت بعد تک یاد رکھیں۔
+- [linux-cleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/linux-cleanup/): پوری فہرست پڑھ لینے کے بعد اپنی Linux مشین پر جگہ بنائیں۔
+- [macleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/macleanup/): Mac کی صفائی سچ مچ کرنے سے پہلے اس کی مشق کر لیں۔
+- [Native Update · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/native-update/): اسٹور اپنا وقت لے، تب تک اپنی Capacitor ایپ کو اصلاح بھیج دیں۔
+- [NetCage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/netcage/): کھیل والی شام شور مچانے والی ایپ کو آف لائن کریں، فون آن لائن ہی رہے۔
 - [PregnancyPal · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/pregnancypal/): اگلے معائنے کے لیے ہر ہفتے کے نوٹس ایک جگہ رکھیں۔
-- [SMS App · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/smsapp/): اپنے زیرِ اختیار Android آلے سے طے شدہ پیغامات کا گروہ بھیجیں۔
-- [Strata Storage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/strata-storage/): ویب اور native میں محفوظ کرنے کے لیے ایک اسٹوریج انٹرفیس۔
-- [Tilawah · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/tilawah/): ریکارڈ شدہ اسباق اپنی رفتار سے پڑھیں، براہِ راست تلاوت بھی دستیاب ہے۔
-- [Trizlink · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/trizlink/): ایک مختصر لنک بنائیں جو اپنی منزل تک لے جائے اور اس کے کلکس دکھائے۔
+- [SMS App · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/smsapp/): پاکستانی نمبروں کی پوری فہرست کو ایک ہی SMS بھیجیں، اپنے ہی فون سے۔
+- [Strata Storage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/strata-storage/): ڈیٹا ایک ہی طریقے سے محفوظ کریں، ویب پر بھی اور موبائل ایپس میں بھی۔
+- [Tilawah · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/tilawah/): قرآن کی تلاوت اپنی رفتار سے سیکھیں، یا استاد کے ساتھ براہِ راست۔
+- [Trizlink · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/trizlink/): لنک مختصر کریں، پھر اس پر کلکس آتے دیکھیں۔
 - [Video Controls Plus · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/video-controls-plus/): ویڈیو اپنی رفتار سے دیکھیں، چاہیں تو ایک ایک فریم آگے بڑھائیں۔
 - [Waylock · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/waylock/): ڈرائیونگ کے راستے میں پسندیدہ اسٹاپ اپنی جگہ رکھیں، باقی ترتیب بدلیں۔
-- [windowsweep · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/windowsweep/): Windows کی صفائی میں ہر راستہ پہلے نام سے دیکھیں، پھر فیصلہ کریں کیا ہٹانا ہے۔
-- [ZTools · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/ztools/): براؤزر میں چلنے والا ٹول کھولیں، ان پٹ کہیں اور بھیجے بغیر۔
+- [windowsweep · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/windowsweep/): Windows کی صفائی شروع ہونے سے پہلے جانیں کہ وہ کن کن راستوں کو چھوئے گی۔
+- [ZTools · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/ztools/): چھوٹے کاموں کے لیے ایک ہی ٹول باکس، تصویر کا سائز بدلنے سے PDF تقسیم کرنے تک۔
 
 ## Rent Party کی رہنمائی میں نیا کیا ہے
 
+- [Rent Party کی رہنمائی میں نیا کیا ہے](https://rentparty-docs.aoneahsan.com/ur/blog/): Rent Party کی رہنمائی میں تبدیلیاں، نئی پہلے۔
 - [گیارہ حریف، زیادہ منصفانہ نیلامیاں اور دس زبانیں](https://rentparty-docs.aoneahsan.com/ur/blog/table-life-and-ten-languages/): اکتوبر سے Rent Party کی رہنمائی میں نیا: گیارہ CPU کردار، ہر بولی سب کے سامنے، خاموش کرنا، آپ کی باری کی آواز، ”سودے سے باہر“، دس زبانیں اور نئے صفحات۔
 - [میز کے ریکارڈ، سکے، آن لائن دوست اور کمیونٹی](https://rentparty-docs.aoneahsan.com/ur/blog/table-records-coins-and-community/): Rent Party کی رہنمائی میں پانچ نئے صفحات: میز کے ریکارڈ، آن لائن دوست اور مقابلے، درجہ اور سلسلہ، سکے اور کمیونٹی، نیز 2 منٹ آف لائن کا قاعدہ۔
 - [Rent Party کی رہنمائی آ گئی ہے](https://rentparty-docs.aoneahsan.com/ur/blog/rent-party-docs-are-here/): Rent Party کے اصول، آن لائن کھیل، اکاؤنٹ، پلان اور مدد ایک جگہ؛ ہر صفحے پر تلاش بھی۔
+- [فیڈ](https://rentparty-docs.aoneahsan.com/ur/feed/): Rent Party کی رہنمائی میں نیا کیا ہے، نئی پوسٹ پہلے؛ فیڈ ایپ کے لیے RSS اور Atom لنک بھی۔
+- [feed.xml](https://rentparty-docs.aoneahsan.com/ur/feed.xml): فیڈ ایپ کے لیے نئی بلاگ پوسٹس۔
+- [RSS فیڈ](https://rentparty-docs.aoneahsan.com/ur/blog/rss.xml): feed.xml والی پوسٹس، بلاگ کے پتے پر۔
+- [Atom فیڈ](https://rentparty-docs.aoneahsan.com/ur/blog/atom.xml): وہی پوسٹس Atom میں۔
+- [سائٹ کا نقشہ](https://rentparty-docs.aoneahsan.com/ur/sitemap/): Rent Party کی رہنمائی کے تمام صفحات ایک جگہ، موضوع کے حساب سے اور قابلِ تلاش: اصول، آن لائن کھیل، اکاؤنٹ، پلان، مدد اور نئی چیزیں۔
+- [sitemap.xml](https://rentparty-docs.aoneahsan.com/ur/sitemap.xml): یہی فہرست، سرچ انجن کے پڑھنے والے انداز میں۔
 
 ## llms-full.txt
 

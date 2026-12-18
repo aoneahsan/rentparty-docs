@@ -30,6 +30,8 @@
             <name>فريق Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="القواعد" label="القواعد"/>
+        <category term="اللعب عبر الإنترنت" label="اللعب عبر الإنترنت"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[سجلات الطاولة والعملات والمتصلون الآن والمجتمع]]></title>
@@ -51,6 +53,9 @@
             <name>فريق Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="اللعب عبر الإنترنت" label="اللعب عبر الإنترنت"/>
+        <category term="العملات" label="العملات"/>
+        <category term="المجتمع" label="المجتمع"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[أدلة Rent Party أصبحت هنا]]></title>
@@ -66,5 +71,8 @@
             <name>فريق Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="القواعد" label="القواعد"/>
+        <category term="اللعب عبر الإنترنت" label="اللعب عبر الإنترنت"/>
+        <category term="المساعدة" label="المساعدة"/>
     </entry>
 </feed>

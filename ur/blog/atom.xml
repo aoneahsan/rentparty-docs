@@ -30,6 +30,8 @@
             <name>Rent Party ٹیم</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="قواعد" label="قواعد"/>
+        <category term="آن لائن کھیل" label="آن لائن کھیل"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[میز کے ریکارڈ، سکے، آن لائن دوست اور کمیونٹی]]></title>
@@ -51,6 +53,9 @@
             <name>Rent Party ٹیم</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="آن لائن کھیل" label="آن لائن کھیل"/>
+        <category term="سکے" label="سکے"/>
+        <category term="برادری" label="برادری"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Rent Party کی رہنمائی آ گئی ہے]]></title>
@@ -66,5 +71,8 @@
             <name>Rent Party ٹیم</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="قواعد" label="قواعد"/>
+        <category term="آن لائن کھیل" label="آن لائن کھیل"/>
+        <category term="مدد" label="مدد"/>
     </entry>
 </feed>

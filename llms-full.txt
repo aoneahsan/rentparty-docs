@@ -87,7 +87,7 @@ Press Take a tour of this page in the header. On a phone it’s in the bar at th
 
 ### Which pages have a tour?​
 
-PageWhat the tour showsHomeEvery game can pause, the ways to play, how a game night goes, and the rivalsPlayPick your kind of game night, pass-and-play, Join a room, Install Rent PartyYour gamesEvery game you started, sorted by how you played itPlay onlineStart a room, join with a code, public roomsShopTokens, boards, dice and frames, bought with the coins you earn playingLeaderboardWhere you stand, and how ratings workProfileYour table name, what you have equipped, your statsSettingsYour account, alerts, how the game looks, and your data
+PageWhat the tour showsHomeEvery game can pause, the ways to play, how a game night goes, and the rivalsPlayPick your kind of game night, pass-and-play, Join a room, Install Rent PartyYour gamesEvery game you started, sorted by how you played itPlay onlineStart a room, join with a code, public roomsShopTokens, boards, dice and frames, bought with the coins you earn playingLeaderboardWhere you stand, and how ratings workProfileYour table name, your avatar, what you have equipped, your statsSettingsYour account, alerts, how the game looks, and your data
 
 ### Can I skip steps or leave the tour?​
 
@@ -114,7 +114,7 @@ Open it from How Rent Party works in the site footer or in your account menu. It
 Ready to play? Start a game.
 
 Edit this page
-Last updated on Dec 15, 2026
+Last updated on Dec 17, 2026
 
 ## Learn the game
 
@@ -347,7 +347,7 @@ Online now needs you to be signed in.
 
 Signed-in players who are online, with friends first and everyone else after. When the list is long, it shows the first part of it, friends always first.
 
-Each card shows the person’s token, their name, which opens their profile, and their reputation level. From a card you can Challenge or Add friend.
+Each card shows the person’s avatar, their name, which opens their profile, and their reputation level. From a card you can Challenge or Add friend.
 
 ### How do you hide yourself?​
 
@@ -392,7 +392,7 @@ Start a room and share the link. Online play covers rooms and invites.
 For a conversation between games, Community posts give your group another place to talk about the last table.
 
 Edit this page
-Last updated on Dec 15, 2026
+Last updated on Dec 17, 2026
 
 ## Reputation and streaks
 
@@ -726,20 +726,20 @@ Take your table to a new city. Its streets and cards have local names; the rules
 
 Every city is a set of seven looks: street names, deed cards, card backs, banknotes, an avatar, dice and a token. Buy one at a time or complete the set, and none of them changes the rules or the luck.
 
-LookWhat it changesWho sees itStreet namesStreets, stations and cards get the city's names. Rent and rules don't change.Everyone sees it when you hostDeed cardsYour deed cards get the city's street-sign band, with its landmark as a watermark.Shows on your screenCard backsCard backs show the city's landmark. Only the back changes.Shows on your screenBanknotesYour bucks print as notes with the country's currency code and symbol and the city's landmark. The amounts don't change.Shows on your screenAvatarYour picture wears a city frame, with the city's landmark on its badge.Everyone at the table sees itDiceDice in the city's colors, with its landmark on the one. Every roll stays fair.Everyone at the table sees itTokenYour token on the board, stamped for the city.Everyone at the table sees it
+LookWhat it changesWho sees itStreet namesStreets, stations and cards get the city's names. Rent and rules don't change.Everyone sees it when you hostDeed cardsYour deed cards get the city's street-sign band, with its landmark as a watermark.Shows on your screenCard backsCard backs show the city's landmark. Only the back changes.Shows on your screenBanknotesYour bucks print as notes with the country's currency code and symbol and the city's landmark. The amounts don't change.Shows on your screenAvatarYour avatar wears a city frame, with the city’s landmark on its badge.Everyone at the table sees itDiceDice in the city's colors, with its landmark on the one. Every roll stays fair.Everyone at the table sees itTokenYour token on the board, stamped for the city.Everyone at the table sees it
 
 The host picks the city for the whole online table. Everyone sees its streets and cards.
 
 Complete the set charges only for the looks still missing.
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Your account
 
 [https://rentparty-docs.aoneahsan.com/account/](https://rentparty-docs.aoneahsan.com/account/)
 
-Signing in with Google, your Rent Party name, token and profile, the leaderboard, alerts, your data, blocking, reporting and deleting your account.
+Signing in with Google, your Rent Party name, avatar and profile, the leaderboard, alerts, your data, blocking, reporting and deleting your account.
 
 On this page
 Your account
@@ -759,7 +759,7 @@ A short setup follows your first sign-in, and you can skip any step for now:
 
 - Your name. What should the table call you? It shows on the board, in chat and on your public card.
 
-- Your token. It walks the board for you. More tokens wait in the shop, for coins you earn by playing.
+- Your avatar. We deal you one nobody else has. Keep it, roll again, or make your own.
 
 - Notifications. Turn them on to hear when it’s your turn, when you’re invited and when the table votes on a pause.
 
@@ -767,9 +767,29 @@ A short setup follows your first sign-in, and you can skip any step for now:
 
 ### What’s on your profile?​
 
-Your display name, avatar, stats and badges, the token, board, dice and frame you have equipped, and a link to your public card. Everyone sees your display name.
+Your display name, avatar, stats and badges, the board, dice and frame you have equipped, and a link to your public card. Everyone sees your display name.
 
-The leaderboard is on unless you switch it off. It shows your display name, token, points, wins, rating, rank and number of rated games to anyone, signed in or not. Your games earn points either way.
+The leaderboard is on unless you switch it off. It shows your display name, avatar, points, wins, rating, rank and number of rated games to anyone, signed in or not. Someone who isn’t signed in sees your token, never a picture of yours. Your games earn points either way.
+
+### How do you change your avatar?​
+
+Open your profile, choose Change avatar, then pick a token, color it in and give it a background with a pattern from the board’s own streets. Every account comes with 80 tokens, and more wait in the shop.
+
+No two people wear the same one. If somebody already has yours, the page says so. Change any part to make it your own. Rather leave it to luck? Roll a look deals you another.
+
+Your token walks the board for you too, in the same color. Two people at a table never move the same token, so whoever sits down second gets a different one for that game.
+
+### Can you use a picture of your own?​
+
+Yes, while pictures are switched on. Choose Change avatar, then Picture, and pick a JPG, PNG or WebP that’s yours to share. Drag it into place and save. An AI check looks at it before any other player does, and it can’t go up with anything sexual, violent or hateful in it, or with somebody’s private details.
+
+No Picture row there? New pictures are switched off for now, and your token’s still yours to color in.
+
+When AI is resting, your picture waits and everyone else sees your token. Your inbox tells you how it went. One that can’t go up isn’t kept. Think the check got it wrong? Write to the team.
+
+### Who can see your picture?​
+
+Everyone who’s signed in, once it’s through its check. Anyone else sees your token, and so does everyone on a shared game’s page. To take it down, open Picture again, choose Take it down and save. The privacy page says what happens to a picture you add.
 
 ### Where do alerts go?​
 
@@ -785,7 +805,7 @@ When a friend opens a room for friends, it’s listed for you on Play online.
 
 Blocking someone ends your friendship. You won’t see each other’s chat, and neither of you can join a room the other hosts or send a friend request. They can’t watch games you play in. Games you’re already in together carry on.
 
-Reporting: you can report someone’s profile, a chat message or a room. Choose Report on it, pick a reason and add details if you like. Reports are private both ways. They never learn who reported them, and you won’t see the outcome.
+Reporting: you can report someone’s profile, a chat message or a room. Choose Report on it, pick a reason and add details if you like. For a picture, report the profile and choose Offensive picture. Reports are private both ways. They never learn who reported them, and you won’t see the outcome.
 
 Community posts have the same block and report controls when the conversation continues off the board.
 
@@ -795,7 +815,7 @@ Open Friends, press Message on a friend’s row and say hi. Only friends can mes
 
 ### Can you download your data?​
 
-Yes. In Settings, under Your data, Download my data gives you one file with everything tied to your account: profile, settings, stats, coins, collection, badges, plan history, payments, friends, blocks, game history and messages to the team.
+Yes. In Settings, under Your data, Download my data gives you one file with everything tied to your account: profile, settings, stats, coins, collection, badges, plan history, payments, friends, blocks, game history and messages to the team. If your avatar is a picture, the file gives its web address.
 
 Rent Party counts anonymous use of the game to make it better. The details are in the Privacy Policy.
 
@@ -805,7 +825,7 @@ Privacy and terms in these docs collects the account and game-data answers in on
 
 From Settings, or on the Delete account page. You confirm with Google, and the account is deleted at once and can’t be undone. We email you when it’s done. To keep a copy of your data, download it first.
 
-- Deleted at once: your profile, cloud saves, saved replays, friends, blocks, coins, collection, daily-challenge progress and push subscriptions, voice recordings, AI allowance counts, and your access keys, connected apps, webhook addresses, recovery codes and trusted browsers. A paid plan ends with the account.
+- Deleted at once: your profile and the picture in your avatar, cloud saves, saved replays, friends, blocks, coins, collection, daily-challenge progress and push subscriptions, voice recordings, AI allowance counts, and your access keys, connected apps, webhook addresses, recovery codes and trusted browsers. A paid plan ends with the account.
 
 - What stays: finished online games keep your seat as “Former player”. Payment records stay only as long as tax law requires, with no game data. Reports you made or received keep an anonymous id. A recap you asked for stays with its game for the rest of the table, with no link to you. A shared page of a finished online game stays open while someone else who played shares it, and shows your seat only as a token.
 
@@ -814,7 +834,7 @@ Online games still running or paused count as a forfeit for you, and the rest of
 The Delete account page lists everything that’s deleted and everything that stays.
 
 Edit this page
-Last updated on Dec 15, 2026
+Last updated on Dec 17, 2026
 
 ## Community
 
@@ -1064,6 +1084,8 @@ Until it’s deleted, a recording waits as a private file with our own email and
 
 We don’t keep your question, its answer or a trade read. A recap stays with its game. The privacy page names each service and lists exactly what goes where: What do the AI features send, and where? Privacy and terms sums up the privacy page.
 
+A picture you add to your avatar goes through an AI check too. The check gets the small square you cropped, and nothing else about you. Can you use a picture of your own? has the rest.
+
 ### What are the AI levels?​
 
 Spark, Pulse and Surge are the three AI levels, and yours sets how much thought goes into help answers, recaps and trade reads. Spark is quick. Pulse goes deeper. Surge goes deepest.
@@ -1102,6 +1124,8 @@ The AI features run on a free AI credit. When it’s used up, they rest. Nothing
 
 - voice recordings wait, and you can type;
 
+- a picture you add waits for its check, and everyone else sees your token until then;
+
 - the CPU characters talk from their own written lines.
 
 ### How do you turn the CPU voices off?​
@@ -1113,7 +1137,7 @@ To block the microphone, switch it off for Rent Party in your phone’s or brows
 Got a question right now? Ask the help assistant.
 
 Edit this page
-Last updated on Dec 15, 2026
+Last updated on Dec 17, 2026
 
 ## Time for a new version
 
@@ -1242,6 +1266,8 @@ A few answers from it:
 
 - Voice recordings, and the words heard in them, are deleted within 24 hours, or at once from the recording sheet. Other players never hear them.
 
+- A picture you add to your avatar gets an AI check first. Only people who are signed in see it, and you can take it down whenever you like.
+
 - Community posts reach only the people you share them with, and a post or comment you delete is gone for good 30 days later. Settings decides whether you show on Online now.
 
 - The AI features send only what each one needs, and only when you ask. The privacy page lists what each one sends and where, and AI features and voice sums it up.
@@ -1264,7 +1290,7 @@ These terms are the rules for using Rent Party, on the website at rentparty.aone
 
 - fair play, leaving games and missed turns;
 
-- what you can say in names, rooms, chat and community posts, and how reports and blocks work;
+- what you can say in names, rooms, chat and community posts, which pictures you can add, and how reports and blocks work;
 
 - what happens when someone breaks these rules;
 
@@ -1292,7 +1318,7 @@ Go to the Delete account page.
 
 For privacy and legal requests, the privacy page gives the address to write to. For everything else, write to us from the Help page.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 17, 2026
 
 ## Who built Rent Party?
 
@@ -2934,12 +2960,11 @@ Last updated on Dec 11, 2026
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/](https://rentparty-docs.aoneahsan.com/ecosystem/)
 
-The other games, apps and tools from the Zaions team, seen from the Rent Party table.
+The other apps and tools from the Zaions team, seen from the Rent Party table.
 
-On this page
 More from Zaions
 
-Rent Party is one table in a much bigger room. Take a look at the other things the Zaions teams have made, then pick the one you want to visit.
+Rent Party is one table in a much bigger room. Take a look at the other things the Zaions team has made, then pick the one you want to visit.
 
 Who built Rent Party? tells the story of this table and the people behind it.
 
@@ -3003,12 +3028,12 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/)
 
-One Google sign-in path across the screens a game might travel between.
+One Google sign-in for your web, Android and iOS builds.
 
 On this page
 Capacitor Auth Manager · More from Zaions
 
-One Google sign-in path across the screens a game might travel between.
+One Google sign-in for your web, Android and iOS builds.
 
 ### What does Capacitor Auth Manager do?​
 
@@ -3020,30 +3045,30 @@ It does not require Firebase as a dependency.
 
 Visit Capacitor Auth Manager · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## ClearHire · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/)
 
-Give a job search its own clear record and a resume built from it.
+Have a past employer confirm the job, then put it on your resume.
 
 On this page
 ClearHire · More from Zaions
 
-Give a job search its own clear record and a resume built from it.
+Have a past employer confirm the job, then put it on your resume.
 
 ### What does ClearHire do?​
 
-Build a sharper resume and get discovered.
+ClearHire builds resumes from one profile and exports them as PDF or DOCX. It can also ask a past employer to confirm the company, your title and the dates, and it shows the answer beside that job.
 
 ### What else can ClearHire do?​
 
-ATS-friendly resume builder with structured profiles
+More than 50 career tools come free, from an ATS check to a salary calculator. So does the tracker for your applications.
 
 Visit ClearHire · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Eat This · More from Zaions
 
@@ -3072,12 +3097,12 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ecosystem/empora/)
 
-A shop owner chooses the WooCommerce modules they need.
+Switch on only the WooCommerce modules your shop needs.
 
 On this page
 Empora · More from Zaions
 
-A shop owner chooses the WooCommerce modules they need.
+Switch on only the WooCommerce modules your shop needs.
 
 ### What does Empora do?​
 
@@ -3089,7 +3114,7 @@ A merchant chooses which modules to switch on.
 
 Visit Empora · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## HabitForge · More from Zaions
 
@@ -3141,35 +3166,35 @@ Last updated on Nov 27, 2026
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/)
 
-Keep a record of sleep, water and the rest of the daily routine.
+Remember what your friends told you, long after game night.
 
 On this page
 LifeWell · More from Zaions
 
-Keep a record of sleep, water and the rest of the daily routine.
+Remember what your friends told you, long after game night.
 
 ### What does LifeWell do?​
 
-Track your health, your way.
+LifeWell is one record of the people you know and the days you’ve had. What someone told you stays on their page, photos and notes sit with the day they belong to, and your family tree grows across generations.
 
 ### What else can LifeWell do?​
 
-Vitals, water, meds, sleep and nutrition in one app
+Health and the everyday are there too, if you want them. Nobody else sees an entry unless you share it.
 
 Visit LifeWell · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## linux-cleanup · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/)
 
-Inspect a cleanup list before any Linux file is removed.
+Make room on your Linux machine once you’ve read the whole list.
 
 On this page
 linux-cleanup · More from Zaions
 
-Inspect a cleanup list before any Linux file is removed.
+Make room on your Linux machine once you’ve read the whole list.
 
 ### What does linux-cleanup do?​
 
@@ -3181,64 +3206,64 @@ Preview the cache paths it can remove, inspect the limits and run a dry run befo
 
 Visit linux-cleanup · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## macleanup · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/)
 
-See the dry run while personal folders stay protected.
+Rehearse a Mac cleanup before you do it for real.
 
 On this page
 macleanup · More from Zaions
 
-See the dry run while personal folders stay protected.
+Rehearse a Mac cleanup before you do it for real.
 
 ### What does macleanup do?​
 
-Safe-by-default macOS cleanup and maintenance.
+macleanup splits a Mac cleanup into numbered sections, from developer caches to old build output. Ask for a dry run, and it shows what would go without deleting a thing.
 
 ### What else can macleanup do?​
 
-The same section catalogue, for macOS
+Sections that delete files ask first. Some of what they remove goes to the Trash, where you can still get it back, and some is gone for good, so read the section before you run it.
 
 Visit macleanup · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Native Update · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/)
 
-Send a Capacitor bundle update while a store release takes its own time.
+Send a fix to your Capacitor app while the store takes its time.
 
 On this page
 Native Update · More from Zaions
 
-Send a Capacitor bundle update while a store release takes its own time.
+Send a fix to your Capacitor app while the store takes its time.
 
 ### What does Native Update do?​
 
-Ship Capacitor app updates without the store wait.
+Native Update sends live over-the-air bundle updates to a Capacitor app, so a fix reaches the app while the store release takes its own time. React Native and Flutter apps can use it too, on Android.
 
 ### What else can Native Update do?​
 
-Live over-the-air bundle updates
+It can also bring up in-app prompts for a store update and for a review. You pick the server. Updates come from Native Update’s hosted service, or from one of your own that follows its documented contract.
 
 Visit Native Update · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## NetCage · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/)
 
-Set one Android app offline without taking the whole phone offline.
+Take a noisy app offline for game night and keep your phone online.
 
 On this page
 NetCage · More from Zaions
 
-Set one Android app offline without taking the whole phone offline.
+Take a noisy app offline for game night and keep your phone online.
 
 ### What does NetCage do?​
 
@@ -3250,7 +3275,7 @@ A rule can target Wi-Fi, mobile data or both.
 
 Visit NetCage · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## PregnancyPal · More from Zaions
 
@@ -3265,107 +3290,107 @@ Keep week-by-week notes together for the next appointment.
 
 ### What does PregnancyPal do?​
 
-A calm companion through every week.
+PregnancyPal tracks your pregnancy week by week, with food, water and movement alongside. Log blood pressure, symptoms, kicks and visits, and write down each question as you think of it.
 
 ### What else can PregnancyPal do?​
 
-Week-by-week tracking with nutrition and exercise
+On the paid plans, it turns your record into a one-page report for the doctor, questions first, to print or save as a PDF.
 
 Visit PregnancyPal · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## SMS App · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/)
 
-Send a planned batch from the Android device you control.
+Send one text to a whole list of Pakistani numbers, from your own phone.
 
 On this page
 SMS App · More from Zaions
 
-Send a planned batch from the Android device you control.
+Send one text to a whole list of Pakistani numbers, from your own phone.
 
 ### What does SMS App do?​
 
-Send SMS at scale from your own Android device.
+SMS App makes your phone the sender. Build a job from your contacts, a CSV file or numbers you type, then check the count and release it. Nothing goes out before that.
 
 ### What else can SMS App do?​
 
-Single, batch and scheduled messages
+The phone leaves a gap between messages, and you can pause or cancel partway. The Free plan has a daily limit.
 
 Visit SMS App · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Strata Storage · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/)
 
-Give web and native saves one storage interface.
+Save data one way, on the web and in native apps.
 
 On this page
 Strata Storage · More from Zaions
 
-Give web and native saves one storage interface.
+Save data one way, on the web and in native apps.
 
 ### What does Strata Storage do?​
 
-One storage API over localStorage, IndexedDB, cookies and native.
+Strata Storage puts one API over localStorage, IndexedDB, cookies and native storage, so your code talks to one interface whatever layer sits underneath.
 
 ### What else can Strata Storage do?​
 
-Zero dependencies, web plus iOS and Android
+On a phone, it can use the iOS Keychain and Android’s encrypted storage. It has zero runtime dependencies.
 
 Visit Strata Storage · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Tilawah · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/)
 
-Move through recorded lessons at your pace, with live recitation available.
+Learn Quran recitation at your own pace, or live with a teacher.
 
 On this page
 Tilawah · More from Zaions
 
-Move through recorded lessons at your pace, with live recitation available.
+Learn Quran recitation at your own pace, or live with a teacher.
 
 ### What does Tilawah do?​
 
-Tilawah offers recorded Tajweed and Tafseer lessons.
+Tilawah offers recorded lessons in Tajweed, the rules of recitation, and Tafseer, the explanation of what the verses mean. It tracks your progress.
 
 ### What else can Tilawah do?​
 
-Learners can track progress through self-paced lessons.
+When you’re ready to recite live, you can book a one-on-one session with a teacher in your own timezone.
 
 Visit Tilawah · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Trizlink · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/)
 
-Give one short link a place to lead and a way to see its clicks.
+Shorten a link, then watch the clicks come in.
 
 On this page
 Trizlink · More from Zaions
 
-Give one short link a place to lead and a way to see its clicks.
+Shorten a link, then watch the clicks come in.
 
 ### What does Trizlink do?​
 
-Short links, link-in-bio and click analytics.
+Trizlink makes short links with a slug you choose, and each one comes with a QR code and its own click count. Change where a link goes whenever you like, and the one you already sent still works.
 
 ### What else can Trizlink do?​
 
-Branded short links with custom slugs
+It builds link-in-bio pages too, and you can draft posts there. Publishing them isn’t switched on yet.
 
 Visit Trizlink · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## Video Controls Plus · More from Zaions
 
@@ -3403,61 +3428,61 @@ Keep chosen stops in place while the rest of a driving route changes.
 
 ### What does Waylock do?​
 
-Waylock is an Android planning layer over Google Maps for drivers and couriers.
+Waylock is a route planner for Android that puts your stops in order and opens them in Google Maps. It’s being built to hold the stops you chose while it fits the rest around them.
 
 ### What else can Waylock do?​
 
-A driver can hold chosen stops in place and order the rest around them.
+Take a wrong turn, and the plan is for your route to stay in view, beside the option to return to it or take a new one. It’s still in testing. You can’t install it yet.
 
 Visit Waylock · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## windowsweep · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/)
 
-Name every Windows cleanup path before deciding what leaves.
+Know every path a Windows cleanup will touch before it starts.
 
 On this page
 windowsweep · More from Zaions
 
-Name every Windows cleanup path before deciding what leaves.
+Know every path a Windows cleanup will touch before it starts.
 
 ### What does windowsweep do?​
 
-Windows cleanup CLI: dry-run first, personal files chosen row by row, zero install via npx.
+windowsweep shows you a Windows cleanup before it does one. A scan or a dry run names every path and removes nothing, and you choose personal files row by row.
 
 ### What else can windowsweep do?​
 
-Names every path before it touches one
+The cleanup itself never touches the network. Run it as npx windowsweep, or get the Windows desktop app.
 
 Visit windowsweep · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## ZTools · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/)
 
-Reach a browser-local utility without sending the input away.
+One toolbox for the small jobs, from resizing a photo to splitting a PDF.
 
 On this page
 ZTools · More from Zaions
 
-Reach a browser-local utility without sending the input away.
+One toolbox for the small jobs, from resizing a photo to splitting a PDF.
 
 ### What does ZTools do?​
 
-A toolbox of developer and creator utilities, one click away.
+ZTools keeps formatters, converters, encoders and generators in one place. Many of them run right in your browser, and others send your file or text to a server to do the work. Each tool tells you which.
 
 ### What else can ZTools do?​
 
-Formatters, converters, encoders and generators in one place
+AI help is optional and has a limit on each plan.
 
 Visit ZTools · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 17, 2026
 
 ## What’s new in the Rent Party docs
 

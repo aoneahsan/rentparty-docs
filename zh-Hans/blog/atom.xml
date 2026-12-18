@@ -30,6 +30,8 @@
             <name>Rent Party 团队</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="规则" label="规则"/>
+        <category term="在线游戏" label="在线游戏"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[游戏桌记录、游戏币、在线玩家与社区]]></title>
@@ -51,6 +53,9 @@
             <name>Rent Party 团队</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="在线游戏" label="在线游戏"/>
+        <category term="游戏币" label="游戏币"/>
+        <category term="社区" label="社区"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Rent Party 文档上线了]]></title>
@@ -66,5 +71,8 @@
             <name>Rent Party 团队</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="规则" label="规则"/>
+        <category term="在线游戏" label="在线游戏"/>
+        <category term="帮助" label="帮助"/>
     </entry>
 </feed>

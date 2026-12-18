@@ -30,6 +30,8 @@
             <name>The Rent Party team</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Rules" label="Rules"/>
+        <category term="Online play" label="Online play"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Table records, coins, Online now and Community]]></title>
@@ -51,6 +53,9 @@
             <name>The Rent Party team</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Online play" label="Online play"/>
+        <category term="Coins" label="Coins"/>
+        <category term="Community" label="Community"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[The Rent Party docs are here]]></title>
@@ -66,5 +71,8 @@
             <name>The Rent Party team</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Rules" label="Rules"/>
+        <category term="Online play" label="Online play"/>
+        <category term="Help" label="Help"/>
     </entry>
 </feed>

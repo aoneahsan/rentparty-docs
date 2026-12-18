@@ -15,7 +15,7 @@
 - [كيف تعمل مشاركة لعبة؟](https://rentparty-docs.aoneahsan.com/ar/sharing-a-game/): ما تعرضه لعبة Rent Party المشاركة، وأسماء من تظهر، وإيقاف «مشاركة ألعابي»، ومدة بقاء الرسم البياني وإعادة اللعب.
 - [العملات: الحزم والطاولات وإرسال العملات](https://rentparty-docs.aoneahsan.com/ar/coins/): مصادر العملات في Rent Party وحزمها على الموقع وطاولات العملات وتسوية رسومها وتحديات الأصدقاء وإرسال العملات إلى لاعب آخر.
 - [لوحات المدن](https://rentparty-docs.aoneahsan.com/ar/city-boards/): خذ طاولتك إلى مدينة جديدة. تحمل شوارعها وبطاقاتها أسماء محلية، وتبقى القواعد كما هي. العملات تشتري المظهر، لا الحظ.
-- [حسابك](https://rentparty-docs.aoneahsan.com/ar/account/): تسجيل الدخول بحساب Google، واسمك وقطعتك وملفك في Rent Party، ولوحة الصدارة، والتنبيهات، وبياناتك، والحظر والإبلاغ، وحذف الحساب.
+- [حسابك](https://rentparty-docs.aoneahsan.com/ar/account/): تسجيل الدخول بحساب Google، واسمك وصورتك الرمزية وملفك في Rent Party، ولوحة المتصدرين، والتنبيهات، وبياناتك، والحظر والإبلاغ، وحذف الحساب.
 - [المجتمع](https://rentparty-docs.aoneahsan.com/ar/community/): خلاصة مجتمع Rent Party: كتابة منشور وتحديد من يراه والإعجابات والتعليقات والإبلاغ عن منشور أو تعليق وحظر شخص، ولماذا قد يُرفض منشور.
 - [الخطط والأسعار](https://rentparty-docs.aoneahsan.com/ar/plans-and-pricing/): Rent Party مجاني للعب من البداية إلى النهاية. ما تضيفه خطتا Pro وFamily، وكيف تشتري خطة، ومتى تبدأ وتنتهي، وكيف تكسب Pro بدعوات الأصدقاء.
 - [ميزات الذكاء الاصطناعي والصوت](https://rentparty-docs.aoneahsan.com/ar/ai-features/): مساعد Rent Party وملخصات الألعاب وقراءة المبادلة وحديث الطاولة والتسجيلات الصوتية: أين تجدها، وما ترسله، ومستويات الذكاء الاصطناعي والحصص وأصوات الكمبيوتر.
@@ -70,35 +70,42 @@
 
 ## المزيد من Zaions
 
-- [المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/): ألعاب وتطبيقات وأدوات أخرى من فريق Zaions، كما تراها من طاولة Rent Party.
+- [المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/): التطبيقات والأدوات الأخرى من فريق Zaions، كما تُرى من طاولة Rent Party.
 - [AchatAI · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat/): أبقِ الأشخاص الذين تختارهم قريبين بين ليالي اللعب، دون رقم هاتف.
 - [CallVault · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault/): احتفظ بمكالماتك المهمة وابحث عنها وأعد سماعها على هاتفك.
-- [Capacitor Auth Manager · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): مسار واحد لتسجيل الدخول بحساب Google عبر الشاشات التي ينتقل بينها التطبيق.
-- [ClearHire · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/): احتفظ بسجل واضح للبحث عن وظيفة وأنشئ منه سيرتك الذاتية.
+- [Capacitor Auth Manager · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): تسجيل دخول واحد عبر Google لإصدارات الويب وAndroid وiOS.
+- [ClearHire · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/): اطلب من صاحب عمل سابق أن يؤكد الوظيفة، ثم ضعها في سيرتك الذاتية.
 - [Eat This · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis/): اختر وجبة بحسب ما تقدمه لك أو بحسب وقت اليوم.
-- [Empora · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/): يختار صاحب المتجر وحدات WooCommerce التي يحتاجها.
+- [Empora · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/): فعّل من وحدات WooCommerce ما يحتاج إليه متجرك فقط.
 - [HabitForge · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge/): راقب عادتك وهي تتشكل كحبل، مع كل تسجيل يومي.
 - [LabFlow · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow/): تتبّع عينة الفحص من الطلب إلى النتيجة المعتمدة.
-- [LifeWell · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/): احتفظ بسجل للنوم والماء وبقية روتينك اليومي.
-- [linux-cleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/): افحص قائمة التنظيف قبل إزالة أي ملف على Linux.
-- [macleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/): راجع التجربة الجافة مع بقاء مجلداتك الشخصية محمية.
-- [Native Update · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/): أرسل تحديثًا لحزمة Capacitor بينما يأخذ إصدار المتجر وقته.
-- [NetCage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/): افصل تطبيق Android واحدًا عن الشبكة مع إبقاء بقية الهاتف متصلًا.
+- [LifeWell · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/): تذكّر ما أخبرك به أصدقاؤك بعد ليلة اللعب بزمن طويل.
+- [linux-cleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/): وفّر مساحة على جهاز Linux بعد أن تقرأ القائمة كلها.
+- [macleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/): تدرّب على تنظيف Mac قبل أن تنفّذه فعلًا.
+- [Native Update · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/): أرسل إصلاحًا إلى تطبيق Capacitor بينما يأخذ المتجر وقته.
+- [NetCage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/): افصل تطبيقًا مزعجًا عن الشبكة في ليلة اللعب، وأبقِ هاتفك متصلًا.
 - [PregnancyPal · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal/): اجمع ملاحظات كل أسبوع استعدادًا للموعد التالي.
-- [SMS App · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/): أرسل دفعة رسائل خططت لها من جهاز Android الذي تتحكم به.
-- [Strata Storage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/): واجهة تخزين واحدة للمحفوظات على الويب والأجهزة الأصلية.
-- [Tilawah · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/): تقدم في الدروس المسجلة بوتيرتك، مع إتاحة التلاوة المباشرة.
-- [Trizlink · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/): اجعل للرابط القصير وجهة واضحة وطريقة لمعرفة نقراته.
+- [SMS App · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/): أرسل رسالة نصية واحدة إلى قائمة كاملة من الأرقام الباكستانية، من هاتفك أنت.
+- [Strata Storage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/): احفظ البيانات بطريقة واحدة، على الويب وفي التطبيقات الأصلية.
+- [Tilawah · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/): تعلّم تلاوة القرآن على وتيرتك، أو مباشرة مع معلّم.
+- [Trizlink · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/): اختصر رابطًا، ثم راقب النقرات وهي تتوالى.
 - [Video Controls Plus · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/): شاهد الفيديو بوتيرتك، حتى إطارًا واحدًا في كل مرة.
 - [Waylock · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock/): ثبّت المحطات التي تختارها بينما يتغير باقي مسار القيادة.
-- [windowsweep · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/): اعرف مسار كل ملف قد يُنظف في Windows قبل أن تقرر حذفه.
-- [ZTools · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/): استخدم أداة محلية في المتصفح دون إرسال مدخلاتك إلى الخارج.
+- [windowsweep · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/): اعرف كل مسار سيلمسه تنظيف Windows قبل أن يبدأ.
+- [ZTools · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/): صندوق أدوات واحد للمهام الصغيرة، من تغيير حجم صورة إلى تقسيم ملف PDF.
 
 ## الجديد في وثائق Rent Party
 
+- [الجديد في وثائق Rent Party](https://rentparty-docs.aoneahsan.com/ar/blog/): تغييرات وثائق Rent Party، من الأحدث إلى الأقدم.
 - [أحد عشر خصمًا، ومزادات أعدل، وعشر لغات](https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/): الجديد في أدلة Rent Party منذ أكتوبر: إحدى عشرة شخصية كمبيوتر، ومزايدات ظاهرة للجميع، والكتم، وصوت دورك، و«ليس للمبادلة»، وعشر لغات، وصفحات جديدة.
 - [سجلات الطاولة والعملات والمتصلون الآن والمجتمع](https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/): خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.
 - [أدلة Rent Party أصبحت هنا](https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/): القواعد واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.
+- [الخلاصة](https://rentparty-docs.aoneahsan.com/ar/feed/): الجديد في وثائق Rent Party، من الأحدث إلى الأقدم، مع روابط RSS وAtom لتطبيق قراءة الخلاصات.
+- [feed.xml](https://rentparty-docs.aoneahsan.com/ar/feed.xml): مقالات المدونة الجديدة لتطبيق قراءة الخلاصات.
+- [خلاصة RSS](https://rentparty-docs.aoneahsan.com/ar/blog/rss.xml): المقالات نفسها في feed.xml، على عنوان المدونة.
+- [خلاصة Atom](https://rentparty-docs.aoneahsan.com/ar/blog/atom.xml): المقالات نفسها بصيغة Atom.
+- [خريطة الموقع](https://rentparty-docs.aoneahsan.com/ar/sitemap/): كل صفحات وثائق Rent Party في مكان واحد، مصنفة وقابلة للبحث: القواعد واللعب عبر الإنترنت والحساب والخطط والمساعدة والجديد.
+- [sitemap.xml](https://rentparty-docs.aoneahsan.com/ar/sitemap.xml): القائمة نفسها بصيغة تقرؤها محركات البحث.
 
 ## llms-full.txt
 

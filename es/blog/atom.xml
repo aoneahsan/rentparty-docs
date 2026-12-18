@@ -30,6 +30,8 @@
             <name>El equipo de Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Reglas" label="Reglas"/>
+        <category term="Juego en línea" label="Juego en línea"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Registros de mesa, monedas, En línea ahora y Comunidad]]></title>
@@ -51,6 +53,9 @@
             <name>El equipo de Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Juego en línea" label="Juego en línea"/>
+        <category term="Monedas" label="Monedas"/>
+        <category term="Comunidad" label="Comunidad"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Ya están aquí las guías de Rent Party]]></title>
@@ -66,5 +71,8 @@
             <name>El equipo de Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Reglas" label="Reglas"/>
+        <category term="Juego en línea" label="Juego en línea"/>
+        <category term="Ayuda" label="Ayuda"/>
     </entry>
 </feed>

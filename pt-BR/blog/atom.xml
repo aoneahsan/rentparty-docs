@@ -30,6 +30,8 @@
             <name>Equipe Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Regras" label="Regras"/>
+        <category term="Jogo online" label="Jogo online"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Registros de mesa, moedas, Online agora e Comunidade]]></title>
@@ -51,6 +53,9 @@
             <name>Equipe Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Jogo online" label="Jogo online"/>
+        <category term="Moedas" label="Moedas"/>
+        <category term="Comunidade" label="Comunidade"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[A documentação do Rent Party chegou]]></title>
@@ -66,5 +71,8 @@
             <name>Equipe Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Regras" label="Regras"/>
+        <category term="Jogo online" label="Jogo online"/>
+        <category term="Ajuda" label="Ajuda"/>
     </entry>
 </feed>

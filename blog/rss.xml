@@ -27,6 +27,8 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/apps/">Get Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/new-versions/">Time for a new version</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/compare/">Moving to Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/white-label/">White-label</a> and <a class="" href="https://rentparty-docs.aoneahsan.com/ecosystem/">More from Zaions</a> round out the new pages.</li>
 </ul>
 <p>Every page now reads in ten languages. Pick yours from the language menu at the top of any page.</p>]]></content:encoded>
+            <category>Rules</category>
+            <category>Online play</category>
         </item>
         <item>
             <title><![CDATA[Table records, coins, Online now and Community]]></title>
@@ -44,6 +46,9 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/community/">Community</a>: posts, who sees them, likes, comments, reporting and blocking.</li>
 </ul>
 <p><a class="" href="https://rentparty-docs.aoneahsan.com/online-play/#offline">Online play</a> now explains the 2-minute offline rule for live games.</p>]]></content:encoded>
+            <category>Online play</category>
+            <category>Coins</category>
+            <category>Community</category>
         </item>
         <item>
             <title><![CDATA[The Rent Party docs are here]]></title>
@@ -55,6 +60,9 @@
 <!-- -->
 <p>The words come from the game itself: <a class="" href="https://rentparty-docs.aoneahsan.com/how-to-play/rules/">the rules</a> match its <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">How to play</a> page, and <a class="" href="https://rentparty-docs.aoneahsan.com/help/">Help and FAQ</a> matches its <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">Help</a> page. Here they’re split by topic, so you can jump straight to the rule you need.</p>
 <p>New here? Start with <a class="" href="https://rentparty-docs.aoneahsan.com/">Getting started</a>. Rather learn by playing? <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">Practice against a CPU character</a>.</p>]]></content:encoded>
+            <category>Rules</category>
+            <category>Online play</category>
+            <category>Help</category>
         </item>
     </channel>
 </rss>

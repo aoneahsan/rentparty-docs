@@ -27,6 +27,7 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 - [Reputation and streaks](https://rentparty-docs.aoneahsan.com/reputation/): what the score counts, the 10 levels, the New label, the daily streak and its badges
 - [Table records](https://rentparty-docs.aoneahsan.com/table-records/): keeping a real-board game's deeds, bucks and box between nights, the edit log, sharing with friends, and bringing it online as an unrated friends' game with no coins
 - [Replays](https://rentparty-docs.aoneahsan.com/replays/): every finished game's replay (online, pass-and-play or against CPU characters), where to open it, what it shows, the controls, who can watch an online one, and how long an online replay is kept
+- [How does sharing a game work?](https://rentparty-docs.aoneahsan.com/sharing-a-game/): What a shared Rent Party game shows, whose names appear, turning Share my games off, and how long its graph and replay stay.
 - [Coins](https://rentparty-docs.aoneahsan.com/coins/): coin packs on the website, coin tables and how table fees settle, coin challenges, and sending coins with the 10% transfer fee. Coins are in-app only, can't be withdrawn or exchanged for money, and have no cash value
 - [City boards](https://rentparty-docs.aoneahsan.com/city-boards/): Take your table to a new city. Its streets and cards have local names; the rules stay the same. Coins buy looks, never luck.
 - [Community](https://rentparty-docs.aoneahsan.com/community/): posting, who sees a post, likes, comments, reporting and blocking
@@ -102,6 +103,7 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 ## What's new
 
 - [What's new](https://rentparty-docs.aoneahsan.com/blog/): changes to the docs, newest first
+- [Eleven rivals, fairer auctions and ten languages](https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/): New in the Rent Party docs since October: eleven CPU characters, every bid on show, mutes, the your-turn sound, Not for trade, ten languages and new pages.
 - [Table records, coins, Online now and Community](https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/): the five new pages and the 2-minute offline rule
 - [The Rent Party docs are here](https://rentparty-docs.aoneahsan.com/blog/rent-party-docs-are-here/): the first post, on what the docs cover
 - [Feed](https://rentparty-docs.aoneahsan.com/feed/): every post, newest first, with the RSS and Atom links

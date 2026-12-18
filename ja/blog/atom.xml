@@ -30,6 +30,8 @@
             <name>Rent Partyチーム</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="ルール" label="ルール"/>
+        <category term="オンライン対戦" label="オンライン対戦"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[テーブルの記録、コイン、オンライン中、コミュニティ]]></title>
@@ -41,7 +43,7 @@
 <!-- -->
 <ul>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/table-records/">テーブルの記録</a>：実物のボードで遊んだ権利書、バックス、箱の中身を次のゲーム会まで残し、友達と共有してオンラインに移せます。</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-now/">オンライン中のプレイヤーと対戦</a>：今いる人を見つけ、自分を隠し、友達に対戦を申し込むか近いレベルの相手を探せます。</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/online-now/">「現在オンライン」と対戦相手探し</a>：今いる人を見つけ、自分を隠し、友達に対戦を申し込むか近いレベルの相手を探せます。</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/reputation/">評判と連続記録</a>：スコアの内訳、10段階のレベル、「新人」の表示、毎日の連続記録バッジを説明します。</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/coins/">コイン</a>：ウェブサイトでのコインパック、コインのテーブルと対戦、送金について。コインはアプリ内だけで使え、現金価値はありません。</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ja/community/">コミュニティ</a>：投稿、公開範囲、いいね、コメント、通報とブロックを説明します。</li>
@@ -51,6 +53,9 @@
             <name>Rent Partyチーム</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="オンライン対戦" label="オンライン対戦"/>
+        <category term="コイン" label="コイン"/>
+        <category term="コミュニティ" label="コミュニティ"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Rent Partyのドキュメントができました]]></title>
@@ -66,5 +71,8 @@
             <name>Rent Partyチーム</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="ルール" label="ルール"/>
+        <category term="オンライン対戦" label="オンライン対戦"/>
+        <category term="ヘルプ" label="ヘルプ"/>
     </entry>
 </feed>

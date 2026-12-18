@@ -30,6 +30,8 @@
             <name>L’équipe Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Règles" label="Règles"/>
+        <category term="Jeu en ligne" label="Jeu en ligne"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Registres de table, pièces, joueurs en ligne et communauté]]></title>
@@ -51,6 +53,9 @@
             <name>L’équipe Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Jeu en ligne" label="Jeu en ligne"/>
+        <category term="Pièces" label="Pièces"/>
+        <category term="Communauté" label="Communauté"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[La documentation de Rent Party est arrivée]]></title>
@@ -66,5 +71,8 @@
             <name>L’équipe Rent Party</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="Règles" label="Règles"/>
+        <category term="Jeu en ligne" label="Jeu en ligne"/>
+        <category term="Aide" label="Aide"/>
     </entry>
 </feed>

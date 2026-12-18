@@ -27,6 +27,8 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/apps/">获取 Rent Party</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/new-versions/">该更新到新版本了</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/compare/">从其他游戏来到 Rent Party</a>、<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/">白标版</a>和 <a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/">Zaions 的其他产品</a>也是这次新增的页面。</li>
 </ul>
 <p>现在每个页面都能用十种语言阅读。在任意页面顶部的语言菜单里，选择你的语言即可。</p>]]></content:encoded>
+            <category>规则</category>
+            <category>在线游戏</category>
         </item>
         <item>
             <title><![CDATA[游戏桌记录、游戏币、在线玩家与社区]]></title>
@@ -44,6 +46,9 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/community/">社区</a>：帖子、可见范围、点赞、评论、举报和屏蔽。</li>
 </ul>
 <p><a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/online-play/#offline">在线游戏</a>现在也说明了实时游戏的两分钟离线规则。</p>]]></content:encoded>
+            <category>在线游戏</category>
+            <category>游戏币</category>
+            <category>社区</category>
         </item>
         <item>
             <title><![CDATA[Rent Party 文档上线了]]></title>
@@ -55,6 +60,9 @@
 <!-- -->
 <p>这里的内容直接对应游戏：<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/rules/">规则</a>与游戏内的<a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">玩法说明</a>一致，<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/help/">帮助与常见问题</a>与游戏的<a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">帮助页面</a>一致。文档按主题拆开，想查哪条规则就能直接找到。</p>
 <p>第一次来？从<a class="" href="https://rentparty-docs.aoneahsan.com/zh-Hans/">入门指南</a>开始。想边玩边学？<a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">和电脑角色练习一局</a>。</p>]]></content:encoded>
+            <category>规则</category>
+            <category>在线游戏</category>
+            <category>帮助</category>
         </item>
     </channel>
 </rss>

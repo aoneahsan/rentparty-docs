@@ -28,6 +28,8 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/apps/">Baixar Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/new-versions/">Hora de instalar uma nova versão</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/compare/">Vindo de outro jogo para o Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/white-label/">Marca própria</a> e <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/">Mais da Zaions</a> completam a lista de páginas novas.</li>
 </ul>
 <p>Agora, todas as páginas estão em dez idiomas. Escolha o seu no menu de idiomas, no topo de qualquer página.</p>]]></content:encoded>
+            <category>Regras</category>
+            <category>Jogo online</category>
         </item>
         <item>
             <title><![CDATA[Registros de mesa, moedas, Online agora e Comunidade]]></title>
@@ -45,6 +47,9 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/community/">Comunidade</a>: publicações, quem pode vê-las, curtidas, comentários, denúncias e bloqueios.</li>
 </ul>
 <p>A página <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/online-play/#offline">Jogo online</a> agora explica a regra de dois minutos sem conexão nas partidas ao vivo.</p>]]></content:encoded>
+            <category>Jogo online</category>
+            <category>Moedas</category>
+            <category>Comunidade</category>
         </item>
         <item>
             <title><![CDATA[A documentação do Rent Party chegou]]></title>
@@ -56,6 +61,9 @@
 <!-- -->
 <p>Os termos vêm do próprio jogo: <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/how-to-play/rules/">as regras</a> acompanham a página <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">Como jogar</a>, e <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/help/">Ajuda e perguntas frequentes</a> acompanha a página de <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">Ajuda</a>. Aqui, os assuntos ficam separados para você encontrar diretamente a regra de que precisa.</p>
 <p>Chegou agora? Comece pelos <a class="" href="https://rentparty-docs.aoneahsan.com/pt-BR/">Primeiros passos</a>. Prefere aprender jogando? <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">Treinar contra um personagem CPU</a>.</p>]]></content:encoded>
+            <category>Regras</category>
+            <category>Jogo online</category>
+            <category>Ajuda</category>
         </item>
     </channel>
 </rss>

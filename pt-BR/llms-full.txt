@@ -87,7 +87,7 @@ Toque em Fazer um tour por esta página no cabeçalho. No celular, o botão fica
 
 ### Quais páginas têm tour?​
 
-PáginaO que o tour mostraInícioToda partida pode ser pausada, formas de jogar, o ritmo de uma noite de jogos e os adversáriosJogarEscolha sua noite de jogo, No mesmo aparelho, Entrar em uma sala e Instalar Rent PartySuas partidasTodas as partidas iniciadas por você, organizadas pelo modo de jogoJogar onlineAbrir uma sala, entrar com um código e salas públicasLojaPeças, tabuleiros, dados e molduras comprados com moedas ganhas ao jogarClassificaçãoSua posição e como funciona a pontuaçãoPerfilSeu nome na mesa, itens equipados e estatísticasConfiguraçõesConta, alertas, aparência do jogo e seus dados
+PáginaO que o tour mostraInícioToda partida pode ser pausada, formas de jogar, o ritmo de uma noite de jogos e os adversáriosJogarEscolha sua noite de jogo, No mesmo aparelho, Entrar em uma sala e Instalar Rent PartySuas partidasTodas as partidas iniciadas por você, organizadas pelo modo de jogoJogar onlineAbrir uma sala, entrar com um código e salas públicasLojaPeças, tabuleiros, dados e molduras comprados com moedas ganhas ao jogarClassificaçãoSua posição e como funciona a pontuaçãoPerfilSeu nome na mesa, seu avatar, itens equipados e estatísticasConfiguraçõesConta, alertas, aparência do jogo e seus dados
 
 ### Posso pular etapas ou sair do tour?​
 
@@ -114,7 +114,7 @@ Abra essa apresentação pelo link Como Rent Party funciona no rodapé do site o
 Tudo pronto para jogar? Começar uma partida.
 
 Editar esta página
-Última atualização em 15 de dez. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Aprender a jogar
 
@@ -347,7 +347,7 @@ Online agora mostra quem está por perto neste momento. Desafie um amigo, convid
 
 Jogadores com conta conectada que estão online: amigos primeiro, depois os demais. Quando a lista é longa, ela mostra apenas a parte inicial, sempre priorizando os amigos.
 
-Cada cartão mostra a peça da pessoa, o nome dela, que abre o perfil, e o nível de reputação. No cartão, você pode Desafiar ou Adicionar amigo.
+Cada cartão mostra o avatar da pessoa, o nome dela, que abre o perfil, e o nível de reputação. No cartão, você pode Desafiar ou Adicionar amigo.
 
 ### Como ocultar minha presença?​
 
@@ -392,7 +392,7 @@ Abra uma sala e compartilhe o link. Jogo online explica salas e convites.
 Para conversar entre uma partida e outra, as publicações da Comunidade dão ao seu grupo outro lugar para falar da última mesa.
 
 Editar esta página
-Última atualização em 15 de dez. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Reputação e sequências
 
@@ -726,20 +726,20 @@ Leve a mesa para uma nova cidade. Suas ruas e cartas recebem nomes locais, mas a
 
 Cada cidade oferece sete itens visuais: nomes de ruas, cartas de escritura, versos de cartas, cédulas, moldura de avatar, dados e uma peça. Compre cada item separadamente ou complete o conjunto. Nenhum deles altera as regras ou a sorte.
 
-VisualO que mudaQuem vêNomes das ruasRuas, estações e cartas recebem os nomes da cidade. Aluguéis e regras não mudam.Todos veem quando você organiza a partidaCartas de escrituraSuas escrituras ganham uma faixa inspirada nas placas de rua da cidade e a marca d'água de um ponto turístico.Aparecem na sua telaVersos das cartasOs versos mostram um ponto turístico da cidade. Apenas o verso muda.Aparecem na sua telaCédulasSeu dinheiro do jogo aparece em cédulas com o código e o símbolo da moeda do país e um ponto turístico da cidade. Os valores não mudam.Aparecem na sua telaAvatarSua foto recebe uma moldura da cidade e um ponto turístico no distintivo.Todos na mesa veemDadosDados nas cores da cidade, com um ponto turístico na face um. Todos os lançamentos continuam justos.Todos na mesa veemPeçaSua peça no tabuleiro recebe a marca da cidade.Todos na mesa veem
+VisualO que mudaQuem vêNomes das ruasRuas, estações e cartas recebem os nomes da cidade. Aluguéis e regras não mudam.Todos veem quando você organiza a partidaCartas de escrituraSuas escrituras ganham uma faixa inspirada nas placas de rua da cidade e a marca d'água de um ponto turístico.Aparecem na sua telaVersos das cartasOs versos mostram um ponto turístico da cidade. Apenas o verso muda.Aparecem na sua telaCédulasSeu dinheiro do jogo aparece em cédulas com o código e o símbolo da moeda do país e um ponto turístico da cidade. Os valores não mudam.Aparecem na sua telaAvatarSeu avatar recebe uma moldura da cidade, com o ponto turístico dela no distintivo.Todos na mesa veemDadosDados nas cores da cidade, com um ponto turístico na face um. Todos os lançamentos continuam justos.Todos na mesa veemPeçaSua peça no tabuleiro recebe a marca da cidade.Todos na mesa veem
 
 O anfitrião escolhe a cidade para toda a mesa online. Todos veem suas ruas e cartas.
 
 Ao completar o conjunto, você paga apenas pelos itens visuais que ainda faltam.
 
 Editar esta página
-Última atualização em 28 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Sua conta
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/account/](https://rentparty-docs.aoneahsan.com/pt-BR/account/)
 
-Entrar com Google, seu nome, peça e perfil no Rent Party, a classificação, alertas, seus dados, bloquear, denunciar e apagar a conta.
+Entrar com Google, seu nome, avatar e perfil no Rent Party, a classificação, alertas, seus dados, bloquear, denunciar e apagar a conta.
 
 Nesta página
 Sua conta
@@ -759,7 +759,7 @@ Após o primeiro login, você verá uma configuração curta. Pode pular qualque
 
 - Seu nome. Como a mesa deve chamar você? Ele aparece no tabuleiro, no bate-papo e no seu cartão público.
 
-- Sua peça. É ela que percorre o tabuleiro por você. Outras peças estão na loja e podem ser compradas com moedas ganhas ao jogar.
+- Seu avatar. Damos a você um que ninguém mais tem. Fique com ele, lance de novo ou crie o seu.
 
 - Notificações. Ative-as para saber quando chegar sua vez, receber convites e acompanhar votações para pausar a partida.
 
@@ -767,9 +767,29 @@ Após o primeiro login, você verá uma configuração curta. Pode pular qualque
 
 ### O que aparece no seu perfil?​
 
-Seu nome de exibição, avatar, estatísticas, medalhas, a peça, o tabuleiro, os dados e a moldura equipados, além de um link para seu cartão público. Todos veem seu nome de exibição.
+Seu nome exibido, avatar, estatísticas, medalhas, o tabuleiro, os dados e a moldura equipados, além de um link para seu cartão público. Todos veem seu nome exibido.
 
-A classificação fica ativada até você desligá-la. Ela mostra seu nome de exibição, peça, pontos, vitórias, pontuação, posição e número de partidas classificadas a qualquer pessoa, mesmo sem login. Suas partidas rendem pontos de qualquer maneira.
+A classificação fica ativada até você desligá-la. Ela mostra seu nome exibido, avatar, pontos, vitórias, pontuação, posição e número de partidas classificadas a qualquer pessoa, mesmo sem login. Quem não entrou na conta vê sua peça, nunca sua imagem. Suas partidas rendem pontos de qualquer maneira.
+
+### Como mudar meu avatar?​
+
+Abra seu perfil, escolha Mudar avatar e pegue uma peça. Pinte do seu jeito e dê a ela um fundo com uma estampa tirada das ruas do tabuleiro. Cada conta vem com 80 peças, e outras esperam na loja.
+
+Duas pessoas nunca usam o mesmo. Se alguém já está com o seu, a página avisa. Mude qualquer parte e ele é seu. Prefere deixar na sorte? Lançar o dado entrega outro.
+
+Sua peça também percorre o tabuleiro por você, na mesma cor. Em uma mesa, duas pessoas nunca jogam com a mesma peça; por isso, quem se senta depois recebe outra naquela partida.
+
+### Posso usar uma imagem minha?​
+
+Sim, enquanto as imagens estiverem ligadas. Escolha Mudar avatar, depois Imagem, e selecione uma em JPG, PNG ou WebP que você possa compartilhar. Arraste-a até encaixar e salve. Uma verificação por IA olha a imagem antes de qualquer outro jogador, e ela é recusada se tiver algo sexual, violento ou de ódio, ou dados privados de alguém.
+
+A linha Imagem não aparece? As imagens novas estão desligadas por enquanto, e sua peça continua sua para pintar.
+
+Quando a IA está em pausa, sua imagem espera e todo mundo vê sua peça. Sua caixa de entrada conta o resultado. Uma imagem recusada não é guardada. Acha que a verificação errou? Escreva para a equipe.
+
+### Quem pode ver minha imagem?​
+
+Todas as pessoas com a conta conectada, depois que ela passa na verificação. As outras veem sua peça, assim como todos na página de uma partida compartilhada. Para tirá-la, abra Imagem de novo, escolha Retirar e salve. A página de privacidade explica o que acontece com uma imagem que você adiciona.
 
 ### Para onde vão os alertas?​
 
@@ -785,7 +805,7 @@ Quando um amigo cria uma sala para amigos, ela aparece para você em Jogar onlin
 
 Bloquear alguém encerra a amizade. Vocês deixam de ver as mensagens um do outro; nenhum dos dois pode entrar em uma sala criada pelo outro nem enviar um pedido de amizade. A pessoa bloqueada também não pode assistir às suas partidas. As partidas em que vocês já estão juntos continuam.
 
-Denunciar: você pode denunciar um perfil, uma mensagem de bate-papo ou uma sala. Escolha Denunciar, selecione o motivo e acrescente detalhes se quiser. As denúncias são privadas para ambos os lados: a pessoa não descobre quem a denunciou e você não vê o resultado da análise.
+Denunciar: você pode denunciar um perfil, uma mensagem de bate-papo ou uma sala. Escolha Denunciar, selecione o motivo e acrescente detalhes se quiser. No caso de uma imagem, denuncie o perfil e escolha Imagem ofensiva. As denúncias são privadas para ambos os lados: a pessoa não descobre quem a denunciou e você não vê o resultado da análise.
 
 As publicações da Comunidade têm os mesmos controles de bloqueio e denúncia quando a conversa continua fora do tabuleiro.
 
@@ -795,7 +815,7 @@ Abra Amigos, escolha Mensagem na linha do seu amigo e diga oi. Só amigos podem 
 
 ### Posso baixar meus dados?​
 
-Sim. Em Configurações, na seção Seus dados, Baixar meus dados fornece um arquivo com tudo o que está vinculado à sua conta: perfil, configurações, estatísticas, moedas, coleção, medalhas, histórico de planos, pagamentos, amigos, bloqueios, histórico de partidas e mensagens enviadas à equipe.
+Sim. Em Configurações, na seção Seus dados, Baixar meus dados fornece um arquivo com tudo o que está vinculado à sua conta: perfil, configurações, estatísticas, moedas, coleção, medalhas, histórico de planos, pagamentos, amigos, bloqueios, histórico de partidas e mensagens enviadas à equipe. Se seu avatar for uma imagem, o arquivo traz o endereço dela na web.
 
 O Rent Party contabiliza o uso anônimo do jogo para melhorá-lo. Os detalhes estão na Política de Privacidade.
 
@@ -805,7 +825,7 @@ Privacidade e termos nesta documentação reúne num só lugar as respostas sobr
 
 Acesse Configurações ou a página Apagar conta. Você confirma a ação com Google; a conta é excluída imediatamente e não pode ser restaurada. Enviamos um e-mail quando a exclusão termina. Se quiser guardar seus dados, baixe-os antes.
 
-- Excluídos imediatamente: perfil, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
+- Excluídos imediatamente: perfil e a imagem do seu avatar, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
 
 - O que permanece: partidas online concluídas mantêm seu lugar com a identificação “Ex-jogador”. Registros de pagamento ficam apenas pelo tempo exigido pela legislação tributária, sem dados das partidas. Denúncias feitas por você ou contra você mantêm um identificador anônimo. Um resumo solicitado por você permanece com a partida para os demais jogadores, sem vínculo com sua conta. A página compartilhada de uma partida online concluída continua aberta enquanto outra pessoa que jogou a compartilhar, e mostra seu lugar apenas como uma peça.
 
@@ -814,7 +834,7 @@ Partidas online em andamento ou pausadas são consideradas abandonadas por você
 A página Apagar conta lista tudo o que é removido e tudo o que permanece.
 
 Editar esta página
-Última atualização em 15 de dez. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Comunidade
 
@@ -1040,7 +1060,7 @@ Escolha Parar e conferir; sua gravação se transforma em uma destas opções:
 
 Nada é enviado até você tocar no botão de envio.
 
-Prefere digitar? Se o microfone estiver bloqueado ou a gravação falhar, Digitar em vez disso leva à versão escrita.
+Prefere digitar? Se o microfone estiver bloqueado ou a gravação falhar, Digitar leva à versão escrita.
 
 ### As gravações de voz são guardadas?​
 
@@ -1052,7 +1072,7 @@ Apenas o necessário para aquele recurso e somente quando você solicita. Nosso 
 
 - Assistente de ajuda: sua pergunta e o texto das páginas da documentação mais próximas dela.
 
-- Resumo de partida: os resultados, como posição de cada jogador, patrimônio líquido e aluguel pago e recebido. Os lugares aparecem como “Jogador 1”, “Jogador 2” ou o nome do personagem CPU, nunca o nome de exibição de uma pessoa.
+- Resumo de partida: os resultados, como posição de cada jogador, patrimônio líquido e aluguel pago e recebido. Os lugares aparecem como “Jogador 1”, “Jogador 2” ou o nome do personagem CPU, nunca o nome exibido de uma pessoa.
 
 - Análise de troca: os itens da troca e o dinheiro do jogo de cada lado antes e depois. Nenhum dado sobre os dados lançados ou os baralhos.
 
@@ -1063,6 +1083,8 @@ Apenas o necessário para aquele recurso e somente quando você solicita. Nosso 
 Antes da exclusão, a gravação fica como arquivo privado no nosso serviço de arquivos e e-mail. As falas lidas em voz alta usam apenas uma voz do seu dispositivo. Nada é enviado para ler uma fala; navegadores e celulares sem voz própria mostram os balões sem som.
 
 Não guardamos sua pergunta, a resposta nem uma análise de troca. O resumo permanece com a partida. A página de privacidade identifica cada serviço e explica exatamente o fluxo dos dados: Quais dados os recursos de IA enviam e para onde?. Privacidade e termos resume essa página.
+
+Uma imagem que você adiciona ao avatar também passa por uma verificação por IA. Ela recebe o quadradinho que você recortou, e mais nada sobre você. O resto está em Posso usar uma imagem minha?
 
 ### Quais são os níveis de IA?​
 
@@ -1102,6 +1124,8 @@ Os recursos de IA usam um crédito gratuito. Quando ele acaba, entram em pausa. 
 
 - gravações de voz aguardam, e você pode digitar;
 
+- uma imagem que você adiciona espera a verificação, e todo mundo vê sua peça até lá;
+
 - personagens CPU usam as falas já escritas deles.
 
 ### Como silenciar as vozes dos personagens CPU?​
@@ -1113,7 +1137,7 @@ Para bloquear o microfone, desative a permissão do Rent Party nas configuraçõ
 Tem uma pergunta agora? Pergunte ao assistente de ajuda.
 
 Editar esta página
-Última atualização em 15 de dez. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Hora de instalar uma nova versão
 
@@ -1242,6 +1266,8 @@ Alguns pontos dessa página:
 
 - Gravações de voz e as palavras reconhecidas nelas são excluídas em até 24 horas ou imediatamente pela janela de gravação. Outros jogadores nunca as ouvem.
 
+- Uma imagem que você adiciona ao avatar passa antes por uma verificação por IA. Só pessoas com a conta conectada a veem, e você pode retirá-la quando quiser.
+
 - Publicações da Comunidade chegam apenas às pessoas com quem você as compartilha. Uma publicação ou comentário excluído é apagado definitivamente 30 dias depois. Em Configurações, você decide se aparece em Online agora.
 
 - Os recursos de IA enviam apenas o que cada um precisa e somente quando você solicita. A página de privacidade explica o que cada recurso envia e para onde, e Recursos de IA e voz resume o fluxo.
@@ -1264,7 +1290,7 @@ Esses são os termos de uso do Rent Party no site rentparty.aoneahsan.com e no a
 
 - jogo justo, saída das partidas e turnos perdidos;
 
-- o que pode ser dito em nomes, salas, bate-papo e publicações da Comunidade, e como funcionam denúncias e bloqueios;
+- o que pode ser dito em nomes, salas, bate-papo e publicações da Comunidade, quais imagens você pode adicionar, e como funcionam denúncias e bloqueios;
 
 - o que acontece quando alguém viola essas regras;
 
@@ -1292,7 +1318,7 @@ Abra a página Excluir conta.
 
 Para assuntos de privacidade e questões legais, a página de privacidade informa o endereço de contato. Para os demais assuntos, escreva pela página Ajuda.
 Editar esta página
-Última atualização em 15 de dez. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Quem criou o Rent Party?
 
@@ -2934,9 +2960,8 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/)
 
-Os outros jogos, aplicativos e ferramentas da equipe Zaions, vistos da mesa do Rent Party.
+Os outros aplicativos e ferramentas da equipe Zaions, vistos da mesa do Rent Party.
 
-Nesta página
 Mais da Zaions
 
 O Rent Party é uma mesa em uma sala bem maior. Conheça os outros projetos da equipe Zaions e escolha qual você quer visitar.
@@ -3003,12 +3028,12 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/capacitor-auth-manager/)
 
-Um único caminho para entrar com Google nas diferentes telas por onde o jogo passa.
+Um só login do Google para suas versões web, Android e iOS.
 
 Nesta página
 Capacitor Auth Manager · Mais da Zaions
 
-Um único caminho para entrar com Google nas diferentes telas por onde o jogo passa.
+Um só login do Google para suas versões web, Android e iOS.
 
 ### O que Capacitor Auth Manager faz?​
 
@@ -3020,30 +3045,30 @@ Não exige o Firebase como dependência.
 
 Visitar Capacitor Auth Manager · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## ClearHire · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/clearhire/)
 
-Organize sua busca de emprego e monte um currículo a partir das informações reunidas.
+Faça um antigo empregador confirmar o cargo e coloque isso no currículo.
 
 Nesta página
 ClearHire · Mais da Zaions
 
-Organize sua busca de emprego e monte um currículo a partir das informações reunidas.
+Faça um antigo empregador confirmar o cargo e coloque isso no currículo.
 
 ### O que ClearHire faz?​
 
-Crie um currículo mais claro e aumente suas chances de ser encontrado.
+ClearHire monta currículos a partir de um só perfil e os exporta em PDF ou DOCX. Também pode pedir a um antigo empregador que confirme a empresa, seu cargo e as datas, e mostra a resposta ao lado desse emprego.
 
 ### O que mais ClearHire faz?​
 
-Criador de currículos compatíveis com ATS, com perfis estruturados.
+Mais de 50 ferramentas de carreira são grátis, de uma verificação ATS a uma calculadora de salário. O controle das suas candidaturas também.
 
 Visitar ClearHire · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Eat This · Mais da Zaions
 
@@ -3072,12 +3097,12 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/empora/)
 
-Quem administra uma loja escolhe os módulos do WooCommerce de que precisa.
+Ligue só os módulos do WooCommerce de que sua loja precisa.
 
 Nesta página
 Empora · Mais da Zaions
 
-Quem administra uma loja escolhe os módulos do WooCommerce de que precisa.
+Ligue só os módulos do WooCommerce de que sua loja precisa.
 
 ### O que Empora faz?​
 
@@ -3089,7 +3114,7 @@ O lojista escolhe quais módulos ativar.
 
 Visitar Empora · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## HabitForge · Mais da Zaions
 
@@ -3141,35 +3166,35 @@ Editar esta página
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/lifewell/)
 
-Reúna os registros de sono, água e outras partes da rotina diária.
+Lembre o que seus amigos contaram, muito depois da noite de jogo.
 
 Nesta página
 LifeWell · Mais da Zaions
 
-Reúna os registros de sono, água e outras partes da rotina diária.
+Lembre o que seus amigos contaram, muito depois da noite de jogo.
 
 ### O que LifeWell faz?​
 
-Acompanhe sua saúde do seu jeito.
+LifeWell é um registro só, das pessoas que você conhece e dos dias que viveu. O que alguém contou fica na página dessa pessoa, fotos e anotações ficam no dia a que pertencem, e sua árvore genealógica cresce de geração em geração.
 
 ### O que mais LifeWell faz?​
 
-Sinais vitais, água, medicamentos, sono e alimentação em um só aplicativo.
+A saúde e o dia a dia também estão lá, se você quiser. Ninguém mais vê um registro, a menos que você compartilhe.
 
 Visitar LifeWell · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## linux-cleanup · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/linux-cleanup/)
 
-Confira a lista de limpeza antes que qualquer arquivo do Linux seja removido.
+Abra espaço na sua máquina Linux depois de ler a lista inteira.
 
 Nesta página
 linux-cleanup · Mais da Zaions
 
-Confira a lista de limpeza antes que qualquer arquivo do Linux seja removido.
+Abra espaço na sua máquina Linux depois de ler a lista inteira.
 
 ### O que linux-cleanup faz?​
 
@@ -3181,64 +3206,64 @@ Visualize os caminhos de cache que ele pode remover, confira os limites e faça 
 
 Visitar linux-cleanup · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## macleanup · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/macleanup/)
 
-Veja a simulação enquanto as pastas pessoais continuam protegidas.
+Ensaie a limpeza de um Mac antes de fazer de verdade.
 
 Nesta página
 macleanup · Mais da Zaions
 
-Veja a simulação enquanto as pastas pessoais continuam protegidas.
+Ensaie a limpeza de um Mac antes de fazer de verdade.
 
 ### O que macleanup faz?​
 
-Limpeza e manutenção do macOS com segurança como padrão.
+macleanup divide a limpeza de um Mac em seções numeradas, de caches de desenvolvimento a restos de compilações antigas. Peça uma simulação, e ele mostra o que sairia sem apagar nada.
 
 ### O que mais macleanup faz?​
 
-O mesmo catálogo de seções, agora para macOS.
+As seções que apagam arquivos perguntam antes. Parte do que elas tiram vai para o Lixo, de onde ainda dá para recuperar, e parte some de vez, então leia a seção antes de rodar.
 
 Visitar macleanup · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Native Update · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/native-update/)
 
-Envie uma atualização do pacote Capacitor enquanto a publicação na loja segue seu próprio ritmo.
+Envie uma correção para seu app Capacitor enquanto a loja leva o tempo dela.
 
 Nesta página
 Native Update · Mais da Zaions
 
-Envie uma atualização do pacote Capacitor enquanto a publicação na loja segue seu próprio ritmo.
+Envie uma correção para seu app Capacitor enquanto a loja leva o tempo dela.
 
 ### O que Native Update faz?​
 
-Publique atualizações do aplicativo Capacitor sem esperar pela loja.
+Native Update envia atualizações ao vivo do pacote web para um app Capacitor, então uma correção chega ao app enquanto a versão da loja segue no tempo dela. Apps React Native e Flutter também podem usá-lo, no Android.
 
 ### O que mais Native Update faz?​
 
-Atualizações do pacote distribuídas remotamente.
+Ele ainda pode mostrar dentro do app um aviso para atualizar pela loja e um pedido de avaliação. Você escolhe o servidor: as atualizações vêm do serviço hospedado do Native Update ou de um servidor seu que siga o contrato documentado dele.
 
 Visitar Native Update · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## NetCage · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/netcage/)
 
-Desconecte um aplicativo Android sem tirar o restante do celular da internet.
+Deixe um app barulhento sem rede na noite de jogo e mantenha o celular online.
 
 Nesta página
 NetCage · Mais da Zaions
 
-Desconecte um aplicativo Android sem tirar o restante do celular da internet.
+Deixe um app barulhento sem rede na noite de jogo e mantenha o celular online.
 
 ### O que NetCage faz?​
 
@@ -3250,7 +3275,7 @@ Uma regra pode afetar o Wi-Fi, os dados móveis ou ambos.
 
 Visitar NetCage · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## PregnancyPal · Mais da Zaions
 
@@ -3265,107 +3290,107 @@ Reúna suas anotações semana a semana para a próxima consulta.
 
 ### O que PregnancyPal faz?​
 
-Uma companhia tranquila ao longo de cada semana.
+PregnancyPal acompanha sua gravidez semana a semana, com alimentação, água e movimento ao lado. Registre a pressão, os sintomas, os chutes e as consultas, e anote cada pergunta assim que ela surgir.
 
 ### O que mais PregnancyPal faz?​
 
-Acompanhamento semanal com informações sobre alimentação e exercícios.
+Nos planos pagos, ele transforma seu registro em um relatório de uma página para o médico, com as perguntas primeiro, para imprimir ou salvar em PDF.
 
 Visitar PregnancyPal · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## SMS App · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/smsapp/)
 
-Envie um lote programado pelo dispositivo Android que você controla.
+Envie um SMS para uma lista inteira de números do Paquistão, do seu próprio celular.
 
 Nesta página
 SMS App · Mais da Zaions
 
-Envie um lote programado pelo dispositivo Android que você controla.
+Envie um SMS para uma lista inteira de números do Paquistão, do seu próprio celular.
 
 ### O que SMS App faz?​
 
-Envie SMS em grande volume pelo seu próprio dispositivo Android.
+SMS App faz do seu celular o remetente. Monte um envio com seus contatos, um arquivo CSV ou números digitados, confira o total e libere. Nada sai antes disso.
 
 ### O que mais SMS App faz?​
 
-Mensagens individuais, em lote e agendadas.
+O celular deixa um intervalo entre as mensagens, e você pode pausar ou cancelar no meio do caminho. O plano Free tem um limite diário.
 
 Visitar SMS App · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Strata Storage · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/strata-storage/)
 
-Use uma interface de armazenamento para dados salvos na web e no aplicativo nativo.
+Salve dados de um jeito só, na web e em apps nativos.
 
 Nesta página
 Strata Storage · Mais da Zaions
 
-Use uma interface de armazenamento para dados salvos na web e no aplicativo nativo.
+Salve dados de um jeito só, na web e em apps nativos.
 
 ### O que Strata Storage faz?​
 
-Uma API de armazenamento para localStorage, IndexedDB, cookies e plataformas nativas.
+Strata Storage coloca uma API só por cima de localStorage, IndexedDB, cookies e armazenamento nativo, então seu código fala com uma interface, seja qual for a camada embaixo.
 
 ### O que mais Strata Storage faz?​
 
-Sem dependências, para web, iOS e Android.
+No celular, pode usar o Keychain do iOS e o armazenamento criptografado do Android. Não tem nenhuma dependência em tempo de execução.
 
 Visitar Strata Storage · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Tilawah · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/tilawah/)
 
-Avance pelas aulas gravadas no seu ritmo, com recitação ao vivo disponível.
+Aprenda a recitar o Alcorão no seu ritmo, ou ao vivo com um professor.
 
 Nesta página
 Tilawah · Mais da Zaions
 
-Avance pelas aulas gravadas no seu ritmo, com recitação ao vivo disponível.
+Aprenda a recitar o Alcorão no seu ritmo, ou ao vivo com um professor.
 
 ### O que Tilawah faz?​
 
-O Tilawah oferece aulas gravadas de Tajweed e Tafseer.
+Tilawah oferece aulas gravadas de tajwid, as regras da recitação, e de tafsir, a explicação do que os versículos significam. Acompanha seu progresso.
 
 ### O que mais Tilawah faz?​
 
-Os alunos podem acompanhar o progresso nas aulas no próprio ritmo.
+Quando quiser recitar ao vivo, você pode agendar uma sessão individual com um professor no seu próprio fuso horário.
 
 Visitar Tilawah · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Trizlink · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/trizlink/)
 
-Dê a um link curto um destino e acompanhe seus cliques.
+Encurte um link e veja os cliques chegando.
 
 Nesta página
 Trizlink · Mais da Zaions
 
-Dê a um link curto um destino e acompanhe seus cliques.
+Encurte um link e veja os cliques chegando.
 
 ### O que Trizlink faz?​
 
-Links curtos, página de links no perfil e análise de cliques.
+Trizlink cria links curtos com o final que você escolher, e cada um vem com um código QR e sua própria contagem de cliques. Mude o destino de um link quando quiser, e o que você já enviou continua funcionando.
 
 ### O que mais Trizlink faz?​
 
-Links curtos com sua marca e identificadores personalizados.
+Ele também monta páginas de links para a bio, e você pode rascunhar publicações ali. Publicá-las ainda não está liberado.
 
 Visitar Trizlink · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Video Controls Plus · Mais da Zaions
 
@@ -3403,61 +3428,61 @@ Mantenha as paradas escolhidas enquanto o restante do trajeto muda.
 
 ### O que Waylock faz?​
 
-O Waylock é uma camada de planejamento para Android sobre o Google Maps, voltada a motoristas e entregadores.
+Waylock é um planejador de rotas para Android que põe suas paradas em ordem e as abre no Google Maps. Ele está sendo feito para segurar as paradas que você escolheu enquanto encaixa as outras em volta.
 
 ### O que mais Waylock faz?​
 
-O motorista pode fixar as paradas escolhidas e ordenar as demais ao redor delas.
+Se você errar o caminho, a ideia é que sua rota continue à vista, ao lado da opção de voltar para ela ou seguir por uma nova. Ainda está em testes. Não dá para instalar ainda.
 
 Visitar Waylock · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## windowsweep · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/windowsweep/)
 
-Veja todos os caminhos de limpeza do Windows antes de decidir o que remover.
+Saiba cada caminho que uma limpeza do Windows vai tocar antes de ela começar.
 
 Nesta página
 windowsweep · Mais da Zaions
 
-Veja todos os caminhos de limpeza do Windows antes de decidir o que remover.
+Saiba cada caminho que uma limpeza do Windows vai tocar antes de ela começar.
 
 ### O que windowsweep faz?​
 
-Ferramenta de linha de comando para limpar o Windows: simulação primeiro, arquivos pessoais escolhidos um a um e execução via npx sem instalação.
+windowsweep mostra uma limpeza do Windows antes de fazê-la. Uma varredura ou uma simulação lista cada caminho e não remove nada, e você escolhe os arquivos pessoais linha por linha.
 
 ### O que mais windowsweep faz?​
 
-Identifica cada caminho antes de acessar qualquer um deles.
+A limpeza em si nunca usa a rede. Rode com npx windowsweep ou baixe o app de desktop para Windows.
 
 Visitar windowsweep · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## ZTools · Mais da Zaions
 
 [https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/ztools/)
 
-Acesse uma ferramenta local no navegador sem enviar seus dados para fora.
+Uma caixa de ferramentas para as tarefas pequenas, de redimensionar uma foto a dividir um PDF.
 
 Nesta página
 ZTools · Mais da Zaions
 
-Acesse uma ferramenta local no navegador sem enviar seus dados para fora.
+Uma caixa de ferramentas para as tarefas pequenas, de redimensionar uma foto a dividir um PDF.
 
 ### O que ZTools faz?​
 
-Uma caixa de ferramentas para desenvolvedores e criadores, a um clique de distância.
+ZTools reúne formatadores, conversores, codificadores e geradores num lugar só. Muitos rodam direto no navegador, e outros enviam seu arquivo ou texto a um servidor para fazer o trabalho. Cada ferramenta diz qual é o caso.
 
 ### O que mais ZTools faz?​
 
-Formatadores, conversores, codificadores e geradores no mesmo lugar.
+A ajuda de IA é opcional e tem um limite em cada plano.
 
 Visitar ZTools · Voltar para todos os produtos
 Editar esta página
-Última atualização em 27 de nov. de 2026
+Última atualização em 17 de dez. de 2026
 
 ## Novidades na documentação do Rent Party
 

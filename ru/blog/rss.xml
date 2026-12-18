@@ -15,11 +15,11 @@
             <guid>https://rentparty-docs.aoneahsan.com/ru/blog/table-life-and-ten-languages/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[С октября в документации Rent Party: 11 компьютерных соперников, ставки на виду, выключение голосов, звук хода, «Не для обмена», 10 языков и новые страницы.]]></description>
-            <content:encoded><![CDATA[<p>К нам переехали пять новых соседей, аукционы стали честнее — и всё это на десяти языках.</p>
+            <content:encoded><![CDATA[<p>К нам переехали пять новых соседей, аукционы стали честнее&nbsp;— и всё это на десяти языках.</p>
 <!-- -->
 <ul>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/cpu-characters/">Компьютерные соперники</a>: за стол садятся Mr Tock, Dot, Rusty, Professor Hoot и Zuzu, а для любого места компьютерного соперника можно выбрать вариант «Случайный» или «Таинственный сосед».</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/#auctions">Аукционы</a>: у каждого места видна его последняя ставка, а в онлайн-партии ставка, на которую не хватило времени, — это пас и никогда не пропуск хода.</li>
+<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/#auctions">Аукционы</a>: у каждого места видна его последняя ставка, а в онлайн-партии ставка, на которую не хватило времени,&nbsp;— это пас и никогда не пропуск хода.</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/#trading">Сделки</a>: заблокируйте предложения одного игрока, отдохните от всех сразу или отметьте собственность как «Не для обмена».</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/online-play/#voice">Голос за столом</a>: выключите кого-то только для себя или, если вы организатор, для всего стола. <a class="" href="https://rentparty-docs.aoneahsan.com/ru/online-play/#turn-sound">Звук вашего хода</a> подскажет, что настала ваша очередь.</li>
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/learn-the-game/">Как играть</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/ru/replays/">Повторы</a> и <a class="" href="https://rentparty-docs.aoneahsan.com/ru/city-boards/">Поля городов</a>: демонстрационный стол с подсказками, повтор каждой завершённой партии и новые города для игры.</li>
@@ -27,6 +27,8 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/apps/">Получить Rent Party</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/ru/new-versions/">Пора обновить игру</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/ru/compare/">Переход в Rent Party из другой игры</a>, <a class="" href="https://rentparty-docs.aoneahsan.com/ru/white-label/">Rent Party под вашим брендом</a> и <a class="" href="https://rentparty-docs.aoneahsan.com/ru/ecosystem/">Другие продукты Zaions</a> дополняют список новых страниц.</li>
 </ul>
 <p>Теперь каждая страница доступна на десяти языках. Выберите свой в меню языков вверху любой страницы.</p>]]></content:encoded>
+            <category>Правила</category>
+            <category>Игра онлайн</category>
         </item>
         <item>
             <title><![CDATA[Записи настольных партий, монеты, игроки онлайн и сообщество]]></title>
@@ -44,6 +46,9 @@
 <li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ru/community/">Сообщество</a>: публикации, их аудитория, отметки «Нравится», комментарии, жалобы и блокировка.</li>
 </ul>
 <p>В разделе <a class="" href="https://rentparty-docs.aoneahsan.com/ru/online-play/#offline">«Онлайн-игра»</a> теперь объясняется правило двух минут без связи во время сетевой партии.</p>]]></content:encoded>
+            <category>Игра онлайн</category>
+            <category>Монеты</category>
+            <category>Сообщество</category>
         </item>
         <item>
             <title><![CDATA[Документация Rent Party открыта]]></title>
@@ -53,8 +58,11 @@
             <description><![CDATA[Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party собраны в одном месте. Поиск доступен на каждой странице.]]></description>
             <content:encoded><![CDATA[<p>Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party теперь собраны в одном месте. Поиск доступен на каждой странице.</p>
 <!-- -->
-<p>Тексты опираются на саму игру: <a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/">правила</a> соответствуют странице <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">«Правила игры»</a>, а раздел <a class="" href="https://rentparty-docs.aoneahsan.com/ru/help/">«Помощь и вопросы»</a> — странице <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">«Помощь»</a>. Здесь всё разложено по темам, чтобы нужное правило было проще найти.</p>
+<p>Тексты опираются на саму игру: <a class="" href="https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/">правила</a> соответствуют странице <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">«Правила игры»</a>, а раздел <a class="" href="https://rentparty-docs.aoneahsan.com/ru/help/">«Помощь и вопросы»</a>&nbsp;— странице <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">«Помощь»</a>. Здесь всё разложено по темам, чтобы нужное правило было проще найти.</p>
 <p>Впервые здесь? Начните с <a class="" href="https://rentparty-docs.aoneahsan.com/ru/">первого знакомства</a>. Предпочитаете разбираться за партией? <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">Потренируйтесь против компьютерного соперника</a>.</p>]]></content:encoded>
+            <category>Правила</category>
+            <category>Игра онлайн</category>
+            <category>Помощь</category>
         </item>
     </channel>
 </rss>

@@ -15,7 +15,7 @@
 - [分享游戏如何运作？](https://rentparty-docs.aoneahsan.com/zh-Hans/sharing-a-game/): 分享出去的 Rent Party 游戏会显示什么、会出现谁的名字、怎样关闭“分享我的游戏”，以及图表和回放会保留多久。
 - [游戏币：游戏币包、游戏币桌与赠送游戏币](https://rentparty-docs.aoneahsan.com/zh-Hans/coins/): 了解 Rent Party 游戏币从哪里来、如何在网站购买游戏币包、游戏币桌和入桌费如何结算、怎样挑战好友及向其他玩家赠送游戏币。
 - [城市棋盘](https://rentparty-docs.aoneahsan.com/zh-Hans/city-boards/): 把游戏桌带到新城市。街道和卡牌换上当地名字，规则仍然相同。游戏币买外观，不买运气。
-- [你的账号](https://rentparty-docs.aoneahsan.com/zh-Hans/account/): 了解如何用 Google 登录 Rent Party，设置名字和棋子，查看个人资料、排行榜与收件箱，管理通知、下载数据、屏蔽和举报，以及删除账号。
+- [你的账号](https://rentparty-docs.aoneahsan.com/zh-Hans/account/): 了解如何用 Google 登录 Rent Party，设置名字和头像，查看个人资料、排行榜与收件箱，管理通知、下载数据、屏蔽和举报，以及删除账号。
 - [社区](https://rentparty-docs.aoneahsan.com/zh-Hans/community/): 了解 Rent Party 社区动态：如何发帖、选择可见范围、点赞和评论、举报或屏蔽，以及帖子无法发布时的原因。
 - [方案与价格](https://rentparty-docs.aoneahsan.com/zh-Hans/plans-and-pricing/): Rent Party 从开局到结束都能免费玩。了解 Pro 和 Family 方案增加的额度、如何购买、方案何时开始和结束，以及邀请好友如何获得 Pro。
 - [AI 功能与语音](https://rentparty-docs.aoneahsan.com/zh-Hans/ai-features/): 了解 Rent Party 的帮助助手、游戏回顾、交易分析、桌边闲聊和录音：入口、发送内容、AI 等级和用量、如何关闭电脑角色语音，以及 AI 功能暂时休息时会怎样。
@@ -70,35 +70,42 @@
 
 ## Zaions 的其他产品
 
-- [Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/): 从 Rent Party 的游戏桌出发，认识 Zaions 团队的其他游戏、应用和工具。
+- [Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/): 从 Rent Party 的游戏桌出发，认识 Zaions 团队的其他应用和工具。
 - [AchatAI · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/achat/): 两场游戏夜之间，也能和你选中的人保持联系，不用电话号码。
 - [CallVault · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/): CallVault：想留下的通话，可以在手机里找回并重听。
-- [Capacitor Auth Manager · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/): 让 Google 登录在游戏可能使用的各个平台上走同一条路。
-- [ClearHire · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/): ClearHire：给求职过程留一份清楚的记录，再从中整理简历。
+- [Capacitor Auth Manager · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/): 网页、Android 和 iOS 版本，共用一个 Google 登录。
+- [ClearHire · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/): ClearHire：请以前的雇主确认那份工作，再写进简历。
 - [Eat This · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/): Eat This：按营养需求或一天中的时间，找到适合的一餐。
-- [Empora · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/empora/): 店主可以自行挑选需要的 WooCommerce 模块。
+- [Empora · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/empora/): 只开启你的商店用得上的 WooCommerce 模块。
 - [HabitForge · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/): HabitForge：每次打卡，都能看见日常习惯像绳子一样逐渐成形。
 - [LabFlow · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/): LabFlow：从开立检验单到审核结果，跟踪每一份诊断样本。
-- [LifeWell · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/): LifeWell：把睡眠、饮水和其他日常习惯记在一起。
-- [linux-cleanup · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/): linux-cleanup：删除任何 Linux 文件前，先看清清理清单。
-- [macleanup · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/): macleanup：个人文件夹受到保护，清理前可以先试运行。
-- [Native Update · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/): 应用商店版本还在准备时，也能发送 Capacitor 资源包更新。
-- [NetCage · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/): 只让某个 Android 应用离线，手机其他部分仍可联网。
+- [LifeWell · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/): LifeWell：朋友告诉你的事，游戏夜过去很久也还记得。
+- [linux-cleanup · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/): linux-cleanup：看完整份清单，再给 Linux 电脑腾出空间。
+- [macleanup · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/): macleanup：真正清理 Mac 之前，先彩排一遍。
+- [Native Update · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/): 商店慢慢来，修复先送到你的 Capacitor 应用。
+- [NetCage · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/): NetCage：游戏夜让吵闹的应用断网，手机照样在线。
 - [PregnancyPal · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/): PregnancyPal：按周记录情况，为下次就诊留好笔记。
-- [SMS App · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/): 从你自己掌控的 Android 设备发送计划好的批量短信。
-- [Strata Storage · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/): Strata Storage：网页和原生应用的存档，使用同一个存储接口。
-- [Tilawah · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah/): Tilawah：按自己的节奏学习录播课程，也能参与实时诵读。
-- [Trizlink · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/): Trizlink：给短链接设置去处，也能查看点击情况。
+- [SMS App · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/): 用自己的手机，把一条短信发给整份巴基斯坦号码名单。
+- [Strata Storage · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/): Strata Storage：网页和原生应用，用同一种方式保存数据。
+- [Tilawah · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah/): Tilawah：按自己的节奏学习诵读《古兰经》，或跟老师实时学。
+- [Trizlink · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/): Trizlink：缩短一个链接，然后看着点击陆续进来。
 - [Video Controls Plus · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/): Video Controls Plus：按自己的节奏看视频，甚至一帧一帧看。
 - [Waylock · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/): Waylock：行车路线可以调整，但你指定的停靠点仍留在原位。
-- [windowsweep · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/): 决定清理什么之前，先看清每条 Windows 路径。
-- [ZTools · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/): 使用在浏览器本地运行的工具，输入内容无需发送出去。
+- [windowsweep · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/): Windows 清理开始之前，先知道它会动哪些路径。
+- [ZTools · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/): 小事都用同一个工具箱，从调整照片尺寸到拆分 PDF。
 
 ## Rent Party 文档更新
 
+- [Rent Party 文档更新](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/): Rent Party 文档的最新变更，按时间从新到旧排列。
 - [十一位对手、更公平的拍卖和十种语言](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-life-and-ten-languages/): Rent Party 文档自 10 月以来的新内容：十一位电脑角色、每次出价一目了然、静音、轮到你的提示音、屏蔽报价和“不参与交易”、十种语言，以及从“学习玩法”到“开发者指南”的一批新页面。
 - [游戏桌记录、游戏币、在线玩家与社区](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-records-coins-and-community/): Rent Party 文档新增五个页面，介绍游戏桌记录、在线玩家与匹配、声望与连续参与、游戏币和社区信息流，以及实时游戏的两分钟离线规则。
 - [Rent Party 文档上线了](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/rent-party-docs-are-here/): Rent Party 的规则、在线玩法、账号、方案和帮助都在这里，每个页面都能搜索。
+- [更新动态](https://rentparty-docs.aoneahsan.com/zh-Hans/feed/): Rent Party 文档的最新消息，按发布时间从新到旧排列。可用 RSS 或 Atom 在订阅应用中阅读。
+- [feed.xml](https://rentparty-docs.aoneahsan.com/zh-Hans/feed.xml): 新博客文章，可在订阅应用中阅读。
+- [RSS 订阅](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/rss.xml): 与 feed.xml 相同的文章，位于博客地址。
+- [Atom 订阅](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/atom.xml): 同样的文章，使用 Atom 格式。
+- [网站地图](https://rentparty-docs.aoneahsan.com/zh-Hans/sitemap/): Rent Party 文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、方案、帮助与更新。
+- [sitemap.xml](https://rentparty-docs.aoneahsan.com/zh-Hans/sitemap.xml): 同一份页面列表，采用搜索引擎读取的格式。
 
 ## llms-full.txt
 

@@ -30,6 +30,8 @@
             <name>Rent Party की टीम</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="नियम" label="नियम"/>
+        <category term="ऑनलाइन खेल" label="ऑनलाइन खेल"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[मेज़ के रिकॉर्ड, सिक्के, अभी ऑनलाइन और समुदाय]]></title>
@@ -51,6 +53,9 @@
             <name>Rent Party की टीम</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="ऑनलाइन खेल" label="ऑनलाइन खेल"/>
+        <category term="सिक्के" label="सिक्के"/>
+        <category term="समुदाय" label="समुदाय"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Rent Party की गाइड यहाँ हैं]]></title>
@@ -66,5 +71,8 @@
             <name>Rent Party की टीम</name>
             <uri>https://rentparty.aoneahsan.com</uri>
         </author>
+        <category term="नियम" label="नियम"/>
+        <category term="ऑनलाइन खेल" label="ऑनलाइन खेल"/>
+        <category term="मदद" label="मदद"/>
     </entry>
 </feed>
