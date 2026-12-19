@@ -71,28 +71,30 @@
 ## Zaions کی مزید چیزیں
 
 - [Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/): Zaions ٹیم کی دوسری ایپس اور اوزار، Rent Party کی میز سے دیکھیں۔
-- [AchatAI · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/achat/): یہ کسی اجنبی کو کبھی رابطہ نہیں سمجھتا: AchatAI ان لوگوں کے لیے ہے جنہیں آپ چنتے ہیں، ویب اور Android پر۔
-- [CallVault · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/callvault/): جب تک آپ بیک اپ آن نہ کریں، یہ کبھی ریکارڈنگ فون سے باہر نہیں بھیجتا، اس لیے آپ کی کالیں آپ کے پاس رہتی ہیں۔
-- [Capacitor Auth Manager · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager/): ورژن 4.x میں یہ کبھی دوسرا پرووائیڈر نہیں دیتا، اس لیے ہر جگہ سائن اِن صرف Google سے ہوتا ہے۔
-- [ClearHire · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/clearhire/): جب تک آپ پروفائل یا ریزیومے لنک شائع نہ کریں، یہ کبھی آپ کی ملازمت کی تاریخ نہیں دکھاتا، اس لیے وقت آپ طے کرتے ہیں۔
-- [Eat This · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/eatthis/): جو سوال ڈاکٹر سے پوچھنے کا ہے، اس کا جواب یہ کبھی نہیں دیتا، اس لیے بتاتا ہے کہ ڈاکٹر سے کب پوچھیں۔
-- [Empora · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/empora/): جو ماڈیول آپ نے آن نہیں کیا، اسے یہ کبھی نہیں چلاتا، اس لیے آپ کی WooCommerce دکان میں صرف وہی رہتا ہے جو کام آتا ہے۔
-- [HabitForge · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/habitforge/): یہ چھوٹا ہوا دن کبھی نہیں چھپاتا، اس لیے جہاں آپ رکے وہاں رسّی ادھڑ جاتی ہے۔
-- [LabFlow · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/labflow/): یہ کبھی ڈرافٹ سے سیدھا نتیجہ جاری نہیں کرتا، اس لیے ہر نتیجہ پہلے جانچ سے گزرتا ہے۔
 - [LifeWell · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/lifewell/): یہ کبھی صحت یا موڈ درج کرنے پر زور نہیں دیتا، اس لیے یہ آپ کے پیاروں کی کتاب بنا رہ سکتا ہے۔
-- [linux-cleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/linux-cleanup/): اسکین یا ڈرائی رن میں یہ کبھی کچھ نہیں مٹاتا، اس لیے کچھ بھی جانے سے پہلے آپ فہرست دیکھ لیتے ہیں۔
-- [macleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/macleanup/): ڈیفالٹ طور پر یہ پوچھے بغیر کسی حصے سے کبھی کچھ نہیں مٹاتا، اس لیے مٹانے والا ہر حصہ آپ کی ہاں کا انتظار کرتا ہے۔
 - [Native Update · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/native-update/): یہ آپ کو کبھی اپنے سرورز سے نہیں باندھتا، اس لیے دستاویزی معاہدے کے مطابق اپ ڈیٹس آپ کے سرور سے بھی آ سکتی ہیں۔
+- [Ahsan Mahmood · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/aoneahsan-portfolio/): وہ کال سے پہلے کبھی قیمت نہیں بتاتے، اس لیے دونوں کو پہلے معلوم ہوتا ہے کہ بنانا کیا ہے۔
+- [LabFlow · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/labflow/): یہ کبھی ڈرافٹ سے سیدھا نتیجہ جاری نہیں کرتا، اس لیے ہر نتیجہ پہلے جانچ سے گزرتا ہے۔
+- [Video Controls Plus · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/video-controls-plus/): یہ پلیئر کی آواز کی حد پر کبھی نہیں رکتا، اس لیے دھیمی آواز 400% تک جا سکتی ہے۔
+- [ZTools · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/ztools/): آپ کی فائل کہاں جاتی ہے، اس پر یہ کبھی خاموش نہیں رہتا، اس لیے استعمال سے پہلے پتا رہتا ہے کہ اوزار براؤزر میں ہی چلتا ہے یا نہیں۔
+- [windowsweep · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/windowsweep/): یہ کسی پاتھ کا نام بتائے بغیر اسے کبھی نہیں چھوتا، اس لیے صفائی شروع ہونے سے پہلے آپ فہرست پڑھتے ہیں۔
+- [AchatAI · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/achat/): یہ کسی اجنبی کو کبھی رابطہ نہیں سمجھتا: AchatAI ان لوگوں کے لیے ہے جنہیں آپ چنتے ہیں، ویب اور Android پر۔
+- [ClearHire · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/clearhire/): جب تک آپ پروفائل یا ریزیومے لنک شائع نہ کریں، یہ کبھی آپ کی ملازمت کی تاریخ نہیں دکھاتا، اس لیے وقت آپ طے کرتے ہیں۔
 - [NetCage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/netcage/): یہ کبھی پورا فون نہیں کاٹتا، اس لیے Wi-Fi یا موبائل ڈیٹا صرف چنی ہوئی ایپ کھوتی ہے۔
+- [HabitForge · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/habitforge/): یہ چھوٹا ہوا دن کبھی نہیں چھپاتا، اس لیے جہاں آپ رکے وہاں رسّی ادھڑ جاتی ہے۔
+- [Empora · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/empora/): جو ماڈیول آپ نے آن نہیں کیا، اسے یہ کبھی نہیں چلاتا، اس لیے آپ کی WooCommerce دکان میں صرف وہی رہتا ہے جو کام آتا ہے۔
+- [Trizlink · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/trizlink/): شیئر کیا ہوا مختصر لنک یہ کبھی نہیں بدلتا، اس لیے آپ بعد میں اس کی منزل بدل سکتے ہیں۔
+- [CallVault · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/callvault/): جب تک آپ بیک اپ آن نہ کریں، یہ کبھی ریکارڈنگ فون سے باہر نہیں بھیجتا، اس لیے آپ کی کالیں آپ کے پاس رہتی ہیں۔
 - [PregnancyPal · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/pregnancypal/): یہ کبھی آپ کے ہفتے سے آگے نہیں بھاگتا، اس لیے ٹریکنگ، غذائیت اور ورزش ہفتہ بہ ہفتہ آتی ہیں۔
+- [Tilawah · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/tilawah/): یہ کبھی طے نہیں کرتا کہ آپ کب پڑھیں، اس لیے تجوید اور تفسیر کے ریکارڈ شدہ اسباق آپ کے تیار ہونے تک رکتے ہیں۔
+- [macleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/macleanup/): ڈیفالٹ طور پر یہ پوچھے بغیر کسی حصے سے کبھی کچھ نہیں مٹاتا، اس لیے مٹانے والا ہر حصہ آپ کی ہاں کا انتظار کرتا ہے۔
+- [linux-cleanup · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/linux-cleanup/): اسکین یا ڈرائی رن میں یہ کبھی کچھ نہیں مٹاتا، اس لیے کچھ بھی جانے سے پہلے آپ فہرست دیکھ لیتے ہیں۔
+- [Waylock · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/waylock/): یہ آپ سے کبھی پڑاؤ خود ترتیب دینے کو نہیں کہتا، اس لیے راستہ ترتیب میں آتا ہے (اندرونی جانچ میں، ابھی عام انسٹال نہیں)۔
+- [Capacitor Auth Manager · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager/): ورژن 4.x میں یہ کبھی دوسرا پرووائیڈر نہیں دیتا، اس لیے ہر جگہ سائن اِن صرف Google سے ہوتا ہے۔
+- [Eat This · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/eatthis/): جو سوال ڈاکٹر سے پوچھنے کا ہے، اس کا جواب یہ کبھی نہیں دیتا، اس لیے بتاتا ہے کہ ڈاکٹر سے کب پوچھیں۔
+- [SlackVault · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/slackvault/): یہ آپ کے Slack میں کبھی کچھ پوسٹ، ترمیم یا حذف نہیں کرتا، کیونکہ اس کی ہر اجازت صرف پڑھنے کی ہے۔
 - [SMS App · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/smsapp/): جب تک آپ کام جاری نہ کریں، یہ کبھی نہیں بھیجتا، اس لیے آپ پہلے ہر نمبر جانچ سکتے ہیں۔
 - [Strata Storage · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/strata-storage/): یہ کبھی کوئی ڈیپنڈنسی ساتھ نہیں لاتا، اس لیے ایک اسٹوریج API آپ کے ویب یا موبائل بلڈ میں اور کچھ نہیں جوڑتا۔
-- [Tilawah · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/tilawah/): یہ کبھی طے نہیں کرتا کہ آپ کب پڑھیں، اس لیے تجوید اور تفسیر کے ریکارڈ شدہ اسباق آپ کے تیار ہونے تک رکتے ہیں۔
-- [Trizlink · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/trizlink/): شیئر کیا ہوا مختصر لنک یہ کبھی نہیں بدلتا، اس لیے آپ بعد میں اس کی منزل بدل سکتے ہیں۔
-- [Video Controls Plus · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/video-controls-plus/): یہ پلیئر کی آواز کی حد پر کبھی نہیں رکتا، اس لیے دھیمی آواز 400% تک جا سکتی ہے۔
-- [Waylock · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/waylock/): یہ آپ سے کبھی پڑاؤ خود ترتیب دینے کو نہیں کہتا، اس لیے راستہ ترتیب میں آتا ہے (اندرونی جانچ میں، ابھی عام انسٹال نہیں)۔
-- [windowsweep · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/windowsweep/): یہ کسی پاتھ کا نام بتائے بغیر اسے کبھی نہیں چھوتا، اس لیے صفائی شروع ہونے سے پہلے آپ فہرست پڑھتے ہیں۔
-- [ZTools · Zaions کی دوسری مصنوعات](https://rentparty-docs.aoneahsan.com/ur/ecosystem/ztools/): آپ کی فائل کہاں جاتی ہے، اس پر یہ کبھی خاموش نہیں رہتا، اس لیے استعمال سے پہلے پتا رہتا ہے کہ اوزار براؤزر میں ہی چلتا ہے یا نہیں۔
 
 ## Rent Party کی رہنمائی میں نیا کیا ہے
 

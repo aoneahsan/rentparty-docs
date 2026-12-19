@@ -3002,190 +3002,6 @@ Aplicación web
 #### LifeWell
 Nunca te obliga a registrar salud ni estado de ánimo: puede seguir siendo un libro sobre tu genteVisitar LifeWell (se abre en una pestaña nueva)Detalles
 
-## AchatAI · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/es/ecosystem/achat/)
-
-Nunca trata a un desconocido como contacto: AchatAI es para las personas que tú eliges, en la web y en Android.
-
-En esta página
-AchatAI · Más de Zaions
-
-Nunca trata a un desconocido como contacto: AchatAI es para las personas que tú eliges, en la web y en Android.
-
-### ¿Qué hace AchatAI?​
-
-AChat es una aplicación de mensajería para la web y Android, pensada para hablar con las personas que eliges.
-
-### ¿Qué más puede hacer AchatAI?​
-
-Puedes encontrar a alguien por su nombre de usuario, un enlace de invitación o un código QR, sin pedirle su número.
-
-Visitar AchatAI · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## CallVault · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault/)
-
-Nunca saca una grabación del teléfono salvo que actives la copia de seguridad: tus llamadas se quedan contigo.
-
-En esta página
-CallVault · Más de Zaions
-
-Nunca saca una grabación del teléfono salvo que actives la copia de seguridad: tus llamadas se quedan contigo.
-
-### ¿Qué hace CallVault?​
-
-CallVault graba llamadas en Android mediante la fuente de audio disponible en el teléfono.
-
-### ¿Qué más puede hacer CallVault?​
-
-En su biblioteca puedes reproducir las llamadas, buscarlas, añadir notas y exportarlas.
-
-Visitar CallVault · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Capacitor Auth Manager · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager/)
-
-Nunca ofrece un segundo proveedor en la versión 4.x: Google es el único inicio de sesión que hace, en todas partes.
-
-En esta página
-Capacitor Auth Manager · Más de Zaions
-
-Nunca ofrece un segundo proveedor en la versión 4.x: Google es el único inicio de sesión que hace, en todas partes.
-
-### ¿Qué hace Capacitor Auth Manager?​
-
-Capacitor Auth Manager ofrece una sola llamada para iniciar sesión con Google en la web, Android e iOS.
-
-### ¿Qué más puede hacer Capacitor Auth Manager?​
-
-No exige Firebase como dependencia.
-
-Visitar Capacitor Auth Manager · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## ClearHire · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire/)
-
-Nunca muestra tu historial laboral hasta que publicas un perfil o un enlace al currículum: el momento lo eliges tú.
-
-En esta página
-ClearHire · Más de Zaions
-
-Nunca muestra tu historial laboral hasta que publicas un perfil o un enlace al currículum: el momento lo eliges tú.
-
-### ¿Qué hace ClearHire?​
-
-ClearHire crea currículums a partir de un solo perfil y los exporta en PDF o DOCX. También puede pedirle a un empleador anterior que confirme la empresa, tu puesto y las fechas, y muestra la respuesta junto a ese trabajo.
-
-### ¿Qué más puede hacer ClearHire?​
-
-Más de 50 herramientas para tu carrera son gratis, desde una revisión ATS hasta una calculadora de salario. El registro de tus postulaciones también.
-
-Visitar ClearHire · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Eat This · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis/)
-
-Nunca responde una pregunta que corresponde a un médico: te dice cuándo consultar a uno.
-
-En esta página
-Eat This · Más de Zaions
-
-Nunca responde una pregunta que corresponde a un médico: te dice cuándo consultar a uno.
-
-### ¿Qué hace Eat This?​
-
-Eat This te deja buscar alimentos por nutriente, por cómo te sientes o por momento del día.
-
-### ¿Qué más puede hacer Eat This?​
-
-También muestra cuánto aporta una porción de cada nutriente.
-
-Visitar Eat This · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Empora · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/es/ecosystem/empora/)
-
-Nunca ejecuta un módulo que no hayas activado: tu tienda WooCommerce lleva solo lo que usa.
-
-En esta página
-Empora · Más de Zaions
-
-Nunca ejecuta un módulo que no hayas activado: tu tienda WooCommerce lleva solo lo que usa.
-
-### ¿Qué hace Empora?​
-
-Empora reúne módulos para tiendas WooCommerce en un solo complemento de WordPress.
-
-### ¿Qué más puede hacer Empora?​
-
-Cada comerciante decide qué módulos activar.
-
-Visitar Empora · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## HabitForge · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge/)
-
-Nunca esconde un día perdido: la cuerda se deshilacha donde paraste.
-
-En esta página
-HabitForge · Más de Zaions
-
-Nunca esconde un día perdido: la cuerda se deshilacha donde paraste.
-
-### ¿Qué hace HabitForge?​
-
-Convierte la constancia en una cuerda que puedes ver.
-
-### ¿Qué más puede hacer HabitForge?​
-
-La cuerda se hace más gruesa con cada registro y se deshilacha donde dejaste de seguir.
-
-Visitar HabitForge · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## LabFlow · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow/)
-
-Nunca publica un resultado directamente desde el borrador: cada uno pasa antes por la validación.
-
-En esta página
-LabFlow · Más de Zaions
-
-Nunca publica un resultado directamente desde el borrador: cada uno pasa antes por la validación.
-
-### ¿Qué hace LabFlow?​
-
-LabFlow organiza el trabajo de un laboratorio de diagnóstico de principio a fin.
-
-### ¿Qué más puede hacer LabFlow?​
-
-Pacientes, órdenes, muestras y resultados quedan en un mismo sistema.
-
-Visitar LabFlow · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
 ## LifeWell · Más de Zaions
 
 [https://rentparty-docs.aoneahsan.com/es/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/es/ecosystem/lifewell/)
@@ -3206,52 +3022,6 @@ LifeWell es un solo registro de la gente que conoces y los días que has vivido.
 La salud y lo cotidiano también están ahí, si los quieres. Nadie más ve una entrada a menos que la compartas.
 
 Visitar LifeWell · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## linux-cleanup · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup/)
-
-Nunca borra nada durante un análisis o una prueba en seco: ves la lista antes de que algo se vaya.
-
-En esta página
-linux-cleanup · Más de Zaions
-
-Nunca borra nada durante un análisis o una prueba en seco: ves la lista antes de que algo se vaya.
-
-### ¿Qué hace linux-cleanup?​
-
-Mira qué se quedará antes de eliminar nada.
-
-### ¿Qué más puede hacer linux-cleanup?​
-
-Puedes revisar las rutas de caché, comprobar los límites y hacer una simulación antes de borrar archivos.
-
-Visitar linux-cleanup · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## macleanup · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup/)
-
-Por defecto nunca borra en una sección sin preguntar antes: cada sección que borra espera tu sí.
-
-En esta página
-macleanup · Más de Zaions
-
-Por defecto nunca borra en una sección sin preguntar antes: cada sección que borra espera tu sí.
-
-### ¿Qué hace macleanup?​
-
-macleanup divide la limpieza de un Mac en secciones numeradas, desde cachés de desarrollo hasta restos de compilaciones viejas. Pide una simulación y te muestra lo que se iría sin borrar nada.
-
-### ¿Qué más puede hacer macleanup?​
-
-Las secciones que eliminan archivos preguntan primero. Parte de lo que quitan va a la Papelera, de donde aún puedes recuperarlo, y otra parte se va para siempre, así que lee la sección antes de ejecutarla.
-
-Visitar macleanup · Volver a todos los productos
 Editar esta página
 Última actualización en 19 dic 2026
 
@@ -3278,6 +3048,167 @@ Visitar Native Update · Volver a todos los productos
 Editar esta página
 Última actualización en 19 dic 2026
 
+## Ahsan Mahmood · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/aoneahsan-portfolio/](https://rentparty-docs.aoneahsan.com/es/ecosystem/aoneahsan-portfolio/)
+
+Nunca cotiza antes de una llamada: así ambos saben primero qué se va a construir.
+
+En esta página
+Ahsan Mahmood · Más de Zaions
+
+Nunca cotiza antes de una llamada: así ambos saben primero qué se va a construir.
+
+### ¿Qué hace Ahsan Mahmood?​
+
+Hace apps web, apps de Android y extensiones de navegador, y un solo código en React y TypeScript puede convertirse en las tres. Rent Party es una de las suyas. Trabaja desde Lahore, con clientes en todo el mundo.
+
+### ¿Qué más hace Ahsan Mahmood?​
+
+También retoma código que empezó otra persona, y el primer paso es una auditoría de lo que hay. Cada trabajo termina con el repositorio y todo su historial, un README con el que puede empezar el próximo desarrollador y treinta días de corrección de errores sin costo.
+
+Visitar aoneahsan.com · Volver a todos los productos
+Editar esta página
+Última actualización en 20 dic 2026
+
+## LabFlow · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/es/ecosystem/labflow/)
+
+Nunca publica un resultado directamente desde el borrador: cada uno pasa antes por la validación.
+
+En esta página
+LabFlow · Más de Zaions
+
+Nunca publica un resultado directamente desde el borrador: cada uno pasa antes por la validación.
+
+### ¿Qué hace LabFlow?​
+
+LabFlow organiza el trabajo de un laboratorio de diagnóstico de principio a fin.
+
+### ¿Qué más puede hacer LabFlow?​
+
+Pacientes, órdenes, muestras y resultados quedan en un mismo sistema.
+
+Visitar LabFlow · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## Video Controls Plus · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus/)
+
+Nunca se queda en el techo de volumen del reproductor: un audio bajo puede subir hasta el 400 %.
+
+En esta página
+Video Controls Plus · Más de Zaions
+
+Nunca se queda en el techo de volumen del reproductor: un audio bajo puede subir hasta el 400 %.
+
+### ¿Qué hace Video Controls Plus?​
+
+Video Controls Plus te da controles adicionales para cualquier video HTML5.
+
+### ¿Qué más puede hacer Video Controls Plus?​
+
+Permite velocidades de 0.1× a 16×, repetición A–B y avance fotograma a fotograma.
+
+Visitar Video Controls Plus · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## ZTools · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools/)
+
+Nunca calla adónde va tu archivo: sabes si una herramienta se queda en tu navegador antes de usarla.
+
+En esta página
+ZTools · Más de Zaions
+
+Nunca calla adónde va tu archivo: sabes si una herramienta se queda en tu navegador antes de usarla.
+
+### ¿Qué hace ZTools?​
+
+ZTools reúne formateadores, conversores, codificadores y generadores en un solo lugar. Muchos funcionan directamente en tu navegador, y otros envían tu archivo o texto a un servidor para hacer el trabajo. Cada herramienta te dice cuál es su caso.
+
+### ¿Qué más puede hacer ZTools?​
+
+La ayuda de IA es opcional y tiene un límite en cada plan.
+
+Visitar ZTools · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## windowsweep · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep/)
+
+Nunca toca una ruta sin nombrarla antes: lees la lista antes de que corra la limpieza.
+
+En esta página
+windowsweep · Más de Zaions
+
+Nunca toca una ruta sin nombrarla antes: lees la lista antes de que corra la limpieza.
+
+### ¿Qué hace windowsweep?​
+
+windowsweep te muestra una limpieza de Windows antes de hacerla. Un análisis o una simulación nombra cada ruta y no elimina nada, y tú eliges los archivos personales fila por fila.
+
+### ¿Qué más puede hacer windowsweep?​
+
+La limpieza en sí nunca usa la red. Ejecútala con npx windowsweep o consigue la app de escritorio para Windows.
+
+Visitar windowsweep · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## AchatAI · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/es/ecosystem/achat/)
+
+Nunca trata a un desconocido como contacto: AchatAI es para las personas que tú eliges, en la web y en Android.
+
+En esta página
+AchatAI · Más de Zaions
+
+Nunca trata a un desconocido como contacto: AchatAI es para las personas que tú eliges, en la web y en Android.
+
+### ¿Qué hace AchatAI?​
+
+AChat es una aplicación de mensajería para la web y Android, pensada para hablar con las personas que eliges.
+
+### ¿Qué más puede hacer AchatAI?​
+
+Puedes encontrar a alguien por su nombre de usuario, un enlace de invitación o un código QR, sin pedirle su número.
+
+Visitar AchatAI · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## ClearHire · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/es/ecosystem/clearhire/)
+
+Nunca muestra tu historial laboral hasta que publicas un perfil o un enlace al currículum: el momento lo eliges tú.
+
+En esta página
+ClearHire · Más de Zaions
+
+Nunca muestra tu historial laboral hasta que publicas un perfil o un enlace al currículum: el momento lo eliges tú.
+
+### ¿Qué hace ClearHire?​
+
+ClearHire crea currículums a partir de un solo perfil y los exporta en PDF o DOCX. También puede pedirle a un empleador anterior que confirme la empresa, tu puesto y las fechas, y muestra la respuesta junto a ese trabajo.
+
+### ¿Qué más puede hacer ClearHire?​
+
+Más de 50 herramientas para tu carrera son gratis, desde una revisión ATS hasta una calculadora de salario. El registro de tus postulaciones también.
+
+Visitar ClearHire · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
 ## NetCage · Más de Zaions
 
 [https://rentparty-docs.aoneahsan.com/es/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/es/ecosystem/netcage/)
@@ -3298,6 +3229,98 @@ NetCage puede bloquear Wi-Fi y datos móviles para una aplicación Android concr
 Una regla puede afectar a Wi-Fi, a los datos móviles o a ambos.
 
 Visitar NetCage · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## HabitForge · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/es/ecosystem/habitforge/)
+
+Nunca esconde un día perdido: la cuerda se deshilacha donde paraste.
+
+En esta página
+HabitForge · Más de Zaions
+
+Nunca esconde un día perdido: la cuerda se deshilacha donde paraste.
+
+### ¿Qué hace HabitForge?​
+
+Convierte la constancia en una cuerda que puedes ver.
+
+### ¿Qué más puede hacer HabitForge?​
+
+La cuerda se hace más gruesa con cada registro y se deshilacha donde dejaste de seguir.
+
+Visitar HabitForge · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## Empora · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/es/ecosystem/empora/)
+
+Nunca ejecuta un módulo que no hayas activado: tu tienda WooCommerce lleva solo lo que usa.
+
+En esta página
+Empora · Más de Zaions
+
+Nunca ejecuta un módulo que no hayas activado: tu tienda WooCommerce lleva solo lo que usa.
+
+### ¿Qué hace Empora?​
+
+Empora reúne módulos para tiendas WooCommerce en un solo complemento de WordPress.
+
+### ¿Qué más puede hacer Empora?​
+
+Cada comerciante decide qué módulos activar.
+
+Visitar Empora · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## Trizlink · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink/)
+
+Nunca cambia un enlace corto que ya compartiste: puedes mover adónde apunta más adelante.
+
+En esta página
+Trizlink · Más de Zaions
+
+Nunca cambia un enlace corto que ya compartiste: puedes mover adónde apunta más adelante.
+
+### ¿Qué hace Trizlink?​
+
+Trizlink crea enlaces cortos con el final que tú eliges, y cada uno trae un código QR y su propio conteo de clics. Cambia el destino de un enlace cuando quieras, y el que ya enviaste sigue funcionando.
+
+### ¿Qué más puede hacer Trizlink?​
+
+También crea páginas de enlaces para la bio, y ahí puedes redactar publicaciones. Publicarlas todavía no está activado.
+
+Visitar Trizlink · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## CallVault · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/es/ecosystem/callvault/)
+
+Nunca saca una grabación del teléfono salvo que actives la copia de seguridad: tus llamadas se quedan contigo.
+
+En esta página
+CallVault · Más de Zaions
+
+Nunca saca una grabación del teléfono salvo que actives la copia de seguridad: tus llamadas se quedan contigo.
+
+### ¿Qué hace CallVault?​
+
+CallVault graba llamadas en Android mediante la fuente de audio disponible en el teléfono.
+
+### ¿Qué más puede hacer CallVault?​
+
+En su biblioteca puedes reproducir las llamadas, buscarlas, añadir notas y exportarlas.
+
+Visitar CallVault · Volver a todos los productos
 Editar esta página
 Última actualización en 19 dic 2026
 
@@ -3323,6 +3346,167 @@ En los planes de pago, convierte tu registro en un informe de una página para e
 Visitar PregnancyPal · Volver a todos los productos
 Editar esta página
 Última actualización en 19 dic 2026
+
+## Tilawah · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah/)
+
+Nunca fija cuándo estudias: las lecciones grabadas de Tajwid y Tafsir esperan a que estés listo.
+
+En esta página
+Tilawah · Más de Zaions
+
+Nunca fija cuándo estudias: las lecciones grabadas de Tajwid y Tafsir esperan a que estés listo.
+
+### ¿Qué hace Tilawah?​
+
+Tilawah ofrece lecciones grabadas de tajwid, las reglas de la recitación, y de tafsir, la explicación de lo que significan los versículos. Lleva el seguimiento de tu progreso.
+
+### ¿Qué más puede hacer Tilawah?​
+
+Cuando quieras recitar en vivo, puedes reservar una sesión individual con un profesor en tu propia zona horaria.
+
+Visitar Tilawah · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## macleanup · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/es/ecosystem/macleanup/)
+
+Por defecto nunca borra en una sección sin preguntar antes: cada sección que borra espera tu sí.
+
+En esta página
+macleanup · Más de Zaions
+
+Por defecto nunca borra en una sección sin preguntar antes: cada sección que borra espera tu sí.
+
+### ¿Qué hace macleanup?​
+
+macleanup divide la limpieza de un Mac en secciones numeradas, desde cachés de desarrollo hasta restos de compilaciones viejas. Pide una simulación y te muestra lo que se iría sin borrar nada.
+
+### ¿Qué más puede hacer macleanup?​
+
+Las secciones que eliminan archivos preguntan primero. Parte de lo que quitan va a la Papelera, de donde aún puedes recuperarlo, y otra parte se va para siempre, así que lee la sección antes de ejecutarla.
+
+Visitar macleanup · Volver a todos los productos
+Editar esta página
+Última actualización en 20 dic 2026
+
+## linux-cleanup · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/es/ecosystem/linux-cleanup/)
+
+Nunca borra nada durante un análisis o una prueba en seco: ves la lista antes de que algo se vaya.
+
+En esta página
+linux-cleanup · Más de Zaions
+
+Nunca borra nada durante un análisis o una prueba en seco: ves la lista antes de que algo se vaya.
+
+### ¿Qué hace linux-cleanup?​
+
+Mira qué se quedará antes de eliminar nada.
+
+### ¿Qué más puede hacer linux-cleanup?​
+
+Puedes revisar las rutas de caché, comprobar los límites y hacer una simulación antes de borrar archivos.
+
+Visitar linux-cleanup · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## Waylock · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock/)
+
+Nunca te pide ordenar las paradas tú: la ruta llega ordenada (en pruebas internas, aún sin instalación pública).
+
+En esta página
+Waylock · Más de Zaions
+
+Nunca te pide ordenar las paradas tú: la ruta llega ordenada (en pruebas internas, aún sin instalación pública).
+
+### ¿Qué hace Waylock?​
+
+Waylock es un planificador de rutas para Android que ordena tus paradas y las abre en Google Maps. Se está creando para mantener fijas las paradas que elegiste mientras acomoda el resto alrededor.
+
+### ¿Qué más puede hacer Waylock?​
+
+Si giras mal, la idea es que tu ruta siga a la vista, junto a la opción de volver a ella o tomar una nueva. Todavía está en pruebas. Aún no se puede instalar.
+
+Visitar Waylock · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## Capacitor Auth Manager · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager/)
+
+Nunca ofrece un segundo proveedor en la versión 4.x: Google es el único inicio de sesión que hace, en todas partes.
+
+En esta página
+Capacitor Auth Manager · Más de Zaions
+
+Nunca ofrece un segundo proveedor en la versión 4.x: Google es el único inicio de sesión que hace, en todas partes.
+
+### ¿Qué hace Capacitor Auth Manager?​
+
+Capacitor Auth Manager ofrece una sola llamada para iniciar sesión con Google en la web, Android e iOS.
+
+### ¿Qué más puede hacer Capacitor Auth Manager?​
+
+No exige Firebase como dependencia.
+
+Visitar Capacitor Auth Manager · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## Eat This · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/es/ecosystem/eatthis/)
+
+Nunca responde una pregunta que corresponde a un médico: te dice cuándo consultar a uno.
+
+En esta página
+Eat This · Más de Zaions
+
+Nunca responde una pregunta que corresponde a un médico: te dice cuándo consultar a uno.
+
+### ¿Qué hace Eat This?​
+
+Eat This te deja buscar alimentos por nutriente, por cómo te sientes o por momento del día.
+
+### ¿Qué más puede hacer Eat This?​
+
+También muestra cuánto aporta una porción de cada nutriente.
+
+Visitar Eat This · Volver a todos los productos
+Editar esta página
+Última actualización en 19 dic 2026
+
+## SlackVault · Más de Zaions
+
+[https://rentparty-docs.aoneahsan.com/es/ecosystem/slackvault/](https://rentparty-docs.aoneahsan.com/es/ecosystem/slackvault/)
+
+Nunca publica, edita ni borra nada en tu Slack, porque todos los permisos que pide son de solo lectura.
+
+En esta página
+SlackVault · Más de Zaions
+
+Nunca publica, edita ni borra nada en tu Slack, porque todos los permisos que pide son de solo lectura.
+
+### ¿Qué hace SlackVault?​
+
+SlackVault es una extensión de navegador. Toma los mensajes, hilos y reacciones que tu plan de Slack todavía muestra y los copia en un proyecto de Firebase de tu equipo. Sincroniza cada 15 minutos mientras el navegador está abierto. Todavía no está en ninguna tienda de extensiones, así que se instala desde el sitio de SlackVault.
+
+### ¿Qué más puede hacer SlackVault?​
+
+También importa una exportación oficial de Slack, así que una que ya tengas guardada puede entrar en el mismo archivo. Un canal o el archivo completo se exportan en JSON, CSV, HTML o Markdown. Hay un solo plan, y cuesta USD 0.
+
+Visitar SlackVault · Volver a todos los productos
+Editar esta página
+Última actualización en 20 dic 2026
 
 ## SMS App · Más de Zaions
 
@@ -3367,144 +3551,6 @@ Strata Storage pone una sola API sobre localStorage, IndexedDB, cookies y el alm
 En un teléfono, puede usar el Keychain de iOS y el almacenamiento cifrado de Android. No tiene ninguna dependencia en tiempo de ejecución.
 
 Visitar Strata Storage · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Tilawah · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/es/ecosystem/tilawah/)
-
-Nunca fija cuándo estudias: las lecciones grabadas de Tajwid y Tafsir esperan a que estés listo.
-
-En esta página
-Tilawah · Más de Zaions
-
-Nunca fija cuándo estudias: las lecciones grabadas de Tajwid y Tafsir esperan a que estés listo.
-
-### ¿Qué hace Tilawah?​
-
-Tilawah ofrece lecciones grabadas de tajwid, las reglas de la recitación, y de tafsir, la explicación de lo que significan los versículos. Lleva el seguimiento de tu progreso.
-
-### ¿Qué más puede hacer Tilawah?​
-
-Cuando quieras recitar en vivo, puedes reservar una sesión individual con un profesor en tu propia zona horaria.
-
-Visitar Tilawah · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Trizlink · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/es/ecosystem/trizlink/)
-
-Nunca cambia un enlace corto que ya compartiste: puedes mover adónde apunta más adelante.
-
-En esta página
-Trizlink · Más de Zaions
-
-Nunca cambia un enlace corto que ya compartiste: puedes mover adónde apunta más adelante.
-
-### ¿Qué hace Trizlink?​
-
-Trizlink crea enlaces cortos con el final que tú eliges, y cada uno trae un código QR y su propio conteo de clics. Cambia el destino de un enlace cuando quieras, y el que ya enviaste sigue funcionando.
-
-### ¿Qué más puede hacer Trizlink?​
-
-También crea páginas de enlaces para la bio, y ahí puedes redactar publicaciones. Publicarlas todavía no está activado.
-
-Visitar Trizlink · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Video Controls Plus · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/es/ecosystem/video-controls-plus/)
-
-Nunca se queda en el techo de volumen del reproductor: un audio bajo puede subir hasta el 400 %.
-
-En esta página
-Video Controls Plus · Más de Zaions
-
-Nunca se queda en el techo de volumen del reproductor: un audio bajo puede subir hasta el 400 %.
-
-### ¿Qué hace Video Controls Plus?​
-
-Video Controls Plus te da controles adicionales para cualquier video HTML5.
-
-### ¿Qué más puede hacer Video Controls Plus?​
-
-Permite velocidades de 0.1× a 16×, repetición A–B y avance fotograma a fotograma.
-
-Visitar Video Controls Plus · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## Waylock · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/es/ecosystem/waylock/)
-
-Nunca te pide ordenar las paradas tú: la ruta llega ordenada (en pruebas internas, aún sin instalación pública).
-
-En esta página
-Waylock · Más de Zaions
-
-Nunca te pide ordenar las paradas tú: la ruta llega ordenada (en pruebas internas, aún sin instalación pública).
-
-### ¿Qué hace Waylock?​
-
-Waylock es un planificador de rutas para Android que ordena tus paradas y las abre en Google Maps. Se está creando para mantener fijas las paradas que elegiste mientras acomoda el resto alrededor.
-
-### ¿Qué más puede hacer Waylock?​
-
-Si giras mal, la idea es que tu ruta siga a la vista, junto a la opción de volver a ella o tomar una nueva. Todavía está en pruebas. Aún no se puede instalar.
-
-Visitar Waylock · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## windowsweep · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/es/ecosystem/windowsweep/)
-
-Nunca toca una ruta sin nombrarla antes: lees la lista antes de que corra la limpieza.
-
-En esta página
-windowsweep · Más de Zaions
-
-Nunca toca una ruta sin nombrarla antes: lees la lista antes de que corra la limpieza.
-
-### ¿Qué hace windowsweep?​
-
-windowsweep te muestra una limpieza de Windows antes de hacerla. Un análisis o una simulación nombra cada ruta y no elimina nada, y tú eliges los archivos personales fila por fila.
-
-### ¿Qué más puede hacer windowsweep?​
-
-La limpieza en sí nunca usa la red. Ejecútala con npx windowsweep o consigue la app de escritorio para Windows.
-
-Visitar windowsweep · Volver a todos los productos
-Editar esta página
-Última actualización en 19 dic 2026
-
-## ZTools · Más de Zaions
-
-[https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/es/ecosystem/ztools/)
-
-Nunca calla adónde va tu archivo: sabes si una herramienta se queda en tu navegador antes de usarla.
-
-En esta página
-ZTools · Más de Zaions
-
-Nunca calla adónde va tu archivo: sabes si una herramienta se queda en tu navegador antes de usarla.
-
-### ¿Qué hace ZTools?​
-
-ZTools reúne formateadores, conversores, codificadores y generadores en un solo lugar. Muchos funcionan directamente en tu navegador, y otros envían tu archivo o texto a un servidor para hacer el trabajo. Cada herramienta te dice cuál es su caso.
-
-### ¿Qué más puede hacer ZTools?​
-
-La ayuda de IA es opcional y tiene un límite en cada plan.
-
-Visitar ZTools · Volver a todos los productos
 Editar esta página
 Última actualización en 19 dic 2026
 

@@ -71,28 +71,30 @@
 ## Другие продукты Zaions
 
 - [Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/): Другие приложения и инструменты команды Zaions — взгляд из-за стола Rent Party.
-- [AchatAI · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/achat/): Он никогда не считает незнакомца контактом: AchatAI — для людей, которых вы выбираете сами, в вебе и на Android.
-- [CallVault · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/callvault/): Запись никогда не покидает телефон, если вы не включили резервное копирование: ваши звонки остаются у вас.
-- [Capacitor Auth Manager · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/): В версии 4.x никогда нет второго провайдера: Google — единственный вход, который он делает, везде.
-- [ClearHire · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/clearhire/): Ваша трудовая история никогда не видна, пока вы не опубликуете профиль или ссылку на резюме: момент выбираете вы.
-- [Eat This · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/eatthis/): Он никогда не отвечает на вопрос, который относится к врачу: он подсказывает, когда к врачу обратиться.
-- [Empora · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/empora/): Он никогда не запускает модуль, который вы не включили: ваш магазин WooCommerce несёт только то, чем пользуется.
-- [HabitForge · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/habitforge/): Он никогда не прячет пропущенный день: канат истрёпывается там, где вы остановились.
-- [LabFlow · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/labflow/): Он никогда не выпускает результат прямо из черновика: каждый сначала проходит проверку.
 - [LifeWell · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/lifewell/): Он никогда не заставляет следить за здоровьем или настроением: он может остаться книгой о ваших людях.
-- [linux-cleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/linux-cleanup/): Он никогда не удаляет при сканировании или пробном прогоне: вы видите список до того, как что-то исчезнет.
-- [macleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/macleanup/): По умолчанию он никогда не удаляет в разделе, не спросив: каждый удаляющий раздел ждёт вашего «да».
 - [Native Update · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/native-update/): Он никогда не привязывает вас к своим серверам: обновления могут приходить с ваших по описанному контракту.
+- [Ahsan Mahmood · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/aoneahsan-portfolio/): Он никогда не называет цену до звонка: сначала обеим сторонам понятно, что предстоит сделать.
+- [LabFlow · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/labflow/): Он никогда не выпускает результат прямо из черновика: каждый сначала проходит проверку.
+- [Video Controls Plus · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/video-controls-plus/): Он никогда не упирается в потолок громкости плеера: тихий звук можно поднять до 400 %.
+- [ZTools · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/ztools/): Он никогда не молчит о том, куда уходит ваш файл: вы знаете, остаётся ли инструмент в браузере, ещё до работы с ним.
+- [windowsweep · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/windowsweep/): Он никогда не трогает путь, не назвав его: вы читаете список до начала очистки.
+- [AchatAI · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/achat/): Он никогда не считает незнакомца контактом: AchatAI — для людей, которых вы выбираете сами, в вебе и на Android.
+- [ClearHire · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/clearhire/): Ваша трудовая история никогда не видна, пока вы не опубликуете профиль или ссылку на резюме: момент выбираете вы.
 - [NetCage · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/netcage/): Он никогда не отключает весь телефон: Wi-Fi или мобильные данные теряет только выбранное приложение.
+- [HabitForge · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/habitforge/): Он никогда не прячет пропущенный день: канат истрёпывается там, где вы остановились.
+- [Empora · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/empora/): Он никогда не запускает модуль, который вы не включили: ваш магазин WooCommerce несёт только то, чем пользуется.
+- [Trizlink · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/trizlink/): Он никогда не меняет короткую ссылку, которой вы уже поделились: куда она ведёт, можно поменять позже.
+- [CallVault · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/callvault/): Запись никогда не покидает телефон, если вы не включили резервное копирование: ваши звонки остаются у вас.
 - [PregnancyPal · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/pregnancypal/): Он никогда не забегает вперёд вашей недели: наблюдение, питание и упражнения приходят по одной неделе.
+- [Tilawah · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/tilawah/): Здесь никогда не назначают, когда вам учиться: записанные уроки таджвида и тафсира ждут, пока вы будете готовы.
+- [macleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/macleanup/): По умолчанию он никогда не удаляет в разделе, не спросив: каждый удаляющий раздел ждёт вашего «да».
+- [linux-cleanup · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/linux-cleanup/): Он никогда не удаляет при сканировании или пробном прогоне: вы видите список до того, как что-то исчезнет.
+- [Waylock · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/waylock/): Он никогда не просит расставлять остановки самому: маршрут приходит упорядоченным (на внутреннем тестировании, публичной установки пока нет).
+- [Capacitor Auth Manager · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/): В версии 4.x никогда нет второго провайдера: Google — единственный вход, который он делает, везде.
+- [Eat This · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/eatthis/): Он никогда не отвечает на вопрос, который относится к врачу: он подсказывает, когда к врачу обратиться.
+- [SlackVault · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/slackvault/): Он никогда ничего не публикует, не меняет и не удаляет в вашем Slack: все его разрешения только на чтение.
 - [SMS App · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/smsapp/): Он никогда не отправляет до того, как вы запустите задание: можно сначала проверить каждый номер.
 - [Strata Storage · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/strata-storage/): Он никогда не тянет зависимостей: один API хранилища ничего больше не добавляет в веб- или мобильную сборку.
-- [Tilawah · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/tilawah/): Здесь никогда не назначают, когда вам учиться: записанные уроки таджвида и тафсира ждут, пока вы будете готовы.
-- [Trizlink · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/trizlink/): Он никогда не меняет короткую ссылку, которой вы уже поделились: куда она ведёт, можно поменять позже.
-- [Video Controls Plus · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/video-controls-plus/): Он никогда не упирается в потолок громкости плеера: тихий звук можно поднять до 400 %.
-- [Waylock · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/waylock/): Он никогда не просит расставлять остановки самому: маршрут приходит упорядоченным (на внутреннем тестировании, публичной установки пока нет).
-- [windowsweep · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/windowsweep/): Он никогда не трогает путь, не назвав его: вы читаете список до начала очистки.
-- [ZTools · Другие продукты Zaions](https://rentparty-docs.aoneahsan.com/ru/ecosystem/ztools/): Он никогда не молчит о том, куда уходит ваш файл: вы знаете, остаётся ли инструмент в браузере, ещё до работы с ним.
 
 ## Что нового в справке Rent Party
 

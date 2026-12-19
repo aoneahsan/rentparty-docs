@@ -3006,190 +3006,6 @@ Rent Party を作ったのは？では、このテーブルと作り手の話を
 #### LifeWell
 健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられますLifeWell を開く （新しいタブで開きます）詳しく見る
 
-## AchatAI · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/)
-
-見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
-
-このページの見出し
-AchatAI · Zaions のほかの作品
-
-見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
-
-### AchatAI は何をする？​
-
-AChat は、選んだ相手とウェブや Android でやり取りできるメッセージアプリです。
-
-### AchatAI ではほかに何ができる？​
-
-電話番号なしで、ユーザー名、招待リンク、QR コードから相手を見つけられます。
-
-AchatAI を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## CallVault · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/)
-
-バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
-
-このページの見出し
-CallVault · Zaions のほかの作品
-
-バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
-
-### CallVault は何をする？​
-
-CallVault は、端末が利用できる音声ソースを使って Android の通話を録音します。
-
-### CallVault ではほかに何ができる？​
-
-端末内のライブラリーで再生、検索、メモ、書き出しができます。
-
-CallVault を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Capacitor Auth Manager · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/)
-
-バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
-
-このページの見出し
-Capacitor Auth Manager · Zaions のほかの作品
-
-バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
-
-### Capacitor Auth Manager は何をする？​
-
-Capacitor Auth Manager はウェブ、Android、iOS で使える Google ログインの呼び出しを提供します。
-
-### Capacitor Auth Manager ではほかに何ができる？​
-
-Firebase を依存パッケージとして必要としません。
-
-Capacitor Auth Manager を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## ClearHire · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/)
-
-プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
-
-このページの見出し
-ClearHire · Zaions のほかの作品
-
-プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
-
-### ClearHire は何をする？​
-
-ClearHire は一つのプロフィールから履歴書を作り、PDF や DOCX で書き出します。以前の勤め先に、会社名、あなたの役職、在籍期間の確認を頼むこともでき、その回答は職歴の横に表示されます。
-
-### ClearHire ではほかに何ができる？​
-
-ATS チェックから給与計算まで、50 を超えるキャリアツールが無料です。応募の記録も無料で付けられます。
-
-ClearHire を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Eat This · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/)
-
-Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
-
-このページの見出し
-Eat This · Zaions のほかの作品
-
-医師に聞くべき質問に答えることはありません。だから医師に相談すべきときを教えてくれます。
-
-### Eat This は何をする？​
-
-Eat This では、栄養素、気分、時間帯から食べ物を探せます。
-
-### Eat This ではほかに何ができる？​
-
-一食分で各栄養素をどれだけ摂れるか確認できます。
-
-Eat This を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Empora · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/)
-
-オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
-
-このページの見出し
-Empora · Zaions のほかの作品
-
-オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
-
-### Empora は何をする？​
-
-Empora は WooCommerce の店舗向けモジュールを一つの WordPress プラグインにまとめます。
-
-### Empora ではほかに何ができる？​
-
-販売者が使うモジュールだけを有効にできます。
-
-Empora を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## HabitForge · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/)
-
-休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
-
-このページの見出し
-HabitForge · Zaions のほかの作品
-
-休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
-
-### HabitForge は何をする？​
-
-継続を目で見える縄に変えます。
-
-### HabitForge ではほかに何ができる？​
-
-記録するたびに太くなり、休むとほつれる縄です。
-
-HabitForge を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## LabFlow · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/)
-
-LabFlowなら、検体を依頼から確認済みの結果まで追えます。
-
-このページの見出し
-LabFlow · Zaions のほかの作品
-
-下書きのまま結果を確定することはありません。だからどの結果も先に検証を通ります。
-
-### LabFlow は何をする？​
-
-検査室の仕事を最初から最後まで管理できます。
-
-### LabFlow ではほかに何ができる？​
-
-患者、依頼、検体、結果を一つのシステムにまとめます。
-
-LabFlow を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
 ## LifeWell · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/)
@@ -3210,52 +3026,6 @@ LifeWell は、知っている人たちと過ごした日々を一つにまと�
 健康や毎日のことも、必要なら書けます。共有しない限り、ほかの人が記録を見ることはありません。
 
 LifeWell を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## linux-cleanup · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/)
-
-スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
-
-このページの見出し
-linux-cleanup · Zaions のほかの作品
-
-スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
-
-### linux-cleanup は何をする？​
-
-何かを消す前に、残るものを確認できます。
-
-### linux-cleanup ではほかに何ができる？​
-
-削除できるキャッシュの場所と範囲を確認し、実際の削除前にドライランを実行できます。
-
-linux-cleanup を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## macleanup · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/)
-
-macleanup：既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
-
-このページの見出し
-macleanup · Zaions のほかの作品
-
-既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
-
-### macleanup は何をする？​
-
-macleanup は Mac の掃除を、開発用キャッシュから古いビルドの出力まで、番号付きのセクションに分けます。ドライランを頼めば、何も削除せずに、消えるはずのものを見せます。
-
-### macleanup ではほかに何ができる？​
-
-ファイルを削除するセクションは、先に確認を求めます。消したものの一部はゴミ箱に入るので取り戻せますが、完全に消えるものもあります。実行する前に、そのセクションを読んでください。
-
-macleanup を開く · 作品一覧に戻る
 このページを編集
 2026年12月19日に最終更新
 
@@ -3282,6 +3052,167 @@ Native Update を開く · 作品一覧に戻る
 このページを編集
 2026年12月19日に最終更新
 
+## Ahsan Mahmood · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio/)
+
+通話で話す前に見積もりを出すことはありません。だから何を作るかを、まずお互いに確かめられます。
+
+このページの見出し
+Ahsan Mahmood · Zaions のほかの作品
+
+通話で話す前に見積もりを出すことはありません。だから何を作るかを、まずお互いに確かめられます。
+
+### Ahsan Mahmood は何をする人？​
+
+ウェブアプリ、Android アプリ、ブラウザー拡張機能を作っています。React と TypeScript で書いた 1 つのコードが、その 3 つすべてになることもあります。Rent Party もその 1 つです。ラホールで仕事をしていて、お客さまは世界中にいます。
+
+### Ahsan Mahmood はほかに何をする？​
+
+ほかの人が書きはじめたコードも引き継ぎます。最初にするのは、今あるコードを調べることです。どの仕事でも、最後に全履歴付きのリポジトリ、次の開発者がすぐ始められる README、そして 30 日間の無料の不具合修正が付きます。
+
+aoneahsan.com を開く · 作品一覧に戻る
+このページを編集
+2026年12月20日に最終更新
+
+## LabFlow · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/)
+
+LabFlowなら、検体を依頼から確認済みの結果まで追えます。
+
+このページの見出し
+LabFlow · Zaions のほかの作品
+
+下書きのまま結果を確定することはありません。だからどの結果も先に検証を通ります。
+
+### LabFlow は何をする？​
+
+検査室の仕事を最初から最後まで管理できます。
+
+### LabFlow ではほかに何ができる？​
+
+患者、依頼、検体、結果を一つのシステムにまとめます。
+
+LabFlow を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## Video Controls Plus · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/)
+
+Video Controls Plusなら、動画を一コマずつでも自分のペースで見られます。
+
+このページの見出し
+Video Controls Plus · Zaions のほかの作品
+
+プレーヤーの音量の上限で止まることはありません。だから小さな音も 400% まで上げられます。
+
+### Video Controls Plus は何をする？​
+
+HTML5 動画の再生を細かく操作できます。
+
+### Video Controls Plus ではほかに何ができる？​
+
+0.1～16 倍速、A-B リピート、コマ送りに対応します。
+
+Video Controls Plus を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## ZTools · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/)
+
+ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
+
+このページの見出し
+ZTools · Zaions のほかの作品
+
+ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
+
+### ZTools は何をする？​
+
+ZTools は、整形、変換、エンコード、生成のツールを一か所にまとめています。多くはブラウザーの中でそのまま動き、そのほかはファイルや文章をサーバーに送って処理します。どちらなのかは、各ツールに書いてあります。
+
+### ZTools ではほかに何ができる？​
+
+AI の手助けは任意で、どのプランにも上限があります。
+
+ZTools を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## windowsweep · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/)
+
+名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
+
+このページの見出し
+windowsweep · Zaions のほかの作品
+
+名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
+
+### windowsweep は何をする？​
+
+windowsweep は、Windows の掃除を始める前に、その中身を見せます。スキャンやドライランはすべてのパスを挙げるだけで何も削除せず、個人のファイルは一行ずつ自分で選びます。
+
+### windowsweep ではほかに何ができる？​
+
+掃除そのものがネットワークを使うことはありません。npx windowsweep で実行するか、Windows 用デスクトップアプリを入手してください。
+
+windowsweep を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## AchatAI · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/)
+
+見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
+
+このページの見出し
+AchatAI · Zaions のほかの作品
+
+見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
+
+### AchatAI は何をする？​
+
+AChat は、選んだ相手とウェブや Android でやり取りできるメッセージアプリです。
+
+### AchatAI ではほかに何ができる？​
+
+電話番号なしで、ユーザー名、招待リンク、QR コードから相手を見つけられます。
+
+AchatAI を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## ClearHire · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/)
+
+プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
+
+このページの見出し
+ClearHire · Zaions のほかの作品
+
+プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
+
+### ClearHire は何をする？​
+
+ClearHire は一つのプロフィールから履歴書を作り、PDF や DOCX で書き出します。以前の勤め先に、会社名、あなたの役職、在籍期間の確認を頼むこともでき、その回答は職歴の横に表示されます。
+
+### ClearHire ではほかに何ができる？​
+
+ATS チェックから給与計算まで、50 を超えるキャリアツールが無料です。応募の記録も無料で付けられます。
+
+ClearHire を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
 ## NetCage · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/)
@@ -3302,6 +3233,98 @@ NetCage は、ほかのアプリの接続を保ちながら、選んだ Android 
 Wi-Fi、モバイルデータ通信、その両方を対象にできます。
 
 NetCage を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## HabitForge · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/)
+
+休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
+
+このページの見出し
+HabitForge · Zaions のほかの作品
+
+休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
+
+### HabitForge は何をする？​
+
+継続を目で見える縄に変えます。
+
+### HabitForge ではほかに何ができる？​
+
+記録するたびに太くなり、休むとほつれる縄です。
+
+HabitForge を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## Empora · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/)
+
+オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
+
+このページの見出し
+Empora · Zaions のほかの作品
+
+オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
+
+### Empora は何をする？​
+
+Empora は WooCommerce の店舗向けモジュールを一つの WordPress プラグインにまとめます。
+
+### Empora ではほかに何ができる？​
+
+販売者が使うモジュールだけを有効にできます。
+
+Empora を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## Trizlink · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/)
+
+共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
+
+このページの見出し
+Trizlink · Zaions のほかの作品
+
+共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
+
+### Trizlink は何をする？​
+
+Trizlink は、末尾の文字列を自分で決められる短いリンクを作ります。それぞれに QR コードとクリック数が付きます。リンク先はいつでも変えられ、もう送ったリンクもそのまま使えます。
+
+### Trizlink ではほかに何ができる？​
+
+プロフィール用のリンクページも作れ、そこで投稿の下書きもできます。投稿を公開する機能は、まだオンになっていません。
+
+Trizlink を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## CallVault · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/)
+
+バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
+
+このページの見出し
+CallVault · Zaions のほかの作品
+
+バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
+
+### CallVault は何をする？​
+
+CallVault は、端末が利用できる音声ソースを使って Android の通話を録音します。
+
+### CallVault ではほかに何ができる？​
+
+端末内のライブラリーで再生、検索、メモ、書き出しができます。
+
+CallVault を開く · 作品一覧に戻る
 このページを編集
 2026年12月19日に最終更新
 
@@ -3327,6 +3350,167 @@ PregnancyPal は妊娠を週ごとに記録し、食事、水分、運動も並�
 PregnancyPal を開く · 作品一覧に戻る
 このページを編集
 2026年12月19日に最終更新
+
+## Tilawah · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/)
+
+学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
+
+このページの見出し
+Tilawah · Zaions のほかの作品
+
+学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
+
+### Tilawah は何をする？​
+
+Tilawah では、朗誦の規則であるタジュウィードと、章句の意味を説き明かすタフスィールの、収録済みの授業を受けられます。進み具合も記録されます。
+
+### Tilawah ではほかに何ができる？​
+
+ライブで朗誦する準備ができたら、自分のタイムゾーンで、先生との 1 対 1 のセッションを予約できます。
+
+Tilawah を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## macleanup · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/)
+
+macleanup：既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
+
+このページの見出し
+macleanup · Zaions のほかの作品
+
+既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
+
+### macleanup は何をする？​
+
+macleanup は Mac の掃除を、開発用キャッシュから古いビルドの出力まで、番号付きのセクションに分けます。ドライランを頼めば、何も削除せずに、消えるはずのものを見せます。
+
+### macleanup ではほかに何ができる？​
+
+ファイルを削除するセクションは、先に確認を求めます。消したものの一部はゴミ箱に入るので取り戻せますが、完全に消えるものもあります。実行する前に、そのセクションを読んでください。
+
+macleanup を開く · 作品一覧に戻る
+このページを編集
+2026年12月20日に最終更新
+
+## linux-cleanup · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/)
+
+スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
+
+このページの見出し
+linux-cleanup · Zaions のほかの作品
+
+スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
+
+### linux-cleanup は何をする？​
+
+何かを消す前に、残るものを確認できます。
+
+### linux-cleanup ではほかに何ができる？​
+
+削除できるキャッシュの場所と範囲を確認し、実際の削除前にドライランを実行できます。
+
+linux-cleanup を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## Waylock · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/)
+
+立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
+
+このページの見出し
+Waylock · Zaions のほかの作品
+
+立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
+
+### Waylock は何をする？​
+
+Waylock は Android の経路計画アプリで、立ち寄り先を順番に並べ、Google Maps で開きます。選んだ立ち寄り先はそのまま守り、残りをその周りに収めるように開発中です。
+
+### Waylock ではほかに何ができる？​
+
+道を間違えても自分の経路は見えたままで、その横で元に戻るか新しい経路にするかを選べるようにする計画です。まだテスト中で、いまはインストールできません。
+
+Waylock を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## Capacitor Auth Manager · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/)
+
+バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
+
+このページの見出し
+Capacitor Auth Manager · Zaions のほかの作品
+
+バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
+
+### Capacitor Auth Manager は何をする？​
+
+Capacitor Auth Manager はウェブ、Android、iOS で使える Google ログインの呼び出しを提供します。
+
+### Capacitor Auth Manager ではほかに何ができる？​
+
+Firebase を依存パッケージとして必要としません。
+
+Capacitor Auth Manager を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## Eat This · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/)
+
+Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
+
+このページの見出し
+Eat This · Zaions のほかの作品
+
+医師に聞くべき質問に答えることはありません。だから医師に相談すべきときを教えてくれます。
+
+### Eat This は何をする？​
+
+Eat This では、栄養素、気分、時間帯から食べ物を探せます。
+
+### Eat This ではほかに何ができる？​
+
+一食分で各栄養素をどれだけ摂れるか確認できます。
+
+Eat This を開く · 作品一覧に戻る
+このページを編集
+2026年12月19日に最終更新
+
+## SlackVault · Zaions のほかの作品
+
+[https://rentparty-docs.aoneahsan.com/ja/ecosystem/slackvault/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/slackvault/)
+
+Slack に投稿したり、編集や削除をしたりすることはありません。求める権限がすべて読み取り専用だからです。
+
+このページの見出し
+SlackVault · Zaions のほかの作品
+
+Slack に投稿したり、編集や削除をしたりすることはありません。求める権限がすべて読み取り専用だからです。
+
+### SlackVault は何をする？​
+
+SlackVault はブラウザー拡張機能です。ご利用の Slack プランでまだ見られるメッセージ、スレッド、リアクションを、チームの Firebase プロジェクトにコピーします。ブラウザーを開いている間は 15 分ごとに同期します。まだどのストアにもないので、SlackVault のサイトからインストールします。
+
+### SlackVault ではほかに何ができる？​
+
+Slack の公式エクスポートも取り込めるので、前に保存しておいたものも同じアーカイブに入れられます。チャンネル単位でもアーカイブ全体でも、JSON、CSV、HTML、Markdown で書き出せます。プランは 1 つだけで、料金は $0 です。
+
+SlackVault を開く · 作品一覧に戻る
+このページを編集
+2026年12月20日に最終更新
 
 ## SMS App · Zaions のほかの作品
 
@@ -3371,144 +3555,6 @@ Strata Storage は、localStorage、IndexedDB、Cookie、ネイティブスト�
 スマートフォンでは、iOS の Keychain と Android の暗号化ストレージを使えます。実行時の依存関係はありません。
 
 Strata Storage を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Tilawah · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/)
-
-学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
-
-このページの見出し
-Tilawah · Zaions のほかの作品
-
-学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
-
-### Tilawah は何をする？​
-
-Tilawah では、朗誦の規則であるタジュウィードと、章句の意味を説き明かすタフスィールの、収録済みの授業を受けられます。進み具合も記録されます。
-
-### Tilawah ではほかに何ができる？​
-
-ライブで朗誦する準備ができたら、自分のタイムゾーンで、先生との 1 対 1 のセッションを予約できます。
-
-Tilawah を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Trizlink · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/)
-
-共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
-
-このページの見出し
-Trizlink · Zaions のほかの作品
-
-共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
-
-### Trizlink は何をする？​
-
-Trizlink は、末尾の文字列を自分で決められる短いリンクを作ります。それぞれに QR コードとクリック数が付きます。リンク先はいつでも変えられ、もう送ったリンクもそのまま使えます。
-
-### Trizlink ではほかに何ができる？​
-
-プロフィール用のリンクページも作れ、そこで投稿の下書きもできます。投稿を公開する機能は、まだオンになっていません。
-
-Trizlink を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Video Controls Plus · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/)
-
-Video Controls Plusなら、動画を一コマずつでも自分のペースで見られます。
-
-このページの見出し
-Video Controls Plus · Zaions のほかの作品
-
-プレーヤーの音量の上限で止まることはありません。だから小さな音も 400% まで上げられます。
-
-### Video Controls Plus は何をする？​
-
-HTML5 動画の再生を細かく操作できます。
-
-### Video Controls Plus ではほかに何ができる？​
-
-0.1～16 倍速、A-B リピート、コマ送りに対応します。
-
-Video Controls Plus を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## Waylock · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/)
-
-立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
-
-このページの見出し
-Waylock · Zaions のほかの作品
-
-立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
-
-### Waylock は何をする？​
-
-Waylock は Android の経路計画アプリで、立ち寄り先を順番に並べ、Google Maps で開きます。選んだ立ち寄り先はそのまま守り、残りをその周りに収めるように開発中です。
-
-### Waylock ではほかに何ができる？​
-
-道を間違えても自分の経路は見えたままで、その横で元に戻るか新しい経路にするかを選べるようにする計画です。まだテスト中で、いまはインストールできません。
-
-Waylock を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## windowsweep · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/)
-
-名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
-
-このページの見出し
-windowsweep · Zaions のほかの作品
-
-名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
-
-### windowsweep は何をする？​
-
-windowsweep は、Windows の掃除を始める前に、その中身を見せます。スキャンやドライランはすべてのパスを挙げるだけで何も削除せず、個人のファイルは一行ずつ自分で選びます。
-
-### windowsweep ではほかに何ができる？​
-
-掃除そのものがネットワークを使うことはありません。npx windowsweep で実行するか、Windows 用デスクトップアプリを入手してください。
-
-windowsweep を開く · 作品一覧に戻る
-このページを編集
-2026年12月19日に最終更新
-
-## ZTools · Zaions のほかの作品
-
-[https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/)
-
-ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
-
-このページの見出し
-ZTools · Zaions のほかの作品
-
-ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
-
-### ZTools は何をする？​
-
-ZTools は、整形、変換、エンコード、生成のツールを一か所にまとめています。多くはブラウザーの中でそのまま動き、そのほかはファイルや文章をサーバーに送って処理します。どちらなのかは、各ツールに書いてあります。
-
-### ZTools ではほかに何ができる？​
-
-AI の手助けは任意で、どのプランにも上限があります。
-
-ZTools を開く · 作品一覧に戻る
 このページを編集
 2026年12月19日に最終更新
 

@@ -71,28 +71,30 @@
 ## Mais da Zaions
 
 - [Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/): Os outros aplicativos e ferramentas da equipe Zaions, vistos da mesa do Rent Party.
-- [AchatAI · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/achat/): Nunca trata um desconhecido como contato: o AchatAI é para as pessoas que você escolhe, na web e no Android.
-- [CallVault · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/callvault/): Nunca tira uma gravação do celular, a não ser que você ligue o backup: suas ligações ficam com você.
-- [Capacitor Auth Manager · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/capacitor-auth-manager/): Nunca oferece um segundo provedor na versão 4.x: o Google é o único login que ele faz, em todo lugar.
-- [ClearHire · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/clearhire/): Nunca mostra seu histórico profissional até você publicar um perfil ou um link de currículo: o momento é seu.
-- [Eat This · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/eatthis/): Nunca responde a uma pergunta que cabe a um médico: diz quando procurar um.
-- [Empora · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/empora/): Nunca roda um módulo que você não ligou: sua loja WooCommerce carrega só o que usa.
-- [HabitForge · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/habitforge/): Nunca esconde um dia perdido: a corda desfia onde você parou.
-- [LabFlow · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/labflow/): Nunca libera um resultado direto do rascunho: cada um passa antes pela validação.
 - [LifeWell · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/lifewell/): Nunca obriga você a registrar saúde ou humor: pode continuar sendo um livro sobre a sua gente.
-- [linux-cleanup · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/linux-cleanup/): Nunca apaga nada durante uma varredura ou um teste sem apagar: você vê a lista antes de qualquer coisa sair.
-- [macleanup · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/macleanup/): Por padrão nunca apaga numa seção sem perguntar antes: cada seção que apaga espera o seu sim.
 - [Native Update · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/native-update/): Nunca prende você aos servidores dele: as atualizações podem vir dos seus, pelo contrato documentado.
+- [Ahsan Mahmood · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/aoneahsan-portfolio/): Ele nunca passa orçamento antes de uma chamada: assim os dois sabem primeiro o que vai ser construído.
+- [LabFlow · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/labflow/): Nunca libera um resultado direto do rascunho: cada um passa antes pela validação.
+- [Video Controls Plus · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/video-controls-plus/): Nunca para no teto de volume do player: um áudio baixo pode subir até 400%.
+- [ZTools · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/ztools/): Nunca esconde para onde vai o seu arquivo: você sabe se a ferramenta fica no navegador antes de usá-la.
+- [windowsweep · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/windowsweep/): Nunca toca num caminho sem nomeá-lo antes: você lê a lista antes de a limpeza rodar.
+- [AchatAI · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/achat/): Nunca trata um desconhecido como contato: o AchatAI é para as pessoas que você escolhe, na web e no Android.
+- [ClearHire · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/clearhire/): Nunca mostra seu histórico profissional até você publicar um perfil ou um link de currículo: o momento é seu.
 - [NetCage · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/netcage/): Nunca desliga o celular inteiro: só o app escolhido perde o Wi-Fi ou os dados móveis.
+- [HabitForge · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/habitforge/): Nunca esconde um dia perdido: a corda desfia onde você parou.
+- [Empora · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/empora/): Nunca roda um módulo que você não ligou: sua loja WooCommerce carrega só o que usa.
+- [Trizlink · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/trizlink/): Nunca muda um link curto que você já compartilhou: dá para trocar o destino depois.
+- [CallVault · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/callvault/): Nunca tira uma gravação do celular, a não ser que você ligue o backup: suas ligações ficam com você.
 - [PregnancyPal · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/pregnancypal/): Nunca se adianta à sua semana: acompanhamento, alimentação e exercícios chegam uma semana por vez.
+- [Tilawah · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/tilawah/): Nunca define quando você estuda: as aulas gravadas de Tajwid e Tafsir esperam você estar pronto.
+- [macleanup · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/macleanup/): Por padrão nunca apaga numa seção sem perguntar antes: cada seção que apaga espera o seu sim.
+- [linux-cleanup · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/linux-cleanup/): Nunca apaga nada durante uma varredura ou um teste sem apagar: você vê a lista antes de qualquer coisa sair.
+- [Waylock · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/waylock/): Nunca pede que você mesmo ponha as paradas em ordem: a rota chega organizada (em teste interno, ainda sem instalação pública).
+- [Capacitor Auth Manager · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/capacitor-auth-manager/): Nunca oferece um segundo provedor na versão 4.x: o Google é o único login que ele faz, em todo lugar.
+- [Eat This · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/eatthis/): Nunca responde a uma pergunta que cabe a um médico: diz quando procurar um.
+- [SlackVault · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/slackvault/): Nunca publica, edita nem apaga nada no seu Slack, porque todas as permissões que pede são só de leitura.
 - [SMS App · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/smsapp/): Nunca envia antes de você liberar o trabalho: dá para conferir cada número primeiro.
 - [Strata Storage · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/strata-storage/): Nunca traz dependências: uma só API de armazenamento não acrescenta mais nada ao seu build web ou móvel.
-- [Tilawah · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/tilawah/): Nunca define quando você estuda: as aulas gravadas de Tajwid e Tafsir esperam você estar pronto.
-- [Trizlink · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/trizlink/): Nunca muda um link curto que você já compartilhou: dá para trocar o destino depois.
-- [Video Controls Plus · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/video-controls-plus/): Nunca para no teto de volume do player: um áudio baixo pode subir até 400%.
-- [Waylock · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/waylock/): Nunca pede que você mesmo ponha as paradas em ordem: a rota chega organizada (em teste interno, ainda sem instalação pública).
-- [windowsweep · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/windowsweep/): Nunca toca num caminho sem nomeá-lo antes: você lê a lista antes de a limpeza rodar.
-- [ZTools · Mais da Zaions](https://rentparty-docs.aoneahsan.com/pt-BR/ecosystem/ztools/): Nunca esconde para onde vai o seu arquivo: você sabe se a ferramenta fica no navegador antes de usá-la.
 
 ## Novidades na documentação do Rent Party
 

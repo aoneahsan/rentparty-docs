@@ -2988,190 +2988,6 @@ Application web
 #### LifeWell
 Il ne vous oblige jamais à suivre votre santé ou votre humeur : il peut rester un livre sur vos prochesVisiter LifeWell (s’ouvre dans un nouvel onglet)Détails
 
-## AchatAI · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/achat/)
-
-Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android.
-
-Sur cette page
-AchatAI · Découvrez Zaions
-
-Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android.
-
-### Que fait AchatAI ?​
-
-AChat est une messagerie web et Android pour les personnes que vous choisissez.
-
-### Qu’apporte aussi AchatAI ?​
-
-On peut retrouver une personne par son nom d’utilisateur, un lien d’invitation ou un code QR, sans numéro de téléphone.
-
-Découvrir AchatAI · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## CallVault · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/callvault/)
-
-Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous.
-
-Sur cette page
-CallVault · Découvrez Zaions
-
-Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous.
-
-### Que fait CallVault ?​
-
-CallVault enregistre les appels sur Android à partir de la source audio mise à disposition par le téléphone.
-
-### Qu’apporte aussi CallVault ?​
-
-Sa bibliothèque sur le téléphone permet l’écoute, la recherche, les notes et l’exportation.
-
-Découvrir CallVault · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Capacitor Auth Manager · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/)
-
-Il ne propose jamais de second fournisseur en version 4.x : Google est la seule connexion qu’il gère, partout.
-
-Sur cette page
-Capacitor Auth Manager · Découvrez Zaions
-
-Il ne propose jamais de second fournisseur en version 4.x : Google est la seule connexion qu’il gère, partout.
-
-### Que fait Capacitor Auth Manager ?​
-
-Capacitor Auth Manager fournit un appel de connexion Google unique pour le web, Android et iOS.
-
-### Qu’apporte aussi Capacitor Auth Manager ?​
-
-Son utilisation ne nécessite pas Firebase comme dépendance.
-
-Découvrir Capacitor Auth Manager · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## ClearHire · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/clearhire/)
-
-Il ne montre jamais votre parcours avant que vous publiiez un profil ou un lien de CV : c’est vous qui choisissez le moment.
-
-Sur cette page
-ClearHire · Découvrez Zaions
-
-Il ne montre jamais votre parcours avant que vous publiiez un profil ou un lien de CV : c’est vous qui choisissez le moment.
-
-### Que fait ClearHire ?​
-
-ClearHire crée des CV à partir d’un seul profil et les exporte en PDF ou en DOCX. Il peut aussi demander à un ancien employeur de confirmer l’entreprise, votre poste et les dates, puis il affiche la réponse à côté de cet emploi.
-
-### Qu’apporte aussi ClearHire ?​
-
-Plus de 50 outils de carrière sont gratuits, de la vérification ATS au calculateur de salaire. Le suivi de vos candidatures aussi.
-
-Découvrir ClearHire · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Eat This · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/eatthis/)
-
-Il ne répond jamais à une question qui relève d’un médecin : il vous dit quand en consulter un.
-
-Sur cette page
-Eat This · Découvrez Zaions
-
-Il ne répond jamais à une question qui relève d’un médecin : il vous dit quand en consulter un.
-
-### Que fait Eat This ?​
-
-Eat This permet de chercher des aliments par nutriment, ressenti ou moment de la journée.
-
-### Qu’apporte aussi Eat This ?​
-
-L’application indique la quantité d’un nutriment apportée par une portion.
-
-Découvrir Eat This · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Empora · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/empora/)
-
-Il ne fait jamais tourner un module que vous n’avez pas activé : votre boutique WooCommerce ne porte que ce qu’elle utilise.
-
-Sur cette page
-Empora · Découvrez Zaions
-
-Il ne fait jamais tourner un module que vous n’avez pas activé : votre boutique WooCommerce ne porte que ce qu’elle utilise.
-
-### Que fait Empora ?​
-
-Empora rassemble des modules de boutique WooCommerce dans une seule extension WordPress.
-
-### Qu’apporte aussi Empora ?​
-
-Le commerçant choisit les modules à activer.
-
-Découvrir Empora · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## HabitForge · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/habitforge/)
-
-Il ne cache jamais un jour manqué : la corde s’effiloche là où vous vous êtes arrêté.
-
-Sur cette page
-HabitForge · Découvrez Zaions
-
-Il ne cache jamais un jour manqué : la corde s’effiloche là où vous vous êtes arrêté.
-
-### Que fait HabitForge ?​
-
-L’application donne une forme visible à la régularité : une corde.
-
-### Qu’apporte aussi HabitForge ?​
-
-La corde s’épaissit à chaque activité enregistrée et s’effiloche là où vous avez arrêté.
-
-Découvrir HabitForge · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## LabFlow · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/labflow/)
-
-Il ne publie jamais un résultat resté à l’état de brouillon : chacun passe d’abord par la validation.
-
-Sur cette page
-LabFlow · Découvrez Zaions
-
-Il ne publie jamais un résultat resté à l’état de brouillon : chacun passe d’abord par la validation.
-
-### Que fait LabFlow ?​
-
-Gérez votre laboratoire de diagnostic du début à la fin.
-
-### Qu’apporte aussi LabFlow ?​
-
-Patients, demandes, échantillons et résultats dans un même système.
-
-Découvrir LabFlow · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
 ## LifeWell · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/lifewell/)
@@ -3192,52 +3008,6 @@ LifeWell réunit au même endroit les gens que vous connaissez et les jours que 
 La santé et le quotidien y ont aussi leur place, si vous le voulez. Personne d’autre ne voit une entrée, sauf si vous la partagez.
 
 Découvrir LifeWell · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## linux-cleanup · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/)
-
-Il ne supprime jamais rien pendant un scan ou un essai à blanc : vous voyez la liste avant que quoi que ce soit parte.
-
-Sur cette page
-linux-cleanup · Découvrez Zaions
-
-Il ne supprime jamais rien pendant un scan ou un essai à blanc : vous voyez la liste avant que quoi que ce soit parte.
-
-### Que fait linux-cleanup ?​
-
-Voyez ce qui restera avant de retirer quoi que ce soit.
-
-### Qu’apporte aussi linux-cleanup ?​
-
-Prévisualisez les chemins de cache concernés, vérifiez les limites et lancez une simulation avant toute suppression réelle.
-
-Découvrir linux-cleanup · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## macleanup · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/macleanup/)
-
-Par défaut, il ne supprime jamais dans une section sans demander : chaque section qui supprime attend votre accord.
-
-Sur cette page
-macleanup · Découvrez Zaions
-
-Par défaut, il ne supprime jamais dans une section sans demander : chaque section qui supprime attend votre accord.
-
-### Que fait macleanup ?​
-
-macleanup découpe le nettoyage d’un Mac en sections numérotées, des caches de développement aux anciens fichiers de compilation. Demandez une simulation : elle montre ce qui partirait, sans rien supprimer.
-
-### Qu’apporte aussi macleanup ?​
-
-Les sections qui suppriment des fichiers demandent d’abord votre accord. Une partie de ce qu’elles retirent va à la Corbeille, d’où vous pouvez encore le récupérer, et une autre disparaît pour de bon ; lisez donc la section avant de la lancer.
-
-Découvrir macleanup · Tous les produits
 Éditer cette page
 Dernière mise à jour le 19 déc. 2026
 
@@ -3264,6 +3034,167 @@ Découvrir Native Update · Tous les produits
 Éditer cette page
 Dernière mise à jour le 19 déc. 2026
 
+## Ahsan Mahmood · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/aoneahsan-portfolio/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/aoneahsan-portfolio/)
+
+Il n’envoie jamais de devis avant un appel : chacun sait d’abord ce qu’il faut construire.
+
+Sur cette page
+Ahsan Mahmood · Découvrez Zaions
+
+Il n’envoie jamais de devis avant un appel : chacun sait d’abord ce qu’il faut construire.
+
+### Que fait Ahsan Mahmood ?​
+
+Il crée des apps web, des apps Android et des extensions de navigateur, et un seul code React et TypeScript peut devenir les trois. Rent Party, c’est lui. Il travaille depuis Lahore, avec des clients dans le monde entier.
+
+### Que fait aussi Ahsan Mahmood ?​
+
+Il reprend du code commencé par quelqu’un d’autre, et la première étape est un audit de l’existant. Chaque travail se termine avec le dépôt et tout son historique, un README à partir duquel le prochain développeur peut commencer, et trente jours de corrections sans frais.
+
+Découvrir aoneahsan.com · Tous les produits
+Éditer cette page
+Dernière mise à jour le 20 déc. 2026
+
+## LabFlow · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/labflow/)
+
+Il ne publie jamais un résultat resté à l’état de brouillon : chacun passe d’abord par la validation.
+
+Sur cette page
+LabFlow · Découvrez Zaions
+
+Il ne publie jamais un résultat resté à l’état de brouillon : chacun passe d’abord par la validation.
+
+### Que fait LabFlow ?​
+
+Gérez votre laboratoire de diagnostic du début à la fin.
+
+### Qu’apporte aussi LabFlow ?​
+
+Patients, demandes, échantillons et résultats dans un même système.
+
+Découvrir LabFlow · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## Video Controls Plus · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/)
+
+Il ne s’arrête jamais au plafond de volume du lecteur : un son trop faible peut monter jusqu’à 400 %.
+
+Sur cette page
+Video Controls Plus · Découvrez Zaions
+
+Il ne s’arrête jamais au plafond de volume du lecteur : un son trop faible peut monter jusqu’à 400 %.
+
+### Que fait Video Controls Plus ?​
+
+Contrôlez la lecture de toute vidéo HTML5.
+
+### Qu’apporte aussi Video Controls Plus ?​
+
+Vitesse de 0,1× à 16×, boucle A–B et lecture image par image.
+
+Découvrir Video Controls Plus · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## ZTools · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/ztools/)
+
+Il ne se tait jamais sur la destination de votre fichier : vous savez si un outil reste dans votre navigateur avant de l’utiliser.
+
+Sur cette page
+ZTools · Découvrez Zaions
+
+Il ne se tait jamais sur la destination de votre fichier : vous savez si un outil reste dans votre navigateur avant de l’utiliser.
+
+### Que fait ZTools ?​
+
+ZTools réunit formateurs, convertisseurs, encodeurs et générateurs au même endroit. Beaucoup fonctionnent directement dans votre navigateur, et d’autres envoient votre fichier ou votre texte à un serveur pour faire le travail. Chaque outil vous dit ce qu’il en est.
+
+### Qu’apporte aussi ZTools ?​
+
+L’aide de l’IA est facultative et limitée selon l’offre.
+
+Découvrir ZTools · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## windowsweep · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/windowsweep/)
+
+Il ne touche jamais un chemin sans l’avoir nommé : vous lisez la liste avant que le nettoyage tourne.
+
+Sur cette page
+windowsweep · Découvrez Zaions
+
+Il ne touche jamais un chemin sans l’avoir nommé : vous lisez la liste avant que le nettoyage tourne.
+
+### Que fait windowsweep ?​
+
+windowsweep vous montre un nettoyage de Windows avant de le faire. Une analyse ou une simulation nomme chaque chemin et ne retire rien, et vous choisissez les fichiers personnels ligne par ligne.
+
+### Qu’apporte aussi windowsweep ?​
+
+Le nettoyage lui-même n’utilise jamais le réseau. Lancez-le avec npx windowsweep, ou installez l’application de bureau pour Windows.
+
+Découvrir windowsweep · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## AchatAI · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/achat/)
+
+Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android.
+
+Sur cette page
+AchatAI · Découvrez Zaions
+
+Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android.
+
+### Que fait AchatAI ?​
+
+AChat est une messagerie web et Android pour les personnes que vous choisissez.
+
+### Qu’apporte aussi AchatAI ?​
+
+On peut retrouver une personne par son nom d’utilisateur, un lien d’invitation ou un code QR, sans numéro de téléphone.
+
+Découvrir AchatAI · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## ClearHire · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/clearhire/)
+
+Il ne montre jamais votre parcours avant que vous publiiez un profil ou un lien de CV : c’est vous qui choisissez le moment.
+
+Sur cette page
+ClearHire · Découvrez Zaions
+
+Il ne montre jamais votre parcours avant que vous publiiez un profil ou un lien de CV : c’est vous qui choisissez le moment.
+
+### Que fait ClearHire ?​
+
+ClearHire crée des CV à partir d’un seul profil et les exporte en PDF ou en DOCX. Il peut aussi demander à un ancien employeur de confirmer l’entreprise, votre poste et les dates, puis il affiche la réponse à côté de cet emploi.
+
+### Qu’apporte aussi ClearHire ?​
+
+Plus de 50 outils de carrière sont gratuits, de la vérification ATS au calculateur de salaire. Le suivi de vos candidatures aussi.
+
+Découvrir ClearHire · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
 ## NetCage · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/netcage/)
@@ -3284,6 +3215,98 @@ NetCage peut bloquer le Wi-Fi et les données mobiles d’une application Androi
 Une règle peut viser le Wi-Fi, les données mobiles ou les deux.
 
 Découvrir NetCage · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## HabitForge · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/habitforge/)
+
+Il ne cache jamais un jour manqué : la corde s’effiloche là où vous vous êtes arrêté.
+
+Sur cette page
+HabitForge · Découvrez Zaions
+
+Il ne cache jamais un jour manqué : la corde s’effiloche là où vous vous êtes arrêté.
+
+### Que fait HabitForge ?​
+
+L’application donne une forme visible à la régularité : une corde.
+
+### Qu’apporte aussi HabitForge ?​
+
+La corde s’épaissit à chaque activité enregistrée et s’effiloche là où vous avez arrêté.
+
+Découvrir HabitForge · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## Empora · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/empora/)
+
+Il ne fait jamais tourner un module que vous n’avez pas activé : votre boutique WooCommerce ne porte que ce qu’elle utilise.
+
+Sur cette page
+Empora · Découvrez Zaions
+
+Il ne fait jamais tourner un module que vous n’avez pas activé : votre boutique WooCommerce ne porte que ce qu’elle utilise.
+
+### Que fait Empora ?​
+
+Empora rassemble des modules de boutique WooCommerce dans une seule extension WordPress.
+
+### Qu’apporte aussi Empora ?​
+
+Le commerçant choisit les modules à activer.
+
+Découvrir Empora · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## Trizlink · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/trizlink/)
+
+Il ne change jamais un lien court déjà partagé : vous pouvez modifier sa destination plus tard.
+
+Sur cette page
+Trizlink · Découvrez Zaions
+
+Il ne change jamais un lien court déjà partagé : vous pouvez modifier sa destination plus tard.
+
+### Que fait Trizlink ?​
+
+Trizlink crée des liens courts avec le chemin que vous choisissez, et chacun a son code QR et son propre compteur de clics. Changez la destination d’un lien quand vous voulez : celui que vous avez déjà envoyé marche toujours.
+
+### Qu’apporte aussi Trizlink ?​
+
+Il crée aussi des pages de bio, et vous pouvez y préparer des publications. Leur mise en ligne n’est pas encore activée.
+
+Découvrir Trizlink · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## CallVault · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/callvault/)
+
+Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous.
+
+Sur cette page
+CallVault · Découvrez Zaions
+
+Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous.
+
+### Que fait CallVault ?​
+
+CallVault enregistre les appels sur Android à partir de la source audio mise à disposition par le téléphone.
+
+### Qu’apporte aussi CallVault ?​
+
+Sa bibliothèque sur le téléphone permet l’écoute, la recherche, les notes et l’exportation.
+
+Découvrir CallVault · Tous les produits
 Éditer cette page
 Dernière mise à jour le 19 déc. 2026
 
@@ -3309,6 +3332,167 @@ Avec les abonnements payants, il transforme votre suivi en un compte rendu d’u
 Découvrir PregnancyPal · Tous les produits
 Éditer cette page
 Dernière mise à jour le 19 déc. 2026
+
+## Tilawah · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/tilawah/)
+
+Il ne vous impose jamais d’horaire : les leçons enregistrées de Tajwid et de Tafsir attendent que vous soyez prêt.
+
+Sur cette page
+Tilawah · Découvrez Zaions
+
+Il ne vous impose jamais d’horaire : les leçons enregistrées de Tajwid et de Tafsir attendent que vous soyez prêt.
+
+### Que fait Tilawah ?​
+
+Tilawah propose des leçons enregistrées de tajwid, les règles de la récitation, et de tafsir, l’explication du sens des versets. Il garde la trace de vos progrès.
+
+### Qu’apporte aussi Tilawah ?​
+
+Quand vous voulez réciter en direct, vous pouvez réserver une séance individuelle avec un professeur dans votre propre fuseau horaire.
+
+Découvrir Tilawah · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## macleanup · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/macleanup/)
+
+Par défaut, il ne supprime jamais dans une section sans demander : chaque section qui supprime attend votre accord.
+
+Sur cette page
+macleanup · Découvrez Zaions
+
+Par défaut, il ne supprime jamais dans une section sans demander : chaque section qui supprime attend votre accord.
+
+### Que fait macleanup ?​
+
+macleanup découpe le nettoyage d’un Mac en sections numérotées, des caches de développement aux anciens fichiers de compilation. Demandez une simulation : elle montre ce qui partirait, sans rien supprimer.
+
+### Qu’apporte aussi macleanup ?​
+
+Les sections qui suppriment des fichiers demandent d’abord votre accord. Une partie de ce qu’elles retirent va à la Corbeille, d’où vous pouvez encore le récupérer, et une autre disparaît pour de bon ; lisez donc la section avant de la lancer.
+
+Découvrir macleanup · Tous les produits
+Éditer cette page
+Dernière mise à jour le 20 déc. 2026
+
+## linux-cleanup · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/)
+
+Il ne supprime jamais rien pendant un scan ou un essai à blanc : vous voyez la liste avant que quoi que ce soit parte.
+
+Sur cette page
+linux-cleanup · Découvrez Zaions
+
+Il ne supprime jamais rien pendant un scan ou un essai à blanc : vous voyez la liste avant que quoi que ce soit parte.
+
+### Que fait linux-cleanup ?​
+
+Voyez ce qui restera avant de retirer quoi que ce soit.
+
+### Qu’apporte aussi linux-cleanup ?​
+
+Prévisualisez les chemins de cache concernés, vérifiez les limites et lancez une simulation avant toute suppression réelle.
+
+Découvrir linux-cleanup · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## Waylock · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/waylock/)
+
+Il ne vous demande jamais de mettre les arrêts dans l’ordre vous-même : l’itinéraire arrive trié (en test interne, pas encore installable).
+
+Sur cette page
+Waylock · Découvrez Zaions
+
+Il ne vous demande jamais de mettre les arrêts dans l’ordre vous-même : l’itinéraire arrive trié (en test interne, pas encore installable).
+
+### Que fait Waylock ?​
+
+Waylock est un planificateur d’itinéraires pour Android qui met vos arrêts dans l’ordre et les ouvre dans Google Maps. Il est conçu pour garder en place les arrêts que vous avez choisis pendant qu’il arrange les autres autour.
+
+### Qu’apporte aussi Waylock ?​
+
+Si vous vous trompez de chemin, l’idée est que votre itinéraire reste visible, à côté de l’option pour y revenir ou en prendre un nouveau. Il est encore en test. Vous ne pouvez pas encore l’installer.
+
+Découvrir Waylock · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## Capacitor Auth Manager · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/)
+
+Il ne propose jamais de second fournisseur en version 4.x : Google est la seule connexion qu’il gère, partout.
+
+Sur cette page
+Capacitor Auth Manager · Découvrez Zaions
+
+Il ne propose jamais de second fournisseur en version 4.x : Google est la seule connexion qu’il gère, partout.
+
+### Que fait Capacitor Auth Manager ?​
+
+Capacitor Auth Manager fournit un appel de connexion Google unique pour le web, Android et iOS.
+
+### Qu’apporte aussi Capacitor Auth Manager ?​
+
+Son utilisation ne nécessite pas Firebase comme dépendance.
+
+Découvrir Capacitor Auth Manager · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## Eat This · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/eatthis/)
+
+Il ne répond jamais à une question qui relève d’un médecin : il vous dit quand en consulter un.
+
+Sur cette page
+Eat This · Découvrez Zaions
+
+Il ne répond jamais à une question qui relève d’un médecin : il vous dit quand en consulter un.
+
+### Que fait Eat This ?​
+
+Eat This permet de chercher des aliments par nutriment, ressenti ou moment de la journée.
+
+### Qu’apporte aussi Eat This ?​
+
+L’application indique la quantité d’un nutriment apportée par une portion.
+
+Découvrir Eat This · Tous les produits
+Éditer cette page
+Dernière mise à jour le 19 déc. 2026
+
+## SlackVault · Découvrez Zaions
+
+[https://rentparty-docs.aoneahsan.com/fr/ecosystem/slackvault/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/slackvault/)
+
+Il ne publie, ne modifie et ne supprime jamais rien dans votre Slack, car toutes ses autorisations sont en lecture seule.
+
+Sur cette page
+SlackVault · Découvrez Zaions
+
+Il ne publie, ne modifie et ne supprime jamais rien dans votre Slack, car toutes ses autorisations sont en lecture seule.
+
+### Que fait SlackVault ?​
+
+SlackVault est une extension de navigateur. Elle prend les messages, les fils et les réactions que votre formule Slack affiche encore et les copie dans un projet Firebase qui appartient à votre équipe. Elle synchronise toutes les 15 minutes tant que le navigateur est ouvert. Elle n’est encore dans aucune boutique d’extensions : vous l’installez depuis le site de SlackVault.
+
+### Qu’apporte aussi SlackVault ?​
+
+Il importe aussi un export officiel de Slack : celui que vous avez gardé de côté peut rejoindre la même archive. Un canal ou toute l’archive s’exporte en JSON, CSV, HTML ou Markdown. Une seule formule existe, à 0 $US.
+
+Découvrir SlackVault · Tous les produits
+Éditer cette page
+Dernière mise à jour le 20 déc. 2026
 
 ## SMS App · Découvrez Zaions
 
@@ -3353,144 +3537,6 @@ Strata Storage place une seule API par-dessus localStorage, IndexedDB, les cooki
 Sur un téléphone, il peut utiliser le Keychain d’iOS et le stockage chiffré d’Android. Il n’a aucune dépendance à l’exécution.
 
 Découvrir Strata Storage · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Tilawah · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/tilawah/)
-
-Il ne vous impose jamais d’horaire : les leçons enregistrées de Tajwid et de Tafsir attendent que vous soyez prêt.
-
-Sur cette page
-Tilawah · Découvrez Zaions
-
-Il ne vous impose jamais d’horaire : les leçons enregistrées de Tajwid et de Tafsir attendent que vous soyez prêt.
-
-### Que fait Tilawah ?​
-
-Tilawah propose des leçons enregistrées de tajwid, les règles de la récitation, et de tafsir, l’explication du sens des versets. Il garde la trace de vos progrès.
-
-### Qu’apporte aussi Tilawah ?​
-
-Quand vous voulez réciter en direct, vous pouvez réserver une séance individuelle avec un professeur dans votre propre fuseau horaire.
-
-Découvrir Tilawah · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Trizlink · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/trizlink/)
-
-Il ne change jamais un lien court déjà partagé : vous pouvez modifier sa destination plus tard.
-
-Sur cette page
-Trizlink · Découvrez Zaions
-
-Il ne change jamais un lien court déjà partagé : vous pouvez modifier sa destination plus tard.
-
-### Que fait Trizlink ?​
-
-Trizlink crée des liens courts avec le chemin que vous choisissez, et chacun a son code QR et son propre compteur de clics. Changez la destination d’un lien quand vous voulez : celui que vous avez déjà envoyé marche toujours.
-
-### Qu’apporte aussi Trizlink ?​
-
-Il crée aussi des pages de bio, et vous pouvez y préparer des publications. Leur mise en ligne n’est pas encore activée.
-
-Découvrir Trizlink · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Video Controls Plus · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/)
-
-Il ne s’arrête jamais au plafond de volume du lecteur : un son trop faible peut monter jusqu’à 400 %.
-
-Sur cette page
-Video Controls Plus · Découvrez Zaions
-
-Il ne s’arrête jamais au plafond de volume du lecteur : un son trop faible peut monter jusqu’à 400 %.
-
-### Que fait Video Controls Plus ?​
-
-Contrôlez la lecture de toute vidéo HTML5.
-
-### Qu’apporte aussi Video Controls Plus ?​
-
-Vitesse de 0,1× à 16×, boucle A–B et lecture image par image.
-
-Découvrir Video Controls Plus · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## Waylock · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/waylock/)
-
-Il ne vous demande jamais de mettre les arrêts dans l’ordre vous-même : l’itinéraire arrive trié (en test interne, pas encore installable).
-
-Sur cette page
-Waylock · Découvrez Zaions
-
-Il ne vous demande jamais de mettre les arrêts dans l’ordre vous-même : l’itinéraire arrive trié (en test interne, pas encore installable).
-
-### Que fait Waylock ?​
-
-Waylock est un planificateur d’itinéraires pour Android qui met vos arrêts dans l’ordre et les ouvre dans Google Maps. Il est conçu pour garder en place les arrêts que vous avez choisis pendant qu’il arrange les autres autour.
-
-### Qu’apporte aussi Waylock ?​
-
-Si vous vous trompez de chemin, l’idée est que votre itinéraire reste visible, à côté de l’option pour y revenir ou en prendre un nouveau. Il est encore en test. Vous ne pouvez pas encore l’installer.
-
-Découvrir Waylock · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## windowsweep · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/windowsweep/)
-
-Il ne touche jamais un chemin sans l’avoir nommé : vous lisez la liste avant que le nettoyage tourne.
-
-Sur cette page
-windowsweep · Découvrez Zaions
-
-Il ne touche jamais un chemin sans l’avoir nommé : vous lisez la liste avant que le nettoyage tourne.
-
-### Que fait windowsweep ?​
-
-windowsweep vous montre un nettoyage de Windows avant de le faire. Une analyse ou une simulation nomme chaque chemin et ne retire rien, et vous choisissez les fichiers personnels ligne par ligne.
-
-### Qu’apporte aussi windowsweep ?​
-
-Le nettoyage lui-même n’utilise jamais le réseau. Lancez-le avec npx windowsweep, ou installez l’application de bureau pour Windows.
-
-Découvrir windowsweep · Tous les produits
-Éditer cette page
-Dernière mise à jour le 19 déc. 2026
-
-## ZTools · Découvrez Zaions
-
-[https://rentparty-docs.aoneahsan.com/fr/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/ztools/)
-
-Il ne se tait jamais sur la destination de votre fichier : vous savez si un outil reste dans votre navigateur avant de l’utiliser.
-
-Sur cette page
-ZTools · Découvrez Zaions
-
-Il ne se tait jamais sur la destination de votre fichier : vous savez si un outil reste dans votre navigateur avant de l’utiliser.
-
-### Que fait ZTools ?​
-
-ZTools réunit formateurs, convertisseurs, encodeurs et générateurs au même endroit. Beaucoup fonctionnent directement dans votre navigateur, et d’autres envoient votre fichier ou votre texte à un serveur pour faire le travail. Chaque outil vous dit ce qu’il en est.
-
-### Qu’apporte aussi ZTools ?​
-
-L’aide de l’IA est facultative et limitée selon l’offre.
-
-Découvrir ZTools · Tous les produits
 Éditer cette page
 Dernière mise à jour le 19 déc. 2026
 
