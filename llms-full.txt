@@ -12,9 +12,21 @@ Rent Party is a property-trading party game for friends and family. Take on frie
 
 Get Rent Party: play in your browser on any phone, tablet or computer · all apps
 
+These pages are the player’s guide to it, written for whoever is setting up game night: the friend who sends the invite, the parent passing one phone around the couch, the player who wants to check a rule before the next roll. Everything here describes the game as it plays today, in a browser and in the Android app.
+
 You roll two dice, buy the unowned streets you land on, trade for full color sets, and build houses and hotels so the rent on your streets keeps climbing. The game runs the bank. The last player who isn’t bankrupt wins.
 
-If your group is choosing between games, the eleven game guides start with what each one does differently at the table.
+Here you can read the full rules and the house rules you can switch on, learn how online rooms, invites and turn timers work, see what an account adds, and find out what to do when something doesn’t look right. If your group is choosing between games, the eleven game guides start with what each one does differently at the table.
+
+### Start here​
+
+- Learn the rules in one sitting, from the first roll to the last bankruptcy.
+
+- Pick your kind of game night: online, around one phone, or against CPU characters.
+
+- Start your first game in five steps, then send the invite.
+
+- Pause it when life calls, and pick it up days later where you left it.
 
 ### Three ways to pull up a chair​
 
@@ -50,13 +62,23 @@ Once you’re signed in, your games follow you from screen to screen. In your ph
 
 When the Start a game page offers Install Rent Party, choosing Install adds it to your home screen. Starting a game still needs a connection. On iPhone or iPad, tap Share, then Add to Home Screen.
 
-### Where next?​
+### Can you play alone?​
+
+Yes. Choose CPU characters on the Start a game page and fill the other seats with rivals on Easy, Normal, Hard or Expert. No account is needed, and every move saves on your device, so a solo game can wait for you too. Meet the rivals before you pick one.
+
+### Popular guides​
 
 - The rules, top to bottom, before game night.
+
+- House rules, every rule you can switch on, one at a time.
 
 - Online play, to get the crew back at one table.
 
 - Pausing a game, for when life calls.
+
+- City boards, a new city’s street names and cards, with the same rules.
+
+- Plans and pricing, what Free covers and what Pro and Family add.
 
 - Help and FAQ, when something doesn’t look right.
 
@@ -69,7 +91,7 @@ When the Start a game page offers Install Rent Party, choosing Install adds it t
 Rather learn by playing? Practice against a CPU character.
 
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 18, 2026
 
 ## Page tours and the walkthrough
 
@@ -2975,19 +2997,19 @@ Choose a grid, list or table. Each product has a way to visit it and a short pag
 GridListTable
 Web app
 
-#### AchatAI
-Keep the people you choose close between game nights, without a phone numberVisit AchatAI (opens in a new tab)Details
+#### LifeWell
+It never makes you track health or moods, so it can stay a book about your peopleVisit LifeWell (opens in a new tab)Details
 
 ## AchatAI · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ecosystem/achat/)
 
-Keep the people you choose close between game nights, without a phone number.
+It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android.
 
 On this page
 AchatAI · More from Zaions
 
-Keep the people you choose close between game nights, without a phone number.
+It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android.
 
 ### What does AchatAI do?​
 
@@ -2999,18 +3021,18 @@ People can find a user by username, invite link or QR code without a phone numbe
 
 Visit AchatAI · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 19, 2026
 
 ## CallVault · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ecosystem/callvault/)
 
-A call you want to keep is yours to find and replay on your phone.
+It never sends a recording off your phone unless you turn on backup, so your calls stay with you.
 
 On this page
 CallVault · More from Zaions
 
-A call you want to keep is yours to find and replay on your phone.
+It never sends a recording off your phone unless you turn on backup, so your calls stay with you.
 
 ### What does CallVault do?​
 
@@ -3022,18 +3044,18 @@ Its phone library supports playback, search, notes and export.
 
 Visit CallVault · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 19, 2026
 
 ## Capacitor Auth Manager · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/)
 
-One Google sign-in for your web, Android and iOS builds.
+It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere.
 
 On this page
 Capacitor Auth Manager · More from Zaions
 
-One Google sign-in for your web, Android and iOS builds.
+It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere.
 
 ### What does Capacitor Auth Manager do?​
 
@@ -3045,18 +3067,18 @@ It does not require Firebase as a dependency.
 
 Visit Capacitor Auth Manager · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## ClearHire · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/)
 
-Have a past employer confirm the job, then put it on your resume.
+It never shows your work history until you publish a profile or a resume link, so the timing is yours.
 
 On this page
 ClearHire · More from Zaions
 
-Have a past employer confirm the job, then put it on your resume.
+It never shows your work history until you publish a profile or a resume link, so the timing is yours.
 
 ### What does ClearHire do?​
 
@@ -3068,18 +3090,18 @@ More than 50 career tools come free, from an ATS check to a salary calculator. S
 
 Visit ClearHire · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## Eat This · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/)
 
-Pick a meal by what it gives you, or by the time of day.
+It never answers a question that belongs with a doctor, so it tells you when to ask one.
 
 On this page
 Eat This · More from Zaions
 
-Pick a meal by what it gives you, or by the time of day.
+It never answers a question that belongs with a doctor, so it tells you when to ask one.
 
 ### What does Eat This do?​
 
@@ -3091,18 +3113,18 @@ It shows how much of a nutrient one serving gives.
 
 Visit Eat This · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 19, 2026
 
 ## Empora · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ecosystem/empora/)
 
-Switch on only the WooCommerce modules your shop needs.
+It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses.
 
 On this page
 Empora · More from Zaions
 
-Switch on only the WooCommerce modules your shop needs.
+It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses.
 
 ### What does Empora do?​
 
@@ -3114,18 +3136,18 @@ A merchant chooses which modules to switch on.
 
 Visit Empora · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## HabitForge · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/)
 
-Watch a routine take shape as a rope, check-in by check-in.
+It never hides a missed day, so the rope frays where you stopped.
 
 On this page
 HabitForge · More from Zaions
 
-Watch a routine take shape as a rope, check-in by check-in.
+It never hides a missed day, so the rope frays where you stopped.
 
 ### What does HabitForge do?​
 
@@ -3137,18 +3159,18 @@ A rope that thickens with every check-in and frays where you stopped
 
 Visit HabitForge · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 19, 2026
 
 ## LabFlow · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/ecosystem/labflow/)
 
-Follow a diagnostic sample from order to validated result.
+It never releases a result straight from draft, so each one goes through validation first.
 
 On this page
 LabFlow · More from Zaions
 
-Follow a diagnostic sample from order to validated result.
+It never releases a result straight from draft, so each one goes through validation first.
 
 ### What does LabFlow do?​
 
@@ -3160,18 +3182,18 @@ Patients, orders, samples and results in one system
 
 Visit LabFlow · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 19, 2026
 
 ## LifeWell · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/)
 
-Remember what your friends told you, long after game night.
+It never makes you track health or moods, so it can stay a book about your people.
 
 On this page
 LifeWell · More from Zaions
 
-Remember what your friends told you, long after game night.
+It never makes you track health or moods, so it can stay a book about your people.
 
 ### What does LifeWell do?​
 
@@ -3183,18 +3205,18 @@ Health and the everyday are there too, if you want them. Nobody else sees an ent
 
 Visit LifeWell · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## linux-cleanup · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/)
 
-Make room on your Linux machine once you’ve read the whole list.
+It never deletes during a scan or a dry run, so you see the list before anything goes.
 
 On this page
 linux-cleanup · More from Zaions
 
-Make room on your Linux machine once you’ve read the whole list.
+It never deletes during a scan or a dry run, so you see the list before anything goes.
 
 ### What does linux-cleanup do?​
 
@@ -3206,18 +3228,18 @@ Preview the cache paths it can remove, inspect the limits and run a dry run befo
 
 Visit linux-cleanup · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## macleanup · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/)
 
-Rehearse a Mac cleanup before you do it for real.
+By default it never deletes from a section without asking first, so each deleting section waits for your yes.
 
 On this page
 macleanup · More from Zaions
 
-Rehearse a Mac cleanup before you do it for real.
+By default it never deletes from a section without asking first, so each deleting section waits for your yes.
 
 ### What does macleanup do?​
 
@@ -3229,18 +3251,18 @@ Sections that delete files ask first. Some of what they remove goes to the Trash
 
 Visit macleanup · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## Native Update · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/)
 
-Send a fix to your Capacitor app while the store takes its time.
+It never ties you to its own servers, so updates can come from yours under the documented contract.
 
 On this page
 Native Update · More from Zaions
 
-Send a fix to your Capacitor app while the store takes its time.
+It never ties you to its own servers, so updates can come from yours under the documented contract.
 
 ### What does Native Update do?​
 
@@ -3252,18 +3274,18 @@ It can also bring up in-app prompts for a store update and for a review. You pic
 
 Visit Native Update · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## NetCage · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/)
 
-Take a noisy app offline for game night and keep your phone online.
+It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data.
 
 On this page
 NetCage · More from Zaions
 
-Take a noisy app offline for game night and keep your phone online.
+It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data.
 
 ### What does NetCage do?​
 
@@ -3275,18 +3297,18 @@ A rule can target Wi-Fi, mobile data or both.
 
 Visit NetCage · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## PregnancyPal · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/)
 
-Keep week-by-week notes together for the next appointment.
+It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time.
 
 On this page
 PregnancyPal · More from Zaions
 
-Keep week-by-week notes together for the next appointment.
+It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time.
 
 ### What does PregnancyPal do?​
 
@@ -3298,18 +3320,18 @@ On the paid plans, it turns your record into a one-page report for the doctor, q
 
 Visit PregnancyPal · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## SMS App · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/)
 
-Send one text to a whole list of Pakistani numbers, from your own phone.
+It never sends before you release the job, so you can check every number first.
 
 On this page
 SMS App · More from Zaions
 
-Send one text to a whole list of Pakistani numbers, from your own phone.
+It never sends before you release the job, so you can check every number first.
 
 ### What does SMS App do?​
 
@@ -3321,18 +3343,18 @@ The phone leaves a gap between messages, and you can pause or cancel partway. Th
 
 Visit SMS App · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## Strata Storage · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/)
 
-Save data one way, on the web and in native apps.
+It never brings a dependency along, so one storage API adds nothing else to your web or mobile build.
 
 On this page
 Strata Storage · More from Zaions
 
-Save data one way, on the web and in native apps.
+It never brings a dependency along, so one storage API adds nothing else to your web or mobile build.
 
 ### What does Strata Storage do?​
 
@@ -3344,18 +3366,18 @@ On a phone, it can use the iOS Keychain and Android’s encrypted storage. It ha
 
 Visit Strata Storage · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## Tilawah · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/)
 
-Learn Quran recitation at your own pace, or live with a teacher.
+It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready.
 
 On this page
 Tilawah · More from Zaions
 
-Learn Quran recitation at your own pace, or live with a teacher.
+It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready.
 
 ### What does Tilawah do?​
 
@@ -3367,18 +3389,18 @@ When you’re ready to recite live, you can book a one-on-one session with a tea
 
 Visit Tilawah · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## Trizlink · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/)
 
-Shorten a link, then watch the clicks come in.
+It never changes a short link you have shared, so you can move where it points later.
 
 On this page
 Trizlink · More from Zaions
 
-Shorten a link, then watch the clicks come in.
+It never changes a short link you have shared, so you can move where it points later.
 
 ### What does Trizlink do?​
 
@@ -3390,18 +3412,18 @@ It builds link-in-bio pages too, and you can draft posts there. Publishing them 
 
 Visit Trizlink · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## Video Controls Plus · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/)
 
-Take a video at your own pace, even one frame at a time.
+It never stops at the player’s volume ceiling, so quiet audio can go up to 400%.
 
 On this page
 Video Controls Plus · More from Zaions
 
-Take a video at your own pace, even one frame at a time.
+It never stops at the player’s volume ceiling, so quiet audio can go up to 400%.
 
 ### What does Video Controls Plus do?​
 
@@ -3413,18 +3435,18 @@ Speed 0.1×–16×, A–B loop and frame-step
 
 Visit Video Controls Plus · Back to all products
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 19, 2026
 
 ## Waylock · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ecosystem/waylock/)
 
-Keep chosen stops in place while the rest of a driving route changes.
+It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet).
 
 On this page
 Waylock · More from Zaions
 
-Keep chosen stops in place while the rest of a driving route changes.
+It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet).
 
 ### What does Waylock do?​
 
@@ -3436,18 +3458,18 @@ Take a wrong turn, and the plan is for your route to stay in view, beside the op
 
 Visit Waylock · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## windowsweep · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/)
 
-Know every path a Windows cleanup will touch before it starts.
+It never touches a path before naming it, so you read the list before the cleanup runs.
 
 On this page
 windowsweep · More from Zaions
 
-Know every path a Windows cleanup will touch before it starts.
+It never touches a path before naming it, so you read the list before the cleanup runs.
 
 ### What does windowsweep do?​
 
@@ -3459,18 +3481,18 @@ The cleanup itself never touches the network. Run it as npx windowsweep, or get 
 
 Visit windowsweep · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## ZTools · More from Zaions
 
 [https://rentparty-docs.aoneahsan.com/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/)
 
-One toolbox for the small jobs, from resizing a photo to splitting a PDF.
+It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it.
 
 On this page
 ZTools · More from Zaions
 
-One toolbox for the small jobs, from resizing a photo to splitting a PDF.
+It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it.
 
 ### What does ZTools do?​
 
@@ -3482,7 +3504,7 @@ AI help is optional and has a limit on each plan.
 
 Visit ZTools · Back to all products
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 19, 2026
 
 ## What’s new in the Rent Party docs
 

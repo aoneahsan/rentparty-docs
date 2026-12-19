@@ -71,28 +71,28 @@
 ## Zaions के और उत्पाद
 
 - [Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/): Rent Party की मेज़ से Zaions टीम के दूसरे ऐप और औज़ार देखें।
-- [AchatAI · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/achat/): खेल की शामों के बीच अपने चुने लोगों से जुड़े रहें, फ़ोन नंबर की ज़रूरत नहीं।
-- [CallVault · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/callvault/): जिस कॉल को रखना चाहें, उसे अपने फ़ोन पर ढूँढें और फिर सुनें।
-- [Capacitor Auth Manager · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/capacitor-auth-manager/): वेब, Android और iOS, तीनों बिल्ड के लिए एक ही Google साइन इन।
-- [ClearHire · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/clearhire/): पुराने नियोक्ता से नौकरी की पुष्टि करवाएँ, फिर उसे रिज़्यूमे में लिखें।
-- [Eat This · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/eatthis/): भोजन चुनें उसके पोषण के आधार पर या दिन के समय के हिसाब से।
-- [Empora · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/empora/): सिर्फ़ वही WooCommerce मॉड्यूल चालू करें जो आपकी दुकान को चाहिए।
-- [HabitForge · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/habitforge/): हर चेक इन के साथ अपनी दिनचर्या को रस्सी की तरह बढ़ते देखें।
-- [LabFlow · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/labflow/): जाँच के नमूने को ऑर्डर से सत्यापित नतीजे तक देखें।
-- [LifeWell · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/lifewell/): दोस्तों ने जो बताया, उसे खेल की रात के बहुत बाद तक याद रखें।
-- [linux-cleanup · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/linux-cleanup/): पूरी सूची पढ़ लेने के बाद अपनी Linux मशीन पर जगह बनाएँ।
-- [macleanup · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/macleanup/): Mac की सफ़ाई सच में करने से पहले उसका अभ्यास कर लें।
-- [Native Update · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/native-update/): स्टोर अपना समय ले, तब तक अपने Capacitor ऐप को सुधार भेज दें।
-- [NetCage · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/netcage/): खेल की रात शोर मचाने वाले ऐप को ऑफ़लाइन करें, फ़ोन ऑनलाइन ही रहे।
-- [PregnancyPal · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/pregnancypal/): अगली मुलाक़ात के लिए हफ़्तेवार नोट एक जगह रखें।
-- [SMS App · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/smsapp/): पाकिस्तानी नंबरों की पूरी सूची को एक ही SMS भेजें, अपने ही फ़ोन से।
-- [Strata Storage · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/strata-storage/): डेटा एक ही तरीके से सहेजें, वेब पर भी और नेटिव ऐप में भी।
-- [Tilawah · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/tilawah/): कुरआन की तिलावत अपनी गति से सीखें, या उस्ताद के साथ लाइव।
-- [Trizlink · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/trizlink/): लिंक छोटा करें, फिर उस पर क्लिक आते देखें।
-- [Video Controls Plus · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/video-controls-plus/): वीडियो अपनी रफ़्तार से देखें, चाहें तो एक-एक फ़्रेम आगे बढ़ें।
-- [Waylock · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/waylock/): ड्राइविंग रास्ता बदले तब भी चुने पड़ाव अपनी जगह रखें।
-- [windowsweep · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/windowsweep/): Windows की सफ़ाई शुरू होने से पहले जानें कि वह कौन-कौन से पथ छुएगी।
-- [ZTools · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/ztools/): छोटे कामों के लिए औज़ारों की एक ही पेटी, फ़ोटो का आकार बदलने से PDF बाँटने तक।
+- [AchatAI · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/achat/): यह किसी अजनबी को कभी संपर्क नहीं मानता: AchatAI उन लोगों के लिए है जिन्हें आप चुनते हैं, वेब और Android पर।
+- [CallVault · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/callvault/): जब तक आप बैकअप चालू न करें, यह कभी रिकॉर्डिंग फ़ोन से बाहर नहीं भेजता, इसलिए आपकी कॉल आपके पास रहती हैं।
+- [Capacitor Auth Manager · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/capacitor-auth-manager/): वर्शन 4.x में यह कभी दूसरा प्रोवाइडर नहीं देता, इसलिए हर जगह साइन-इन सिर्फ़ Google से होता है।
+- [ClearHire · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/clearhire/): जब तक आप प्रोफ़ाइल या रिज़्यूमे लिंक प्रकाशित न करें, यह कभी आपका कामकाजी इतिहास नहीं दिखाता, इसलिए समय आप तय करते हैं।
+- [Eat This · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/eatthis/): जो सवाल डॉक्टर से पूछने का है, उसका जवाब यह कभी नहीं देता, इसलिए बताता है कि डॉक्टर से कब पूछें।
+- [Empora · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/empora/): जो मॉड्यूल आपने चालू नहीं किया, उसे यह कभी नहीं चलाता, इसलिए आपकी WooCommerce दुकान में सिर्फ़ वही रहता है जो काम आता है।
+- [HabitForge · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/habitforge/): यह छूटा हुआ दिन कभी नहीं छिपाता, इसलिए जहाँ आप रुके वहाँ रस्सी उधड़ जाती है।
+- [LabFlow · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/labflow/): यह कभी ड्राफ़्ट से सीधे नतीजा जारी नहीं करता, इसलिए हर नतीजा पहले जाँच से गुज़रता है।
+- [LifeWell · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/lifewell/): यह कभी सेहत या मूड दर्ज करने पर ज़ोर नहीं देता, इसलिए यह आपके अपनों की किताब बना रह सकता है।
+- [linux-cleanup · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/linux-cleanup/): स्कैन या ड्राई रन में यह कभी कुछ नहीं मिटाता, इसलिए कुछ भी जाने से पहले आप सूची देख लेते हैं।
+- [macleanup · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/macleanup/): डिफ़ॉल्ट रूप से यह बिना पूछे किसी हिस्से से कभी कुछ नहीं मिटाता, इसलिए मिटाने वाला हर हिस्सा आपकी हाँ का इंतज़ार करता है।
+- [Native Update · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/native-update/): यह आपको कभी अपने सर्वरों से नहीं बाँधता, इसलिए दस्तावेज़ी अनुबंध के मुताबिक़ अपडेट आपके सर्वर से भी आ सकते हैं।
+- [NetCage · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/netcage/): यह कभी पूरा फ़ोन नहीं काटता, इसलिए Wi-Fi या मोबाइल डेटा सिर्फ़ चुना हुआ ऐप खोता है।
+- [PregnancyPal · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/pregnancypal/): यह कभी आपके हफ़्ते से आगे नहीं भागता, इसलिए ट्रैकिंग, पोषण और व्यायाम हफ़्ता-दर-हफ़्ता आते हैं।
+- [SMS App · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/smsapp/): जब तक आप काम जारी न करें, यह कभी नहीं भेजता, इसलिए आप पहले हर नंबर जाँच सकते हैं।
+- [Strata Storage · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/strata-storage/): यह कभी कोई डिपेंडेंसी साथ नहीं लाता, इसलिए एक स्टोरेज API आपके वेब या मोबाइल बिल्ड में और कुछ नहीं जोड़ता।
+- [Tilawah · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/tilawah/): यह कभी तय नहीं करता कि आप कब पढ़ें, इसलिए तजवीद और तफ़सीर के रिकॉर्ड किए पाठ आपके तैयार होने तक रुकते हैं।
+- [Trizlink · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/trizlink/): साझा किया छोटा लिंक यह कभी नहीं बदलता, इसलिए आप बाद में उसकी मंज़िल बदल सकते हैं।
+- [Video Controls Plus · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/video-controls-plus/): यह प्लेयर की आवाज़ की सीमा पर कभी नहीं रुकता, इसलिए धीमी आवाज़ 400% तक जा सकती है।
+- [Waylock · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/waylock/): यह आपसे कभी पड़ाव खुद क्रम में लगाने को नहीं कहता, इसलिए रास्ता क्रम में आता है (अंदरूनी जाँच में, अभी सार्वजनिक इंस्टॉल नहीं)।
+- [windowsweep · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/windowsweep/): यह किसी पाथ का नाम बताए बिना उसे कभी नहीं छूता, इसलिए सफ़ाई चलने से पहले आप सूची पढ़ते हैं।
+- [ZTools · Zaions के और उत्पाद](https://rentparty-docs.aoneahsan.com/hi/ecosystem/ztools/): आपकी फ़ाइल कहाँ जाती है, इस पर यह कभी चुप नहीं रहता, इसलिए इस्तेमाल से पहले पता रहता है कि औज़ार ब्राउज़र में ही चलता है या नहीं।
 
 ## Rent Party गाइड में नया क्या है
 

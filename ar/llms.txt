@@ -71,28 +71,28 @@
 ## المزيد من Zaions
 
 - [المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/): التطبيقات والأدوات الأخرى من فريق Zaions، كما تُرى من طاولة Rent Party.
-- [AchatAI · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat/): أبقِ الأشخاص الذين تختارهم قريبين بين ليالي اللعب، دون رقم هاتف.
-- [CallVault · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault/): احتفظ بمكالماتك المهمة وابحث عنها وأعد سماعها على هاتفك.
-- [Capacitor Auth Manager · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): تسجيل دخول واحد عبر Google لإصدارات الويب وAndroid وiOS.
-- [ClearHire · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/): اطلب من صاحب عمل سابق أن يؤكد الوظيفة، ثم ضعها في سيرتك الذاتية.
-- [Eat This · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis/): اختر وجبة بحسب ما تقدمه لك أو بحسب وقت اليوم.
-- [Empora · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/): فعّل من وحدات WooCommerce ما يحتاج إليه متجرك فقط.
-- [HabitForge · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge/): راقب عادتك وهي تتشكل كحبل، مع كل تسجيل يومي.
-- [LabFlow · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow/): تتبّع عينة الفحص من الطلب إلى النتيجة المعتمدة.
-- [LifeWell · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/): تذكّر ما أخبرك به أصدقاؤك بعد ليلة اللعب بزمن طويل.
-- [linux-cleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/): وفّر مساحة على جهاز Linux بعد أن تقرأ القائمة كلها.
-- [macleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/): تدرّب على تنظيف Mac قبل أن تنفّذه فعلًا.
-- [Native Update · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/): أرسل إصلاحًا إلى تطبيق Capacitor بينما يأخذ المتجر وقته.
-- [NetCage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/): افصل تطبيقًا مزعجًا عن الشبكة في ليلة اللعب، وأبقِ هاتفك متصلًا.
-- [PregnancyPal · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal/): اجمع ملاحظات كل أسبوع استعدادًا للموعد التالي.
-- [SMS App · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/): أرسل رسالة نصية واحدة إلى قائمة كاملة من الأرقام الباكستانية، من هاتفك أنت.
-- [Strata Storage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/): احفظ البيانات بطريقة واحدة، على الويب وفي التطبيقات الأصلية.
-- [Tilawah · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/): تعلّم تلاوة القرآن على وتيرتك، أو مباشرة مع معلّم.
-- [Trizlink · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/): اختصر رابطًا، ثم راقب النقرات وهي تتوالى.
-- [Video Controls Plus · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/): شاهد الفيديو بوتيرتك، حتى إطارًا واحدًا في كل مرة.
-- [Waylock · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock/): ثبّت المحطات التي تختارها بينما يتغير باقي مسار القيادة.
-- [windowsweep · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/): اعرف كل مسار سيلمسه تنظيف Windows قبل أن يبدأ.
-- [ZTools · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/): صندوق أدوات واحد للمهام الصغيرة، من تغيير حجم صورة إلى تقسيم ملف PDF.
+- [AchatAI · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat/): لا يعامل الغريب أبدًا كجهة اتصال: AchatAI للأشخاص الذين تختارهم، على الويب وAndroid.
+- [CallVault · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault/): لا يُخرج التسجيل من هاتفك أبدًا ما لم تشغّل النسخ الاحتياطي، لذلك تبقى مكالماتك معك.
+- [Capacitor Auth Manager · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/): لا يقدّم مزوّدًا ثانيًا أبدًا في الإصدار 4.x، لذلك Google هو تسجيل الدخول الوحيد الذي يجريه في كل مكان.
+- [ClearHire · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/): لا يعرض سجلّك المهني أبدًا قبل أن تنشر ملفًا شخصيًا أو رابط سيرة ذاتية، لذلك التوقيت بيدك.
+- [Eat This · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis/): لا يجيب أبدًا عن سؤال مكانه عند الطبيب، لذلك يخبرك متى تسأل طبيبًا.
+- [Empora · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/): لا يشغّل أبدًا وحدة لم تفعّلها، لذلك لا يحمل متجر WooCommerce إلا ما يستخدمه.
+- [HabitForge · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge/): لا يُخفي يومًا فائتًا أبدًا، لذلك يتنسّل الحبل حيث توقفت.
+- [LabFlow · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow/): لا يعتمد نتيجة من المسودة مباشرة أبدًا، لذلك تمرّ كل نتيجة بالتحقق أولًا.
+- [LifeWell · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/): لا يُلزمك أبدًا بتتبّع الصحة أو المزاج، لذلك يمكنه أن يبقى كتابًا عن أحبّائك.
+- [linux-cleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/): لا يحذف شيئًا أبدًا أثناء الفحص أو التشغيل التجريبي، لذلك ترى القائمة قبل أن يذهب أي شيء.
+- [macleanup · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/): افتراضيًا لا يحذف أبدًا من قسم دون أن يسأل أولًا، لذلك ينتظر كل قسم يحذف موافقتك.
+- [Native Update · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/): لا يربطك بخوادمه أبدًا، لذلك يمكن أن تأتي التحديثات من خوادمك وفق العقد الموثّق.
+- [NetCage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/): لا يقطع الهاتف كله أبدًا، لذلك لا يفقد شبكة Wi-Fi أو بيانات الجوال إلا التطبيق الذي تختاره.
+- [PregnancyPal · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal/): لا يسبق أسبوعك أبدًا، لذلك تأتي المتابعة والتغذية والتمارين أسبوعًا بعد أسبوع.
+- [SMS App · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/): لا يرسل أبدًا قبل أن تطلق المهمة، لذلك يمكنك مراجعة كل رقم أولًا.
+- [Strata Storage · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/): لا يجلب معه أي اعتمادية أبدًا، لذلك لا تضيف واجهة تخزين واحدة شيئًا آخر إلى بناء الويب أو الجوال.
+- [Tilawah · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/): لا يحدّد متى تدرس أبدًا، لذلك تنتظرك دروس التجويد والتفسير المسجّلة حتى تكون مستعدًا.
+- [Trizlink · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/): لا يغيّر رابطًا قصيرًا شاركته أبدًا، لذلك يمكنك تغيير وجهته لاحقًا.
+- [Video Controls Plus · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/): لا يتوقف أبدًا عند سقف الصوت في المشغّل، لذلك يمكن رفع الصوت الخافت حتى 400٪.
+- [Waylock · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock/): لا يطلب منك ترتيب المحطات بنفسك أبدًا، لذلك يصلك المسار مرتّبًا (قيد الاختبار الداخلي، بلا تثبيت عام بعد).
+- [windowsweep · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/): لا يلمس مسارًا أبدًا قبل أن يسمّيه، لذلك تقرأ القائمة قبل أن يبدأ التنظيف.
+- [ZTools · المزيد من Zaions](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/): لا يسكت أبدًا عن وجهة ملفك، لذلك تعرف قبل الاستخدام هل تبقى الأداة داخل متصفحك.
 
 ## الجديد في وثائق Rent Party
 

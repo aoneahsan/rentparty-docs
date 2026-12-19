@@ -12,9 +12,23 @@ Rent Party est un jeu de plateau où l’on échange des propriétés entre amis
 
 Obtenir Rent Party : jouez dans votre navigateur sur téléphone, tablette ou ordinateur · toutes les applications
 
+Ces pages sont le guide du joueur, écrites pour la personne qui organise la soirée : l’ami qui envoie l’invitation, le parent qui fait passer un seul téléphone sur le canapé, la joueuse qui veut vérifier une règle avant le prochain lancer. Tout ce qui est écrit ici décrit le jeu tel qu’il fonctionne aujourd’hui, dans un navigateur et dans l’application Android.
+
 Lancez deux dés, achetez les rues libres sur lesquelles vous arrivez, échangez pour compléter des séries de couleurs, puis construisez maisons et hôtels pour faire monter vos loyers. Le jeu tient la banque. Le dernier joueur qui n’a pas fait faillite gagne.
 
+Vous trouverez ici les règles complètes et les règles maison à activer une par une, le fonctionnement des salons en ligne, des invitations et des minuteurs de tour, ce qu’un compte ajoute, et quoi faire quand quelque chose semble étrange.
+
 Si votre groupe hésite entre plusieurs jeux, les onze guides consacrés à d’autres jeux commencent par ce que chacun fait différemment autour de la table.
+
+### Commencer ici​
+
+- Apprenez les règles d’une traite, du premier lancer à la dernière faillite.
+
+- Choisissez votre genre de soirée : en ligne, autour d’un seul téléphone ou contre des personnages CPU.
+
+- Lancez votre première partie en cinq étapes, puis envoyez l’invitation.
+
+- Mettez en pause quand la vie vous appelle, et reprenez quelques jours plus tard là où vous vous étiez arrêtés.
 
 ### Trois façons de prendre une chaise​
 
@@ -50,9 +64,19 @@ Avec votre compte, vos parties vous suivent d’un écran à l’autre. Dans le 
 
 Lorsque la page Commencer une partie propose Installer Rent Party, choisissez Installer pour l’ajouter à l’écran d’accueil. Une connexion reste nécessaire pour commencer une partie. Sur iPhone ou iPad, touchez Partager, puis Sur l’écran d’accueil.
 
-### Et ensuite ?​
+### Peut-on jouer seul ?​
+
+Oui. Choisissez des personnages CPU sur la page de lancement et confiez les autres places à des adversaires en Facile, Normal, Difficile ou Expert. Aucun compte n’est nécessaire et chaque action est sauvegardée sur votre appareil : une partie en solo peut donc vous attendre, elle aussi. Rencontrez les adversaires avant de choisir.
+
+### Guides les plus lus​
 
 - Les règles, de haut en bas avant la soirée.
+
+- Règles maison, chaque règle à activer, une par une.
+
+- Plateaux de ville, les noms de rues et les cartes d’une nouvelle ville, avec les mêmes règles.
+
+- Abonnements et tarifs, ce que couvre Free et ce qu’ajoutent Pro et Family.
 
 - Jeu en ligne, pour retrouver toute l’équipe à la même table.
 
@@ -69,7 +93,7 @@ Lorsque la page Commencer une partie propose Installer Rent Party, choisissez In
 Vous préférez apprendre en jouant ? S’entraîner contre un personnage CPU.
 
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Visites des pages et présentation du jeu
 
@@ -2961,19 +2985,19 @@ Choisissez une grille, une liste ou un tableau. Chaque produit possède un lien 
 GrilleListeTableau
 Application web
 
-#### AchatAI
-Gardez le contact entre les soirées de jeu avec les personnes choisies, sans numéro de téléphoneVisiter AchatAI (s’ouvre dans un nouvel onglet)Détails
+#### LifeWell
+Il ne vous oblige jamais à suivre votre santé ou votre humeur : il peut rester un livre sur vos prochesVisiter LifeWell (s’ouvre dans un nouvel onglet)Détails
 
 ## AchatAI · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/achat/)
 
-Gardez le contact entre les soirées de jeu avec les personnes choisies, sans numéro de téléphone.
+Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android.
 
 Sur cette page
 AchatAI · Découvrez Zaions
 
-Gardez le contact entre les soirées de jeu avec les personnes choisies, sans numéro de téléphone.
+Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android.
 
 ### Que fait AchatAI ?​
 
@@ -2985,18 +3009,18 @@ On peut retrouver une personne par son nom d’utilisateur, un lien d’invitati
 
 Découvrir AchatAI · Tous les produits
 Éditer cette page
-Dernière mise à jour le 27 nov. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## CallVault · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/callvault/)
 
-Un appel que vous souhaitez conserver reste facile à retrouver et à réécouter sur votre téléphone.
+Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous.
 
 Sur cette page
 CallVault · Découvrez Zaions
 
-Un appel que vous souhaitez conserver reste facile à retrouver et à réécouter sur votre téléphone.
+Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous.
 
 ### Que fait CallVault ?​
 
@@ -3008,18 +3032,18 @@ Sa bibliothèque sur le téléphone permet l’écoute, la recherche, les notes 
 
 Découvrir CallVault · Tous les produits
 Éditer cette page
-Dernière mise à jour le 27 nov. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Capacitor Auth Manager · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/capacitor-auth-manager/)
 
-Une seule connexion Google pour vos versions web, Android et iOS.
+Il ne propose jamais de second fournisseur en version 4.x : Google est la seule connexion qu’il gère, partout.
 
 Sur cette page
 Capacitor Auth Manager · Découvrez Zaions
 
-Une seule connexion Google pour vos versions web, Android et iOS.
+Il ne propose jamais de second fournisseur en version 4.x : Google est la seule connexion qu’il gère, partout.
 
 ### Que fait Capacitor Auth Manager ?​
 
@@ -3031,18 +3055,18 @@ Son utilisation ne nécessite pas Firebase comme dépendance.
 
 Découvrir Capacitor Auth Manager · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## ClearHire · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/clearhire/)
 
-Faites confirmer un poste par un ancien employeur, puis mettez-le sur votre CV.
+Il ne montre jamais votre parcours avant que vous publiiez un profil ou un lien de CV : c’est vous qui choisissez le moment.
 
 Sur cette page
 ClearHire · Découvrez Zaions
 
-Faites confirmer un poste par un ancien employeur, puis mettez-le sur votre CV.
+Il ne montre jamais votre parcours avant que vous publiiez un profil ou un lien de CV : c’est vous qui choisissez le moment.
 
 ### Que fait ClearHire ?​
 
@@ -3054,18 +3078,18 @@ Plus de 50 outils de carrière sont gratuits, de la vérification ATS au calcula
 
 Découvrir ClearHire · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Eat This · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/eatthis/)
 
-Choisissez un repas selon ce qu’il vous apporte ou selon l’heure de la journée.
+Il ne répond jamais à une question qui relève d’un médecin : il vous dit quand en consulter un.
 
 Sur cette page
 Eat This · Découvrez Zaions
 
-Choisissez un repas selon ce qu’il vous apporte ou selon l’heure de la journée.
+Il ne répond jamais à une question qui relève d’un médecin : il vous dit quand en consulter un.
 
 ### Que fait Eat This ?​
 
@@ -3077,18 +3101,18 @@ L’application indique la quantité d’un nutriment apportée par une portion.
 
 Découvrir Eat This · Tous les produits
 Éditer cette page
-Dernière mise à jour le 27 nov. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Empora · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/empora/)
 
-N’activez que les modules WooCommerce dont votre boutique a besoin.
+Il ne fait jamais tourner un module que vous n’avez pas activé : votre boutique WooCommerce ne porte que ce qu’elle utilise.
 
 Sur cette page
 Empora · Découvrez Zaions
 
-N’activez que les modules WooCommerce dont votre boutique a besoin.
+Il ne fait jamais tourner un module que vous n’avez pas activé : votre boutique WooCommerce ne porte que ce qu’elle utilise.
 
 ### Que fait Empora ?​
 
@@ -3100,18 +3124,18 @@ Le commerçant choisit les modules à activer.
 
 Découvrir Empora · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## HabitForge · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/habitforge/)
 
-Regardez une habitude prendre forme comme une corde, jour après jour.
+Il ne cache jamais un jour manqué : la corde s’effiloche là où vous vous êtes arrêté.
 
 Sur cette page
 HabitForge · Découvrez Zaions
 
-Regardez une habitude prendre forme comme une corde, jour après jour.
+Il ne cache jamais un jour manqué : la corde s’effiloche là où vous vous êtes arrêté.
 
 ### Que fait HabitForge ?​
 
@@ -3123,18 +3147,18 @@ La corde s’épaissit à chaque activité enregistrée et s’effiloche là où
 
 Découvrir HabitForge · Tous les produits
 Éditer cette page
-Dernière mise à jour le 5 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## LabFlow · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/labflow/)
 
-Suivez un échantillon de laboratoire, de la demande au résultat validé.
+Il ne publie jamais un résultat resté à l’état de brouillon : chacun passe d’abord par la validation.
 
 Sur cette page
 LabFlow · Découvrez Zaions
 
-Suivez un échantillon de laboratoire, de la demande au résultat validé.
+Il ne publie jamais un résultat resté à l’état de brouillon : chacun passe d’abord par la validation.
 
 ### Que fait LabFlow ?​
 
@@ -3146,18 +3170,18 @@ Patients, demandes, échantillons et résultats dans un même système.
 
 Découvrir LabFlow · Tous les produits
 Éditer cette page
-Dernière mise à jour le 27 nov. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## LifeWell · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/lifewell/)
 
-Souvenez-vous de ce que vos amis vous ont dit, bien après la soirée de jeu.
+Il ne vous oblige jamais à suivre votre santé ou votre humeur : il peut rester un livre sur vos proches.
 
 Sur cette page
 LifeWell · Découvrez Zaions
 
-Souvenez-vous de ce que vos amis vous ont dit, bien après la soirée de jeu.
+Il ne vous oblige jamais à suivre votre santé ou votre humeur : il peut rester un livre sur vos proches.
 
 ### Que fait LifeWell ?​
 
@@ -3169,18 +3193,18 @@ La santé et le quotidien y ont aussi leur place, si vous le voulez. Personne d�
 
 Découvrir LifeWell · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## linux-cleanup · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/linux-cleanup/)
 
-Faites de la place sur votre machine Linux une fois toute la liste lue.
+Il ne supprime jamais rien pendant un scan ou un essai à blanc : vous voyez la liste avant que quoi que ce soit parte.
 
 Sur cette page
 linux-cleanup · Découvrez Zaions
 
-Faites de la place sur votre machine Linux une fois toute la liste lue.
+Il ne supprime jamais rien pendant un scan ou un essai à blanc : vous voyez la liste avant que quoi que ce soit parte.
 
 ### Que fait linux-cleanup ?​
 
@@ -3192,18 +3216,18 @@ Prévisualisez les chemins de cache concernés, vérifiez les limites et lancez 
 
 Découvrir linux-cleanup · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## macleanup · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/macleanup/)
 
-Répétez le nettoyage d’un Mac avant de le faire pour de vrai.
+Par défaut, il ne supprime jamais dans une section sans demander : chaque section qui supprime attend votre accord.
 
 Sur cette page
 macleanup · Découvrez Zaions
 
-Répétez le nettoyage d’un Mac avant de le faire pour de vrai.
+Par défaut, il ne supprime jamais dans une section sans demander : chaque section qui supprime attend votre accord.
 
 ### Que fait macleanup ?​
 
@@ -3215,18 +3239,18 @@ Les sections qui suppriment des fichiers demandent d’abord votre accord. Une p
 
 Découvrir macleanup · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Native Update · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/native-update/)
 
-Envoyez un correctif à votre application Capacitor pendant que la boutique prend son temps.
+Il ne vous lie jamais à ses propres serveurs : les mises à jour peuvent venir des vôtres, selon le contrat documenté.
 
 Sur cette page
 Native Update · Découvrez Zaions
 
-Envoyez un correctif à votre application Capacitor pendant que la boutique prend son temps.
+Il ne vous lie jamais à ses propres serveurs : les mises à jour peuvent venir des vôtres, selon le contrat documenté.
 
 ### Que fait Native Update ?​
 
@@ -3238,18 +3262,18 @@ Il peut également afficher dans l’application une invitation à installer la 
 
 Découvrir Native Update · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## NetCage · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/netcage/)
 
-Coupez le réseau d’une application bruyante pour la soirée et gardez votre téléphone en ligne.
+Il ne coupe jamais tout le téléphone : seule l’app choisie perd le Wi-Fi ou les données mobiles.
 
 Sur cette page
 NetCage · Découvrez Zaions
 
-Coupez le réseau d’une application bruyante pour la soirée et gardez votre téléphone en ligne.
+Il ne coupe jamais tout le téléphone : seule l’app choisie perd le Wi-Fi ou les données mobiles.
 
 ### Que fait NetCage ?​
 
@@ -3261,18 +3285,18 @@ Une règle peut viser le Wi-Fi, les données mobiles ou les deux.
 
 Découvrir NetCage · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## PregnancyPal · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/pregnancypal/)
 
-Rassemblez vos notes semaine après semaine pour le prochain rendez-vous.
+Il ne prend jamais d’avance sur votre semaine : suivi, nutrition et exercice arrivent une semaine à la fois.
 
 Sur cette page
 PregnancyPal · Découvrez Zaions
 
-Rassemblez vos notes semaine après semaine pour le prochain rendez-vous.
+Il ne prend jamais d’avance sur votre semaine : suivi, nutrition et exercice arrivent une semaine à la fois.
 
 ### Que fait PregnancyPal ?​
 
@@ -3284,18 +3308,18 @@ Avec les abonnements payants, il transforme votre suivi en un compte rendu d’u
 
 Découvrir PregnancyPal · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## SMS App · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/smsapp/)
 
-Envoyez un SMS à toute une liste de numéros pakistanais, depuis votre propre téléphone.
+Il n’envoie jamais rien avant que vous lanciez l’envoi : vous pouvez vérifier chaque numéro d’abord.
 
 Sur cette page
 SMS App · Découvrez Zaions
 
-Envoyez un SMS à toute une liste de numéros pakistanais, depuis votre propre téléphone.
+Il n’envoie jamais rien avant que vous lanciez l’envoi : vous pouvez vérifier chaque numéro d’abord.
 
 ### Que fait SMS App ?​
 
@@ -3307,18 +3331,18 @@ Le téléphone laisse un temps entre les messages, et vous pouvez mettre en paus
 
 Découvrir SMS App · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Strata Storage · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/strata-storage/)
 
-Enregistrez vos données d’une seule façon, sur le web et dans les applications natives.
+Il n’emporte jamais de dépendance : une seule API de stockage n’ajoute rien d’autre à votre build web ou mobile.
 
 Sur cette page
 Strata Storage · Découvrez Zaions
 
-Enregistrez vos données d’une seule façon, sur le web et dans les applications natives.
+Il n’emporte jamais de dépendance : une seule API de stockage n’ajoute rien d’autre à votre build web ou mobile.
 
 ### Que fait Strata Storage ?​
 
@@ -3330,18 +3354,18 @@ Sur un téléphone, il peut utiliser le Keychain d’iOS et le stockage chiffré
 
 Découvrir Strata Storage · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Tilawah · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/tilawah/)
 
-Apprenez la récitation du Coran à votre rythme, ou en direct avec un professeur.
+Il ne vous impose jamais d’horaire : les leçons enregistrées de Tajwid et de Tafsir attendent que vous soyez prêt.
 
 Sur cette page
 Tilawah · Découvrez Zaions
 
-Apprenez la récitation du Coran à votre rythme, ou en direct avec un professeur.
+Il ne vous impose jamais d’horaire : les leçons enregistrées de Tajwid et de Tafsir attendent que vous soyez prêt.
 
 ### Que fait Tilawah ?​
 
@@ -3353,18 +3377,18 @@ Quand vous voulez réciter en direct, vous pouvez réserver une séance individu
 
 Découvrir Tilawah · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Trizlink · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/trizlink/)
 
-Raccourcissez un lien, puis regardez les clics arriver.
+Il ne change jamais un lien court déjà partagé : vous pouvez modifier sa destination plus tard.
 
 Sur cette page
 Trizlink · Découvrez Zaions
 
-Raccourcissez un lien, puis regardez les clics arriver.
+Il ne change jamais un lien court déjà partagé : vous pouvez modifier sa destination plus tard.
 
 ### Que fait Trizlink ?​
 
@@ -3376,18 +3400,18 @@ Il crée aussi des pages de bio, et vous pouvez y préparer des publications. Le
 
 Découvrir Trizlink · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Video Controls Plus · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/video-controls-plus/)
 
-Regardez une vidéo à votre rythme, même image par image.
+Il ne s’arrête jamais au plafond de volume du lecteur : un son trop faible peut monter jusqu’à 400 %.
 
 Sur cette page
 Video Controls Plus · Découvrez Zaions
 
-Regardez une vidéo à votre rythme, même image par image.
+Il ne s’arrête jamais au plafond de volume du lecteur : un son trop faible peut monter jusqu’à 400 %.
 
 ### Que fait Video Controls Plus ?​
 
@@ -3399,18 +3423,18 @@ Vitesse de 0,1× à 16×, boucle A–B et lecture image par image.
 
 Découvrir Video Controls Plus · Tous les produits
 Éditer cette page
-Dernière mise à jour le 27 nov. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Waylock · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/waylock/)
 
-Gardez certains arrêts en place pendant que le reste de l’itinéraire change.
+Il ne vous demande jamais de mettre les arrêts dans l’ordre vous-même : l’itinéraire arrive trié (en test interne, pas encore installable).
 
 Sur cette page
 Waylock · Découvrez Zaions
 
-Gardez certains arrêts en place pendant que le reste de l’itinéraire change.
+Il ne vous demande jamais de mettre les arrêts dans l’ordre vous-même : l’itinéraire arrive trié (en test interne, pas encore installable).
 
 ### Que fait Waylock ?​
 
@@ -3422,18 +3446,18 @@ Si vous vous trompez de chemin, l’idée est que votre itinéraire reste visibl
 
 Découvrir Waylock · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## windowsweep · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/windowsweep/)
 
-Sachez quels chemins un nettoyage de Windows va toucher avant qu’il commence.
+Il ne touche jamais un chemin sans l’avoir nommé : vous lisez la liste avant que le nettoyage tourne.
 
 Sur cette page
 windowsweep · Découvrez Zaions
 
-Sachez quels chemins un nettoyage de Windows va toucher avant qu’il commence.
+Il ne touche jamais un chemin sans l’avoir nommé : vous lisez la liste avant que le nettoyage tourne.
 
 ### Que fait windowsweep ?​
 
@@ -3445,18 +3469,18 @@ Le nettoyage lui-même n’utilise jamais le réseau. Lancez-le avec npx windows
 
 Découvrir windowsweep · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## ZTools · Découvrez Zaions
 
 [https://rentparty-docs.aoneahsan.com/fr/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/fr/ecosystem/ztools/)
 
-Une boîte à outils pour les petites tâches, de la photo à redimensionner au PDF à découper.
+Il ne se tait jamais sur la destination de votre fichier : vous savez si un outil reste dans votre navigateur avant de l’utiliser.
 
 Sur cette page
 ZTools · Découvrez Zaions
 
-Une boîte à outils pour les petites tâches, de la photo à redimensionner au PDF à découper.
+Il ne se tait jamais sur la destination de votre fichier : vous savez si un outil reste dans votre navigateur avant de l’utiliser.
 
 ### Que fait ZTools ?​
 
@@ -3468,7 +3492,7 @@ L’aide de l’IA est facultative et limitée selon l’offre.
 
 Découvrir ZTools · Tous les produits
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 19 déc. 2026
 
 ## Nouveautés de la documentation Rent Party
 

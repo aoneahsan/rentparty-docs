@@ -12,9 +12,23 @@ Rent Party 是一款适合家人朋友一起玩的地产交易派对游戏。你
 
 获取 Rent Party：在手机、平板或电脑上打开浏览器开始玩 · 查看所有入口
 
+这些页面是写给玩家的指南，读者是张罗游戏之夜的那个人：发邀请的朋友、把一部手机在沙发上传来传去的家长，还有想在下一次掷骰前查一条规则的玩家。这里写的都是游戏今天在浏览器和 Android 应用里的真实样子。
+
 掷两颗骰子，买下走到的无主街道，通过交易凑齐同色地块，再建房屋和旅馆，让租金一路上涨。银行由游戏管理。最后没有破产的玩家获胜。
 
+你可以在这里读到完整规则和可以逐条打开的自定规则，了解在线房间、邀请和回合计时怎么运作，看看账号能多给你什么，也能查到遇到不对劲的地方该怎么办。
+
 如果你们还在几款游戏之间犹豫，十一篇游戏指南会先讲清每款游戏在桌上有什么不同。
+
+### 开始这里​
+
+- 学会规则，一次读完，从第一次掷骰到最后一位破产。
+
+- 选好你们的游戏之夜：在线、围着一部手机，或者对战电脑角色。
+
+- 开第一局，五步完成，然后发出邀请。
+
+- 有事就先暂停，几天后从停下的地方接着玩。
 
 ### 三种方式，坐下来玩​
 
@@ -50,9 +64,19 @@ Rent Party 可以在手机、平板和电脑的现代浏览器中运行，也支
 
 开始游戏页面出现安装 Rent Party 时，选择安装就能把它放到主屏幕。开始游戏仍需要网络连接。在 iPhone 或 iPad 上，点按“分享”，再选“添加到主屏幕”。
 
-### 接下来读什么？​
+### 可以一个人玩吗？​
+
+可以。在开始游戏页面选择电脑角色，把其他座位交给简单、普通、困难或专家难度的对手。不需要账号，每一步都保存在你的设备上，所以单人局也能等你回来。选对手之前，先认识这些对手。
+
+### 热门指南​
 
 - 完整规则：开局前从头读一遍。
+
+- 自定规则：每一条可以打开的规则，逐条说明。
+
+- 城市棋盘：新城市的街道名和卡牌，规则不变。
+
+- 方案与价格：免费版包含什么，Pro 和家庭版又多了什么。
 
 - 在线玩法：和朋友重新聚到同一张桌上。
 
@@ -69,7 +93,7 @@ Rent Party 可以在手机、平板和电脑的现代浏览器中运行，也支
 想边玩边学？和电脑角色练一局。
 
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## 页面导览与游戏介绍
 
@@ -2976,19 +3000,19 @@ Rent Party 是这间大房间里的一张游戏桌。看看 Zaions 团队还做�
 网格列表表格
 网页应用
 
-#### AchatAI
-两场游戏夜之间，也能和你选中的人保持联系，不用电话号码访问 AchatAI （在新标签页打开）详情
+#### LifeWell
+它从不要求你记录健康或心情，所以它可以一直是一本关于你的亲友的书访问 LifeWell （在新标签页打开）详情
 
 ## AchatAI · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/achat/)
 
-两场游戏夜之间，也能和你选中的人保持联系，不用电话号码。
+它从不把陌生人当作联系人：AchatAI 只属于你选择的人，网页和 Android 都能用。
 
 本页总览
 AchatAI · Zaions 的其他产品
 
-两场游戏夜之间，也能和你选中的人保持联系，不用电话号码。
+它从不把陌生人当作联系人：AchatAI 只属于你选择的人，网页和 Android 都能用。
 
 ### AchatAI 能做什么？​
 
@@ -3000,18 +3024,18 @@ AChat 是一款面向特定联系人的聊天应用，可在网页和 Android �
 
 访问 AchatAI · 返回全部产品
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## CallVault · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/)
 
-CallVault：想留下的通话，可以在手机里找回并重听。
+CallVault：除非你打开备份，它从不把录音带出手机，所以你的通话留在你身边。
 
 本页总览
 CallVault · Zaions 的其他产品
 
-想留下的通话，可以在手机里找回并重听。
+除非你打开备份，它从不把录音带出手机，所以你的通话留在你身边。
 
 ### CallVault 能做什么？​
 
@@ -3023,18 +3047,18 @@ CallVault 在 Android 上使用手机提供的音频源录制通话。
 
 访问 CallVault · 返回全部产品
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## Capacitor Auth Manager · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/)
 
-网页、Android 和 iOS 版本，共用一个 Google 登录。
+4.x 版本从不提供第二个登录方，所以它在哪里都只做 Google 登录。
 
 本页总览
 Capacitor Auth Manager · Zaions 的其他产品
 
-网页、Android 和 iOS 版本，共用一个 Google 登录。
+4.x 版本从不提供第二个登录方，所以它在哪里都只做 Google 登录。
 
 ### Capacitor Auth Manager 能做什么？​
 
@@ -3046,18 +3070,18 @@ Capacitor Auth Manager 为网页、Android 和 iOS 提供统一的 Google 登录
 
 访问 Capacitor Auth Manager · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## ClearHire · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/)
 
-ClearHire：请以前的雇主确认那份工作，再写进简历。
+ClearHire：在你发布个人资料或简历链接之前，它从不展示你的工作经历，所以时机由你定。
 
 本页总览
 ClearHire · Zaions 的其他产品
 
-请以前的雇主确认那份工作，再写进简历。
+在你发布个人资料或简历链接之前，它从不展示你的工作经历，所以时机由你定。
 
 ### ClearHire 能做什么？​
 
@@ -3069,18 +3093,18 @@ ClearHire 用一份个人资料生成多份简历，并导出为 PDF 或 DOCX。
 
 访问 ClearHire · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Eat This · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/)
 
-Eat This：按营养需求或一天中的时间，找到适合的一餐。
+Eat This：该问医生的问题它从不替医生回答，所以它会告诉你什么时候该去问医生。
 
 本页总览
 Eat This · Zaions 的其他产品
 
-按营养需求或一天中的时间，找到适合的一餐。
+该问医生的问题它从不替医生回答，所以它会告诉你什么时候该去问医生。
 
 ### Eat This 能做什么？​
 
@@ -3092,18 +3116,18 @@ Eat This 可按营养素、感受或一天中的时间寻找食物。
 
 访问 Eat This · 返回全部产品
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## Empora · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/empora/)
 
-只开启你的商店用得上的 WooCommerce 模块。
+你没打开的模块它从不运行，所以你的 WooCommerce 店铺只带着用得上的东西。
 
 本页总览
 Empora · Zaions 的其他产品
 
-只开启你的商店用得上的 WooCommerce 模块。
+你没打开的模块它从不运行，所以你的 WooCommerce 店铺只带着用得上的东西。
 
 ### Empora 能做什么？​
 
@@ -3115,18 +3139,18 @@ Empora 将 WooCommerce 商店模块整合进一个 WordPress 插件。
 
 访问 Empora · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## HabitForge · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/)
 
-HabitForge：每次打卡，都能看见日常习惯像绳子一样逐渐成形。
+HabitForge：它从不藏起漏掉的一天，所以绳子会在你停下的地方磨损。
 
 本页总览
 HabitForge · Zaions 的其他产品
 
-每次打卡，都能看见日常习惯像绳子一样逐渐成形。
+它从不藏起漏掉的一天，所以绳子会在你停下的地方磨损。
 
 ### HabitForge 能做什么？​
 
@@ -3138,18 +3162,18 @@ HabitForge 把坚持的过程变成看得见的绳子。
 
 访问 HabitForge · 返回全部产品
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## LabFlow · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/)
 
-LabFlow：从开立检验单到审核结果，跟踪每一份诊断样本。
+LabFlow：它从不把草稿直接发布为结果，所以每个结果都先经过验证。
 
 本页总览
 LabFlow · Zaions 的其他产品
 
-从开立检验单到审核结果，跟踪每一份诊断样本。
+它从不把草稿直接发布为结果，所以每个结果都先经过验证。
 
 ### LabFlow 能做什么？​
 
@@ -3161,18 +3185,18 @@ LabFlow 管理诊断实验室从头到尾的工作。
 
 访问 LabFlow · 返回全部产品
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## LifeWell · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/)
 
-LifeWell：朋友告诉你的事，游戏夜过去很久也还记得。
+LifeWell：它从不要求你记录健康或心情，所以它可以一直是一本关于你的亲友的书。
 
 本页总览
 LifeWell · Zaions 的其他产品
 
-朋友告诉你的事，游戏夜过去很久也还记得。
+它从不要求你记录健康或心情，所以它可以一直是一本关于你的亲友的书。
 
 ### LifeWell 能做什么？​
 
@@ -3184,18 +3208,18 @@ LifeWell 把你认识的人和你过过的日子记在同一处。别人告诉�
 
 访问 LifeWell · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## linux-cleanup · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/)
 
-linux-cleanup：看完整份清单，再给 Linux 电脑腾出空间。
+linux-cleanup：扫描或演练时它从不删除，所以在任何东西被删之前你都能看到清单。
 
 本页总览
 linux-cleanup · Zaions 的其他产品
 
-看完整份清单，再给 Linux 电脑腾出空间。
+扫描或演练时它从不删除，所以在任何东西被删之前你都能看到清单。
 
 ### linux-cleanup 能做什么？​
 
@@ -3207,18 +3231,18 @@ linux-cleanup · Zaions 的其他产品
 
 访问 linux-cleanup · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## macleanup · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/)
 
-macleanup：真正清理 Mac 之前，先彩排一遍。
+macleanup：默认情况下，它从不在没问过你时从分区里删除，所以每个会删除的分区都等你点头。
 
 本页总览
 macleanup · Zaions 的其他产品
 
-真正清理 Mac 之前，先彩排一遍。
+默认情况下，它从不在没问过你时从分区里删除，所以每个会删除的分区都等你点头。
 
 ### macleanup 能做什么？​
 
@@ -3230,18 +3254,18 @@ macleanup 把 Mac 清理分成带编号的部分，从开发者缓存到旧的�
 
 访问 macleanup · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Native Update · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/)
 
-商店慢慢来，修复先送到你的 Capacitor 应用。
+它从不把你绑在它自己的服务器上，所以更新也可以按文档里的约定从你的服务器发出。
 
 本页总览
 Native Update · Zaions 的其他产品
 
-商店慢慢来，修复先送到你的 Capacitor 应用。
+它从不把你绑在它自己的服务器上，所以更新也可以按文档里的约定从你的服务器发出。
 
 ### Native Update 能做什么？​
 
@@ -3253,18 +3277,18 @@ Native Update 把网页包的更新直接推送到 Capacitor 应用，商店版�
 
 访问 Native Update · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## NetCage · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/)
 
-NetCage：游戏夜让吵闹的应用断网，手机照样在线。
+NetCage：它从不切断整部手机，所以只有你选中的应用失去 Wi-Fi 或移动数据。
 
 本页总览
 NetCage · Zaions 的其他产品
 
-游戏夜让吵闹的应用断网，手机照样在线。
+它从不切断整部手机，所以只有你选中的应用失去 Wi-Fi 或移动数据。
 
 ### NetCage 能做什么？​
 
@@ -3276,18 +3300,18 @@ NetCage 可以阻止指定 Android 应用使用 Wi-Fi 或移动网络，同时�
 
 访问 NetCage · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## PregnancyPal · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/)
 
-PregnancyPal：按周记录情况，为下次就诊留好笔记。
+PregnancyPal：它从不抢在你这一周前面，所以记录、饮食和运动按周一一到来。
 
 本页总览
 PregnancyPal · Zaions 的其他产品
 
-按周记录情况，为下次就诊留好笔记。
+它从不抢在你这一周前面，所以记录、饮食和运动按周一一到来。
 
 ### PregnancyPal 能做什么？​
 
@@ -3299,18 +3323,18 @@ PregnancyPal 逐周记录你的孕期，饮食、饮水和活动也记在旁边�
 
 访问 PregnancyPal · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## SMS App · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/)
 
-用自己的手机，把一条短信发给整份巴基斯坦号码名单。
+在你放行任务之前它从不发送，所以你可以先逐个核对号码。
 
 本页总览
 SMS App · Zaions 的其他产品
 
-用自己的手机，把一条短信发给整份巴基斯坦号码名单。
+在你放行任务之前它从不发送，所以你可以先逐个核对号码。
 
 ### SMS App 能做什么？​
 
@@ -3322,18 +3346,18 @@ SMS App 让你的手机当发送方。用联系人、CSV 文件或手动输入�
 
 访问 SMS App · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Strata Storage · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/)
 
-Strata Storage：网页和原生应用，用同一种方式保存数据。
+Strata Storage：它从不带进任何依赖，所以一个存储 API 不会给你的网页或移动构建多加东西。
 
 本页总览
 Strata Storage · Zaions 的其他产品
 
-网页和原生应用，用同一种方式保存数据。
+它从不带进任何依赖，所以一个存储 API 不会给你的网页或移动构建多加东西。
 
 ### Strata Storage 能做什么？​
 
@@ -3345,18 +3369,18 @@ Strata Storage 用同一个 API 覆盖 localStorage、IndexedDB、Cookie 和原�
 
 访问 Strata Storage · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Tilawah · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah/)
 
-Tilawah：按自己的节奏学习诵读《古兰经》，或跟老师实时学。
+Tilawah：它从不规定你什么时候学，所以录好的泰吉威德和泰夫西尔课程会等你准备好。
 
 本页总览
 Tilawah · Zaions 的其他产品
 
-按自己的节奏学习诵读《古兰经》，或跟老师实时学。
+它从不规定你什么时候学，所以录好的泰吉威德和泰夫西尔课程会等你准备好。
 
 ### Tilawah 能做什么？​
 
@@ -3368,18 +3392,18 @@ Tilawah 提供《古兰经》诵读规则（Tajweed）和经注（Tafseer，讲�
 
 访问 Tilawah · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Trizlink · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/)
 
-Trizlink：缩短一个链接，然后看着点击陆续进来。
+Trizlink：已分享的短链接它从不改变，所以之后可以换它指向的地方。
 
 本页总览
 Trizlink · Zaions 的其他产品
 
-缩短一个链接，然后看着点击陆续进来。
+已分享的短链接它从不改变，所以之后可以换它指向的地方。
 
 ### Trizlink 能做什么？​
 
@@ -3391,18 +3415,18 @@ Trizlink 生成短链接，结尾由你来定，每个链接都附带二维码�
 
 访问 Trizlink · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Video Controls Plus · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/)
 
-Video Controls Plus：按自己的节奏看视频，甚至一帧一帧看。
+Video Controls Plus：它从不止步于播放器的音量上限，所以太小的声音可以调到 400%。
 
 本页总览
 Video Controls Plus · Zaions 的其他产品
 
-按自己的节奏看视频，甚至一帧一帧看。
+它从不止步于播放器的音量上限，所以太小的声音可以调到 400%。
 
 ### Video Controls Plus 能做什么？​
 
@@ -3414,18 +3438,18 @@ Video Controls Plus 让你更细致地控制 HTML5 视频。
 
 访问 Video Controls Plus · 返回全部产品
 编辑此页
-最后于 2026年12月6日 更新
+最后于 2026年12月19日 更新
 
 ## Waylock · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/)
 
-Waylock：行车路线可以调整，但你指定的停靠点仍留在原位。
+Waylock：它从不让你自己排站点顺序，所以路线到手就是排好的（内部测试中，尚未公开安装）。
 
 本页总览
 Waylock · Zaions 的其他产品
 
-行车路线可以调整，但你指定的停靠点仍留在原位。
+它从不让你自己排站点顺序，所以路线到手就是排好的（内部测试中，尚未公开安装）。
 
 ### Waylock 能做什么？​
 
@@ -3437,18 +3461,18 @@ Waylock 是 Android 上的路线规划应用，会把各个停靠点排好顺序
 
 访问 Waylock · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## windowsweep · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/)
 
-Windows 清理开始之前，先知道它会动哪些路径。
+它从不在说出路径名之前动它，所以清理开始前你能先读清单。
 
 本页总览
 windowsweep · Zaions 的其他产品
 
-Windows 清理开始之前，先知道它会动哪些路径。
+它从不在说出路径名之前动它，所以清理开始前你能先读清单。
 
 ### windowsweep 能做什么？​
 
@@ -3460,18 +3484,18 @@ windowsweep 会在清理 Windows 之前，先把清理内容给你看。扫描�
 
 访问 windowsweep · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## ZTools · Zaions 的其他产品
 
 [https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/)
 
-小事都用同一个工具箱，从调整照片尺寸到拆分 PDF。
+它从不对文件去向保持沉默，所以用之前你就知道这个工具是否留在浏览器里运行。
 
 本页总览
 ZTools · Zaions 的其他产品
 
-小事都用同一个工具箱，从调整照片尺寸到拆分 PDF。
+它从不对文件去向保持沉默，所以用之前你就知道这个工具是否留在浏览器里运行。
 
 ### ZTools 能做什么？​
 
@@ -3483,7 +3507,7 @@ AI 帮助可用可不用，每个方案都有上限。
 
 访问 ZTools · 返回全部产品
 编辑此页
-最后于 2026年12月17日 更新
+最后于 2026年12月19日 更新
 
 ## Rent Party 文档更新
 

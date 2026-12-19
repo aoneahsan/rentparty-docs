@@ -71,28 +71,28 @@
 ## Zaionsのほかのプロダクト
 
 - [Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/): Rent Party のテーブルから、Zaions チームが作ったほかのアプリとツールを紹介します。
-- [AchatAI · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/): 電話番号なしで、ゲームの夜の間も大切な人とつながれます。
-- [CallVault · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/): 残しておきたい通話を、スマートフォンで探して聞き返せます。
-- [Capacitor Auth Manager · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/): Web、Android、iOS のどのビルドにも、Google ログインを一つだけ。
-- [ClearHire · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/): 以前の勤め先に職歴を確認してもらい、それから履歴書に載せる。
+- [AchatAI · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/): 見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
+- [CallVault · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/): バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
+- [Capacitor Auth Manager · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/): バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
+- [ClearHire · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/): プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
 - [Eat This · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/): Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
-- [Empora · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/): お店に必要な WooCommerce モジュールだけをオンに。
-- [HabitForge · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/): 習慣が続く様子を、記録を重ねるたびに太くなる縄で見られます。
+- [Empora · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/): オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
+- [HabitForge · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/): 休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
 - [LabFlow · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/): LabFlowなら、検体を依頼から確認済みの結果まで追えます。
-- [LifeWell · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/): 友達が話してくれたことを、ゲームの夜がとうに過ぎても覚えておく。
-- [linux-cleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/): 一覧をすべて読んでから、Linux マシンの空きを作る。
-- [macleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/): macleanup：本番の前に、Mac の掃除をリハーサルする。
-- [Native Update · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/native-update/): ストアがゆっくりしている間に、Capacitor アプリへ修正を届ける。
-- [NetCage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/): ゲームの夜は騒がしいアプリだけをオフラインに。スマートフォンはつながったまま。
-- [PregnancyPal · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/pregnancypal/): 次の診察に向けて、週ごとの記録をまとめておけます。
-- [SMS App · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/smsapp/): パキスタンの番号のリスト全員に、自分のスマートフォンから同じ SMS を送る。
-- [Strata Storage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/strata-storage/): Web でもネイティブアプリでも、同じ書き方でデータを保存。
-- [Tilawah · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/): クルアーンの朗誦を、自分のペースで、または先生とライブで学ぶ。
-- [Trizlink · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/): リンクを短くして、クリックが入ってくるのを見守る。
+- [LifeWell · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/): 健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられます。
+- [linux-cleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/): スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
+- [macleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/): macleanup：既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
+- [Native Update · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/native-update/): 自社サーバーだけに頼らせることはありません。だから文書化された契約に沿って、あなたのサーバーからも更新を配れます。
+- [NetCage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/): スマホ全体を切ることはありません。だから Wi-Fi やモバイルデータを失うのは選んだアプリだけです。
+- [PregnancyPal · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/pregnancypal/): あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます。
+- [SMS App · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/smsapp/): ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます。
+- [Strata Storage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/strata-storage/): 依存パッケージを持ち込むことはありません。だから 1 つのストレージ API が Web やモバイルのビルドに余計なものを足しません。
+- [Tilawah · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/): 学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
+- [Trizlink · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/): 共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
 - [Video Controls Plus · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/): Video Controls Plusなら、動画を一コマずつでも自分のペースで見られます。
-- [Waylock · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/): 選んだ立ち寄り先を固定し、残りの経路を変えられます。
-- [windowsweep · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/): Windows の掃除が触れるパスを、始まる前にすべて知っておく。
-- [ZTools · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/): 写真のリサイズから PDF の分割まで、小さな用事はこの道具箱一つで。
+- [Waylock · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/): 立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
+- [windowsweep · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/): 名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
+- [ZTools · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/): ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
 
 ## Rent Partyドキュメントの新着情報
 

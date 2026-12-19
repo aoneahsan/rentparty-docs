@@ -12,9 +12,23 @@ Rent Party は、友達や家族と楽しむ土地取引のパーティーゲー
 
 Rent Party を手に入れる：スマートフォン、タブレット、パソコンのブラウザーで遊ぶ · すべてのアプリを見る
 
+これらのページは、ゲームの夜を準備する人のためのプレイヤーガイドです。招待を送る友だち、ソファで1台のスマホを回す親、次にサイコロを振る前にルールを確かめたい人に向けて書いています。ここに書いてあるのは、ブラウザと Android アプリで今日動いているゲームそのままです。
+
 サイコロを2個振り、持ち主のいない通りに止まったら買います。同じ色の組をそろえるために交渉し、家やホテルを建てると、受け取る家賃が上がります。銀行の処理はゲームが行います。最後まで破産しなかった人の勝ちです。
 
+ここでは、すべてのルールと一つずつオンにできるハウスルール、オンラインルーム・招待・手番タイマーのしくみ、アカウントで増えること、そして何かおかしいと感じたときの対処法を読めます。
+
 遊ぶゲームをみんなで選んでいるなら、11本のゲーム比較ガイドで、各ゲームのテーブルでの違いから確認できます。
+
+### まずはここから​
+
+- ルールを覚える：最初のサイコロから最後の破産まで、一度で読めます。
+
+- ゲームの夜の形を選ぶ：オンライン、1台のスマホを囲む、CPU キャラクターと対戦する。
+
+- 最初のゲームを始める：5つのステップのあと、招待を送ります。
+
+- 用事ができたら一時停止して、数日後に止めたところから再開します。
 
 ### テーブルに着く方法は三つ​
 
@@ -50,9 +64,19 @@ Rent Party は iPhone と iPad を含むスマートフォン、タブレット�
 
 「ゲームを始める」ページにRent Party をインストールと表示されたら、選ぶとホーム画面に追加できます。ゲームを始めるときには接続が必要です。iPhone または iPad では「共有」から「ホーム画面に追加」を選んでください。
 
-### 次はどこへ？​
+### 一人でも遊べますか？​
+
+遊べます。ゲーム開始ページで CPU キャラクターを選び、ほかの席を初級・普通・上級・達人の相手で埋めてください。アカウントは不要で、手番ごとに端末へ保存されるので、一人のゲームもあなたの帰りを待ってくれます。選ぶ前にライバルの紹介をどうぞ。
+
+### よく読まれているガイド​
 
 - ゲームのルールを、次のゲームの前に読む。
+
+- ハウスルールで、オンにできるルールを一つずつ確かめる。
+
+- 都市ボードで、新しい街の通りの名前とカードを見る。ルールは同じです。
+
+- プランと料金で、Free に含まれるものと Pro・Family で増えるものを知る。
 
 - オンラインプレイで、離れた仲間と同じテーブルに戻る。
 
@@ -69,7 +93,7 @@ Rent Party は iPhone と iPad を含むスマートフォン、タブレット�
 遊びながら覚えるなら、CPU キャラクターと練習するのが早道です。
 
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## ページツアーとウォークスルー
 
@@ -2979,19 +3003,19 @@ Rent Party を作ったのは？では、このテーブルと作り手の話を
 グリッド一覧表
 ウェブアプリ
 
-#### AchatAI
-電話番号なしで、ゲームの夜の間も大切な人とつながれますAchatAI を開く （新しいタブで開きます）詳しく見る
+#### LifeWell
+健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられますLifeWell を開く （新しいタブで開きます）詳しく見る
 
 ## AchatAI · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/)
 
-電話番号なしで、ゲームの夜の間も大切な人とつながれます。
+見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
 
 このページの見出し
 AchatAI · Zaions のほかの作品
 
-電話番号なしで、ゲームの夜の間も大切な人とつながれます。
+見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
 
 ### AchatAI は何をする？​
 
@@ -3003,18 +3027,18 @@ AChat は、選んだ相手とウェブや Android でやり取りできるメ�
 
 AchatAI を開く · 作品一覧に戻る
 このページを編集
-2026年11月27日に最終更新
+2026年12月19日に最終更新
 
 ## CallVault · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/)
 
-残しておきたい通話を、スマートフォンで探して聞き返せます。
+バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
 
 このページの見出し
 CallVault · Zaions のほかの作品
 
-残しておきたい通話を、スマートフォンで探して聞き返せます。
+バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
 
 ### CallVault は何をする？​
 
@@ -3026,18 +3050,18 @@ CallVault は、端末が利用できる音声ソースを使って Android の�
 
 CallVault を開く · 作品一覧に戻る
 このページを編集
-2026年11月27日に最終更新
+2026年12月19日に最終更新
 
 ## Capacitor Auth Manager · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/)
 
-Web、Android、iOS のどのビルドにも、Google ログインを一つだけ。
+バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
 
 このページの見出し
 Capacitor Auth Manager · Zaions のほかの作品
 
-Web、Android、iOS のどのビルドにも、Google ログインを一つだけ。
+バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
 
 ### Capacitor Auth Manager は何をする？​
 
@@ -3049,18 +3073,18 @@ Firebase を依存パッケージとして必要としません。
 
 Capacitor Auth Manager を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## ClearHire · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/)
 
-以前の勤め先に職歴を確認してもらい、それから履歴書に載せる。
+プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
 
 このページの見出し
 ClearHire · Zaions のほかの作品
 
-以前の勤め先に職歴を確認してもらい、それから履歴書に載せる。
+プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
 
 ### ClearHire は何をする？​
 
@@ -3072,7 +3096,7 @@ ATS チェックから給与計算まで、50 を超えるキャリアツール�
 
 ClearHire を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Eat This · Zaions のほかの作品
 
@@ -3083,7 +3107,7 @@ Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
 このページの見出し
 Eat This · Zaions のほかの作品
 
-栄養素や一日の時間帯から、食事を選べます。
+医師に聞くべき質問に答えることはありません。だから医師に相談すべきときを教えてくれます。
 
 ### Eat This は何をする？​
 
@@ -3095,18 +3119,18 @@ Eat This では、栄養素、気分、時間帯から食べ物を探せます�
 
 Eat This を開く · 作品一覧に戻る
 このページを編集
-2026年11月27日に最終更新
+2026年12月19日に最終更新
 
 ## Empora · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/)
 
-お店に必要な WooCommerce モジュールだけをオンに。
+オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
 
 このページの見出し
 Empora · Zaions のほかの作品
 
-お店に必要な WooCommerce モジュールだけをオンに。
+オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
 
 ### Empora は何をする？​
 
@@ -3118,18 +3142,18 @@ Empora は WooCommerce の店舗向けモジュールを一つの WordPress プ�
 
 Empora を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## HabitForge · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/)
 
-習慣が続く様子を、記録を重ねるたびに太くなる縄で見られます。
+休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
 
 このページの見出し
 HabitForge · Zaions のほかの作品
 
-習慣が続く様子を、記録を重ねるたびに太くなる縄で見られます。
+休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
 
 ### HabitForge は何をする？​
 
@@ -3141,7 +3165,7 @@ HabitForge · Zaions のほかの作品
 
 HabitForge を開く · 作品一覧に戻る
 このページを編集
-2026年11月27日に最終更新
+2026年12月19日に最終更新
 
 ## LabFlow · Zaions のほかの作品
 
@@ -3152,7 +3176,7 @@ LabFlowなら、検体を依頼から確認済みの結果まで追えます。
 このページの見出し
 LabFlow · Zaions のほかの作品
 
-検体を、依頼から確認済みの結果まで追えます。
+下書きのまま結果を確定することはありません。だからどの結果も先に検証を通ります。
 
 ### LabFlow は何をする？​
 
@@ -3164,18 +3188,18 @@ LabFlow · Zaions のほかの作品
 
 LabFlow を開く · 作品一覧に戻る
 このページを編集
-2026年11月27日に最終更新
+2026年12月19日に最終更新
 
 ## LifeWell · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/)
 
-友達が話してくれたことを、ゲームの夜がとうに過ぎても覚えておく。
+健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられます。
 
 このページの見出し
 LifeWell · Zaions のほかの作品
 
-友達が話してくれたことを、ゲームの夜がとうに過ぎても覚えておく。
+健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられます。
 
 ### LifeWell は何をする？​
 
@@ -3187,18 +3211,18 @@ LifeWell は、知っている人たちと過ごした日々を一つにまと�
 
 LifeWell を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## linux-cleanup · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/)
 
-一覧をすべて読んでから、Linux マシンの空きを作る。
+スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
 
 このページの見出し
 linux-cleanup · Zaions のほかの作品
 
-一覧をすべて読んでから、Linux マシンの空きを作る。
+スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
 
 ### linux-cleanup は何をする？​
 
@@ -3210,18 +3234,18 @@ linux-cleanup · Zaions のほかの作品
 
 linux-cleanup を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## macleanup · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/)
 
-macleanup：本番の前に、Mac の掃除をリハーサルする。
+macleanup：既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
 
 このページの見出し
 macleanup · Zaions のほかの作品
 
-本番の前に、Mac の掃除をリハーサルする。
+既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
 
 ### macleanup は何をする？​
 
@@ -3233,18 +3257,18 @@ macleanup は Mac の掃除を、開発用キャッシュから古いビルド�
 
 macleanup を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Native Update · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/native-update/)
 
-ストアがゆっくりしている間に、Capacitor アプリへ修正を届ける。
+自社サーバーだけに頼らせることはありません。だから文書化された契約に沿って、あなたのサーバーからも更新を配れます。
 
 このページの見出し
 Native Update · Zaions のほかの作品
 
-ストアがゆっくりしている間に、Capacitor アプリへ修正を届ける。
+自社サーバーだけに頼らせることはありません。だから文書化された契約に沿って、あなたのサーバーからも更新を配れます。
 
 ### Native Update は何をする？​
 
@@ -3256,18 +3280,18 @@ Native Update は、Capacitor アプリに Web バンドルの更新を直接届
 
 Native Update を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## NetCage · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/)
 
-ゲームの夜は騒がしいアプリだけをオフラインに。スマートフォンはつながったまま。
+スマホ全体を切ることはありません。だから Wi-Fi やモバイルデータを失うのは選んだアプリだけです。
 
 このページの見出し
 NetCage · Zaions のほかの作品
 
-ゲームの夜は騒がしいアプリだけをオフラインに。スマートフォンはつながったまま。
+スマホ全体を切ることはありません。だから Wi-Fi やモバイルデータを失うのは選んだアプリだけです。
 
 ### NetCage は何をする？​
 
@@ -3279,18 +3303,18 @@ Wi-Fi、モバイルデータ通信、その両方を対象にできます。
 
 NetCage を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## PregnancyPal · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/pregnancypal/)
 
-次の診察に向けて、週ごとの記録をまとめておけます。
+あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます。
 
 このページの見出し
 PregnancyPal · Zaions のほかの作品
 
-次の診察に向けて、週ごとの記録をまとめておけます。
+あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます。
 
 ### PregnancyPal は何をする？​
 
@@ -3302,18 +3326,18 @@ PregnancyPal は妊娠を週ごとに記録し、食事、水分、運動も並�
 
 PregnancyPal を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## SMS App · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/smsapp/)
 
-パキスタンの番号のリスト全員に、自分のスマートフォンから同じ SMS を送る。
+ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます。
 
 このページの見出し
 SMS App · Zaions のほかの作品
 
-パキスタンの番号のリスト全員に、自分のスマートフォンから同じ SMS を送る。
+ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます。
 
 ### SMS App は何をする？​
 
@@ -3325,18 +3349,18 @@ SMS App は、自分のスマートフォンを送信元にします。連絡先
 
 SMS App を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Strata Storage · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/strata-storage/)
 
-Web でもネイティブアプリでも、同じ書き方でデータを保存。
+依存パッケージを持ち込むことはありません。だから 1 つのストレージ API が Web やモバイルのビルドに余計なものを足しません。
 
 このページの見出し
 Strata Storage · Zaions のほかの作品
 
-Web でもネイティブアプリでも、同じ書き方でデータを保存。
+依存パッケージを持ち込むことはありません。だから 1 つのストレージ API が Web やモバイルのビルドに余計なものを足しません。
 
 ### Strata Storage は何をする？​
 
@@ -3348,18 +3372,18 @@ Strata Storage は、localStorage、IndexedDB、Cookie、ネイティブスト�
 
 Strata Storage を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Tilawah · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/)
 
-クルアーンの朗誦を、自分のペースで、または先生とライブで学ぶ。
+学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
 
 このページの見出し
 Tilawah · Zaions のほかの作品
 
-クルアーンの朗誦を、自分のペースで、または先生とライブで学ぶ。
+学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
 
 ### Tilawah は何をする？​
 
@@ -3371,18 +3395,18 @@ Tilawah では、朗誦の規則であるタジュウィードと、章句の意
 
 Tilawah を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Trizlink · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/)
 
-リンクを短くして、クリックが入ってくるのを見守る。
+共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
 
 このページの見出し
 Trizlink · Zaions のほかの作品
 
-リンクを短くして、クリックが入ってくるのを見守る。
+共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
 
 ### Trizlink は何をする？​
 
@@ -3394,7 +3418,7 @@ Trizlink は、末尾の文字列を自分で決められる短いリンクを�
 
 Trizlink を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Video Controls Plus · Zaions のほかの作品
 
@@ -3405,7 +3429,7 @@ Video Controls Plusなら、動画を一コマずつでも自分のペースで�
 このページの見出し
 Video Controls Plus · Zaions のほかの作品
 
-動画を一コマずつでも、自分のペースで見られます。
+プレーヤーの音量の上限で止まることはありません。だから小さな音も 400% まで上げられます。
 
 ### Video Controls Plus は何をする？​
 
@@ -3417,18 +3441,18 @@ HTML5 動画の再生を細かく操作できます。
 
 Video Controls Plus を開く · 作品一覧に戻る
 このページを編集
-2026年11月27日に最終更新
+2026年12月19日に最終更新
 
 ## Waylock · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/)
 
-選んだ立ち寄り先を固定し、残りの経路を変えられます。
+立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
 
 このページの見出し
 Waylock · Zaions のほかの作品
 
-選んだ立ち寄り先を固定し、残りの経路を変えられます。
+立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
 
 ### Waylock は何をする？​
 
@@ -3440,18 +3464,18 @@ Waylock は Android の経路計画アプリで、立ち寄り先を順番に並
 
 Waylock を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## windowsweep · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/)
 
-Windows の掃除が触れるパスを、始まる前にすべて知っておく。
+名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
 
 このページの見出し
 windowsweep · Zaions のほかの作品
 
-Windows の掃除が触れるパスを、始まる前にすべて知っておく。
+名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
 
 ### windowsweep は何をする？​
 
@@ -3463,18 +3487,18 @@ windowsweep は、Windows の掃除を始める前に、その中身を見せま
 
 windowsweep を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## ZTools · Zaions のほかの作品
 
 [https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/)
 
-写真のリサイズから PDF の分割まで、小さな用事はこの道具箱一つで。
+ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
 
 このページの見出し
 ZTools · Zaions のほかの作品
 
-写真のリサイズから PDF の分割まで、小さな用事はこの道具箱一つで。
+ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
 
 ### ZTools は何をする？​
 
@@ -3486,7 +3510,7 @@ AI の手助けは任意で、どのプランにも上限があります。
 
 ZTools を開く · 作品一覧に戻る
 このページを編集
-2026年12月17日に最終更新
+2026年12月19日に最終更新
 
 ## Rent Partyドキュメントの新着情報
 
