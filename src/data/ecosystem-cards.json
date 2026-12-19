@@ -1,178 +1,178 @@
 [
-  {
-    "id": "achat",
-    "name": "AchatAI",
-    "category": "web-app",
-    "liveUrl": "https://achat.aoneahsan.com",
-    "angle": "Keep the people you choose close between game nights, without a phone number",
-    "logo": "/ecosystem/achat.svg"
-  },
-  {
-    "id": "callvault",
-    "name": "CallVault",
-    "category": "mobile-app",
-    "liveUrl": "https://callvault.aoneahsan.com",
-    "angle": "A call you want to keep is yours to find and replay on your phone",
-    "logo": "/ecosystem/callvault.svg"
-  },
-  {
-    "id": "capacitor-auth-manager",
-    "name": "Capacitor Auth Manager",
-    "category": "package",
-    "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
-    "angle": "One Google sign-in for your web, Android and iOS builds",
-    "logo": "/ecosystem/capacitor-auth-manager.svg"
-  },
-  {
-    "id": "clearhire",
-    "name": "ClearHire",
-    "category": "web-app",
-    "liveUrl": "https://clearhire.aoneahsan.com",
-    "angle": "Have a past employer confirm the job, then put it on your resume",
-    "logo": "/ecosystem/clearhire.svg"
-  },
-  {
-    "id": "eatthis",
-    "name": "Eat This",
-    "category": "mobile-app",
-    "liveUrl": "https://eatthis.aoneahsan.com/",
-    "angle": "Pick a meal by what it gives you, or by the time of day",
-    "logo": "/ecosystem/eatthis.svg"
-  },
-  {
-    "id": "empora",
-    "name": "Empora",
-    "category": "wordpress-plugin-saas",
-    "liveUrl": "https://empora.aoneahsan.com",
-    "angle": "Switch on only the WooCommerce modules your shop needs",
-    "logo": "/ecosystem/empora.svg"
-  },
-  {
-    "id": "habitforge",
-    "name": "HabitForge",
-    "category": "web-app",
-    "liveUrl": "https://habitforge.aoneahsan.com",
-    "angle": "Watch a routine take shape as a rope, check-in by check-in",
-    "logo": "/ecosystem/habitforge.svg"
-  },
-  {
-    "id": "labflow",
-    "name": "LabFlow",
-    "category": "web-app",
-    "liveUrl": "https://labflow.aoneahsan.com",
-    "angle": "Follow a diagnostic sample from order to validated result",
-    "logo": "/ecosystem/labflow.svg"
-  },
-  {
-    "id": "lifewell",
-    "name": "LifeWell",
-    "category": "web-app",
-    "liveUrl": "https://lifewell.aoneahsan.com",
-    "angle": "Remember what your friends told you, long after game night",
-    "logo": "/ecosystem/lifewell.svg"
-  },
-  {
-    "id": "linux-cleanup",
-    "name": "linux-cleanup",
-    "category": "desktop-app-cli",
-    "liveUrl": "https://linux-cleanup.aoneahsan.com/",
-    "angle": "Make room on your Linux machine once you’ve read the whole list",
-    "logo": "/ecosystem/linux-cleanup.svg"
-  },
-  {
-    "id": "macleanup",
-    "name": "macleanup",
-    "category": "desktop-app-cli",
-    "liveUrl": "https://github.com/aoneahsan/macleanup",
-    "angle": "Rehearse a Mac cleanup before you do it for real",
-    "logo": "/ecosystem/macleanup.svg"
-  },
-  {
-    "id": "native-update",
-    "name": "Native Update",
-    "category": "saas-package",
-    "liveUrl": "https://nativeupdate.aoneahsan.com",
-    "angle": "Send a fix to your Capacitor app while the store takes its time",
-    "logo": "/ecosystem/native-update.svg"
-  },
-  {
-    "id": "netcage",
-    "name": "NetCage",
-    "category": "mobile-app",
-    "liveUrl": "https://netcage.aoneahsan.com",
-    "angle": "Take a noisy app offline for game night and keep your phone online",
-    "logo": "/ecosystem/netcage.svg"
-  },
-  {
-    "id": "pregnancypal",
-    "name": "PregnancyPal",
-    "category": "web-app",
-    "liveUrl": "https://pregnancypal.aoneahsan.com",
-    "angle": "Keep week-by-week notes together for the next appointment",
-    "logo": "/ecosystem/pregnancypal.svg"
-  },
-  {
-    "id": "smsapp",
-    "name": "SMS App",
-    "category": "mobile-app",
-    "liveUrl": "https://smsapp.aoneahsan.com",
-    "angle": "Send one text to a whole list of Pakistani numbers, from your own phone",
-    "logo": "/ecosystem/smsapp.svg"
-  },
-  {
-    "id": "strata-storage",
-    "name": "Strata Storage",
-    "category": "package",
-    "liveUrl": "https://www.npmjs.com/package/strata-storage",
-    "angle": "Save data one way, on the web and in native apps",
-    "logo": "/ecosystem/strata-storage.svg"
-  },
-  {
-    "id": "tilawah",
-    "name": "Tilawah",
-    "category": "web-app",
-    "liveUrl": "https://tilawah.aoneahsan.com",
-    "angle": "Learn Quran recitation at your own pace, or live with a teacher",
-    "logo": "/ecosystem/tilawah.svg"
-  },
-  {
-    "id": "trizlink",
-    "name": "Trizlink",
-    "category": "web-app",
-    "liveUrl": "https://trizlink.com",
-    "angle": "Shorten a link, then watch the clicks come in",
-    "logo": "/ecosystem/trizlink.svg"
-  },
-  {
-    "id": "video-controls-plus",
-    "name": "Video Controls Plus",
-    "category": "browser-extension",
-    "liveUrl": "https://vcpeai.aoneahsan.com",
-    "angle": "Take a video at your own pace, even one frame at a time",
-    "logo": "/ecosystem/video-controls-plus.svg"
-  },
-  {
-    "id": "waylock",
-    "name": "Waylock",
-    "category": "mobile-app",
-    "liveUrl": "https://waylock.aoneahsan.com",
-    "angle": "Keep chosen stops in place while the rest of a driving route changes",
-    "logo": "/ecosystem/waylock.svg"
-  },
-  {
-    "id": "windowsweep",
-    "name": "windowsweep",
-    "category": "desktop-app-cli",
-    "liveUrl": "https://windowsweep.aoneahsan.com",
-    "angle": "Know every path a Windows cleanup will touch before it starts",
-    "logo": "/ecosystem/windowsweep.svg"
-  },
-  {
-    "id": "ztools",
-    "name": "ZTools",
-    "category": "web-app",
-    "liveUrl": "https://ztools.zaions.com",
-    "angle": "One toolbox for the small jobs, from resizing a photo to splitting a PDF",
-    "logo": "/ecosystem/ztools.svg"
-  }
+    {
+        "id": "lifewell",
+        "name": "LifeWell",
+        "category": "web-app",
+        "liveUrl": "https://lifewell.aoneahsan.com",
+        "angle": "It never makes you track health or moods, so it can stay a book about your people",
+        "logo": "/ecosystem/lifewell.svg"
+    },
+    {
+        "id": "native-update",
+        "name": "Native Update",
+        "category": "saas-package",
+        "liveUrl": "https://nativeupdate.aoneahsan.com",
+        "angle": "It never ties you to its own servers, so updates can come from yours under the documented contract",
+        "logo": "/ecosystem/native-update.svg"
+    },
+    {
+        "id": "labflow",
+        "name": "LabFlow",
+        "category": "web-app",
+        "liveUrl": "https://labflow.aoneahsan.com",
+        "angle": "It never releases a result straight from draft, so each one goes through validation first",
+        "logo": "/ecosystem/labflow.svg"
+    },
+    {
+        "id": "video-controls-plus",
+        "name": "Video Controls Plus",
+        "category": "browser-extension",
+        "liveUrl": "https://vcpeai.aoneahsan.com",
+        "angle": "It never stops at the player’s volume ceiling, so quiet audio can go up to 400%",
+        "logo": "/ecosystem/video-controls-plus.svg"
+    },
+    {
+        "id": "ztools",
+        "name": "ZTools",
+        "category": "web-app",
+        "liveUrl": "https://ztools.zaions.com",
+        "angle": "It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it",
+        "logo": "/ecosystem/ztools.svg"
+    },
+    {
+        "id": "windowsweep",
+        "name": "windowsweep",
+        "category": "desktop-app-cli",
+        "liveUrl": "https://windowsweep.aoneahsan.com",
+        "angle": "It never touches a path before naming it, so you read the list before the cleanup runs",
+        "logo": "/ecosystem/windowsweep.svg"
+    },
+    {
+        "id": "achat",
+        "name": "AchatAI",
+        "category": "web-app",
+        "liveUrl": "https://achat.aoneahsan.com",
+        "angle": "It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android",
+        "logo": "/ecosystem/achat.svg"
+    },
+    {
+        "id": "clearhire",
+        "name": "ClearHire",
+        "category": "web-app",
+        "liveUrl": "https://clearhire.aoneahsan.com",
+        "angle": "It never shows your work history until you publish a profile or a resume link, so the timing is yours",
+        "logo": "/ecosystem/clearhire.svg"
+    },
+    {
+        "id": "netcage",
+        "name": "NetCage",
+        "category": "mobile-app",
+        "liveUrl": "https://netcage.aoneahsan.com",
+        "angle": "It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data",
+        "logo": "/ecosystem/netcage.svg"
+    },
+    {
+        "id": "habitforge",
+        "name": "HabitForge",
+        "category": "web-app",
+        "liveUrl": "https://habitforge.aoneahsan.com",
+        "angle": "It never hides a missed day, so the rope frays where you stopped",
+        "logo": "/ecosystem/habitforge.svg"
+    },
+    {
+        "id": "empora",
+        "name": "Empora",
+        "category": "wordpress-plugin-saas",
+        "liveUrl": "https://empora.aoneahsan.com",
+        "angle": "It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses",
+        "logo": "/ecosystem/empora.svg"
+    },
+    {
+        "id": "trizlink",
+        "name": "Trizlink",
+        "category": "web-app",
+        "liveUrl": "https://trizlink.com",
+        "angle": "It never changes a short link you have shared, so you can move where it points later",
+        "logo": "/ecosystem/trizlink.svg"
+    },
+    {
+        "id": "callvault",
+        "name": "CallVault",
+        "category": "mobile-app",
+        "liveUrl": "https://callvault.aoneahsan.com",
+        "angle": "It never sends a recording off your phone unless you turn on backup, so your calls stay with you",
+        "logo": "/ecosystem/callvault.svg"
+    },
+    {
+        "id": "pregnancypal",
+        "name": "PregnancyPal",
+        "category": "web-app",
+        "liveUrl": "https://pregnancypal.aoneahsan.com",
+        "angle": "It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time",
+        "logo": "/ecosystem/pregnancypal.svg"
+    },
+    {
+        "id": "tilawah",
+        "name": "Tilawah",
+        "category": "web-app",
+        "liveUrl": "https://tilawah.aoneahsan.com",
+        "angle": "It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready",
+        "logo": "/ecosystem/tilawah.svg"
+    },
+    {
+        "id": "macleanup",
+        "name": "macleanup",
+        "category": "desktop-app-cli",
+        "liveUrl": "https://github.com/aoneahsan/macleanup",
+        "angle": "By default it never deletes from a section without asking first, so each deleting section waits for your yes",
+        "logo": "/ecosystem/macleanup.svg"
+    },
+    {
+        "id": "linux-cleanup",
+        "name": "linux-cleanup",
+        "category": "desktop-app-cli",
+        "liveUrl": "https://linux-cleanup.aoneahsan.com/",
+        "angle": "It never deletes during a scan or a dry run, so you see the list before anything goes",
+        "logo": "/ecosystem/linux-cleanup.svg"
+    },
+    {
+        "id": "waylock",
+        "name": "Waylock",
+        "category": "mobile-app",
+        "liveUrl": "https://waylock.aoneahsan.com",
+        "angle": "It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet)",
+        "logo": "/ecosystem/waylock.svg"
+    },
+    {
+        "id": "capacitor-auth-manager",
+        "name": "Capacitor Auth Manager",
+        "category": "package",
+        "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
+        "angle": "It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere",
+        "logo": "/ecosystem/capacitor-auth-manager.svg"
+    },
+    {
+        "id": "eatthis",
+        "name": "Eat This",
+        "category": "mobile-app",
+        "liveUrl": "https://eatthis.aoneahsan.com/",
+        "angle": "It never answers a question that belongs with a doctor, so it tells you when to ask one",
+        "logo": "/ecosystem/eatthis.svg"
+    },
+    {
+        "id": "smsapp",
+        "name": "SMS App",
+        "category": "mobile-app",
+        "liveUrl": "https://smsapp.aoneahsan.com",
+        "angle": "It never sends before you release the job, so you can check every number first",
+        "logo": "/ecosystem/smsapp.svg"
+    },
+    {
+        "id": "strata-storage",
+        "name": "Strata Storage",
+        "category": "package",
+        "liveUrl": "https://www.npmjs.com/package/strata-storage",
+        "angle": "It never brings a dependency along, so one storage API adds nothing else to your web or mobile build",
+        "logo": "/ecosystem/strata-storage.svg"
+    }
 ]

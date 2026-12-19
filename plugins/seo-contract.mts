@@ -29,11 +29,13 @@
  * - A docs page's `last_update.date` is never older than the last change to its words: a commit after that day, or
  *   words changed and not yet committed while the date isn't today (the page and its sitemap `lastmod` print that
  *   day). Front matter alone is not the words (ISSUE-108).
+ * - `onBrokenLinks: 'throw'`, and each language's docs home meets the docs-home standard (projects-finalization-record#2,
+ *   `plugins/seo-contract-pages.mts`).
  */
-import {execFileSync} from 'node:child_process';
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {homeProblems, portfolioProblems, privatePathProblems, staleDates} from './seo-contract-pages.mts';
 import {type Redirect, seoRedirects} from './seo-redirects.mts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
@@ -340,67 +342,6 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
  */
 const servedFile = (outDir: string, route: string): string => path.join(outDir, route.replace(/^\/|\/$/g, ''), 'index.html');
 
-/** A page's words: the file without its front matter. */
-const bodyOf = (text: string): string => text.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '');
-
-/** The day a page says its words last changed, from `last_update.date` in its front matter. */
-const datedDay = (text: string): string | null =>
-  /^---\r?\n[\s\S]*?^last_update:\s*\r?\n\s+date:\s*(\d{4}-\d{2}-\d{2})/m.exec(text)?.[1] ?? null;
-
-/**
- * Pages whose words changed after the day their `last_update.date` names (ISSUE-108). History is read once, and a body
- * is compared only where a newer commit or an uncommitted change touched the file.
- *
- * @param siteDir - the site root (a git working tree)
- * @param today - the local day, `YYYY-MM-DD`
- * @returns the problems found
- */
-export function staleDates(siteDir: string, today: string): string[] {
-  const git = (...args: string[]): string => execFileSync('git', args, {cwd: siteDir, encoding: 'utf8', maxBuffer: 64 << 20});
-  const pages = git('ls-files', '--', 'docs/**/*.md', 'docs/**/*.mdx', 'i18n/**/*.md', 'i18n/**/*.mdx').split('\n').filter(Boolean);
-  const dated = new Map<string, string>();
-  for (const file of pages) {
-    const day = datedDay(readFileSync(path.join(siteDir, file), 'utf8'));
-    if (day !== null) dated.set(file, day);
-  }
-  if (dated.size === 0) return [];
-  const oldest = [...dated.values()].sort()[0];
-  const problems: string[] = [];
-  // every commit since the oldest dated day, newest first, with the files it touched
-  const log = git('log', `--since=${oldest}T00:00:00`, '--format=@%H %cs', '--name-only', '--', 'docs', 'i18n');
-  const seen = new Set<string>();
-  let commit = '';
-  let day = '';
-  for (const line of log.split('\n')) {
-    if (line.startsWith('@')) {
-      [commit, day] = line.slice(1).split(' ');
-      continue;
-    }
-    const file = line.trim();
-    const says = dated.get(file);
-    if (says === undefined || seen.has(file) || day <= says) continue;
-    // a page the commit created carries the day it was written; only an edit can leave the date behind its words
-    let before: string;
-    try {
-      before = execFileSync('git', ['show', `${commit}^:${file}`], {cwd: siteDir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}).replace(/\r\n/g, '\n');
-    } catch {
-      continue;
-    }
-    const after = git('show', `${commit}:${file}`).replace(/\r\n/g, '\n');
-    if (bodyOf(before) === bodyOf(after)) continue;
-    seen.add(file);
-    problems.push(`${file}: its words changed on ${day} (${commit.slice(0, 8)}), but last_update says ${says}`);
-  }
-  for (const file of git('diff', '--name-only', 'HEAD', '--', 'docs', 'i18n').split('\n').filter(Boolean)) {
-    const says = dated.get(file);
-    if (says === undefined || says >= today || seen.has(file)) continue;
-    const now = readFileSync(path.join(siteDir, file), 'utf8').replace(/\r\n/g, '\n');
-    const head = git('show', `HEAD:${file}`).replace(/\r\n/g, '\n');
-    if (bodyOf(now) !== bodyOf(head)) problems.push(`${file}: its words changed and are not committed yet, but last_update says ${says}`);
-  }
-  return problems;
-}
-
 /**
  * Checks one locale's output folder.
  *
@@ -503,6 +444,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const siteUrl = /const SITE_URL\s*=[^\n]*?'(https?:\/\/[^']+)'/.exec(config)?.[1] ?? '';
   const problems: string[] = [];
   if (!/^\s*trailingSlash: true,/m.test(config)) problems.push('trailingSlash must be true: GitHub Pages 404s the slashed form otherwise');
+  if (!/^\s*onBrokenLinks: 'throw',/m.test(config)) problems.push("onBrokenLinks must be 'throw': a broken link fails the build, never a reader");
   const buildDir = path.join(siteDir, 'build');
   const i18nDir = path.join(siteDir, 'i18n');
   const locales = existsSync(i18nDir) ? readdirSync(i18nDir).filter((locale) => locale !== 'en') : [];
@@ -510,12 +452,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const redirects = seoRedirects(siteDir);
   const skip = new Set(locales);
   problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip}));
+  problems.push(...homeProblems(readFileSync(path.join(buildDir, 'index.html'), 'utf8'), '/'));
   for (const locale of builtLocales) {
     problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, redirects, skip: new Set()}));
+    problems.push(...homeProblems(readFileSync(path.join(buildDir, locale, 'index.html'), 'utf8'), `/${locale}/`));
   }
   const now = new Date();
   const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   problems.push(...staleDates(siteDir, today));
+  problems.push(...privatePathProblems(buildDir));
+  problems.push(...portfolioProblems(buildDir));
   if (problems.length > 0) {
     process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${problems.slice(0, 60).join('\n')}\n`);
     process.exit(1);

@@ -350,6 +350,8 @@ const config: Config = {
           items: [
             { label: 'More from Zaions', to: '/ecosystem' },
             { label: 'About the developer', to: '/about-developer' },
+            // Rent Party's page on the owner's portfolio (rentparty#1: product ⇄ docs ⇄ portfolio), followed (link-policy.ts)
+            { label: 'Rent Party in Ahsan Mahmood’s portfolio', href: 'https://aoneahsan.com/projects/com.aoneahsan.rentparty' },
             { label: 'What’s new', to: BLOG_PATH },
             { label: 'Feed', to: '/feed' },
             { label: 'Sitemap', to: '/sitemap' },

@@ -104,91 +104,91 @@
     "description": "Which product leads the band; {current} and {total} are numbers"
   },
   "rentparty.ecosystem.products.achat": {
-    "message": "Оставайтесь на связи с близкими людьми между игровыми вечерами без номера телефона",
+    "message": "Он никогда не считает незнакомца контактом: AchatAI — для людей, которых вы выбираете сами, в вебе и на Android",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.callvault": {
-    "message": "Нужный звонок можно найти и прослушать снова прямо на телефоне",
+    "message": "Запись никогда не покидает телефон, если вы не включили резервное копирование: ваши звонки остаются у вас",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "Один вход через Google для веб-, Android- и iOS-версий",
+    "message": "В версии 4.x никогда нет второго провайдера: Google — единственный вход, который он делает, везде",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "Пусть прежний работодатель подтвердит должность, а вы добавьте её в резюме",
+    "message": "Ваша трудовая история никогда не видна, пока вы не опубликуете профиль или ссылку на резюме: момент выбираете вы",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
-    "message": "Выбирайте еду по тому, что она даёт организму, или по времени дня",
+    "message": "Он никогда не отвечает на вопрос, который относится к врачу: он подсказывает, когда к врачу обратиться",
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "Включайте только те модули WooCommerce, которые нужны вашему магазину",
+    "message": "Он никогда не запускает модуль, который вы не включили: ваш магазин WooCommerce несёт только то, чем пользуется",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
-    "message": "Наблюдайте, как привычка становится крепче с каждой отметкой, словно верёвка",
+    "message": "Он никогда не прячет пропущенный день: канат истрёпывается там, где вы остановились",
     "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.labflow": {
-    "message": "Проследите путь диагностического образца от заказа до проверенного результата",
+    "message": "Он никогда не выпускает результат прямо из черновика: каждый сначала проходит проверку",
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "Помните, что рассказали друзья, и спустя много дней после игрового вечера",
+    "message": "Он никогда не заставляет следить за здоровьем или настроением: он может остаться книгой о ваших людях",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "Освободите место на Linux-машине, когда прочитаете весь список",
+    "message": "Он никогда не удаляет при сканировании или пробном прогоне: вы видите список до того, как что-то исчезнет",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "Отрепетируйте уборку на Mac, прежде чем делать её по-настоящему",
+    "message": "По умолчанию он никогда не удаляет в разделе, не спросив: каждый удаляющий раздел ждёт вашего «да»",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "Отправьте исправление в приложение на Capacitor, пока магазин не торопится",
+    "message": "Он никогда не привязывает вас к своим серверам: обновления могут приходить с ваших по описанному контракту",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "Отключите шумному приложению сеть на игровой вечер, а телефон оставьте онлайн",
+    "message": "Он никогда не отключает весь телефон: Wi-Fi или мобильные данные теряет только выбранное приложение",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
-    "message": "Храните заметки по неделям вместе перед следующим приёмом у врача",
+    "message": "Он никогда не забегает вперёд вашей недели: наблюдение, питание и упражнения приходят по одной неделе",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "Отправьте одно SMS целому списку пакистанских номеров, со своего телефона",
+    "message": "Он никогда не отправляет до того, как вы запустите задание: можно сначала проверить каждый номер",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "Сохраняйте данные одним способом, в вебе и в нативных приложениях",
+    "message": "Он никогда не тянет зависимостей: один API хранилища ничего больше не добавляет в веб- или мобильную сборку",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "Учитесь читать Коран в своём темпе или вживую с учителем",
+    "message": "Здесь никогда не назначают, когда вам учиться: записанные уроки таджвида и тафсира ждут, пока вы будете готовы",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "Сократите ссылку и смотрите, как идут переходы",
+    "message": "Он никогда не меняет короткую ссылку, которой вы уже поделились: куда она ведёт, можно поменять позже",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
-    "message": "Смотрите видео в удобном темпе, даже покадрово",
+    "message": "Он никогда не упирается в потолок громкости плеера: тихий звук можно поднять до 400 %",
     "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.waylock": {
-    "message": "Сохраняйте выбранные остановки, меняя остальную часть автомобильного маршрута",
+    "message": "Он никогда не просит расставлять остановки самому: маршрут приходит упорядоченным (на внутреннем тестировании, публичной установки пока нет)",
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Узнайте каждый путь, который затронет уборка Windows, ещё до её начала",
+    "message": "Он никогда не трогает путь, не назвав его: вы читаете список до начала очистки",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "Один набор инструментов для мелких дел: от размера фото до разделения PDF",
+    "message": "Он никогда не молчит о том, куда уходит ваш файл: вы знаете, остаётся ли инструмент в браузере, ещё до работы с ним",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

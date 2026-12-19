@@ -137,6 +137,12 @@ export default function EcosystemDirectory(): ReactNode {
   );
 }
 
+/**
+ * The cards each page file carries in the band, every one a name, a line and two followed links a reader without scripts
+ * gets as they are (projects-finalization-record#2 (B) asks for 8 to 12); three sit in view and the rest scroll in the row.
+ */
+const SERVED_CARDS = 10;
+
 /** One carousel before the Docusaurus footer, on every public docs page. */
 export function EcosystemShowcase(): ReactNode {
   const [first, setFirst] = useState(0);
@@ -163,7 +169,7 @@ export function EcosystemShowcase(): ReactNode {
     const timer = window.setTimeout(() => setFirst((current) => (current + 1) % cards.length), 10_000);
     return () => window.clearTimeout(timer);
   }, [engaged, first, hidden, paused, reduced]);
-  const visible = Array.from({ length: Math.min(3, cards.length) }, (_, offset) => cards[(first + offset) % cards.length]).filter((product): product is Product => product !== undefined);
+  const visible = Array.from({ length: Math.min(SERVED_CARDS, cards.length) }, (_, offset) => cards[(first + offset) % cards.length]).filter((product): product is Product => product !== undefined);
   const onBlur = (event: FocusEvent<HTMLElement>) => {
     if (!event.currentTarget.contains(event.relatedTarget)) setEngaged(false);
   };

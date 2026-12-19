@@ -5,15 +5,28 @@ sidebar_label: Primeros pasos
 sidebar_position: 1
 description: Qué es Rent Party, las tres formas de jugar y cómo empezar tu primera partida, con cuenta o sin ella.
 topics: [basics]
+last_update:
+  date: 2026-12-19
 ---
 
 Rent Party es un juego de mesa de compraventa de propiedades para amigos y familias. Juega en línea, pasa un celular alrededor de la mesa o enfréntate a personajes CPU sin crear una cuenta. Cualquier partida puede pausarse y retomarse días después.
 
 **Obtén Rent Party:** [juega en tu navegador](https://rentparty.aoneahsan.com/play) desde un celular, una tableta o una computadora · [todas las aplicaciones](/apps)
 
+Estas páginas son la guía de quien juega, escrita para quien organiza la noche de juego: la amiga que manda la invitación, el padre que pasa un solo teléfono por el sofá, el jugador que quiere revisar una regla antes de la siguiente tirada. Todo lo que hay aquí describe el juego tal como funciona hoy, en el navegador y en la app de Android.
+
 Lanza dos dados, compra las calles libres donde caigas, intercambia para completar grupos de color y construye casas y hoteles para subir el alquiler. El juego lleva el banco. Gana quien quede en pie cuando las demás personas se hayan quedado sin fondos.
 
+Aquí puedes leer las reglas completas y las reglas de la casa que se activan una a una, ver cómo funcionan las salas en línea, las invitaciones y los temporizadores de turno, saber qué añade una cuenta y encontrar qué hacer cuando algo no parece estar bien.
+
 Si tu grupo está eligiendo juego, las [once guías comparativas](./compare/index.mdx) explican qué cambia en cada mesa.
+
+## Empieza aquí {#start-here}
+
+1. [Aprende las reglas](./how-to-play/rules.md) de una sentada, de la primera tirada a la última bancarrota.
+2. [Elige tu tipo de noche de juego](#ways-to-play): en línea, con un solo teléfono o contra personajes CPU.
+3. [Empieza tu primera partida](#start-a-game) en cinco pasos y manda la invitación.
+4. [Pausa cuando la vida interrumpa](./how-to-play/pausing.md) y retómala días después donde la dejaste.
 
 ## Tres formas de sentarse a jugar {#ways-to-play}
 
@@ -43,9 +56,16 @@ Al iniciar sesión, tus partidas te acompañan de una pantalla a otra. En el nav
 
 Cuando la página Empezar una partida ofrece **Instalar Rent Party**, elegir Instalar agrega el juego a tu pantalla de inicio. Para empezar una partida sigues necesitando conexión. En iPhone o iPad, toca Compartir y luego Agregar a pantalla de inicio.
 
-## ¿Qué sigue? {#next}
+## ¿Se puede jugar en solitario? {#solo}
+
+Sí. Elige personajes CPU en la página para empezar partida y llena los demás asientos con rivales en Fácil, Normal, Difícil o Experto. No necesitas cuenta y cada movimiento se guarda en tu dispositivo, así que una partida en solitario también puede esperarte. [Conoce a los rivales](./how-to-play/cpu-characters.md) antes de elegir.
+
+## Guías más leídas {#popular-guides}
 
 - [Las reglas](./how-to-play/rules.md), de principio a fin, antes de la noche de juego.
+- [Reglas de la casa](./how-to-play/house-rules.md), cada regla que puedes activar, una por una.
+- [Tableros de ciudades](./city-boards.md), los nombres de calles y cartas de otra ciudad, con las mismas reglas.
+- [Planes y precios](./plans-and-pricing.md), lo que incluye Free y lo que añaden Pro y Family.
 - [Jugar en línea](./online-play.md), para volver a reunir al grupo en una mesa.
 - [Pausar una partida](./how-to-play/pausing.md), para cuando la vida interrumpe.
 - [Ayuda y preguntas frecuentes](./help.md), si algo no parece estar bien.

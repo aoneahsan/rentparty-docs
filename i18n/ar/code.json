@@ -104,91 +104,91 @@
     "description": "Which product leads the band; {current} and {total} are numbers"
   },
   "rentparty.ecosystem.products.achat": {
-    "message": "أبقِ الأشخاص الذين تختارهم قريبين بين ليالي اللعب، دون رقم هاتف",
+    "message": "لا يعامل الغريب أبدًا كجهة اتصال: AchatAI للأشخاص الذين تختارهم، على الويب وAndroid",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.callvault": {
-    "message": "احتفظ بمكالماتك المهمة وابحث عنها وأعد سماعها على هاتفك",
+    "message": "لا يُخرج التسجيل من هاتفك أبدًا ما لم تشغّل النسخ الاحتياطي، لذلك تبقى مكالماتك معك",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "تسجيل دخول واحد عبر Google لإصدارات الويب وAndroid وiOS",
+    "message": "لا يقدّم مزوّدًا ثانيًا أبدًا في الإصدار 4.x، لذلك Google هو تسجيل الدخول الوحيد الذي يجريه في كل مكان",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "اطلب من صاحب عمل سابق أن يؤكد الوظيفة، ثم ضعها في سيرتك الذاتية",
+    "message": "لا يعرض سجلّك المهني أبدًا قبل أن تنشر ملفًا شخصيًا أو رابط سيرة ذاتية، لذلك التوقيت بيدك",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
-    "message": "اختر وجبة بحسب ما تقدمه لك أو بحسب وقت اليوم",
+    "message": "لا يجيب أبدًا عن سؤال مكانه عند الطبيب، لذلك يخبرك متى تسأل طبيبًا",
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "فعّل من وحدات WooCommerce ما يحتاج إليه متجرك فقط",
+    "message": "لا يشغّل أبدًا وحدة لم تفعّلها، لذلك لا يحمل متجر WooCommerce إلا ما يستخدمه",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
-    "message": "راقب عادتك وهي تتشكل كحبل، مع كل تسجيل يومي",
+    "message": "لا يُخفي يومًا فائتًا أبدًا، لذلك يتنسّل الحبل حيث توقفت",
     "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.labflow": {
-    "message": "تتبّع عينة الفحص من الطلب إلى النتيجة المعتمدة",
+    "message": "لا يعتمد نتيجة من المسودة مباشرة أبدًا، لذلك تمرّ كل نتيجة بالتحقق أولًا",
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "تذكّر ما أخبرك به أصدقاؤك بعد ليلة اللعب بزمن طويل",
+    "message": "لا يُلزمك أبدًا بتتبّع الصحة أو المزاج، لذلك يمكنه أن يبقى كتابًا عن أحبّائك",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "وفّر مساحة على جهاز Linux بعد أن تقرأ القائمة كلها",
+    "message": "لا يحذف شيئًا أبدًا أثناء الفحص أو التشغيل التجريبي، لذلك ترى القائمة قبل أن يذهب أي شيء",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "تدرّب على تنظيف Mac قبل أن تنفّذه فعلًا",
+    "message": "افتراضيًا لا يحذف أبدًا من قسم دون أن يسأل أولًا، لذلك ينتظر كل قسم يحذف موافقتك",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "أرسل إصلاحًا إلى تطبيق Capacitor بينما يأخذ المتجر وقته",
+    "message": "لا يربطك بخوادمه أبدًا، لذلك يمكن أن تأتي التحديثات من خوادمك وفق العقد الموثّق",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "افصل تطبيقًا مزعجًا عن الشبكة في ليلة اللعب، وأبقِ هاتفك متصلًا",
+    "message": "لا يقطع الهاتف كله أبدًا، لذلك لا يفقد شبكة Wi-Fi أو بيانات الجوال إلا التطبيق الذي تختاره",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
-    "message": "اجمع ملاحظات كل أسبوع استعدادًا للموعد التالي",
+    "message": "لا يسبق أسبوعك أبدًا، لذلك تأتي المتابعة والتغذية والتمارين أسبوعًا بعد أسبوع",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "أرسل رسالة نصية واحدة إلى قائمة كاملة من الأرقام الباكستانية، من هاتفك أنت",
+    "message": "لا يرسل أبدًا قبل أن تطلق المهمة، لذلك يمكنك مراجعة كل رقم أولًا",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "احفظ البيانات بطريقة واحدة، على الويب وفي التطبيقات الأصلية",
+    "message": "لا يجلب معه أي اعتمادية أبدًا، لذلك لا تضيف واجهة تخزين واحدة شيئًا آخر إلى بناء الويب أو الجوال",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "تعلّم تلاوة القرآن على وتيرتك، أو مباشرة مع معلّم",
+    "message": "لا يحدّد متى تدرس أبدًا، لذلك تنتظرك دروس التجويد والتفسير المسجّلة حتى تكون مستعدًا",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "اختصر رابطًا، ثم راقب النقرات وهي تتوالى",
+    "message": "لا يغيّر رابطًا قصيرًا شاركته أبدًا، لذلك يمكنك تغيير وجهته لاحقًا",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
-    "message": "شاهد الفيديو بوتيرتك، حتى إطارًا واحدًا في كل مرة",
+    "message": "لا يتوقف أبدًا عند سقف الصوت في المشغّل، لذلك يمكن رفع الصوت الخافت حتى 400٪",
     "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.waylock": {
-    "message": "ثبّت المحطات التي تختارها بينما يتغير باقي مسار القيادة",
+    "message": "لا يطلب منك ترتيب المحطات بنفسك أبدًا، لذلك يصلك المسار مرتّبًا (قيد الاختبار الداخلي، بلا تثبيت عام بعد)",
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "اعرف كل مسار سيلمسه تنظيف Windows قبل أن يبدأ",
+    "message": "لا يلمس مسارًا أبدًا قبل أن يسمّيه، لذلك تقرأ القائمة قبل أن يبدأ التنظيف",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "صندوق أدوات واحد للمهام الصغيرة، من تغيير حجم صورة إلى تقسيم ملف PDF",
+    "message": "لا يسكت أبدًا عن وجهة ملفك، لذلك تعرف قبل الاستخدام هل تبقى الأداة داخل متصفحك",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

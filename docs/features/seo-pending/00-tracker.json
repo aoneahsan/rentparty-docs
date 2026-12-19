@@ -57,21 +57,23 @@
     {
       "id": "phase-2026-12-18-homes",
       "title": "Home pages Google won't index: (A) content, (B) cross-linking (aoneahsan/projects-finalization-record#2)",
-      "status": "pending",
+      "status": "in_progress",
       "subTasks": [
         {
           "id": "phase-2026-12-18-homes.1",
           "title": "(A) Make the docs home distinct from the product home: unique intro, 'Start here' steps, 'Popular guides' list, FAQ + FAQPage JSON-LD",
-          "status": "pending",
+          "status": "in_progress",
           "note": "Word count is fine, links are fine, still not indexed: check the docs home isn't repeating the product home's copy and acts as a real hub. Spec in projects-finalization-record#2 section (A). Page: https://rentparty-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
-          "awaitingUser": false
+          "awaitingUser": false,
+          "notes": "2026-12-18: 213-word intro, Start here (4), Popular guides (10), FAQ 4 + FAQPage, last_update, 10 locales; contract homeProblems green; deploy pending (main session)."
         },
         {
           "id": "phase-2026-12-18-homes.2",
           "title": "(B) Add a server-rendered 'More apps by Ahsan Mahmood' block (8-12 sibling products, name + one line + link) and an /ecosystem page linked from the footer (links to our other sites today: 3 hosts)",
-          "status": "pending",
+          "status": "in_progress",
           "note": "Copy the Empora / Native Update /ecosystem pattern. Every product home with ~20 ecosystem links is indexed except linux-cleanup. Page: https://rentparty-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
-          "awaitingUser": false
+          "awaitingUser": false,
+          "notes": "2026-12-18: 10 sibling cards in each page file, own \"It never ...\" card lines in 10 locales; /ecosystem + footer link already shipped; deploy pending."
         }
       ]
     }
@@ -81,6 +83,10 @@
       "date": "2026-12-18",
       "phase": "phase-2026-12-18-homes",
       "summary": "Owner decision: fix unindexed home pages via content, then cross-linking, then off-page; master issue aoneahsan/projects-finalization-record#2."
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Docs home standard + 10 served ecosystem cards + own card lines; seo-contract-pages.mts homeProblems (fails on old build, passes on new); deploy pending."
     }
   ],
   "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Run the project's typecheck/lint/build, deploy, and re-check the live HTML (view-source, not the rendered DOM). 5) Mark the sub-task complete with a one-line note of what changed, tick the matching checkbox in the source issue and comment there with the evidence. 6) When every sub-task is complete, close the source issue(s). One commit per session."

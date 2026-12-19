@@ -104,91 +104,91 @@
     "description": "Which product leads the band; {current} and {total} are numbers"
   },
   "rentparty.ecosystem.products.achat": {
-    "message": "کھیل والی شاموں کے درمیان بھی اپنے چنے ہوئے لوگوں سے رابطے میں رہیں، فون نمبر دیے بغیر",
+    "message": "یہ کسی اجنبی کو کبھی رابطہ نہیں سمجھتا: AchatAI ان لوگوں کے لیے ہے جنہیں آپ چنتے ہیں، ویب اور Android پر",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.callvault": {
-    "message": "جس کال کو سنبھال کر رکھنا چاہیں، اسے اپنے فون پر ڈھونڈیں اور دوبارہ سنیں",
+    "message": "جب تک آپ بیک اپ آن نہ کریں، یہ کبھی ریکارڈنگ فون سے باہر نہیں بھیجتا، اس لیے آپ کی کالیں آپ کے پاس رہتی ہیں",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "ویب، Android اور iOS، تینوں کے لیے Google سے ایک ہی سائن اِن",
+    "message": "ورژن 4.x میں یہ کبھی دوسرا پرووائیڈر نہیں دیتا، اس لیے ہر جگہ سائن اِن صرف Google سے ہوتا ہے",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "پچھلے آجر سے ملازمت کی تصدیق کروائیں، پھر اسے ریزیومے میں لکھیں",
+    "message": "جب تک آپ پروفائل یا ریزیومے لنک شائع نہ کریں، یہ کبھی آپ کی ملازمت کی تاریخ نہیں دکھاتا، اس لیے وقت آپ طے کرتے ہیں",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
-    "message": "کھانا اس کی غذائیت یا دن کے وقت کے مطابق چنیں",
+    "message": "جو سوال ڈاکٹر سے پوچھنے کا ہے، اس کا جواب یہ کبھی نہیں دیتا، اس لیے بتاتا ہے کہ ڈاکٹر سے کب پوچھیں",
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "صرف وہی WooCommerce ماڈیول آن کریں جن کی آپ کی دکان کو ضرورت ہے",
+    "message": "جو ماڈیول آپ نے آن نہیں کیا، اسے یہ کبھی نہیں چلاتا، اس لیے آپ کی WooCommerce دکان میں صرف وہی رہتا ہے جو کام آتا ہے",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
-    "message": "ہر اندراج کے ساتھ اپنی روزمرہ عادت کو رسی کی شکل لیتے دیکھیں",
+    "message": "یہ چھوٹا ہوا دن کبھی نہیں چھپاتا، اس لیے جہاں آپ رکے وہاں رسّی ادھڑ جاتی ہے",
     "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.labflow": {
-    "message": "تشخیصی نمونے کو آرڈر سے تصدیق شدہ نتیجے تک دیکھیں",
+    "message": "یہ کبھی ڈرافٹ سے سیدھا نتیجہ جاری نہیں کرتا، اس لیے ہر نتیجہ پہلے جانچ سے گزرتا ہے",
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "دوستوں نے جو بتایا، اسے کھیل والی شام کے بہت بعد تک یاد رکھیں",
+    "message": "یہ کبھی صحت یا موڈ درج کرنے پر زور نہیں دیتا، اس لیے یہ آپ کے پیاروں کی کتاب بنا رہ سکتا ہے",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "پوری فہرست پڑھ لینے کے بعد اپنی Linux مشین پر جگہ بنائیں",
+    "message": "اسکین یا ڈرائی رن میں یہ کبھی کچھ نہیں مٹاتا، اس لیے کچھ بھی جانے سے پہلے آپ فہرست دیکھ لیتے ہیں",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "Mac کی صفائی سچ مچ کرنے سے پہلے اس کی مشق کر لیں",
+    "message": "ڈیفالٹ طور پر یہ پوچھے بغیر کسی حصے سے کبھی کچھ نہیں مٹاتا، اس لیے مٹانے والا ہر حصہ آپ کی ہاں کا انتظار کرتا ہے",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "اسٹور اپنا وقت لے، تب تک اپنی Capacitor ایپ کو اصلاح بھیج دیں",
+    "message": "یہ آپ کو کبھی اپنے سرورز سے نہیں باندھتا، اس لیے دستاویزی معاہدے کے مطابق اپ ڈیٹس آپ کے سرور سے بھی آ سکتی ہیں",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "کھیل والی شام شور مچانے والی ایپ کو آف لائن کریں، فون آن لائن ہی رہے",
+    "message": "یہ کبھی پورا فون نہیں کاٹتا، اس لیے Wi-Fi یا موبائل ڈیٹا صرف چنی ہوئی ایپ کھوتی ہے",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
-    "message": "اگلے معائنے کے لیے ہر ہفتے کے نوٹس ایک جگہ رکھیں",
+    "message": "یہ کبھی آپ کے ہفتے سے آگے نہیں بھاگتا، اس لیے ٹریکنگ، غذائیت اور ورزش ہفتہ بہ ہفتہ آتی ہیں",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "پاکستانی نمبروں کی پوری فہرست کو ایک ہی SMS بھیجیں، اپنے ہی فون سے",
+    "message": "جب تک آپ کام جاری نہ کریں، یہ کبھی نہیں بھیجتا، اس لیے آپ پہلے ہر نمبر جانچ سکتے ہیں",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "ڈیٹا ایک ہی طریقے سے محفوظ کریں، ویب پر بھی اور موبائل ایپس میں بھی",
+    "message": "یہ کبھی کوئی ڈیپنڈنسی ساتھ نہیں لاتا، اس لیے ایک اسٹوریج API آپ کے ویب یا موبائل بلڈ میں اور کچھ نہیں جوڑتا",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "قرآن کی تلاوت اپنی رفتار سے سیکھیں، یا استاد کے ساتھ براہِ راست",
+    "message": "یہ کبھی طے نہیں کرتا کہ آپ کب پڑھیں، اس لیے تجوید اور تفسیر کے ریکارڈ شدہ اسباق آپ کے تیار ہونے تک رکتے ہیں",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "لنک مختصر کریں، پھر اس پر کلکس آتے دیکھیں",
+    "message": "شیئر کیا ہوا مختصر لنک یہ کبھی نہیں بدلتا، اس لیے آپ بعد میں اس کی منزل بدل سکتے ہیں",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
-    "message": "ویڈیو اپنی رفتار سے دیکھیں، چاہیں تو ایک ایک فریم آگے بڑھائیں",
+    "message": "یہ پلیئر کی آواز کی حد پر کبھی نہیں رکتا، اس لیے دھیمی آواز 400% تک جا سکتی ہے",
     "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.waylock": {
-    "message": "ڈرائیونگ کے راستے میں پسندیدہ اسٹاپ اپنی جگہ رکھیں، باقی ترتیب بدلیں",
+    "message": "یہ آپ سے کبھی پڑاؤ خود ترتیب دینے کو نہیں کہتا، اس لیے راستہ ترتیب میں آتا ہے (اندرونی جانچ میں، ابھی عام انسٹال نہیں)",
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Windows کی صفائی شروع ہونے سے پہلے جانیں کہ وہ کن کن راستوں کو چھوئے گی",
+    "message": "یہ کسی پاتھ کا نام بتائے بغیر اسے کبھی نہیں چھوتا، اس لیے صفائی شروع ہونے سے پہلے آپ فہرست پڑھتے ہیں",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "چھوٹے کاموں کے لیے ایک ہی ٹول باکس، تصویر کا سائز بدلنے سے PDF تقسیم کرنے تک",
+    "message": "آپ کی فائل کہاں جاتی ہے، اس پر یہ کبھی خاموش نہیں رہتا، اس لیے استعمال سے پہلے پتا رہتا ہے کہ اوزار براؤزر میں ہی چلتا ہے یا نہیں",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

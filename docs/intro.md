@@ -5,15 +5,26 @@ sidebar_label: Getting started
 sidebar_position: 1
 description: What Rent Party is, the three ways to play, and how to start your first game, with or without an account.
 topics: [basics]
+last_update:
+  date: 2026-12-18
 ---
 
 Rent Party is a property-trading party game for friends and family. Take on friends online or around one phone, or play CPU characters without an account, then pause any game and pick it up days later.
 
 **Get Rent Party:** [play in your browser](https://rentparty.aoneahsan.com/play) on any phone, tablet or computer · [all apps](/apps)
 
+These pages are the player’s guide to it, written for whoever is setting up game night: the friend who sends the invite, the parent passing one phone around the couch, the player who wants to check a rule before the next roll. Everything here describes the game as it plays today, in a browser and in the Android app.
+
 You roll two dice, buy the unowned streets you land on, trade for full color sets, and build houses and hotels so the rent on your streets keeps climbing. The game runs the bank. The last player who isn’t bankrupt wins.
 
-If your group is choosing between games, the [eleven game guides](./compare/index.mdx) start with what each one does differently at the table.
+Here you can read the full rules and the house rules you can switch on, learn how online rooms, invites and turn timers work, see what an account adds, and find out what to do when something doesn’t look right. If your group is choosing between games, the [eleven game guides](./compare/index.mdx) start with what each one does differently at the table.
+
+## Start here {#start-here}
+
+1. [Learn the rules](./how-to-play/rules.md) in one sitting, from the first roll to the last bankruptcy.
+2. [Pick your kind of game night](#ways-to-play): online, around one phone, or against CPU characters.
+3. [Start your first game](#start-a-game) in five steps, then send the invite.
+4. [Pause it when life calls](./how-to-play/pausing.md), and pick it up days later where you left it.
 
 ## Three ways to pull up a chair {#ways-to-play}
 
@@ -43,11 +54,18 @@ Once you’re signed in, your games follow you from screen to screen. In your ph
 
 When the Start a game page offers **Install Rent Party**, choosing Install adds it to your home screen. Starting a game still needs a connection. On iPhone or iPad, tap Share, then Add to Home Screen.
 
-## Where next? {#next}
+## Can you play alone? {#solo}
+
+Yes. Choose CPU characters on the Start a game page and fill the other seats with rivals on Easy, Normal, Hard or Expert. No account is needed, and every move saves on your device, so a solo game can wait for you too. [Meet the rivals](./how-to-play/cpu-characters.md) before you pick one.
+
+## Popular guides {#popular-guides}
 
 - [The rules](./how-to-play/rules.md), top to bottom, before game night.
+- [House rules](./how-to-play/house-rules.md), every rule you can switch on, one at a time.
 - [Online play](./online-play.md), to get the crew back at one table.
 - [Pausing a game](./how-to-play/pausing.md), for when life calls.
+- [City boards](./city-boards.md), a new city’s street names and cards, with the same rules.
+- [Plans and pricing](./plans-and-pricing.md), what Free covers and what Pro and Family add.
 - [Help and FAQ](./help.md), when something doesn’t look right.
 - [Your table's replay](./replays.md), to watch the turn that settled the game.
 - [Page tours](./tours-and-walkthrough.md), to find a control before your first roll.

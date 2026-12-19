@@ -99,6 +99,10 @@
     "message": "ڈویلپر کے بارے میں",
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
+  "link.item.label.Rent Party in Ahsan Mahmood’s portfolio": {
+    "message": "Ahsan Mahmood کے پورٹ فولیو میں Rent Party",
+    "description": "The footer link to Rent Party's page on the owner's portfolio (aoneahsan.com/projects/com.aoneahsan.rentparty)"
+  },
   "link.item.label.What’s new": {
     "message": "نیا کیا ہے",
     "description": "The label of footer link with label=What’s new linking to /blog"

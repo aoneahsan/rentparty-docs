@@ -104,91 +104,91 @@
     "description": "Which product leads the band; {current} and {total} are numbers"
   },
   "rentparty.ecosystem.products.achat": {
-    "message": "電話番号なしで、ゲームの夜の間も大切な人とつながれます",
+    "message": "見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.callvault": {
-    "message": "残しておきたい通話を、スマートフォンで探して聞き返せます",
+    "message": "バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.capacitor-auth-manager": {
-    "message": "Web、Android、iOS のどのビルドにも、Google ログインを一つだけ",
+    "message": "バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです",
     "description": "Capacitor Auth Manager seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.clearhire": {
-    "message": "以前の勤め先に職歴を確認してもらい、それから履歴書に載せる",
+    "message": "プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます",
     "description": "ClearHire seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.eatthis": {
-    "message": "栄養素や一日の時間帯から、食事を選べます",
+    "message": "医師に聞くべき質問に答えることはありません。だから医師に相談すべきときを教えてくれます",
     "description": "Eat This seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.empora": {
-    "message": "お店に必要な WooCommerce モジュールだけをオンに",
+    "message": "オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます",
     "description": "Empora seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.habitforge": {
-    "message": "習慣が続く様子を、記録を重ねるたびに太くなる縄で見られます",
+    "message": "休んだ日を隠すことはありません。だからロープは止まったところでほつれます",
     "description": "HabitForge seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.labflow": {
-    "message": "検体を、依頼から確認済みの結果まで追えます",
+    "message": "下書きのまま結果を確定することはありません。だからどの結果も先に検証を通ります",
     "description": "LabFlow seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.lifewell": {
-    "message": "友達が話してくれたことを、ゲームの夜がとうに過ぎても覚えておく",
+    "message": "健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられます",
     "description": "LifeWell seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.linux-cleanup": {
-    "message": "一覧をすべて読んでから、Linux マシンの空きを作る",
+    "message": "スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます",
     "description": "linux-cleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.macleanup": {
-    "message": "本番の前に、Mac の掃除をリハーサルする",
+    "message": "既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます",
     "description": "macleanup seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.native-update": {
-    "message": "ストアがゆっくりしている間に、Capacitor アプリへ修正を届ける",
+    "message": "自社サーバーだけに頼らせることはありません。だから文書化された契約に沿って、あなたのサーバーからも更新を配れます",
     "description": "Native Update seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.netcage": {
-    "message": "ゲームの夜は騒がしいアプリだけをオフラインに。スマートフォンはつながったまま",
+    "message": "スマホ全体を切ることはありません。だから Wi-Fi やモバイルデータを失うのは選んだアプリだけです",
     "description": "NetCage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.pregnancypal": {
-    "message": "次の診察に向けて、週ごとの記録をまとめておけます",
+    "message": "あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
-    "message": "パキスタンの番号のリスト全員に、自分のスマートフォンから同じ SMS を送る",
+    "message": "ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます",
     "description": "SMS App seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.strata-storage": {
-    "message": "Web でもネイティブアプリでも、同じ書き方でデータを保存",
+    "message": "依存パッケージを持ち込むことはありません。だから 1 つのストレージ API が Web やモバイルのビルドに余計なものを足しません",
     "description": "Strata Storage seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.tilawah": {
-    "message": "クルアーンの朗誦を、自分のペースで、または先生とライブで学ぶ",
+    "message": "学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます",
     "description": "Tilawah seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.trizlink": {
-    "message": "リンクを短くして、クリックが入ってくるのを見守る",
+    "message": "共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます",
     "description": "Trizlink seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.video-controls-plus": {
-    "message": "動画を一コマずつでも、自分のペースで見られます",
+    "message": "プレーヤーの音量の上限で止まることはありません。だから小さな音も 400% まで上げられます",
     "description": "Video Controls Plus seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.waylock": {
-    "message": "選んだ立ち寄り先を固定し、残りの経路を変えられます",
+    "message": "立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）",
     "description": "Waylock seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.windowsweep": {
-    "message": "Windows の掃除が触れるパスを、始まる前にすべて知っておく",
+    "message": "名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます",
     "description": "windowsweep seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.ztools": {
-    "message": "写真のリサイズから PDF の分割まで、小さな用事はこの道具箱一つで",
+    "message": "ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります",
     "description": "ZTools seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.apps.web.name": {

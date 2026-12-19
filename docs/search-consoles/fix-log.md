@@ -3,6 +3,37 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## projects-finalization-record#2 (A)+(B), rentparty-docs#1 — docs home Google won't index · 2026-12-18 · uncommitted
+Status: built, deploy pending (main session). `yarn build` (with `seo:contract`) passes for 10 locales; nothing is live yet.
+
+| Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof |
+|---|---|---|---|---|---|
+| (A) unique 150-250 word intro | SA-P32 | the intro read like the product home | `docs/intro.md` (213-word intro: who the docs are for, what they cover), 9 locale copies under `i18n/<locale>/docusaurus-plugin-content-docs/current/intro.md` | `plugins/seo-contract-pages.mts` `homeProblems` (article >= 500 words) | pending deploy |
+| (A) Start here (3-5) | SA-P32 | missing | `## Start here {#start-here}`, 4 linked steps, all locales | `homeProblems` (#start-here lists 3-5) | pending deploy |
+| (A) Popular guides (8-12) | SA-P32 | "Where next?" had 7 | `## Popular guides {#popular-guides}`, 10 guides (house rules, city boards, plans added), all locales | `homeProblems` (#popular-guides lists 8-12) | pending deploy |
+| (A) FAQ 4-6 + FAQPage | SA-P30 | 3 question sections | new "Can you play alone? {#solo}" (no Q&A repeated elsewhere, D-288); FAQPage from `plugins/faq-page.ts` | `homeProblems` (one FAQPage, 4-6 questions) + D-288 duplicate check | pending deploy |
+| (A) last-updated date, 500+ words | SA-P20 | date from git only | `last_update` on every changed page (2026-12-19: the words are still uncommitted on that day, so `staleDates` asks for it) | `homeProblems` + `staleDates` | pending deploy |
+| (A) footer/sidebar links to product home, /pricing, download | SA-P22 | already present (footer "Get Rent Party" + "Play") | none needed | `homeProblems` (footer links app home, `/pricing`, Google Play) | pending deploy |
+| (B) 8-12 siblings server-rendered before the footer | SA-P22 | 3 cards in the page file | `src/components/EcosystemDirectory/index.tsx:144` (`SERVED_CARDS = 10`, row scrolls) | `homeProblems` (8-12 distinct followed sibling hosts) | pending deploy |
+| (B) this host's own card lines | SA-P32 | the 22 lines equalled the web app's (coordinator audit 2026-12-18) | 22 lines x 10 locales in the "It never ..., so ..." family: `src/data/ecosystem-cards.json`, `i18n/<locale>/code.json`, each `/ecosystem/<id>` page's description and lead | `plugins/code-words.ts` + `locale-proof.ts` in the build | pending deploy |
+| (B) achat line no longer near another host's | SA-P32 | coordinator cross-host audit: the achat line paraphrased SlackVault's (ratio 0.73) | "It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android" in `src/data/ecosystem-cards.json`, `src/data/ecosystem.json`, `static/llms.txt`, `docs/ecosystem/achat.mdx` and 9 locale copies + `code.json` | coordinator's cross-host check | pending deploy |
+| No private record path in client scripts | none (coordinator item: a private path in shipped code) | the vendored roster's per-fact `source` (`production-projects/all-projects-brand-kits/...`) shipped in 270 built scripts, every locale | `source` dropped from all 87 facts in `src/data/ecosystem.json` (`sourceCommit`, `vendored` kept) | `plugins/seo-contract-pages.mts` `privatePathProblems` (any `build/**/assets/js/*.js` naming `production-projects/` or `all-projects-brand-kits`): 270 problems on the build before the strip | pending deploy |
+| Product ⇄ docs ⇄ portfolio link | SA-P22 | no page linked Rent Party's portfolio page | footer "Site" group: "Rent Party in Ahsan Mahmood’s portfolio" → https://aoneahsan.com/projects/com.aoneahsan.rentparty (`docusaurus.config.ts`, 9 locale `footer.json`), followed (`link-policy.ts` own host) | `plugins/seo-contract-pages.mts` `portfolioProblems`: 820 pages failed on the build before the link | pending deploy |
+| `onBrokenLinks: 'throw'` asserted | SA-P31 | config only, not in the contract | `plugins/seo-contract.mts` main block | itself | n/a |
+
+Fail-before / pass-after: on the 2026-11-30 build, `homeProblems` reported 4 problems per locale (no #start-here, no #popular-guides, no FAQPage, 3 sibling hosts); on the new build `seo-contract: 10 locale(s) pass`. `staleDates` moved verbatim into `plugins/seo-contract-pages.mts` (keeps `seo-contract.mts` at 468 lines).
+
+### Pending
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| New copy | intro, Start here, Popular guides, solo answer and 22 card lines are new words in 10 locales | owner | live review (decision 6) |
+| `projects-finalization-record/ecosystem/angles.json` `rentparty-docs` key | outside this repo's scope | main session | write the 22 new lines there |
+| Comparison-hub refresh | data checked 2026-12-10, inside 14 days | agent | next refresh by 2026-12-24 |
+| Deploy, live proof, IndexNow | not this agent's to run | main session | publish `build/` to gh-pages, then the retest below |
+
+### Retest
+`curl -s https://rentparty-docs.aoneahsan.com/ | grep -c 'id=start-here'` -> 1 · `grep -c 'id=popular-guides'` -> 1 · `grep -o '"@type":"FAQPage"'` present · in the band (`aria-labelledby=docs-ecosystem-heading`) 10 `https://` product links, none `nofollow`.
+
 ## 2026-11-28 source pass for rentparty-docs#1
 
 The eleven comparison guides now each link to a relevant peer, so each has the hub plus a contextual inbound
