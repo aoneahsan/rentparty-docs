@@ -258,8 +258,11 @@ input[class*='searchQueryInput'] {
     justify-content: center;
   }
 
+  /* A code sample scrolls inside the guide; its longest line no longer sets the column's width, which pushed three of the
+     developer pages 28px past a 1440px window (RED-RP-16). */
   .docs-doc-page main .row > .col:has(+ .col--3) {
     flex: 0 1 var(--rp-guide);
+    min-inline-size: 0;
   }
 
   .docs-doc-page main .row > .col--3 {
