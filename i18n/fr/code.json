@@ -55,6 +55,10 @@
     "message": "Extension de navigateur",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "Développeur",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "Choisir la présentation des produits",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "Il ne traite jamais un inconnu comme un contact : AchatAI est fait pour les personnes que vous choisissez, sur le web et Android",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "Il n’envoie jamais de devis avant un appel : chacun sait d’abord ce qu’il faut construire",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "Il n’envoie jamais un enregistrement hors du téléphone sauf si vous activez la sauvegarde : vos appels restent chez vous",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "Il ne prend jamais d’avance sur votre semaine : suivi, nutrition et exercice arrivent une semaine à la fois",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "Il ne publie, ne modifie et ne supprime jamais rien dans votre Slack, car toutes ses autorisations sont en lecture seule",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "Il n’envoie jamais rien avant que vous lanciez l’envoi : vous pouvez vérifier chaque numéro d’abord",

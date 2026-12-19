@@ -77,28 +77,30 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 
 - [Other Zaions products](https://rentparty-docs.aoneahsan.com/ecosystem/): the full directory in grid, list and table views.
 - [About the developer](https://rentparty-docs.aoneahsan.com/about-developer/): who built Rent Party and its dated journey.
-- [AchatAI](https://rentparty-docs.aoneahsan.com/ecosystem/achat/): It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android.
-- [CallVault](https://rentparty-docs.aoneahsan.com/ecosystem/callvault/): It never sends a recording off your phone unless you turn on backup, so your calls stay with you.
-- [Capacitor Auth Manager](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): One Google sign-in path across the screens a game might travel between.
-- [ClearHire](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/): Give a job search its own clear record and a resume built from it.
-- [Eat This](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/): It never answers a question that belongs with a doctor, so it tells you when to ask one.
-- [Empora](https://rentparty-docs.aoneahsan.com/ecosystem/empora/): A shop owner chooses the WooCommerce modules they need.
-- [HabitForge](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/): It never hides a missed day, so the rope frays where you stopped.
+- [LifeWell](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/): It never makes you track health or moods, so it can stay a book about your people.
+- [Native Update](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/): It never ties you to its own servers, so updates can come from yours under the documented contract.
+- [Ahsan Mahmood](https://rentparty-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/): He never quotes a job before a call, so you both know what you’re building first.
 - [LabFlow](https://rentparty-docs.aoneahsan.com/ecosystem/labflow/): It never releases a result straight from draft, so each one goes through validation first.
-- [LifeWell](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/): Keep a record of sleep, water and the rest of the daily routine.
-- [linux-cleanup](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/): Inspect a cleanup list before any Linux file is removed.
-- [macleanup](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/): See the dry run while personal folders stay protected.
-- [Native Update](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/): Send a Capacitor bundle update while a store release takes its own time.
-- [NetCage](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/): Set one Android app offline without taking the whole phone offline.
-- [PregnancyPal](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/): It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time.
-- [SMS App](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/): Send a planned batch from the Android device you control.
-- [Strata Storage](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/): Give web and native saves one storage interface.
-- [Tilawah](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/): Move through recorded lessons at your pace, with live recitation available.
-- [Trizlink](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/): Give one short link a place to lead and a way to see its clicks.
 - [Video Controls Plus](https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/): It never stops at the player’s volume ceiling, so quiet audio can go up to 400%.
+- [ZTools](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/): It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it.
+- [windowsweep](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/): It never touches a path before naming it, so you read the list before the cleanup runs.
+- [AchatAI](https://rentparty-docs.aoneahsan.com/ecosystem/achat/): It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android.
+- [ClearHire](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/): It never shows your work history until you publish a profile or a resume link, so the timing is yours.
+- [NetCage](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/): It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data.
+- [HabitForge](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/): It never hides a missed day, so the rope frays where you stopped.
+- [Empora](https://rentparty-docs.aoneahsan.com/ecosystem/empora/): It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses.
+- [Trizlink](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/): It never changes a short link you have shared, so you can move where it points later.
+- [CallVault](https://rentparty-docs.aoneahsan.com/ecosystem/callvault/): It never sends a recording off your phone unless you turn on backup, so your calls stay with you.
+- [PregnancyPal](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/): It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time.
+- [Tilawah](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/): It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready.
+- [macleanup](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/): By default it never deletes from a section without asking first, so each deleting section waits for your yes.
+- [linux-cleanup](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/): It never deletes during a scan or a dry run, so you see the list before anything goes.
 - [Waylock](https://rentparty-docs.aoneahsan.com/ecosystem/waylock/): It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet).
-- [windowsweep](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/): Name every Windows cleanup path before deciding what leaves.
-- [ZTools](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/): Reach a browser-local utility without sending the input away.
+- [Capacitor Auth Manager](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere.
+- [Eat This](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/): It never answers a question that belongs with a doctor, so it tells you when to ask one.
+- [SlackVault](https://rentparty-docs.aoneahsan.com/ecosystem/slackvault/): It never posts, edits or deletes in your Slack, because every permission it asks for is read-only.
+- [SMS App](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/): It never sends before you release the job, so you can check every number first.
+- [Strata Storage](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/): It never brings a dependency along, so one storage API adds nothing else to your web or mobile build.
 
 ## What's new
 

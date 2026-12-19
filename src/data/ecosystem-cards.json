@@ -5,7 +5,8 @@
         "category": "web-app",
         "liveUrl": "https://lifewell.aoneahsan.com",
         "angle": "It never makes you track health or moods, so it can stay a book about your people",
-        "logo": "/ecosystem/lifewell.svg"
+        "logo": "/ecosystem/lifewell.svg",
+        "main": true
     },
     {
         "id": "native-update",
@@ -13,7 +14,18 @@
         "category": "saas-package",
         "liveUrl": "https://nativeupdate.aoneahsan.com",
         "angle": "It never ties you to its own servers, so updates can come from yours under the documented contract",
-        "logo": "/ecosystem/native-update.svg"
+        "logo": "/ecosystem/native-update.svg",
+        "main": true
+    },
+    {
+        "id": "aoneahsan-portfolio",
+        "name": "Ahsan Mahmood",
+        "visitName": "aoneahsan.com",
+        "category": "developer",
+        "liveUrl": "https://aoneahsan.com",
+        "angle": "He never quotes a job before a call, so you both know what you’re building first",
+        "logo": "/ecosystem/aoneahsan-portfolio.svg",
+        "main": true
     },
     {
         "id": "labflow",
@@ -21,7 +33,8 @@
         "category": "web-app",
         "liveUrl": "https://labflow.aoneahsan.com",
         "angle": "It never releases a result straight from draft, so each one goes through validation first",
-        "logo": "/ecosystem/labflow.svg"
+        "logo": "/ecosystem/labflow.svg",
+        "main": true
     },
     {
         "id": "video-controls-plus",
@@ -29,7 +42,8 @@
         "category": "browser-extension",
         "liveUrl": "https://vcpeai.aoneahsan.com",
         "angle": "It never stops at the player’s volume ceiling, so quiet audio can go up to 400%",
-        "logo": "/ecosystem/video-controls-plus.svg"
+        "logo": "/ecosystem/video-controls-plus.svg",
+        "main": true
     },
     {
         "id": "ztools",
@@ -37,7 +51,8 @@
         "category": "web-app",
         "liveUrl": "https://ztools.zaions.com",
         "angle": "It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it",
-        "logo": "/ecosystem/ztools.svg"
+        "logo": "/ecosystem/ztools.svg",
+        "main": true
     },
     {
         "id": "windowsweep",
@@ -45,7 +60,8 @@
         "category": "desktop-app-cli",
         "liveUrl": "https://windowsweep.aoneahsan.com",
         "angle": "It never touches a path before naming it, so you read the list before the cleanup runs",
-        "logo": "/ecosystem/windowsweep.svg"
+        "logo": "/ecosystem/windowsweep.svg",
+        "main": true
     },
     {
         "id": "achat",
@@ -53,7 +69,8 @@
         "category": "web-app",
         "liveUrl": "https://achat.aoneahsan.com",
         "angle": "It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android",
-        "logo": "/ecosystem/achat.svg"
+        "logo": "/ecosystem/achat.svg",
+        "main": true
     },
     {
         "id": "clearhire",
@@ -61,7 +78,8 @@
         "category": "web-app",
         "liveUrl": "https://clearhire.aoneahsan.com",
         "angle": "It never shows your work history until you publish a profile or a resume link, so the timing is yours",
-        "logo": "/ecosystem/clearhire.svg"
+        "logo": "/ecosystem/clearhire.svg",
+        "main": true
     },
     {
         "id": "netcage",
@@ -69,7 +87,8 @@
         "category": "mobile-app",
         "liveUrl": "https://netcage.aoneahsan.com",
         "angle": "It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data",
-        "logo": "/ecosystem/netcage.svg"
+        "logo": "/ecosystem/netcage.svg",
+        "main": true
     },
     {
         "id": "habitforge",
@@ -77,7 +96,8 @@
         "category": "web-app",
         "liveUrl": "https://habitforge.aoneahsan.com",
         "angle": "It never hides a missed day, so the rope frays where you stopped",
-        "logo": "/ecosystem/habitforge.svg"
+        "logo": "/ecosystem/habitforge.svg",
+        "main": true
     },
     {
         "id": "empora",
@@ -85,7 +105,8 @@
         "category": "wordpress-plugin-saas",
         "liveUrl": "https://empora.aoneahsan.com",
         "angle": "It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses",
-        "logo": "/ecosystem/empora.svg"
+        "logo": "/ecosystem/empora.svg",
+        "main": true
     },
     {
         "id": "trizlink",
@@ -93,7 +114,8 @@
         "category": "web-app",
         "liveUrl": "https://trizlink.com",
         "angle": "It never changes a short link you have shared, so you can move where it points later",
-        "logo": "/ecosystem/trizlink.svg"
+        "logo": "/ecosystem/trizlink.svg",
+        "main": true
     },
     {
         "id": "callvault",
@@ -101,7 +123,8 @@
         "category": "mobile-app",
         "liveUrl": "https://callvault.aoneahsan.com",
         "angle": "It never sends a recording off your phone unless you turn on backup, so your calls stay with you",
-        "logo": "/ecosystem/callvault.svg"
+        "logo": "/ecosystem/callvault.svg",
+        "main": true
     },
     {
         "id": "pregnancypal",
@@ -109,7 +132,8 @@
         "category": "web-app",
         "liveUrl": "https://pregnancypal.aoneahsan.com",
         "angle": "It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time",
-        "logo": "/ecosystem/pregnancypal.svg"
+        "logo": "/ecosystem/pregnancypal.svg",
+        "main": true
     },
     {
         "id": "tilawah",
@@ -117,15 +141,17 @@
         "category": "web-app",
         "liveUrl": "https://tilawah.aoneahsan.com",
         "angle": "It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready",
-        "logo": "/ecosystem/tilawah.svg"
+        "logo": "/ecosystem/tilawah.svg",
+        "main": true
     },
     {
         "id": "macleanup",
         "name": "macleanup",
         "category": "desktop-app-cli",
-        "liveUrl": "https://github.com/aoneahsan/macleanup",
+        "liveUrl": "https://macleanup.aoneahsan.com",
         "angle": "By default it never deletes from a section without asking first, so each deleting section waits for your yes",
-        "logo": "/ecosystem/macleanup.svg"
+        "logo": "/ecosystem/macleanup.svg",
+        "main": true
     },
     {
         "id": "linux-cleanup",
@@ -133,7 +159,8 @@
         "category": "desktop-app-cli",
         "liveUrl": "https://linux-cleanup.aoneahsan.com/",
         "angle": "It never deletes during a scan or a dry run, so you see the list before anything goes",
-        "logo": "/ecosystem/linux-cleanup.svg"
+        "logo": "/ecosystem/linux-cleanup.svg",
+        "main": true
     },
     {
         "id": "waylock",
@@ -141,7 +168,8 @@
         "category": "mobile-app",
         "liveUrl": "https://waylock.aoneahsan.com",
         "angle": "It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet)",
-        "logo": "/ecosystem/waylock.svg"
+        "logo": "/ecosystem/waylock.svg",
+        "main": true
     },
     {
         "id": "capacitor-auth-manager",
@@ -158,6 +186,14 @@
         "liveUrl": "https://eatthis.aoneahsan.com/",
         "angle": "It never answers a question that belongs with a doctor, so it tells you when to ask one",
         "logo": "/ecosystem/eatthis.svg"
+    },
+    {
+        "id": "slackvault",
+        "name": "SlackVault",
+        "category": "browser-extension",
+        "liveUrl": "https://slackvault.aoneahsan.com",
+        "angle": "It never posts, edits or deletes in your Slack, because every permission it asks for is read-only",
+        "logo": "/ecosystem/slackvault.svg"
     },
     {
         "id": "smsapp",

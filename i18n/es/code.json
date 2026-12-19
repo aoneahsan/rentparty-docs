@@ -55,6 +55,10 @@
     "message": "Extensión de navegador",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "Desarrollador",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "Elige cómo ver los productos",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "Nunca trata a un desconocido como contacto: AchatAI es para las personas que tú eliges, en la web y en Android",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "Nunca cotiza antes de una llamada: así ambos saben primero qué se va a construir",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "Nunca saca una grabación del teléfono salvo que actives la copia de seguridad: tus llamadas se quedan contigo",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "Nunca se adelanta a tu semana: seguimiento, nutrición y ejercicio llegan semana a semana",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "Nunca publica, edita ni borra nada en tu Slack, porque todos los permisos que pide son de solo lectura",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "Nunca envía antes de que liberes el trabajo: puedes revisar cada número primero",

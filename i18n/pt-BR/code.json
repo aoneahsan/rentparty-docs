@@ -55,6 +55,10 @@
     "message": "Extensão para navegador",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "Desenvolvedor",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "Escolha como ver os produtos",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "Nunca trata um desconhecido como contato: o AchatAI é para as pessoas que você escolhe, na web e no Android",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "Ele nunca passa orçamento antes de uma chamada: assim os dois sabem primeiro o que vai ser construído",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "Nunca tira uma gravação do celular, a não ser que você ligue o backup: suas ligações ficam com você",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "Nunca se adianta à sua semana: acompanhamento, alimentação e exercícios chegam uma semana por vez",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "Nunca publica, edita nem apaga nada no seu Slack, porque todas as permissões que pede são só de leitura",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "Nunca envia antes de você liberar o trabalho: dá para conferir cada número primeiro",

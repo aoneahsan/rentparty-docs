@@ -55,6 +55,10 @@
     "message": "ブラウザー拡張機能",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "開発者",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "作品の表示方法を選ぶ",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "通話で話す前に見積もりを出すことはありません。だから何を作るかを、まずお互いに確かめられます",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "Slack に投稿したり、編集や削除をしたりすることはありません。求める権限がすべて読み取り専用だからです",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます",

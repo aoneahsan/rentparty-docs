@@ -55,6 +55,10 @@
     "message": "ब्राउज़र एक्सटेंशन",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "डेवलपर",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "उत्पाद कैसे देखें, चुनें",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "यह किसी अजनबी को कभी संपर्क नहीं मानता: AchatAI उन लोगों के लिए है जिन्हें आप चुनते हैं, वेब और Android पर",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "वे कॉल से पहले कभी कीमत नहीं बताते, इसलिए दोनों को पहले पता होता है कि बनाना क्या है",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "जब तक आप बैकअप चालू न करें, यह कभी रिकॉर्डिंग फ़ोन से बाहर नहीं भेजता, इसलिए आपकी कॉल आपके पास रहती हैं",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "यह कभी आपके हफ़्ते से आगे नहीं भागता, इसलिए ट्रैकिंग, पोषण और व्यायाम हफ़्ता-दर-हफ़्ता आते हैं",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "यह आपके Slack में कभी कुछ पोस्ट, संपादित या डिलीट नहीं करता, क्योंकि इसकी हर अनुमति सिर्फ़ पढ़ने की है",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "जब तक आप काम जारी न करें, यह कभी नहीं भेजता, इसलिए आप पहले हर नंबर जाँच सकते हैं",

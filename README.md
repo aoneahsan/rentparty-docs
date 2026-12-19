@@ -22,7 +22,7 @@ Read the docs at [rentparty-docs.aoneahsan.com](https://rentparty-docs.aoneahsan
 <a id="requirements"></a>
 ## 📋 Requirements&nbsp;[#](#requirements)
 
-- Node.js 20 or newer. The deploy builds on Node 24.
+- Node.js 20 or newer.
 - Corepack, which provides the Yarn version pinned in `package.json`. This repository uses Yarn only.
 
 <a id="quick-start"></a>
@@ -55,7 +55,7 @@ The build fails on any broken link, anchor or image, so a green build is also th
 | `src/fonts/` | The two self-hosted typefaces, beside their OFL licences. |
 | `static/` | Files served as they are: `CNAME`, `robots.txt`, `llms.txt` and the logo. |
 | `docusaurus.config.ts` | Site settings, search, feeds and the sitemap. |
-| `.github/workflows/deploy-pages.yml` | Builds and deploys the site on every push to `main`. |
+| `gh-pages` (a branch) | The published build, which GitHub Pages serves. The team pushes it by hand after reading the build. |
 
 <a id="contributing"></a>
 ## 🤝 Contributing&nbsp;[#](#contributing)
