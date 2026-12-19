@@ -207,7 +207,7 @@
         "id": "strata-storage",
         "name": "Strata Storage",
         "category": "package",
-        "liveUrl": "https://www.npmjs.com/package/strata-storage",
+        "liveUrl": "https://stratastorage.aoneahsan.com",
         "angle": "It never brings a dependency along, so one storage API adds nothing else to your web or mobile build",
         "logo": "/ecosystem/strata-storage.svg"
     }

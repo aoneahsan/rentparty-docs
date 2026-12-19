@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "b221c2ae005183f635ecff2106b670b85e4733c4",
+  "sourceCommit": "c9741fb0b6d334d6424c0fb06ae864b43d93c594",
   "vendored": "2026-12-20",
   "currentProductId": "rentparty",
   "products": [
@@ -834,7 +834,7 @@
       "id": "strata-storage",
       "name": "Strata Storage",
       "category": "package",
-      "liveUrl": "https://www.npmjs.com/package/strata-storage",
+      "liveUrl": "https://stratastorage.aoneahsan.com",
       "docsUrl": "https://stratastorage-docs.aoneahsan.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/strata-storage"
