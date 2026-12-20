@@ -4,7 +4,7 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
 ## projects-finalization-record#4, check SEO-34 — the docs home blocked a phone for 290 to 370 ms · 2026-12-21
-Status: published from `main`, live run below. `yarn build` (with `seo:contract`) passes for 10 locales, and the built pages are the live ones byte for byte, asset names aside.
+Status: live, `gh-pages` `8d78031c` from `1544b144`. The live run with Lighthouse on 2026-12-21 at 02:36 (UTC+5), 500 of 820 pages: **Gate SEO PASS** (0 open, 0 not run, 10 waiting on the search consoles) and **Gate AEO PASS** (3 waiting); SEO-34 passes. Two runs started minutes after a publish met GitHub Pages answering 503 for two addresses each (SEO-01, SEO-21); the same addresses answered 200 from the cache straight after, and the next run met none. `yarn build` (with `seo:contract`) passes for 10 locales, and the built pages are the live ones byte for byte, asset names aside.
 
 | Box | SA | What was wrong (evidence) | Root fix (file) | Contract test | Live proof |
 |---|---|---|---|---|---|
