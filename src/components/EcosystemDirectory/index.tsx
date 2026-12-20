@@ -13,6 +13,9 @@ import styles from './styles.module.css';
  */
 
 type Product = (typeof cards)[number];
+
+/** The owner's main products, in his order: the band shows these, and the directory shows every product. */
+const mains = cards.filter((product) => product.main === true);
 type View = 'grid' | 'list' | 'table';
 
 /** The kind of product on a card. */
@@ -32,6 +35,8 @@ function categoryLabel(category: string): string {
       return translate({ id: 'rentparty.ecosystem.category.saas_package', message: 'Software package' });
     case 'browser-extension':
       return translate({ id: 'rentparty.ecosystem.category.browser_extension', message: 'Browser extension' });
+    case 'developer':
+      return translate({ id: 'rentparty.ecosystem.category.developer', message: 'Developer' });
     default:
       return category;
   }
@@ -44,12 +49,13 @@ function productLine(product: Product): string {
 
 /**
  * "Visit {Product}": the name keeps its own direction inside an Arabic or Urdu label. One span holds the words, because
- * the card's button is a flex box and would make the name its own item, dropping the space beside it.
+ * the card's button is a flex box and would make the name its own item, dropping the space beside it. Nobody visits a
+ * person, so the developer's link names his site (`visitName`).
  */
 function VisitLabel({ product }: { product: Product }): ReactNode {
   return (
     <span>
-      <Translate id="rentparty.ecosystem.visit" values={{ name: <bdi>{product.name}</bdi> }}>
+      <Translate id="rentparty.ecosystem.visit" values={{ name: <bdi>{product.visitName ?? product.name}</bdi> }}>
         {'Visit {name}'}
       </Translate>
     </span>
@@ -143,7 +149,7 @@ export default function EcosystemDirectory(): ReactNode {
  */
 const SERVED_CARDS = 10;
 
-/** One carousel before the Docusaurus footer, on every public docs page. */
+/** One carousel of the owner's main products before the Docusaurus footer, on every public docs page. */
 export function EcosystemShowcase(): ReactNode {
   const [first, setFirst] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -166,10 +172,10 @@ export function EcosystemShowcase(): ReactNode {
   }, []);
   useEffect(() => {
     if (paused || engaged || hidden || reduced) return undefined;
-    const timer = window.setTimeout(() => setFirst((current) => (current + 1) % cards.length), 10_000);
+    const timer = window.setTimeout(() => setFirst((current) => (current + 1) % mains.length), 10_000);
     return () => window.clearTimeout(timer);
   }, [engaged, first, hidden, paused, reduced]);
-  const visible = Array.from({ length: Math.min(SERVED_CARDS, cards.length) }, (_, offset) => cards[(first + offset) % cards.length]).filter((product): product is Product => product !== undefined);
+  const visible = Array.from({ length: Math.min(SERVED_CARDS, mains.length) }, (_, offset) => mains[(first + offset) % mains.length]).filter((product): product is Product => product !== undefined);
   const onBlur = (event: FocusEvent<HTMLElement>) => {
     if (!event.currentTarget.contains(event.relatedTarget)) setEngaged(false);
   };
@@ -186,7 +192,7 @@ export function EcosystemShowcase(): ReactNode {
         </div>
         <div className={styles.stage}>{visible.map((product, offset) => <ProductCard key={product.id} product={product} first={offset === 0} />)}</div>
         <div className={styles.controls} role="group" aria-label={title}>
-          <button type="button" onClick={() => setFirst((current) => (current - 1 + cards.length) % cards.length)}>
+          <button type="button" onClick={() => setFirst((current) => (current - 1 + mains.length) % mains.length)}>
             <Translate id="rentparty.ecosystem.controls.previous">Previous products</Translate>
           </button>
           <button type="button" onClick={() => setPaused((current) => !current)}>
@@ -194,11 +200,11 @@ export function EcosystemShowcase(): ReactNode {
               ? translate({ id: 'rentparty.ecosystem.controls.play', message: 'Play slides' })
               : translate({ id: 'rentparty.ecosystem.controls.pause', message: 'Pause slides' })}
           </button>
-          <button type="button" onClick={() => setFirst((current) => (current + 1) % cards.length)}>
+          <button type="button" onClick={() => setFirst((current) => (current + 1) % mains.length)}>
             <Translate id="rentparty.ecosystem.controls.next">Next products</Translate>
           </button>
           <span className={styles.count} aria-live="polite">
-            {translate({ id: 'rentparty.ecosystem.controls.count', message: '{current} of {total}' }, { current: first + 1, total: cards.length })}
+            {translate({ id: 'rentparty.ecosystem.controls.count', message: '{current} of {total}' }, { current: first + 1, total: mains.length })}
           </span>
         </div>
       </div>

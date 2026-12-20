@@ -9,6 +9,14 @@ const PERSON = 'https://aoneahsan.com/#person';
 const ORGANIZATION = 'https://zaions.com/#organization';
 const products = roster.products.filter((product) => product.id !== roster.currentProductId);
 
+/** One product's page: the developer's is a page about the person every page's graph already names, the rest software. */
+function subject(product: (typeof products)[number], here: { name: string; url: string }, description: string): Record<string, unknown> {
+  if (product.category === 'developer') {
+    return { '@context': 'https://schema.org', '@type': 'WebPage', name: here.name, url: here.url, description, about: { '@id': PERSON }, publisher: { '@id': ORGANIZATION } };
+  }
+  return { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: product.name, url: product.liveUrl, mainEntityOfPage: here.url, applicationCategory: product.category, description, creator: { '@id': ORGANIZATION } };
+}
+
 function breadcrumb(items: readonly { name: string; url: string }[]): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
@@ -40,7 +48,7 @@ export default function EcosystemSchema({ id }: { id?: string }): ReactNode {
           breadcrumb([home, hub]),
         ]
       : [
-          { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: product.name, url: product.liveUrl, mainEntityOfPage: here.url, applicationCategory: product.category, description: metadata.description, creator: { '@id': ORGANIZATION } },
+          subject(product, here, metadata.description),
           breadcrumb([home, hub, { name: product.name, url: here.url }]),
         ];
   return <Head><script type="application/ld+json">{JSON.stringify(graph).replace(/</g, '\\u003c')}</script></Head>;

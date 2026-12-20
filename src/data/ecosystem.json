@@ -1,11 +1,291 @@
 {
-  "sourceCommit": "155f8cf2fcac797736b492ffa6626d52b69a7795",
-  "vendored": "2026-12-18",
+  "sourceCommit": "c9741fb0b6d334d6424c0fb06ae864b43d93c594",
+  "vendored": "2026-12-20",
   "currentProductId": "rentparty",
   "products": [
     {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "mainOrder": 2,
+      "category": "web-app",
+      "liveUrl": "https://lifewell.aoneahsan.com",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
+      },
+      "facts": [
+        {
+          "id": "lifewell-1",
+          "text": "The people and moments of your life, in one place.",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "lifewell-2",
+          "text": "A page for each person who matters: what they told you and what they like",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "lifewell-3",
+          "text": "A family tree that grows across generations, and photos and notes kept with their people and days",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "lifewell-4",
+          "text": "The everyday, health, mind and life stages are there if you want them, on the web and Android",
+          "checked": "2026-12-16"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never makes you track health or moods, so it can stay a book about your people",
+      "logo": "/ecosystem/lifewell.svg"
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "mainOrder": 3,
+      "category": "saas-package",
+      "liveUrl": "https://nativeupdate.aoneahsan.com",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/native-update",
+        "pubDev": "https://pub.dev/packages/native_update",
+        "npmReactNative": "https://www.npmjs.com/package/native-update-react-native"
+      },
+      "facts": [
+        {
+          "id": "native-update-1",
+          "text": "Ship Capacitor app updates without the store wait.",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "native-update-2",
+          "text": "Live over-the-air bundle updates",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "native-update-3",
+          "text": "In-app store-update and review prompts",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "native-update-4",
+          "text": "Updates come from the hosted service or from your own server that implements the documented HTTP contract.",
+          "checked": "2026-12-11"
+        },
+        {
+          "id": "native-update-5",
+          "text": "A Flutter SDK updates images and config over the air on Android, and a React Native SDK updates the JavaScript bundle.",
+          "checked": "2026-12-11"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never ties you to its own servers, so updates can come from yours under the documented contract",
+      "logo": "/ecosystem/native-update.svg"
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "visitName": "aoneahsan.com",
+      "mainOrder": 4,
+      "category": "developer",
+      "liveUrl": "https://aoneahsan.com",
+      "docsUrl": "https://docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.app"
+      },
+      "facts": [
+        {
+          "id": "aoneahsan-portfolio-1",
+          "text": "The portfolio of Ahsan Mahmood, a full-stack developer in Lahore, Pakistan, who works with clients worldwide",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "aoneahsan-portfolio-2",
+          "text": "29 products live on the web, Google Play and the Chrome, Firefox and Edge extension stores, each one designed, built and shipped by him",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "aoneahsan-portfolio-3",
+          "text": "One React and TypeScript codebase becomes a web app, an Android app and a browser extension",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "aoneahsan-portfolio-4",
+          "text": "Nine engineering services, each scoped on a call before it is quoted; small, well-defined features start at $800",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "aoneahsan-portfolio-5",
+          "text": "Every engagement includes the repository with its full history, a README a second developer can start from and thirty days of bug fixes at no charge",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "aoneahsan-portfolio-6",
+          "text": "25 packages on npm and more than eight years of shipping production software, since January 2018",
+          "checked": "2026-12-19"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "He never quotes a job before a call, so you both know what you’re building first",
+      "logo": "/ecosystem/aoneahsan-portfolio.svg"
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "mainOrder": 5,
+      "category": "web-app",
+      "liveUrl": "https://labflow.aoneahsan.com",
+      "docsUrl": "https://labflow-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
+      },
+      "facts": [
+        {
+          "id": "labflow-1",
+          "text": "Run your diagnostic lab end to end.",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "labflow-2",
+          "text": "Patients, orders, samples and results in one system",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "labflow-3",
+          "text": "Validation workflow from draft to released",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "labflow-4",
+          "text": "Billing, inventory and quality control built in",
+          "checked": "2026-11-10"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never releases a result straight from draft, so each one goes through validation first",
+      "logo": "/ecosystem/labflow.svg"
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "mainOrder": 6,
+      "category": "browser-extension",
+      "liveUrl": "https://vcpeai.aoneahsan.com",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": {
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
+      },
+      "facts": [
+        {
+          "id": "video-controls-plus-1",
+          "text": "Take complete control of any HTML5 video.",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "video-controls-plus-2",
+          "text": "Speed 0.1×–16×, A–B loop and frame-step",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "video-controls-plus-3",
+          "text": "Audio boost to 400%, filters and color correction",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "video-controls-plus-4",
+          "text": "Screenshots, timestamped notes and 40+ shortcuts",
+          "checked": "2026-11-10"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never stops at the player’s volume ceiling, so quiet audio can go up to 400%",
+      "logo": "/ecosystem/video-controls-plus.svg"
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "mainOrder": 7,
+      "category": "web-app",
+      "liveUrl": "https://ztools.zaions.com",
+      "docsUrl": "https://ztools-docs.zaions.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
+      },
+      "facts": [
+        {
+          "id": "ztools-1",
+          "text": "Useful digital tools in one place.",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "ztools-2",
+          "text": "Formatters, converters, encoders and generators in one place",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "ztools-3",
+          "text": "Many tools run in your browser; others send your file or text to a server, and each tool says which",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "ztools-4",
+          "text": "On the web, on Google Play and in the Chrome Web Store",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "ztools-5",
+          "text": "A random picker that fairly picks one or more items from your list, in the browser",
+          "checked": "2026-12-18"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it",
+      "logo": "/ecosystem/ztools.svg"
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "mainOrder": 8,
+      "category": "desktop-app-cli",
+      "liveUrl": "https://windowsweep.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {},
+      "facts": [
+        {
+          "id": "windowsweep-1",
+          "text": "Windows cleanup CLI: dry-run first, personal files chosen row by row, zero install via npx.",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "windowsweep-2",
+          "text": "Names every path before it touches one",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "windowsweep-3",
+          "text": "33 numbered sections, a dry run that removes nothing, and no network calls from the cleanup itself",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "windowsweep-4",
+          "text": "Runs as npx windowsweep or as a Windows desktop app",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "windowsweep-5",
+          "text": "Reclaims the disk space that quietly disappears on a Windows machine: package, build, browser and app caches, and Windows temp and update leftovers",
+          "checked": "2026-12-18"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never touches a path before naming it, so you read the list before the cleanup runs",
+      "logo": "/ecosystem/windowsweep.svg"
+    },
+    {
       "id": "achat",
       "name": "AchatAI",
+      "mainOrder": 9,
       "category": "web-app",
       "liveUrl": "https://achat.aoneahsan.com",
       "docsUrl": "https://achat-docs.aoneahsan.com",
@@ -34,66 +314,9 @@
       "logo": "/ecosystem/achat.svg"
     },
     {
-      "id": "callvault",
-      "name": "CallVault",
-      "category": "mobile-app",
-      "liveUrl": "https://callvault.aoneahsan.com",
-      "docsUrl": "https://callvault-docs.aoneahsan.com",
-      "platforms": {},
-      "facts": [
-        {
-          "id": "callvault-1",
-          "text": "CallVault records calls on Android through the audio source a phone makes available.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "callvault-2",
-          "text": "Its phone library supports playback, search, notes and export.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "callvault-3",
-          "text": "Recordings stay on the phone unless the user enables private cloud backup.",
-          "checked": "2026-11-25"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never sends a recording off your phone unless you turn on backup, so your calls stay with you",
-      "logo": "/ecosystem/callvault.svg"
-    },
-    {
-      "id": "capacitor-auth-manager",
-      "name": "Capacitor Auth Manager",
-      "category": "package",
-      "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
-      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
-      "platforms": {
-        "npm": "https://www.npmjs.com/package/capacitor-auth-manager"
-      },
-      "facts": [
-        {
-          "id": "capacitor-auth-manager-1",
-          "text": "Capacitor Auth Manager offers one Google sign-in call for web, Android and iOS.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "capacitor-auth-manager-2",
-          "text": "It does not require Firebase as a dependency.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "capacitor-auth-manager-3",
-          "text": "Google is the only enabled provider in version 4.x.",
-          "checked": "2026-12-02"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere",
-      "logo": "/ecosystem/capacitor-auth-manager.svg"
-    },
-    {
       "id": "clearhire",
       "name": "ClearHire",
+      "mainOrder": 10,
       "category": "web-app",
       "liveUrl": "https://clearhire.aoneahsan.com",
       "docsUrl": "https://clearhire-docs.aoneahsan.com",
@@ -147,64 +370,38 @@
       "logo": "/ecosystem/clearhire.svg"
     },
     {
-      "id": "eatthis",
-      "name": "Eat This",
+      "id": "netcage",
+      "name": "NetCage",
+      "mainOrder": 11,
       "category": "mobile-app",
-      "liveUrl": "https://eatthis.aoneahsan.com/",
-      "docsUrl": "https://eatthis-docs.aoneahsan.com/",
+      "liveUrl": "https://netcage.aoneahsan.com",
+      "docsUrl": "https://netcage-docs.aoneahsan.com",
       "platforms": {},
       "facts": [
         {
-          "id": "eatthis-1",
-          "text": "Eat This lets a person look for food by nutrient, feeling or time of day.",
+          "id": "netcage-1",
+          "text": "NetCage can refuse Wi-Fi and mobile connections for a selected Android app while the rest of the phone stays online.",
           "checked": "2026-11-25"
         },
         {
-          "id": "eatthis-2",
-          "text": "It shows how much of a nutrient one serving gives.",
+          "id": "netcage-2",
+          "text": "A rule can target Wi-Fi, mobile data or both.",
           "checked": "2026-11-25"
         },
         {
-          "id": "eatthis-3",
-          "text": "It identifies a cheap pick and when a question belongs with a doctor.",
+          "id": "netcage-3",
+          "text": "Profiles can group apps and apply rules on chosen days and times.",
           "checked": "2026-11-25"
         }
       ],
       "primaryLocale": null,
-      "angle": "It never answers a question that belongs with a doctor, so it tells you when to ask one",
-      "logo": "/ecosystem/eatthis.svg"
-    },
-    {
-      "id": "empora",
-      "name": "Empora",
-      "category": "wordpress-plugin-saas",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
-      "platforms": {},
-      "facts": [
-        {
-          "id": "empora-1",
-          "text": "Empora puts WooCommerce store modules in one WordPress plugin.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "empora-2",
-          "text": "A merchant chooses which modules to switch on.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "empora-3",
-          "text": "Its web dashboard handles licences and optional store connections.",
-          "checked": "2026-11-25"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses",
-      "logo": "/ecosystem/empora.svg"
+      "angle": "It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data",
+      "logo": "/ecosystem/netcage.svg"
     },
     {
       "id": "habitforge",
       "name": "HabitForge",
+      "mainOrder": 12,
       "category": "web-app",
       "liveUrl": "https://habitforge.aoneahsan.com",
       "docsUrl": "https://habitforge-docs.aoneahsan.com",
@@ -238,78 +435,205 @@
       "logo": "/ecosystem/habitforge.svg"
     },
     {
-      "id": "labflow",
-      "name": "LabFlow",
-      "category": "web-app",
-      "liveUrl": "https://labflow.aoneahsan.com",
-      "docsUrl": "https://labflow-docs.aoneahsan.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
-      },
+      "id": "empora",
+      "name": "Empora",
+      "mainOrder": 13,
+      "category": "wordpress-plugin-saas",
+      "liveUrl": "https://empora.aoneahsan.com",
+      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "platforms": {},
       "facts": [
         {
-          "id": "labflow-1",
-          "text": "Run your diagnostic lab end to end.",
-          "checked": "2026-11-10"
+          "id": "empora-1",
+          "text": "Empora puts WooCommerce store modules in one WordPress plugin.",
+          "checked": "2026-11-25"
         },
         {
-          "id": "labflow-2",
-          "text": "Patients, orders, samples and results in one system",
-          "checked": "2026-11-10"
+          "id": "empora-2",
+          "text": "A merchant chooses which modules to switch on.",
+          "checked": "2026-11-25"
         },
         {
-          "id": "labflow-3",
-          "text": "Validation workflow from draft to released",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "labflow-4",
-          "text": "Billing, inventory and quality control built in",
-          "checked": "2026-11-10"
+          "id": "empora-3",
+          "text": "Its web dashboard handles licences and optional store connections.",
+          "checked": "2026-11-25"
         }
       ],
       "primaryLocale": null,
-      "angle": "It never releases a result straight from draft, so each one goes through validation first",
-      "logo": "/ecosystem/labflow.svg"
+      "angle": "It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses",
+      "logo": "/ecosystem/empora.svg"
     },
     {
-      "id": "lifewell",
-      "name": "LifeWell",
+      "id": "trizlink",
+      "name": "Trizlink",
+      "mainOrder": 14,
       "category": "web-app",
-      "liveUrl": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "liveUrl": "https://trizlink.com",
+      "docsUrl": "https://docs.trizlink.com",
       "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
+        "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
       },
       "facts": [
         {
-          "id": "lifewell-1",
-          "text": "The people and moments of your life, in one place.",
+          "id": "trizlink-1",
+          "text": "Short links, link-in-bio and click analytics.",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "trizlink-2",
+          "text": "Short links with a slug you choose; change where one goes and the link stays the same",
           "checked": "2026-12-16"
         },
         {
-          "id": "lifewell-2",
-          "text": "A page for each person who matters: what they told you and what they like",
+          "id": "trizlink-3",
+          "text": "Link-in-bio pages, and drafts of social posts; publishing a post isn't switched on",
           "checked": "2026-12-16"
         },
         {
-          "id": "lifewell-3",
-          "text": "A family tree that grows across generations, and photos and notes kept with their people and days",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "lifewell-4",
-          "text": "The everyday, health, mind and life stages are there if you want them, on the web and Android",
+          "id": "trizlink-4",
+          "text": "A QR code on every link, and its own best-effort click count",
           "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "It never makes you track health or moods, so it can stay a book about your people",
-      "logo": "/ecosystem/lifewell.svg"
+      "angle": "It never changes a short link you have shared, so you can move where it points later",
+      "logo": "/ecosystem/trizlink.svg"
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "mainOrder": 15,
+      "category": "mobile-app",
+      "liveUrl": "https://callvault.aoneahsan.com",
+      "docsUrl": "https://callvault-docs.aoneahsan.com",
+      "platforms": {},
+      "facts": [
+        {
+          "id": "callvault-1",
+          "text": "CallVault records calls on Android through the audio source a phone makes available.",
+          "checked": "2026-11-25"
+        },
+        {
+          "id": "callvault-2",
+          "text": "Its phone library supports playback, search, notes and export.",
+          "checked": "2026-11-25"
+        },
+        {
+          "id": "callvault-3",
+          "text": "Recordings stay on the phone unless the user enables private cloud backup.",
+          "checked": "2026-11-25"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never sends a recording off your phone unless you turn on backup, so your calls stay with you",
+      "logo": "/ecosystem/callvault.svg"
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "mainOrder": 16,
+      "category": "web-app",
+      "liveUrl": "https://pregnancypal.aoneahsan.com",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
+      },
+      "facts": [
+        {
+          "id": "pregnancypal-1",
+          "text": "A calm companion through every week.",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "pregnancypal-2",
+          "text": "Week-by-week tracking with nutrition and exercise",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "pregnancypal-3",
+          "text": "Log blood pressure, symptoms, kicks and visits",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "pregnancypal-4",
+          "text": "A one-page doctor-visit report and PDF record on the Plus and Family plans",
+          "checked": "2026-12-16"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time",
+      "logo": "/ecosystem/pregnancypal.svg"
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "mainOrder": 17,
+      "category": "web-app",
+      "liveUrl": "https://tilawah.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {},
+      "facts": [
+        {
+          "id": "tilawah-1",
+          "text": "Tilawah offers recorded Tajweed and Tafseer lessons.",
+          "checked": "2026-11-25"
+        },
+        {
+          "id": "tilawah-2",
+          "text": "Learners can track progress through self-paced lessons.",
+          "checked": "2026-11-25"
+        },
+        {
+          "id": "tilawah-3",
+          "text": "It offers live one-on-one recitation sessions booked in the learner’s timezone.",
+          "checked": "2026-11-25"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready",
+      "logo": "/ecosystem/tilawah.svg"
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "mainOrder": 18,
+      "category": "desktop-app-cli",
+      "liveUrl": "https://macleanup.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/macleanup",
+        "github": "https://github.com/aoneahsan/macleanup"
+      },
+      "facts": [
+        {
+          "id": "macleanup-1",
+          "text": "A Mac cleanup in 28 numbered sections you can look at before you run one.",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "macleanup-2",
+          "text": "The same section catalogue, for macOS",
+          "checked": "2026-11-10"
+        },
+        {
+          "id": "macleanup-3",
+          "text": "Sections that delete files ask first by default; some move files to the Trash and some delete for good",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "macleanup-4",
+          "text": "A dry run shows what would go and deletes nothing",
+          "checked": "2026-12-16"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "By default it never deletes from a section without asking first, so each deleting section waits for your yes",
+      "logo": "/ecosystem/macleanup.svg"
     },
     {
       "id": "linux-cleanup",
       "name": "linux-cleanup",
+      "mainOrder": 19,
       "category": "desktop-app-cli",
       "liveUrl": "https://linux-cleanup.aoneahsan.com/",
       "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
@@ -347,142 +671,129 @@
       "logo": "/ecosystem/linux-cleanup.svg"
     },
     {
-      "id": "macleanup",
-      "name": "macleanup",
-      "category": "desktop-app-cli",
-      "liveUrl": "https://github.com/aoneahsan/macleanup",
-      "docsUrl": null,
-      "platforms": {},
-      "facts": [
-        {
-          "id": "macleanup-1",
-          "text": "A Mac cleanup in 28 numbered sections you can look at before you run one.",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "macleanup-2",
-          "text": "The same section catalogue, for macOS",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "macleanup-3",
-          "text": "Sections that delete files ask first by default; some move files to the Trash and some delete for good",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "macleanup-4",
-          "text": "A dry run shows what would go and deletes nothing",
-          "checked": "2026-12-16"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "By default it never deletes from a section without asking first, so each deleting section waits for your yes",
-      "logo": "/ecosystem/macleanup.svg"
-    },
-    {
-      "id": "native-update",
-      "name": "Native Update",
-      "category": "saas-package",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
-      "platforms": {
-        "npm": "https://www.npmjs.com/package/native-update",
-        "pubDev": "https://pub.dev/packages/native_update",
-        "npmReactNative": "https://www.npmjs.com/package/native-update-react-native"
-      },
-      "facts": [
-        {
-          "id": "native-update-1",
-          "text": "Ship Capacitor app updates without the store wait.",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "native-update-2",
-          "text": "Live over-the-air bundle updates",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "native-update-3",
-          "text": "In-app store-update and review prompts",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "native-update-4",
-          "text": "Updates come from the hosted service or from your own server that implements the documented HTTP contract.",
-          "checked": "2026-12-11"
-        },
-        {
-          "id": "native-update-5",
-          "text": "A Flutter SDK updates images and config over the air on Android, and a React Native SDK updates the JavaScript bundle.",
-          "checked": "2026-12-11"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never ties you to its own servers, so updates can come from yours under the documented contract",
-      "logo": "/ecosystem/native-update.svg"
-    },
-    {
-      "id": "netcage",
-      "name": "NetCage",
+      "id": "waylock",
+      "name": "Waylock",
+      "mainOrder": 20,
       "category": "mobile-app",
-      "liveUrl": "https://netcage.aoneahsan.com",
-      "docsUrl": "https://netcage-docs.aoneahsan.com",
+      "liveUrl": "https://waylock.aoneahsan.com",
+      "docsUrl": "https://waylock-docs.aoneahsan.com",
       "platforms": {},
       "facts": [
         {
-          "id": "netcage-1",
-          "text": "NetCage can refuse Wi-Fi and mobile connections for a selected Android app while the rest of the phone stays online.",
-          "checked": "2026-11-25"
+          "id": "waylock-1",
+          "text": "Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It is in internal testing, with no public install yet.",
+          "checked": "2026-12-16"
         },
         {
-          "id": "netcage-2",
-          "text": "A rule can target Wi-Fi, mobile data or both.",
-          "checked": "2026-11-25"
+          "id": "waylock-2",
+          "text": "A planned control holds a chosen stop in place while the others are reordered around it.",
+          "checked": "2026-12-16"
         },
         {
-          "id": "netcage-3",
-          "text": "Profiles can group apps and apply rules on chosen days and times.",
-          "checked": "2026-11-25"
+          "id": "waylock-3",
+          "text": "After a wrong turn, the plan is for the chosen route to stay on the map beside the option to return to it or take a new one.",
+          "checked": "2026-12-16"
         }
       ],
       "primaryLocale": null,
-      "angle": "It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data",
-      "logo": "/ecosystem/netcage.svg"
+      "angle": "It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet)",
+      "logo": "/ecosystem/waylock.svg"
     },
     {
-      "id": "pregnancypal",
-      "name": "PregnancyPal",
-      "category": "web-app",
-      "liveUrl": "https://pregnancypal.aoneahsan.com",
-      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "category": "package",
+      "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
       "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
+        "npm": "https://www.npmjs.com/package/capacitor-auth-manager"
       },
       "facts": [
         {
-          "id": "pregnancypal-1",
-          "text": "A calm companion through every week.",
-          "checked": "2026-11-10"
+          "id": "capacitor-auth-manager-1",
+          "text": "Capacitor Auth Manager offers one Google sign-in call for web, Android and iOS.",
+          "checked": "2026-11-25"
         },
         {
-          "id": "pregnancypal-2",
-          "text": "Week-by-week tracking with nutrition and exercise",
-          "checked": "2026-11-10"
+          "id": "capacitor-auth-manager-2",
+          "text": "It does not require Firebase as a dependency.",
+          "checked": "2026-11-25"
         },
         {
-          "id": "pregnancypal-3",
-          "text": "Log blood pressure, symptoms, kicks and visits",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "pregnancypal-4",
-          "text": "A one-page doctor-visit report and PDF record on the Plus and Family plans",
-          "checked": "2026-12-16"
+          "id": "capacitor-auth-manager-3",
+          "text": "Google is the only enabled provider in version 4.x.",
+          "checked": "2026-12-02"
         }
       ],
       "primaryLocale": null,
-      "angle": "It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time",
-      "logo": "/ecosystem/pregnancypal.svg"
+      "angle": "It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere",
+      "logo": "/ecosystem/capacitor-auth-manager.svg"
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "category": "mobile-app",
+      "liveUrl": "https://eatthis.aoneahsan.com/",
+      "docsUrl": "https://eatthis-docs.aoneahsan.com/",
+      "platforms": {},
+      "facts": [
+        {
+          "id": "eatthis-1",
+          "text": "Eat This lets a person look for food by nutrient, feeling or time of day.",
+          "checked": "2026-11-25"
+        },
+        {
+          "id": "eatthis-2",
+          "text": "It shows how much of a nutrient one serving gives.",
+          "checked": "2026-11-25"
+        },
+        {
+          "id": "eatthis-3",
+          "text": "It identifies a cheap pick and when a question belongs with a doctor.",
+          "checked": "2026-11-25"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never answers a question that belongs with a doctor, so it tells you when to ask one",
+      "logo": "/ecosystem/eatthis.svg"
+    },
+    {
+      "id": "slackvault",
+      "name": "SlackVault",
+      "category": "browser-extension",
+      "liveUrl": "https://slackvault.aoneahsan.com",
+      "docsUrl": "https://slackvault-docs.aoneahsan.com",
+      "platforms": {},
+      "facts": [
+        {
+          "id": "slackvault-1",
+          "text": "Copies the messages, threads and reactions a Slack plan still returns into a Firebase project the team owns",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "slackvault-2",
+          "text": "Syncs every 15 minutes while the browser is open, and picks up what it missed on the next run",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "slackvault-3",
+          "text": "Every Slack permission it asks for is read-only, so it cannot post, edit or delete anything",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "slackvault-4",
+          "text": "Exports a channel or the whole archive as JSON, CSV, HTML or Markdown, and imports an official Slack export",
+          "checked": "2026-12-19"
+        },
+        {
+          "id": "slackvault-5",
+          "text": "Costs $0 on one plan: no paid tier, no trial and no seat count",
+          "checked": "2026-12-19"
+        }
+      ],
+      "primaryLocale": null,
+      "angle": "It never posts, edits or deletes in your Slack, because every permission it asks for is read-only",
+      "logo": "/ecosystem/slackvault.svg"
     },
     {
       "id": "smsapp",
@@ -523,7 +834,7 @@
       "id": "strata-storage",
       "name": "Strata Storage",
       "category": "package",
-      "liveUrl": "https://www.npmjs.com/package/strata-storage",
+      "liveUrl": "https://stratastorage.aoneahsan.com",
       "docsUrl": "https://stratastorage-docs.aoneahsan.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/strata-storage"
@@ -553,211 +864,6 @@
       "primaryLocale": null,
       "angle": "It never brings a dependency along, so one storage API adds nothing else to your web or mobile build",
       "logo": "/ecosystem/strata-storage.svg"
-    },
-    {
-      "id": "tilawah",
-      "name": "Tilawah",
-      "category": "web-app",
-      "liveUrl": "https://tilawah.aoneahsan.com",
-      "docsUrl": null,
-      "platforms": {},
-      "facts": [
-        {
-          "id": "tilawah-1",
-          "text": "Tilawah offers recorded Tajweed and Tafseer lessons.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "tilawah-2",
-          "text": "Learners can track progress through self-paced lessons.",
-          "checked": "2026-11-25"
-        },
-        {
-          "id": "tilawah-3",
-          "text": "It offers live one-on-one recitation sessions booked in the learner’s timezone.",
-          "checked": "2026-11-25"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready",
-      "logo": "/ecosystem/tilawah.svg"
-    },
-    {
-      "id": "trizlink",
-      "name": "Trizlink",
-      "category": "web-app",
-      "liveUrl": "https://trizlink.com",
-      "docsUrl": "https://docs.trizlink.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
-      },
-      "facts": [
-        {
-          "id": "trizlink-1",
-          "text": "Short links, link-in-bio and click analytics.",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "trizlink-2",
-          "text": "Short links with a slug you choose; change where one goes and the link stays the same",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "trizlink-3",
-          "text": "Link-in-bio pages, and drafts of social posts; publishing a post isn't switched on",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "trizlink-4",
-          "text": "A QR code on every link, and its own best-effort click count",
-          "checked": "2026-12-16"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never changes a short link you have shared, so you can move where it points later",
-      "logo": "/ecosystem/trizlink.svg"
-    },
-    {
-      "id": "video-controls-plus",
-      "name": "Video Controls Plus",
-      "category": "browser-extension",
-      "liveUrl": "https://vcpeai.aoneahsan.com",
-      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
-      "platforms": {
-        "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
-      },
-      "facts": [
-        {
-          "id": "video-controls-plus-1",
-          "text": "Take complete control of any HTML5 video.",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "video-controls-plus-2",
-          "text": "Speed 0.1×–16×, A–B loop and frame-step",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "video-controls-plus-3",
-          "text": "Audio boost to 400%, filters and color correction",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "video-controls-plus-4",
-          "text": "Screenshots, timestamped notes and 40+ shortcuts",
-          "checked": "2026-11-10"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never stops at the player’s volume ceiling, so quiet audio can go up to 400%",
-      "logo": "/ecosystem/video-controls-plus.svg"
-    },
-    {
-      "id": "waylock",
-      "name": "Waylock",
-      "category": "mobile-app",
-      "liveUrl": "https://waylock.aoneahsan.com",
-      "docsUrl": "https://waylock-docs.aoneahsan.com",
-      "platforms": {},
-      "facts": [
-        {
-          "id": "waylock-1",
-          "text": "Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It is in internal testing, with no public install yet.",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "waylock-2",
-          "text": "A planned control holds a chosen stop in place while the others are reordered around it.",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "waylock-3",
-          "text": "After a wrong turn, the plan is for the chosen route to stay on the map beside the option to return to it or take a new one.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet)",
-      "logo": "/ecosystem/waylock.svg"
-    },
-    {
-      "id": "windowsweep",
-      "name": "windowsweep",
-      "category": "desktop-app-cli",
-      "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
-      "platforms": {},
-      "facts": [
-        {
-          "id": "windowsweep-1",
-          "text": "Windows cleanup CLI: dry-run first, personal files chosen row by row, zero install via npx.",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "windowsweep-2",
-          "text": "Names every path before it touches one",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "windowsweep-3",
-          "text": "33 numbered sections, a dry run that removes nothing, and no network calls from the cleanup itself",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "windowsweep-4",
-          "text": "Runs as npx windowsweep or as a Windows desktop app",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "windowsweep-5",
-          "text": "Reclaims the disk space that quietly disappears on a Windows machine: package, build, browser and app caches, and Windows temp and update leftovers",
-          "checked": "2026-12-18"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never touches a path before naming it, so you read the list before the cleanup runs",
-      "logo": "/ecosystem/windowsweep.svg"
-    },
-    {
-      "id": "ztools",
-      "name": "ZTools",
-      "category": "web-app",
-      "liveUrl": "https://ztools.zaions.com",
-      "docsUrl": "https://ztools-docs.zaions.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
-        "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
-      },
-      "facts": [
-        {
-          "id": "ztools-1",
-          "text": "Useful digital tools in one place.",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "ztools-2",
-          "text": "Formatters, converters, encoders and generators in one place",
-          "checked": "2026-11-10"
-        },
-        {
-          "id": "ztools-3",
-          "text": "Many tools run in your browser; others send your file or text to a server, and each tool says which",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "ztools-4",
-          "text": "On the web, on Google Play and in the Chrome Web Store",
-          "checked": "2026-12-16"
-        },
-        {
-          "id": "ztools-5",
-          "text": "A random picker that fairly picks one or more items from your list, in the browser",
-          "checked": "2026-12-18"
-        }
-      ],
-      "primaryLocale": null,
-      "angle": "It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it",
-      "logo": "/ecosystem/ztools.svg"
     }
   ]
 }

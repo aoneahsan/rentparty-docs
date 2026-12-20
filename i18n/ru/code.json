@@ -55,6 +55,10 @@
     "message": "Расширение браузера",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "Разработчик",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "Выберите вид списка продуктов",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "Он никогда не считает незнакомца контактом: AchatAI — для людей, которых вы выбираете сами, в вебе и на Android",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "Он никогда не называет цену до звонка: сначала обеим сторонам понятно, что предстоит сделать",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "Запись никогда не покидает телефон, если вы не включили резервное копирование: ваши звонки остаются у вас",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "Он никогда не забегает вперёд вашей недели: наблюдение, питание и упражнения приходят по одной неделе",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "Он никогда ничего не публикует, не меняет и не удаляет в вашем Slack: все его разрешения только на чтение",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "Он никогда не отправляет до того, как вы запустите задание: можно сначала проверить каждый номер",

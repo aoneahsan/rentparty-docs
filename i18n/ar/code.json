@@ -55,6 +55,10 @@
     "message": "إضافة متصفح",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "مطور",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "اختر طريقة عرض المنتجات",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "لا يعامل الغريب أبدًا كجهة اتصال: AchatAI للأشخاص الذين تختارهم، على الويب وAndroid",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "لا يقدّم عرض سعر قبل مكالمة أبدًا، فيعرف الطرفان أولًا ما الذي سيُبنى",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "لا يُخرج التسجيل من هاتفك أبدًا ما لم تشغّل النسخ الاحتياطي، لذلك تبقى مكالماتك معك",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "لا يسبق أسبوعك أبدًا، لذلك تأتي المتابعة والتغذية والتمارين أسبوعًا بعد أسبوع",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "لا ينشر شيئًا في Slack لديك ولا يعدّله ولا يحذفه أبدًا، لأن كل أذوناته للقراءة فقط",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "لا يرسل أبدًا قبل أن تطلق المهمة، لذلك يمكنك مراجعة كل رقم أولًا",

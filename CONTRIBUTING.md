@@ -49,7 +49,7 @@ Give the page's address and quote the sentence when you can. "The Jail section s
 - **`main` is protected.** A ruleset blocks deleting the branch and force-pushing to it.
 - **The Rent Party team maintains `main`** and pushes to it directly.
 - **Everyone else contributes through a fork and a pull request.** That needs no access, and [Pull requests](#pull-requests) has the steps.
-- **Every push to `main` redeploys the site**, through `.github/workflows/deploy-pages.yml`.
+- **The team publishes the site by hand.** A push to `main` changes the source only. The team builds it, reads the build, then pushes it to the `gh-pages` branch, which GitHub Pages serves.
 
 <a id="setting-up-locally"></a>
 ## 💻 Setting up locally&nbsp;[#](#setting-up-locally)
@@ -147,7 +147,7 @@ The docs sound like the game: a warm host and a fair referee. In practice:
 2. Keep each pull request to one topic: a fix, a new answer or one page's rewrite.
 3. Write commit messages as [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/): a type, a colon, then what changed, like `docs: fix the Jail exit rule on the rules page`. Use `docs` for page content, `fix` for something broken on the site and `chore` for upkeep.
 4. In the pull request, say what changed and why, and link the issue it closes.
-5. The team reviews every pull request. Once it's merged, the site redeploys from `main` on its own.
+5. The team reviews every pull request. Once it's merged, your change goes live the next time the team publishes the site.
 
 <a id="becoming-a-contributor"></a>
 ## 🔑 Becoming a contributor&nbsp;[#](#becoming-a-contributor)
@@ -162,7 +162,7 @@ Collaborators send their changes as pull requests too.
 
 This repository is public, so anything committed here is public at once, and deleting it later doesn't take it back.
 
-- **No secrets.** No `.env` file, keys, tokens or passwords. `.env.example` lists the optional settings with empty values; real values live only in the repository's Actions secrets.
+- **No secrets.** No `.env` file, keys, tokens or passwords. `.env.example` lists the optional settings with empty values; real values never enter this repository.
 - **No personal data**, yours or anyone else's.
 - **No internal notes or plans.** The docs describe the game as it is.
 

@@ -55,6 +55,10 @@
     "message": "浏览器扩展",
     "description": "The kind of product named on a card"
   },
+  "rentparty.ecosystem.category.developer": {
+    "message": "开发者",
+    "description": "The kind of product named on a card"
+  },
   "rentparty.ecosystem.view_label": {
     "message": "选择产品的查看方式",
     "description": "The name of the Grid, List and Table buttons"
@@ -107,6 +111,10 @@
     "message": "它从不把陌生人当作联系人：AchatAI 只属于你选择的人，网页和 Android 都能用",
     "description": "AchatAI seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
+  "rentparty.ecosystem.products.aoneahsan-portfolio": {
+    "message": "他从不在通话之前报价，所以双方会先弄清楚要做什么",
+    "description": "Ahsan Mahmood seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
   "rentparty.ecosystem.products.callvault": {
     "message": "除非你打开备份，它从不把录音带出手机，所以你的通话留在你身边",
     "description": "CallVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
@@ -158,6 +166,10 @@
   "rentparty.ecosystem.products.pregnancypal": {
     "message": "它从不抢在你这一周前面，所以记录、饮食和运动按周一一到来",
     "description": "PregnancyPal seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
+  },
+  "rentparty.ecosystem.products.slackvault": {
+    "message": "它从不在你的 Slack 里发布、编辑或删除任何内容，因为它申请的权限全部只读",
+    "description": "SlackVault seen from the Rent Party table: the lead of its page on this site, without the closing full stop"
   },
   "rentparty.ecosystem.products.smsapp": {
     "message": "在你放行任务之前它从不发送，所以你可以先逐个核对号码",
