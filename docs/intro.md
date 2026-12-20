@@ -3,13 +3,13 @@ slug: /
 title: Getting started with Rent Party
 sidebar_label: Getting started
 sidebar_position: 1
-description: What Rent Party is, the three ways to play, and how to start your first game, with or without an account.
+description: What Rent Party is, the three ways to play, how to start your first game with or without an account, which devices it runs on and the guides to read next.
 topics: [basics]
 last_update:
-  date: 2026-12-18
+  date: 2026-12-21
 ---
 
-Rent Party is a property-trading party game for friends and family. Take on friends online or around one phone, or play CPU characters without an account, then pause any game and pick it up days later.
+Rent Party is a property-trading party game for friends and family that you can pause any time and finish days later. Play friends online, pass one phone around the table, or take on CPU characters. Only online play needs an account.
 
 **Get Rent Party:** [play in your browser](https://rentparty.aoneahsan.com/play) on any phone, tablet or computer · [all apps](/apps)
 

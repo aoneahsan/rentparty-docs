@@ -6,10 +6,10 @@ sidebar_position: 1
 description: O que é o Rent Party, três formas de jogar e como começar sua primeira partida, com ou sem conta.
 topics: [basics]
 last_update:
-  date: 2026-12-19
+  date: 2026-12-21
 ---
 
-Rent Party é um jogo de festa em que amigos e familiares compram e negociam propriedades. Enfrente amigos online ou em volta de um único celular, ou jogue contra personagens CPU sem precisar de conta. Você pode pausar qualquer partida e continuar dias depois.
+Rent Party é um jogo de negociação de propriedades para amigos e família que você pode pausar a qualquer momento e terminar dias depois. Enfrente amigos online ou em volta de um único celular, ou jogue contra personagens CPU. Só é preciso ter conta para jogar online.
 
 **Baixar Rent Party:** [jogue no navegador](https://rentparty.aoneahsan.com/play) em qualquer celular, tablet ou computador · [todos os aplicativos](/apps)
 

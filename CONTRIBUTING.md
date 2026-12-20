@@ -104,13 +104,13 @@ topics: [online]
 ---
 ```
 
-- **`title` and `description` are required.** Without them a page has no useful search snippet.
+- **`title` and `description` are required.** Without them a page has no useful search snippet. In English, a title is 12 to 42 characters (the browser tab adds “ | Rent Party docs”) and a description 140 to 160, and no two pages share either. A longer title than the sidebar has room for goes with a short `sidebar_label`.
 - **`topics` come from `docs/topics.yml`.** They label the page's chips on `/sitemap`. A new one goes into the file first, with a word in all ten languages, or the build stops.
-- **A post's topics go in `blog/topics.yml`, not in the post.** One line covers every language. A post is dated by its file's last change, so a topic added to the post itself would print an update nobody made.
+- **A post's topics go in `blog/topics.yml`, not in the post.** One line covers every language. A post is dated by its file's last change, so a topic added to the post itself would print an update nobody made. A page or post with its own `last_update` date keeps that one: move it when the words change, and leave it when only the title or description does.
 - **A new page gets a line in `static/llms.txt`,** in English, with its own title and description. The other languages' files are built from the pages.
 - **Headings are the questions players ask**, in sentence case: "How does Jail work?", not "Jail mechanics". Never skip a level.
 - **Every second-level heading carries an explicit id**, like `## How does Jail work? {#jail}`, so links to it survive when the wording changes.
-- **A page whose headings are mostly questions gets FAQPage data by itself** (`plugins/faq-page.ts`): each question and the text under it, in the page's own language. There is nothing to add by hand, and the build fails a page whose data no longer matches its headings. The More from Zaions pages (`topics: [ecosystem]`) never get it, because they advertise other products. Don't copy a question and its answer onto a second page; link to it instead, or the build fails.
+- **A page whose headings are mostly questions gets FAQPage data by itself** (`plugins/faq-page.ts`): each question and what stands under it, code blocks included, in the page's own language. There is nothing to add by hand, and the build fails a page whose data no longer matches its headings. The More from Zaions pages (`topics: [ecosystem]`) never get it, because they advertise other products. Don't copy a question and its answer onto a second page; link to it instead, or the build fails.
 - **Answer first.** The first sentence under a heading answers it; the detail follows.
 - **Link between docs pages with relative file links**, like `[Jail](./rules.md#jail)`, so the build can check them. Link into the game with its full address, like `https://rentparty.aoneahsan.com/help`.
 - **Numbers the team can change stay on the game's pages.** Prices and plan limits are never copied here; link to [Pricing](https://rentparty.aoneahsan.com/pricing) instead. A page that quotes a game setting, such as a turn timer, carries the "Numbers on this page" note that links to the game's own page.

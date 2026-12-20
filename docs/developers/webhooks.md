@@ -1,5 +1,6 @@
 ---
-title: Webhooks
+title: Webhooks to your own server
+sidebar_label: Webhooks
 sidebar_position: 5
 description: "Rent Party webhooks call your server when a game ends, a badge is earned or a save comes or goes: Standard Webhooks signatures, Node, Python and PHP checks."
 topics: [account]

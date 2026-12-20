@@ -1,7 +1,7 @@
 ---
 title: Developer changelog
 sidebar_position: 7
-description: Every change to the Rent Party API, the MCP server and webhooks, newest first.
+description: What changed in the Rent Party API, the MCP server, access keys and webhooks, newest first. Every entry has its date, and the list goes back to November 2026.
 topics: [account]
 last_update:
   date: 2026-12-11

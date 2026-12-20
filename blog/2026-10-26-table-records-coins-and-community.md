@@ -1,11 +1,13 @@
 ---
 slug: table-records-coins-and-community
-title: Table records, coins, Online now and Community
+title: Table records, coins and a community feed
 description: "Five new Rent Party docs pages: table records, Online now and matches, reputation and streaks, coins and the community feed, plus the 2-minute offline rule."
 authors:
   - name: "The Rent Party team"
     url: https://rentparty.aoneahsan.com
 date: 2026-10-26
+last_update:
+  date: 2026-12-15
 ---
 
 Five new pages cover what’s new in Rent Party: table records, Online now and matches, reputation and streaks, coins, and the community feed.

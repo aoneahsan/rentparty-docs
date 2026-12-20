@@ -1,7 +1,7 @@
 ---
 title: White-label questions
 sidebar_label: Questions
-description: Answers about white-label Rent Party licenses and the source buyout, from source code and exclusivity to iOS, trademarks and payments.
+description: Answers about white-label Rent Party licenses and the source buyout, from source code and exclusivity to the iPhone app, bundles, trademarks and payments.
 topics: [white-label]
 sidebar_position: 6
 last_update:

@@ -6,10 +6,10 @@ sidebar_position: 1
 description: 认识 Rent Party 的三种玩法，了解有无账号时如何开始第一局游戏。
 topics: [basics]
 last_update:
-  date: 2026-12-19
+  date: 2026-12-21
 ---
 
-Rent Party 是一款适合家人朋友一起玩的地产交易派对游戏。你可以在线和朋友较量，围着一部手机轮流玩，也可以不用账号挑战电脑角色。任何一局都能暂停，过几天再接着玩。
+Rent Party 是一款适合亲友的地产交易派对游戏，随时可以暂停，过几天再接着玩完。你可以在线和朋友较量，围着一部手机轮流玩，也可以挑战电脑角色。只有在线玩才需要账号。
 
 **获取 Rent Party**：在手机、平板或电脑上[打开浏览器开始玩](https://rentparty.aoneahsan.com/play) · [查看所有入口](/apps)
 

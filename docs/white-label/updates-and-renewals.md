@@ -1,7 +1,7 @@
 ---
 title: Updates and renewals
 sidebar_label: Updates and renewals
-description: The updates included with a white-label license or a buyout, what counts as an update, and how to renew with your license key.
+description: The updates included with a white-label license or a buyout, what counts as an update, how to renew with your license key and when the renewal starts.
 topics: [white-label]
 sidebar_position: 4
 last_update:

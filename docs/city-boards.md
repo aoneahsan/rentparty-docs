@@ -1,9 +1,11 @@
 ---
-title: City boards
+title: City boards and what’s in each set
 sidebar_label: City boards
-description: "Take your table to a new city. Its streets and cards have local names; the rules stay the same. Coins buy looks, never luck."
+description: "Take your Rent Party table to a new city: local street and card names, the seven looks in every city set and who sees each one. The rules don’t change."
 sidebar_position: 3.9
 topics: [coins, online]
+last_update:
+  date: 2026-12-17
 ---
 
 Take your table to a new city. Its streets and cards have local names; the rules stay the same. Coins buy looks, never luck.

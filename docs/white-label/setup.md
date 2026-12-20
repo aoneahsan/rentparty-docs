@@ -1,7 +1,7 @@
 ---
 title: Setting up your Rent Party
 sidebar_label: Setup
-description: What happens between paying for a white-label license and your Rent Party going live, step by step.
+description: "What happens between paying for a white-label license and your Rent Party going live: the license key, your domain, your name, logo and colors, then launch."
 topics: [white-label]
 sidebar_position: 3
 last_update:

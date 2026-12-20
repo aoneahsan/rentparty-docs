@@ -1,7 +1,7 @@
 ---
 title: What you get on each platform
 sidebar_label: Each platform
-description: What a white-label Rent Party includes on the web and on Android and iOS, and what stays the same as Rent Party itself.
+description: What a white-label Rent Party includes on the web and on Android and iOS, what changes with your brand, and what stays the same as Rent Party itself.
 topics: [white-label]
 sidebar_position: 2
 last_update:

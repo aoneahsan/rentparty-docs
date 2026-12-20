@@ -10,11 +10,11 @@ import { translate } from '@docusaurus/Translate';
  */
 export function sitemapWords() {
   return {
-    title: translate({ id: 'docs.sitemap.title', message: 'Sitemap' }),
+    title: translate({ id: 'docs.sitemap.title', message: 'Sitemap: find any page on this site' }),
     metaDescription: translate({
       id: 'docs.sitemap.meta.description',
       message:
-        'Every page of the Rent Party docs in one place, grouped and searchable: the rules, online play, your account, plans, help and what’s new.',
+        'Every page of the Rent Party docs in one place, grouped and searchable: the rules, online play, coins, your account, plans, help, developers and what’s new.',
     }),
     intro: translate({
       id: 'docs.sitemap.intro',

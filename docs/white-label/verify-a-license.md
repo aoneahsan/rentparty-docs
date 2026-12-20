@@ -1,7 +1,7 @@
 ---
 title: Verify a license
 sidebar_label: Verify a license
-description: How to check whether a white-label Rent Party is licensed, by its license key or by the domain it runs on, and what each answer means.
+description: How anyone can check whether a white-label Rent Party is licensed, by its license key or by the domain it runs on, and what each of the five answers means.
 topics: [white-label]
 sidebar_position: 5
 last_update:

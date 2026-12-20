@@ -10,10 +10,11 @@ import { translate } from '@docusaurus/Translate';
  */
 export function feedWords() {
   return {
-    title: translate({ id: 'docs.feed.title', message: 'Feed' }),
+    title: translate({ id: 'docs.feed.title', message: 'New posts and the RSS feed' }),
     metaDescription: translate({
       id: 'docs.feed.meta.description',
-      message: 'What’s new in the Rent Party docs, newest first, with RSS and Atom links for your feed-reader app.',
+      message:
+        'What’s new in the Rent Party docs, newest first. Copy the RSS or Atom link into your feed-reader app, and each new post shows up there when it’s published.',
     }),
     intro: translate({ id: 'docs.feed.intro', message: 'Every post in the Rent Party docs, newest first.' }),
     rssHeading: translate({ id: 'docs.feed.rss.heading', message: 'Follow by RSS' }),

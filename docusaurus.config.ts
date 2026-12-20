@@ -170,14 +170,16 @@ const config: Config = {
           path: 'blog',
           routeBasePath: 'blog',
           blogTitle: 'What’s new in the Rent Party docs',
-          blogDescription: 'Changes to the Rent Party docs, newest first.',
+          blogDescription:
+            'Changes to the Rent Party docs, newest first: the guides we’ve added, what’s different at the table since the last post, and where to read the rest.',
           blogSidebarTitle: 'Recent posts',
           remarkPlugins: [markLoneLinks],
           // No archive page: it listed the posts /blog already lists, linked from nowhere, with a one-word description
           // (ISSUE-088). Its address leads to /blog (plugins/seo-redirects.mts), as the tag and author pages do.
           archiveBasePath: null,
           showReadingTime: false,
-          // A post's last update comes from git: shown under the post, and its sitemap lastmod. No name is shown.
+          // A post's last update comes from git, or from its own `last_update` once only its title or description has
+          // changed: shown under the post, and its sitemap lastmod. No name is shown.
           showLastUpdateTime: true,
           showLastUpdateAuthor: false,
           // One author, the Rent Party team, written inline in each post: no authors file, so no author pages (SA-P32).

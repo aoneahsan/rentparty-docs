@@ -1,8 +1,11 @@
 ---
-title: Online play
+title: Online play, live or over days
+sidebar_label: Online play
 description: "Rent Party online: live rooms or games over days, invites, room codes, turn timers and strikes, the 2-minute offline rule, chat, voice and rated games."
 sidebar_position: 3
 topics: [online]
+last_update:
+  date: 2026-12-15
 ---
 
 Start a room for your friends, or join one with a code. Same table, any distance.

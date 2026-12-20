@@ -6,8 +6,8 @@
  * (`topics: [ecosystem]`) are left out: they advertise the owner's other products, and Google's FAQ guidelines bar
  * FAQPage for advertising.
  *
- * `src/components/FAQPage` writes the data into the page's head, through `src/theme/MDXComponents`;
- * `plugins/seo-contract.mts` holds every built page to its own headings.
+ * `src/components/FAQPage` writes the data into the page, through `src/theme/MDXComponents`; `plugins/seo-contract.mts`
+ * holds every built page to its own headings.
  */
 
 /** The parts of a Markdown syntax-tree node this plugin reads. */
@@ -36,9 +36,8 @@ export interface FaqEntry {
 /** A heading that asks: it ends in a question mark, Latin, full-width (Chinese, Japanese) or Arabic (Arabic, Urdu). */
 export const QUESTION = /[?？؟]$/u;
 
-/** What a reader never sees as text: code examples, raw HTML, imports, expressions and link definitions. */
+/** What a reader never sees as text: raw HTML, imports, expressions and link definitions. */
 const UNSEEN = new Set([
-  'code',
   'html',
   'mdxjsEsm',
   'mdxFlowExpression',
@@ -82,16 +81,19 @@ function inlineText(node: MarkdownNode): string {
 
 /**
  * The lines a block shows. A paragraph is one line; a list gives one per item; a table gives one per row, header row
- * first, its cells parted by ` | `; a note or quote gives the lines of what it holds.
+ * first, its cells a space apart, since the data may hold only words the page shows (SEO-24); a code block gives its
+ * own lines, since it can be the whole answer, as on "What's the address?"; a note or quote gives the lines of what it
+ * holds.
  */
 function blockLines(node: MarkdownNode): string[] {
   if (UNSEEN.has(node.type)) return [];
+  if (node.type === 'code') return (node.value ?? '').split('\n');
   if (INLINE.has(node.type) || node.type === 'paragraph' || node.type === 'heading') return [oneLine(inlineText(node))];
   if (node.type === 'list') {
     return (node.children ?? []).map((item) => oneLine((item.children ?? []).flatMap(blockLines).join(' ')));
   }
   if (node.type === 'table') {
-    return (node.children ?? []).map((row) => (row.children ?? []).map((cell) => oneLine(inlineText(cell))).join(' | '));
+    return (node.children ?? []).map((row) => (row.children ?? []).map((cell) => oneLine(inlineText(cell))).join(' '));
   }
   return (node.children ?? []).flatMap(blockLines);
 }
@@ -140,17 +142,20 @@ export function isHouseAd(file: PageFile): boolean {
 
 /**
  * The remark plugin, registered on the docs only (`docusaurus.config.ts`). It runs after Docusaurus's own plugins, so
- * heading ids are already out of the heading text and notes are in place, and it appends `<FAQPage questions="…"/>`
- * to a Q&A page.
+ * heading ids are already out of the heading text and notes are in place, and it puts `<FAQPage questions="…"/>` in
+ * front of the last block a Q&A page shows (the tree itself ends in Docusaurus's table-of-contents export). Not after
+ * it: the theme takes the bottom margin off a page's last element, which would then be the data.
  *
  * @returns the transformer
  */
 export default function faqPage(): (tree: MarkdownNode, file: PageFile) => void {
   return (tree, file) => {
     if (isHouseAd(file)) return;
-    const entries = faqEntries(tree.children ?? []);
+    const blocks = tree.children ?? [];
+    const entries = faqEntries(blocks);
     if (entries === null) return;
-    tree.children?.push({
+    const lastShown = blocks.reduce((at, node, index) => (UNSEEN.has(node.type) ? at : index), blocks.length);
+    blocks.splice(lastShown, 0, {
       type: 'mdxJsxFlowElement',
       name: 'FAQPage',
       attributes: [{ type: 'mdxJsxAttribute', name: 'questions', value: JSON.stringify(entries) }],

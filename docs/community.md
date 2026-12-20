@@ -1,8 +1,11 @@
 ---
-title: Community
+title: The community feed
+sidebar_label: Community
 description: "Rent Party’s community feed: writing a post, choosing who sees it, likes and comments, reporting and blocking, and why a post may not go through."
 sidebar_position: 4.5
 topics: [community]
+last_update:
+  date: 2026-12-15
 ---
 
 [Community](https://rentparty.aoneahsan.com/community) is for game-night stories, rematch calls and the odd building tip from the people you play with.

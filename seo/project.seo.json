@@ -1,0 +1,197 @@
+{
+  "id": "rentparty",
+  "name": "Rent Party",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "Start a game tonight. Finish it Thursday.",
+  "definition": "Rent Party is a property-trading party game for friends and family that you can pause any time and finish days later.",
+  "description": "Rent Party is a property-trading party game for friends and family. Play online, around one phone or against CPU characters, and pause any game for days.",
+  "primaryKeyword": "property-trading party game",
+  "secondaryKeywords": [
+    "property-trading game online with friends",
+    "party game you can pause",
+    "pass-and-play property game",
+    "property-trading game against CPU characters"
+  ],
+  "audience": "Friends and families of 2 to 8 players who want a property-trading game they can finish, in one evening or a turn at a time over days.",
+  "category": "GameApplication",
+  "platforms": [
+    "Web browser",
+    "Android 8.0 and later"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/apps",
+    "features": "/how-rent-party-works",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "changelog": "/changelog",
+    "ecosystem": "/ecosystem",
+    "compare": "/compare",
+    "faq": "/help",
+    "contact": "/help#hform-h",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "Every mode and every house rule"
+    },
+    {
+      "name": "Pro",
+      "price": 2.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "The same game with higher limits"
+    },
+    {
+      "name": "Family",
+      "price": 1.99,
+      "currency": "USD",
+      "unit": "seat per month, 3 to 6 seats",
+      "includes": "Pro's limits for everyone on the plan"
+    }
+  ],
+  "releaseDate": "2026-10-06",
+  "version": "",
+  "themeColor": "#faf3f8",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/app-icon-512.png",
+    "og": "/share/og.png",
+    "screenshots": []
+  },
+  "alternatives": [
+    {
+      "name": "Rento",
+      "comparePath": "/compare/rento",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Richup.io",
+      "comparePath": "/compare/richup-io",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Rumble Avenue",
+      "comparePath": "/compare/rumble-avenue",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Business Tour",
+      "comparePath": "/compare/business-tour",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Quadropoly",
+      "comparePath": "/compare/quadropoly",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Get Rent (Landlord GO)",
+      "comparePath": "/compare/get-rent",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Board Game Arena",
+      "comparePath": "/compare/board-game-arena",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Tabletopia",
+      "comparePath": "/compare/tabletopia",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Tabletop Simulator",
+      "comparePath": "/compare/tabletop-simulator",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "The Jackbox Party Packs",
+      "comparePath": "/compare/jackbox-party-packs",
+      "factsCheckedOn": "2026-12-10"
+    },
+    {
+      "name": "Ludo King",
+      "comparePath": "/compare/ludo-king",
+      "factsCheckedOn": "2026-12-10"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Players",
+      "value": "2 to 8, up to 5 of them CPU characters",
+      "source": "/how-to-play",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "label": "Languages",
+      "value": "10",
+      "source": "/about",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "label": "Where it runs",
+      "value": "Any current browser, and Android from Google Play",
+      "source": "/apps",
+      "checkedOn": "2026-12-20"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/admin",
+    "/settings",
+    "/inbox",
+    "/profile",
+    "/friends",
+    "/games",
+    "/learn",
+    "/plan",
+    "/sign-in"
+  ],
+  "locales": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://rentparty.aoneahsan.com",
+      "indexNowKey": "b6af1c091943097a6e4804b026067b9e",
+      "touchIcon": "/icons/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://rentparty-docs.aoneahsan.com",
+      "indexNowKey": "b6af1c091943097a6e4804b026067b9e",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-20"
+}

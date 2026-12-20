@@ -1,9 +1,11 @@
 ---
 title: How does sharing a game work?
 sidebar_label: Sharing a game
-description: "What a shared Rent Party game shows, whose names appear, turning Share my games off, and how long its graph and replay stay."
+description: "What a shared Rent Party game shows, whose names appear on it, how to switch Share my games off, how long the graph and replay stay, and who can find it."
 sidebar_position: 3.75
 topics: [basics, online]
+last_update:
+  date: 2026-12-15
 ---
 
 Every finished game can have its own page for friends who weren’t at the table.

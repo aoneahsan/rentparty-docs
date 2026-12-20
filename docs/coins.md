@@ -1,9 +1,11 @@
 ---
-title: "Coins: coin packs, coin tables and sending coins"
+title: "Coins: how to get, use and send them"
 sidebar_label: Coins
 description: Where Rent Party coins come from, coin packs on the website, coin tables and how table fees settle, coin challenges and sending coins to another player.
 sidebar_position: 3.8
 topics: [coins, online]
+last_update:
+  date: 2026-12-15
 ---
 
 Coins stay in Rent Party. They have no cash value and can’t be exchanged for money.
