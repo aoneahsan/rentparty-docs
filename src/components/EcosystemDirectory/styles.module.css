@@ -1,4 +1,6 @@
 .showcase { padding: 3.5rem 0; background: var(--rp-footer-ground); color: #f7eff5; }
+/* The band sits below the first screen on every page, so it is laid out when a reader nears it, not on load (TASK-014, SEO-34). */
+.showcase { content-visibility: auto; contain-intrinsic-size: auto 760px; }
 .showcase a { color: #f7eff5; }
 .showcaseHead { display: flex; align-items: end; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .showcaseHead h2 { color: inherit; font-size: clamp(2rem, 4vw, 3.2rem); margin: 0; }

@@ -235,5 +235,30 @@ mark {
   }
 }
 
+/* What the first screen does not show waits (TASK-014, SEO-34, 2026-12-21). A closed list keeps its ten language names,
+   in six scripts, out of layout until it opens, and still fades shut; the footer's link columns are laid out when a
+   reader nears them. */
+.dropdown__menu {
+  content-visibility: hidden;
+  transition-property: opacity, transform, visibility, content-visibility;
+  transition-behavior: allow-discrete;
+}
+
+.dropdown--hoverable:hover .dropdown__menu,
+.dropdown--show .dropdown__menu {
+  content-visibility: visible;
+}
+
+.footer__links {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1700px;
+}
+
+@media (min-width: 997px) {
+  .footer__links {
+    contain-intrinsic-size: auto 420px;
+  }
+}
+
 /* The /apps page is reached from the navbar, footer and home line, not the docs sidebar (2026-11-20). */
 .menu__list-item.hidden { display: none; }
