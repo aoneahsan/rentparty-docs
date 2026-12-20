@@ -8,7 +8,7 @@ O que é o Rent Party, três formas de jogar e como começar sua primeira partid
 
 Nesta página
 Primeiros passos no Rent Party
-Rent Party é um jogo de festa em que amigos e familiares compram e negociam propriedades. Enfrente amigos online ou em volta de um único celular, ou jogue contra personagens CPU sem precisar de conta. Você pode pausar qualquer partida e continuar dias depois.
+Rent Party é um jogo de negociação de propriedades para amigos e família que você pode pausar a qualquer momento e terminar dias depois. Enfrente amigos online ou em volta de um único celular, ou jogue contra personagens CPU. Só é preciso ter conta para jogar online.
 
 Baixar Rent Party: jogue no navegador em qualquer celular, tablet ou computador · todos os aplicativos
 
@@ -91,9 +91,8 @@ Dá. Escolha personagens CPU na página de iniciar partida e preencha os outros 
 - Desenvolvedores, para usar suas estatísticas e resultados no próprio código ou em um assistente de IA.
 
 Prefere aprender jogando? Treinar contra um personagem CPU.
-
 Editar esta página
-Última atualização em 19 de dez. de 2026
+Última atualização em 21 de dez. de 2026
 
 ## Tours das páginas e apresentação do jogo
 
@@ -136,7 +135,6 @@ Uma apresentação rápida do jogo em seis telas:
 Abra essa apresentação pelo link Como Rent Party funciona no rodapé do site ou no menu da conta. Ela também aparece na última etapa da configuração inicial: É sua primeira vez em Rent Party? Veja como funciona.
 
 Tudo pronto para jogar? Começar uma partida.
-
 Editar esta página
 Última atualização em 17 de dez. de 2026
 
@@ -211,7 +209,6 @@ Não. Domingo à noite é uma demonstração com Noor, Maya, Sam e Pip, o person
 Jogar uma partida de treino leva você a preparar uma partida de treino contra um personagem CPU, em que o próximo lançamento conta.
 
 Quando quiser, é só abrir: Aprender a jogar.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -351,7 +348,6 @@ Um vencedor, um cartão de resultado e um toque para revanche. Quando o anfitri�
 ### E se o jogo online estiver ocupado?​
 
 Se o Rent Party disser que o jogo online está cheio naquele momento, as partidas locais ainda funcionam. Se disser que as partidas ao longo de dias estão pausadas, as salas ao vivo continuam disponíveis.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -414,7 +410,6 @@ Uma mesa com moedas pode abrir só a partir de um nível de reputação, e você
 Abra uma sala e compartilhe o link. Jogo online explica salas e convites.
 
 Para conversar entre uma partida e outra, as publicações da Comunidade dão ao seu grupo outro lugar para falar da última mesa.
-
 Editar esta página
 Última atualização em 17 de dez. de 2026
 
@@ -467,7 +462,6 @@ Suas medalhas ficam em Conquistas.
 Sair das partidas antes do fim e perder a conexão por tempo demais. Em partidas ao vivo, isso também encerra sua participação: Jogo online explica a regra de dois minutos.
 
 Mesas com moedas contam para sua pontuação e reputação como qualquer outra partida online.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -540,7 +534,6 @@ Escrituras, construções, dinheiro do jogo e peças da caixa entram no jogo onl
 É uma partida entre amigos, sem classificação. Nenhuma moeda é colocada ou distribuída. O restante das regras do jogo online, inclusive pausas e votações, funciona normalmente.
 
 Depois da transferência, o registro mostra Levado para online e fica somente leitura.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -593,7 +586,6 @@ Sim. Uma partida jogada em um dispositivo é reconstruída nele a partir do pró
 Essas gravações não têm Salvar gravação nem a mensagem sobre dados justos. São cópias do próprio dispositivo, onde os dados foram lançados.
 
 Quer outra partida para assistir depois? Treinar contra um personagem CPU.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -636,7 +628,6 @@ Sim, depois de entrar na conta. Ela vai para suas partidas salvas na nuvem, e a 
 Sim, depois que o link dela é publicado abertamente. As páginas das partidas nunca entram no nosso mapa do site.
 
 Acabou de jogar? Abra seus resultados e toque em Compartilhar.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -732,7 +723,6 @@ Você não pode enviar moedas a alguém que bloqueou ou que bloqueou você, nem 
 Em Configurações, na seção Online e moedas, escolha Definir PIN. Use de quatro a seis dígitos e não use sua data de nascimento. Se você não entrou na conta recentemente, precisará entrar novamente primeiro.
 
 O PIN confirma cada transferência que você enviar. Muitas tentativas incorretas o bloqueiam por um tempo; ainda é possível entrar novamente na conta para confirmar uma transferência. Você pode alterar ou remover o PIN no mesmo lugar. Sem PIN, o Rent Party pede um novo login.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -755,7 +745,6 @@ VisualO que mudaQuem vêNomes das ruasRuas, estações e cartas recebem os nomes
 O anfitrião escolhe a cidade para toda a mesa online. Todos veem suas ruas e cartas.
 
 Ao completar o conjunto, você paga apenas pelos itens visuais que ainda faltam.
-
 Editar esta página
 Última atualização em 17 de dez. de 2026
 
@@ -856,7 +845,6 @@ Acesse Configurações ou a página Apagar conta. Você confirma a ação com Go
 Partidas online em andamento ou pausadas são consideradas abandonadas por você; os demais jogadores podem continuar. Se você é titular de um plano Family, transfira a titularidade para outro membro antes. Caso contrário, o Family termina com sua conta e os membros voltam aos próprios planos.
 
 A página Apagar conta lista tudo o que é removido e tudo o que permanece.
-
 Editar esta página
 Última atualização em 17 de dez. de 2026
 
@@ -907,7 +895,6 @@ Seu texto continua na caixa, com o motivo logo abaixo:
 MensagemMotivoVocê publicou muitas vezes nesta hora.Há um limite de publicações e comentários por hora. Tente novamente um pouco mais tarde.A publicação não foi enviada. Tente outras palavras.O texto contém uma palavra que o Rent Party não permite.Publicações e comentários ficam indisponíveis enquanto seu bate-papo estiver silenciado.O silêncio também se aplica às publicações até a data indicada.Publicações ficam indisponíveis enquanto sua conta estiver suspensa.Uma conta suspensa não pode publicar.Esta publicação não está mais aqui.Ela foi excluída enquanto você escrevia.
 
 Amigos, bloqueios e denúncias explica como bloquear e denunciar nas outras áreas do jogo.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1002,7 +989,6 @@ Sua conta volta ao Free, e enviamos um e-mail antes disso. Nada é excluído na 
 Sim. Convites de amigos confirmados rendem meses de Pro, até um limite dentro de cada período de 365 dias. A página de Preços mostra os números atuais. Cada convite também rende moedas e uma medalha. Ele conta quando seu amigo cria uma conta e confirma o endereço de e-mail. Se você já está no Pro ou Family, a recompensa prolonga seu plano.
 
 Comece no Free e escolha Pro quando precisar de mais espaço. Comparar planos.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1161,7 +1147,6 @@ Desative Os personagens CPU falam em voz alta em Configurações, Aparência, ou
 Para bloquear o microfone, desative a permissão do Rent Party nas configurações do celular ou navegador. A página de permissões explica quando o microfone é usado.
 
 Tem uma pergunta agora? Pergunte ao assistente de ajuda.
-
 Editar esta página
 Última atualização em 20 de dez. de 2026
 
@@ -1196,7 +1181,6 @@ Confira sua conexão e toque em Atualizar agora de novo. No Android, use Abrir o
 ### E se o aplicativo Android não conseguir se atualizar sozinho?​
 
 De vez em quando, uma atualização não termina em um celular. Se o aplicativo continuar abaixo da versão de que o Rent Party precisa, ele tenta a atualização de novo sempre que você o abre, e um aviso faz a contagem regressiva das próximas três vezes que você o abrir. Atualizar agora abre a página do Rent Party no Google Play; Depois esconde o aviso até a próxima vez que você abrir o aplicativo. Na terceira vez, o Rent Party avisa que a nova versão já é necessária e envia ao nosso serviço de atualização um relatório curto sobre como foram as tentativas de atualização, sem nome nem conta. Suas partidas estão salvas.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1264,7 +1248,6 @@ Você também pode ditar a mensagem. Escolha Perguntar por voz na página Ajuda 
 Vai escrever sobre um pagamento ou erro? Inclua a referência do e-mail ou da tela de erro. Com a conta aberta, qualquer resposta chegará à Caixa de entrada e ao seu e-mail.
 
 Encontrou um erro nesta documentação? Abra uma issue no repositório.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1382,7 +1365,6 @@ Veja todos os produtos da Zaions · Projetos de Ahsan · GitHub · LinkedIn
 ### Precisa de ajuda na mesa?​
 
 Peça ajuda à equipe Rent Party.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -1554,7 +1536,6 @@ Ninguém precisa ficar acordado até 1h da manhã para descobrir quem venceu. Co
 Quer saber quais regras outro jogo resolve por você? Os guias jogo a jogo colocam o Rent Party ao lado de outras onze mesas.
 
 Prefere aprender jogando? Treinar contra um personagem CPU.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1584,7 +1565,6 @@ Se sua família sempre juntava os impostos no meio do tabuleiro e entregava tudo
 ### Quais regras podem ser usadas em uma partida classificada?​
 
 Apenas Oficial ou Torneio. Uma partida online classificada conta para sua pontuação quando todos os lugares são ocupados por pessoas. Jogo online explica a pontuação.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1632,7 +1612,6 @@ Se ninguém iniciar a chamada final, a partida termina sem classificação após
 Sair de uma partida online conta como desistência, esteja ela pausada ou não: as escrituras da pessoa voltam ao banco, vão a leilão e os demais continuam jogando. Se alguém sair de uma partida pausada, suas escrituras serão leiloadas quando o jogo recomeçar.
 
 Se precisar se afastar, peça à mesa uma pausa. Um amigo que apenas deixa de jogar seus turnos segue a regra de turnos perdidos.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1671,7 +1650,6 @@ EscolhaO que aconteceAleatórioQualquer personagem que ainda não esteja na sua 
 O lugar mostra quem está jogando agora, por exemplo “Vizinho misterioso, como Pip nesta jogada”, para você saber com que manias está lidando. Ele nunca usa um rosto que já esteja no tabuleiro, então não há duas peças iguais. E mantém o nível que você escolheu. Numa sala online, o anfitrião preenche os lugares de CPU no saguão, onde um lugar Aleatório aparece como Aleatório até a partida começar.
 
 Jogue uma rodada antes da próxima noite de jogos. Treinar contra um personagem CPU.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -1737,7 +1715,6 @@ Todos os preços e recursos foram consultados nas páginas oficiais de cada jogo
 É melhor saber por nós: ainda não há editor de tabuleiro nem aplicativo para iOS. No iPhone, você joga pelo navegador. O Rent Party está no Google Play para Android. Não há anúncios de terceiros, mas um pequeno painel apresenta nossos outros aplicativos em algumas páginas.
 
 Quando quiser começar: Começar uma partida.
-
 Editar esta página
 Última atualização em 15 de dez. de 2026
 
@@ -2286,7 +2263,6 @@ Sim. Uma regra da casa exclusiva, um tabuleiro para sua cidade ou um recurso que
 A licença em linguagem simples é a versão resumida. Os Termos de Serviço contêm o acordo completo.
 
 Atualizações e renovações explica o que acontece depois do período de atualizações incluído.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2319,7 +2295,6 @@ Seu nome, logotipo e cores aparecem no lugar dos elementos do Rent Party, e seu 
 A licença não inclui o código-fonte; apenas uma compra integral inclui. Serviços pagos que você escolher adicionar e seu domínio são despesas suas.
 
 Atualizações e renovações explica os seis meses incluídos em qualquer uma das compras e o que vem depois deles.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2356,7 +2331,6 @@ Assim que seu domínio estiver respondendo e a marca tiver sido aplicada, public
 ### E se eu quiser mudanças durante a configuração?​
 
 Alterações feitas apenas para você são trabalho personalizado, com orçamento separado. Envie a solicitação pela página de trabalho personalizado e responderemos por e-mail.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2385,7 +2359,6 @@ Escolha uma opção na página de atualizações e informe sua chave de licença
 ### Quando a renovação começa?​
 
 Na data que vier depois: hoje ou o fim do seu período atual de atualizações. Renovar antecipadamente nunca reduz o tempo que você já tem.
-
 Editar esta página
 Última atualização em 13 de nov. de 2026
 
@@ -2455,7 +2428,6 @@ Sua instalação inclui a chave de licença, que qualquer pessoa pode verificar.
 ### Onde estão os termos de pagamento?​
 
 Licenças, renovações e compras integrais são pagas por transferência Wise. Emitimos a licença após confirmar o recebimento. Os termos completos estão nos Termos de Serviço e na Política de Privacidade.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2504,7 +2476,6 @@ Ativar a verificação em duas etapas também protege esses acessos: para mostra
 ### O que mudou recentemente?​
 
 Todas as alterações da API, do servidor MCP e dos webhooks aparecem no histórico de alterações para desenvolvedores.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2611,7 +2582,6 @@ Trate code no seu programa. message é para pessoas e pode mudar. Vai nos escrev
 StatusGeralmente significa401Chave ausente, incorreta, removida ou vencida403A chave não tem um escopo necessário (details informa qual) ou é preciso entrar novamente404Não existe um registro com esse identificador nos seus dados, inclusive quando ele pertence a outra pessoa429Limite de solicitações atingido. Veja Retry-After
 
 A lista completa de códigos está no arquivo OpenAPI.
-
 Editar esta página
 Última atualização em 11 de dez. de 2026
 
@@ -2676,7 +2646,6 @@ Um cursor é um marcador de posição, não um número de página. Se uma partid
 ### E os limites e erros?​
 
 São iguais em todas as rotas e estão na página Chaves de acesso.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 
@@ -2951,7 +2920,6 @@ Escreva para nós pela página de Ajuda. Antes de desativar a verificação em d
 ### Administradores precisam usar a verificação?​
 
 Sim. Ninguém acessa as telas de administração do Rent Party sem informar um código na sessão atual. Um navegador confiável não substitui essa exigência.
-
 Editar esta página
 Última atualização em 5 de dez. de 2026
 

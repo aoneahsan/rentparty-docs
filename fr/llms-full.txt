@@ -8,7 +8,7 @@ Rent Party, les trois façons de jouer et comment lancer votre première partie,
 
 Sur cette page
 Premiers pas avec Rent Party
-Rent Party est un jeu de plateau où l’on échange des propriétés entre amis ou en famille. Affrontez vos proches en ligne ou autour d’un téléphone, ou jouez contre des personnages CPU sans compte. Mettez n’importe quelle partie en pause et reprenez-la plusieurs jours plus tard.
+Rent Party est un jeu de fête et d’échanges immobiliers pour les amis et la famille, que vous pouvez mettre en pause à tout moment et terminer plusieurs jours plus tard. Affrontez vos proches en ligne ou autour d’un seul téléphone, ou jouez contre des personnages CPU. Un compte n’est nécessaire que pour jouer en ligne.
 
 Obtenir Rent Party : jouez dans votre navigateur sur téléphone, tablette ou ordinateur · toutes les applications
 
@@ -91,9 +91,8 @@ Oui. Choisissez des personnages CPU sur la page de lancement et confiez les autr
 - Développeurs, pour lire vos statistiques et résultats dans votre code ou un assistant IA.
 
 Vous préférez apprendre en jouant ? S’entraîner contre un personnage CPU.
-
 Éditer cette page
-Dernière mise à jour le 19 déc. 2026
+Dernière mise à jour le 21 déc. 2026
 
 ## Visites des pages et présentation du jeu
 
@@ -136,7 +135,6 @@ Un parcours rapide du jeu en six écrans :
 Ouvrez ce parcours depuis Comment fonctionne Rent Party dans le pied de page ou le menu de votre compte. Il figure aussi à la dernière étape d’accueil : Vous découvrez Rent Party ? Voyez comment ça marche.
 
 Envie de jouer ? Commencer une partie.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -211,7 +209,6 @@ Non. Dimanche soir est une démonstration avec Noor, Maya, Sam et Pip, le person
 Jouer une partie d’entraînement ouvre la préparation d’une partie contre un personnage CPU, où le prochain lancer compte vraiment.
 
 La table vous attend. Découvrir le jeu.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -351,7 +348,6 @@ Un vainqueur, une carte de résultats et un bouton pour la revanche. Lorsque l�
 ### Et si le jeu en ligne est saturé ?​
 
 Si Rent Party indique que le jeu en ligne est momentanément plein, vos parties locales fonctionnent toujours. Si les parties sur plusieurs jours sont momentanément interrompues, les salons en direct restent accessibles.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -412,7 +408,6 @@ Une table avec pièces peut exiger un niveau de réputation donné, et vous deve
 Ouvrez un salon et partagez son lien. La page Jeu en ligne explique les salons et les invitations.
 
 Pour discuter entre deux parties, les publications de la communauté offrent à votre groupe un autre endroit où parler de la dernière table.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -465,7 +460,6 @@ Retrouvez vos badges dans les succès.
 Quitter une partie en avance ou perdre la connexion. Une partie en direct se termine aussi pour vous si vous restez hors ligne trop longtemps : consultez la règle des deux minutes dans Jeu en ligne.
 
 Comme toute partie en ligne, une table à pièces compte pour votre classement et votre réputation.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -538,7 +532,6 @@ Titres, bâtiments, billets et contenu de la boîte sont repris tels qu’enregi
 C’est une partie entre amis, sans classement. Personne ne verse ni ne gagne de pièces. Le reste du jeu en ligne fonctionne normalement, pauses et votes compris.
 
 Une fois la partie en ligne, le registre indique Passé en ligne et devient accessible en lecture seule.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -591,7 +584,6 @@ Oui. La partie est reconstruite sur l’appareil à partir de sa propre copie, o
 Ces rediffusions n’ont ni bouton Enregistrer la rediffusion ni mention des dés équitables. Elles viennent de l’appareil, qui a lui-même lancé les dés.
 
 Envie d’en avoir une autre à revoir ? S’entraîner contre un personnage CPU.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -634,7 +626,6 @@ Oui, après connexion. Elle rejoint vos sauvegardes cloud, et sa page fonctionne
 Oui, dès que son lien est diffusé publiquement. Les pages des parties ne figurent jamais dans notre plan du site.
 
 Vous venez de finir ? Ouvrez vos résultats et appuyez sur Partager.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -730,7 +721,6 @@ Vous ne pouvez pas envoyer de pièces à une personne que vous avez bloquée ou 
 Dans Paramètres, sous En ligne et pièces, choisissez Définir un code. Utilisez 4 à 6 chiffres, sans choisir votre date de naissance. Si votre dernière connexion est trop ancienne, reconnectez-vous d’abord.
 
 Le code PIN confirme chaque transfert de pièces que vous envoyez. Après trop de tentatives erronées, il se bloque temporairement ; vous pouvez alors vous reconnecter pour confirmer un transfert. Vous pouvez modifier ou supprimer le code au même endroit. Sans code PIN, Rent Party vous demande de vous reconnecter.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -753,7 +743,6 @@ ApparenceCe qu’elle changeQui la voitNoms des ruesRues, gares et cartes prenne
 L’hôte choisit la ville pour toute la table en ligne. Chacun voit ses rues et ses cartes.
 
 Quand vous complétez l’ensemble, vous payez seulement les apparences qui vous manquent.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -854,7 +843,6 @@ Depuis Paramètres ou la page Supprimer le compte. Vous confirmez avec Google. L
 Dans les parties en ligne en cours ou en pause, votre départ compte comme un forfait et les autres continuent. Si vous possédez un abonnement Family, désignez d’abord un autre membre comme titulaire ; sinon, Family se termine avec votre compte et ses membres retrouvent leur propre abonnement.
 
 La page Supprimer le compte énumère toutes les données supprimées et conservées.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -905,7 +893,6 @@ Votre texte reste dans la zone de saisie et la raison apparaît dessous :
 MessageExplicationVous avez beaucoup publié cette heure-ci.Une limite horaire s’applique aux publications et commentaires. Réessayez un peu plus tard.La publication n’a pas été envoyée. Essayez d’autres mots.Elle contient un mot que Rent Party n’autorise pas.Publications et commentaires sont désactivés pendant votre suspension du chat.La suspension couvre aussi les publications, jusqu’à la date indiquée.La publication est désactivée pendant la suspension de votre compte.Un compte suspendu ne peut pas publier.Cette publication n’est plus disponible.Elle a été supprimée pendant que vous écriviez.
 
 La rubrique Amis, blocages et signalements explique ces actions dans le reste du jeu.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -1000,7 +987,6 @@ Votre compte revient à Free ; nous vous prévenons par e-mail. Rien n’est sup
 Oui. Des invitations d’amis confirmées vous rapportent des mois de Pro, dans la limite indiquée sur la page Tarifs pour toute période de 365 jours. Chaque invitation rapporte aussi des pièces et un badge. Elle compte lorsque votre ami possède un compte et que son adresse e-mail est confirmée. Si vous avez déjà Pro ou Family, la récompense prolonge votre abonnement.
 
 Commencez avec Free ; choisissez Pro lorsque vous avez besoin de davantage de place. Comparez les abonnements.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -1159,7 +1145,6 @@ Dans Paramètres → Apparence, désactivez Faire parler les personnages CPU, ou
 Pour bloquer le microphone, retirez son autorisation à Rent Party dans les réglages du téléphone ou du navigateur. La page des autorisations explique quand il est utilisé.
 
 Besoin d’une réponse tout de suite ? Poser une question à l’assistant d’aide.
-
 Éditer cette page
 Dernière mise à jour le 20 déc. 2026
 
@@ -1194,7 +1179,6 @@ Vérifiez votre connexion et appuyez de nouveau sur Mettre à jour. Sur Android,
 ### Et si l’application Android ne parvient pas à se mettre à jour ?​
 
 Il arrive qu’une mise à jour n’aboutisse pas sur un téléphone. Si l’application reste sous la version dont Rent Party a besoin, elle retente la mise à jour à chaque ouverture, et un avis décompte vos trois prochaines ouvertures. Mettre à jour ouvre la page de Rent Party sur Google Play ; Plus tard masque l’avis jusqu’à la prochaine ouverture de l’application. À la troisième, Rent Party indique que la nouvelle version est désormais nécessaire et envoie à notre service de mise à jour un court rapport sur le déroulement des tentatives de mise à jour, sans nom ni compte. Vos parties sont enregistrées.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -1262,7 +1246,6 @@ Vous pouvez aussi parler. Choisissez Poser une question à voix haute sur la pag
 Pour un paiement ou une erreur, ajoutez la référence de l’e-mail ou de l’écran d’erreur. Avec votre compte, la réponse arrive dans votre boîte de réception et par e-mail.
 
 Vous avez trouvé une erreur dans cette documentation ? Ouvrez un ticket dans son dépôt.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -1380,7 +1363,6 @@ Voir tous les produits Zaions · Projets d’Ahsan · GitHub · LinkedIn
 ### Besoin d’aide à la table ?​
 
 Écrire à l’équipe Rent Party.
-
 Éditer cette page
 Dernière mise à jour le 5 déc. 2026
 
@@ -1540,7 +1522,6 @@ Plus personne n’a besoin de veiller jusqu’à une heure du matin pour savoir 
 Vous vous demandez quelles règles un autre jeu gère à votre place ? Les guides jeu par jeu placent Rent Party à côté de onze autres tables.
 
 Vous préférez apprendre en jouant ? S’entraîner contre un personnage CPU.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -1570,7 +1551,6 @@ Si votre famille mettait toujours les taxes au milieu du plateau et donnait la p
 ### Quelles règles sont admises dans une partie classée ?​
 
 Seulement Officiel ou Tournoi. Une partie en ligne compte pour votre cote lorsque toutes les places sont occupées par des personnes. Jeu en ligne explique le classement.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -1618,7 +1598,6 @@ Si personne ne lance de dernier appel, la partie se clôture sans classement apr
 Quitter une partie en ligne compte comme un abandon, même pendant une pause : ses titres reviennent à la banque pour être mis aux enchères et les autres continuent. Si la partie est en pause, les titres sont mis aux enchères à la reprise.
 
 Si vous devez vous éloigner, demandez plutôt une pause à la table. Un ami qui cesse simplement de jouer ses tours relève de la règle des tours manqués.
-
 Éditer cette page
 Dernière mise à jour le 15 déc. 2026
 
@@ -1657,7 +1636,6 @@ ChoixCe qui se passeAu hasardUn personnage qui n’est pas déjà à votre table
 La place indique qui joue en ce moment, par exemple « Voisin mystère, en Pip ce tour-ci », pour que vous sachiez à quelles habitudes vous avez affaire. Le Voisin mystère ne prend jamais un visage déjà présent sur le plateau, si bien que deux pions ne se ressemblent jamais. Il garde le niveau que vous avez choisi. Dans un salon en ligne, l’hôte remplit les places CPU dans le hall, où une place Au hasard affiche « Au hasard » jusqu’au début de la partie.
 
 Faites un tour avant la soirée de jeu. S’entraîner contre un personnage CPU.
-
 Éditer cette page
 Dernière mise à jour le 11 déc. 2026
 
@@ -1723,7 +1701,6 @@ Les tarifs et caractéristiques ont été vérifiés sur les pages officielles d
 Autant vous les dire directement. Il n’y a ni éditeur de plateau ni application iOS ; sur iPhone, vous jouez dans le navigateur. Rent Party est disponible sur Google Play pour Android. Nous n’affichons pas de publicité de tiers, mais un petit panneau présente nos autres applications sur certaines pages.
 
 À vous de choisir quand commencer : lancer une partie.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2272,7 +2249,6 @@ Oui. Une règle qui vous est propre, un plateau inspiré de votre ville ou une f
 La licence en termes simples en donne un résumé. Les Conditions d’utilisation constituent l’accord complet.
 
 La page Mises à jour et renouvellements explique ce qui se passe après la période de mises à jour comprise dans l’achat.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2305,7 +2281,6 @@ Votre nom, votre logo et vos couleurs remplacent ceux de Rent Party, et votre do
 La licence ne comprend pas le code source ; seul un rachat le permet. Les services payants que vous choisissez d’ajouter et votre domaine restent à votre charge.
 
 La page Mises à jour et renouvellements explique les six mois de mises à jour compris dans une licence comme dans un rachat, et ce qui vient ensuite.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2342,7 +2317,6 @@ Dès que votre domaine fonctionne et que votre marque est appliquée, nous dépl
 ### Et si je souhaite modifier le jeu pendant cette étape ?​
 
 Les modifications réservées à votre version font l’objet d’un devis distinct. Décrivez-les sur la page des adaptations ; nous vous répondrons par e-mail.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2371,7 +2345,6 @@ Choisissez une durée de renouvellement sur la page des mises à jour, puis sais
 ### Quand le renouvellement commence-t-il ?​
 
 À la date la plus tardive entre aujourd’hui et la fin de votre période actuelle. Renouveler en avance ne réduit jamais la durée déjà acquise.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2441,7 +2414,6 @@ Votre version déployée porte sa clé de licence, que chacun peut vérifier.
 ### Où trouver les conditions de paiement ?​
 
 Les licences, renouvellements et rachats se paient par virement Wise. La licence est délivrée après confirmation du virement. Les conditions complètes figurent dans les Conditions d’utilisation et la Politique de confidentialité.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2490,7 +2462,6 @@ La connexion en deux étapes les protège également : réafficher une clé ou a
 ### Quoi de neuf ?​
 
 Les changements de l’API, du serveur MCP et des webhooks figurent dans le journal des modifications pour les développeurs.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2597,7 +2568,6 @@ Dans votre code, utilisez code. Le champ message s’adresse aux personnes et sa
 StatutSignification habituelle401Clé absente, erronée, retirée ou expirée.403Permission manquante, précisée dans details, ou nouvelle connexion nécessaire.404Aucune donnée avec cet identifiant dans votre compte, y compris si elle appartient à quelqu’un d’autre.429Limite de requêtes atteinte. Consultez Retry-After.
 
 La liste complète des codes se trouve dans le fichier OpenAPI.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2662,7 +2632,6 @@ Un curseur est un repère, pas un numéro de page. Si une partie se termine pend
 ### Et les limites et erreurs ?​
 
 Elles s’appliquent à toutes les routes et sont expliquées dans Clés d’accès.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 
@@ -2937,7 +2906,6 @@ Un navigateur de confiance demande quand même un code pour afficher une clé d�
 ### Les administrateurs doivent-ils l’utiliser ?​
 
 Oui. L’accès aux écrans d’administration exige un code saisi pendant la session ; un navigateur de confiance ne suffit pas.
-
 Éditer cette page
 Dernière mise à jour le 17 déc. 2026
 

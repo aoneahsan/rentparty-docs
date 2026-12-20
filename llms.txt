@@ -1,6 +1,8 @@
 # Rent Party docs
 
-> Player docs for Rent Party, a property-trading party game for friends and family: the rules, house rules, pausing, online play, Online now and matches, reputation, table records, coins, the community feed, your account, plans, the help assistant and the other AI features, and help. The game runs at https://rentparty.aoneahsan.com in a current browser and on Android through Google Play.
+> Rent Party is a property-trading party game for friends and family that you can pause any time and finish days later.
+
+These are its player docs: the rules, house rules, pausing, online play, Online now and matches, reputation, table records, coins, the community feed, your account, plans, the help assistant and the other AI features, and help. The game runs at https://rentparty.aoneahsan.com in a current browser and on Android through Google Play.
 
 The docs repeat the words of the game's own pages. Numbers the team can change, such as prices, plan limits and turn timers, are always current on the game's pages, which these docs link to.
 
@@ -17,24 +19,24 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 - [Page tours and the walkthrough](https://rentparty-docs.aoneahsan.com/tours-and-walkthrough/): the tour button on eight of the game's pages, how to skip, jump or leave a tour, and How Rent Party works, six screens covering one game night
 - [Learn the game](https://rentparty-docs.aoneahsan.com/learn-the-game/): the real game screen on a demo table, a coach through every control in 16 steps, then a practice game against a CPU character
 - [How to play](https://rentparty-docs.aoneahsan.com/how-to-play/): the index of the five how-to-play pages below
-- [The rules](https://rentparty-docs.aoneahsan.com/how-to-play/rules/): turns, buying, auctions with every seat's latest bid on show, rent, Jail, cards, building, trading (blocking offers and Not for trade), mortgages, bankruptcy and winning
-- [House rules](https://rentparty-docs.aoneahsan.com/how-to-play/house-rules/): the four presets and every optional rule
+- [The rules of Rent Party](https://rentparty-docs.aoneahsan.com/how-to-play/rules/): turns, buying, auctions with every seat's latest bid on show, rent, Jail, cards, building, trading (blocking offers and Not for trade), mortgages, bankruptcy and winning
+- [House rules and presets](https://rentparty-docs.aoneahsan.com/how-to-play/house-rules/): the four presets and every optional rule
 - [Pausing a game](https://rentparty-docs.aoneahsan.com/how-to-play/pausing/): pausing, coming back, the final call and leaving a game
 - [CPU characters](https://rentparty-docs.aoneahsan.com/how-to-play/cpu-characters/): the eleven computer rivals, their four levels, and the Random and Mystery neighbor seats
 - [Rent Party names](https://rentparty-docs.aoneahsan.com/how-to-play/names/): what each of the game's own words means
-- [Online play](https://rentparty-docs.aoneahsan.com/online-play/): rooms, game invites, joining with a code or a link, live and over-days games, timers (a bid that runs out is a pass, never a strike), the 2-minute offline rule, votes, watching, game chat and its alerts, voice at the table (Mic, Speaker and mutes), the your-turn sound, trading on anyone's turn, and rated games
+- [Online play, live or over days](https://rentparty-docs.aoneahsan.com/online-play/): rooms, game invites, joining with a code or a link, live and over-days games, timers (a bid that runs out is a pass, never a strike), the 2-minute offline rule, votes, watching, game chat and its alerts, voice at the table (Mic, Speaker and mutes), the your-turn sound, trading on anyone's turn, and rated games
 - [Online now and matches](https://rentparty-docs.aoneahsan.com/online-now/): who's online, hiding yourself, challenging a friend, inviting someone to your room, and finding a match at a similar reputation level
 - [Reputation and streaks](https://rentparty-docs.aoneahsan.com/reputation/): what the score counts, the 10 levels, the New label, the daily streak and its badges
 - [Table records](https://rentparty-docs.aoneahsan.com/table-records/): keeping a real-board game's deeds, bucks and box between nights, the edit log, sharing with friends, and bringing it online as an unrated friends' game with no coins
-- [Replays](https://rentparty-docs.aoneahsan.com/replays/): every finished game's replay (online, pass-and-play or against CPU characters), where to open it, what it shows, the controls, who can watch an online one, and how long an online replay is kept
-- [How does sharing a game work?](https://rentparty-docs.aoneahsan.com/sharing-a-game/): What a shared Rent Party game shows, whose names appear, turning Share my games off, and how long its graph and replay stay.
-- [Coins](https://rentparty-docs.aoneahsan.com/coins/): coin packs on the website, coin tables and how table fees settle, coin challenges, and sending coins with the 10% transfer fee. Coins are in-app only, can't be withdrawn or exchanged for money, and have no cash value
-- [City boards](https://rentparty-docs.aoneahsan.com/city-boards/): Take your table to a new city. Its streets and cards have local names; the rules stay the same. Coins buy looks, never luck.
-- [Community](https://rentparty-docs.aoneahsan.com/community/): posting, who sees a post, likes, comments, reporting and blocking
+- [Replays of finished games](https://rentparty-docs.aoneahsan.com/replays/): every finished game's replay (online, pass-and-play or against CPU characters), where to open it, what it shows, the controls, who can watch an online one, and how long an online replay is kept
+- [How does sharing a game work?](https://rentparty-docs.aoneahsan.com/sharing-a-game/): What a shared Rent Party game shows, whose names appear on it, how to switch Share my games off, how long the graph and replay stay, and who can find it.
+- [Coins: how to get, use and send them](https://rentparty-docs.aoneahsan.com/coins/): coin packs on the website, coin tables and how table fees settle, coin challenges, and sending coins with the 10% transfer fee. Coins are in-app only, can't be withdrawn or exchanged for money, and have no cash value
+- [City boards and what’s in each set](https://rentparty-docs.aoneahsan.com/city-boards/): Take your Rent Party table to a new city: local street and card names, the seven looks in every city set and who sees each one. The rules don’t change.
+- [The community feed](https://rentparty-docs.aoneahsan.com/community/): posting, who sees a post, likes, comments, reporting and blocking
 - [Your account](https://rentparty-docs.aoneahsan.com/account/): Google sign-in, profile, inbox and notifications, your data and deleting your account
 - [Plans and pricing](https://rentparty-docs.aoneahsan.com/plans-and-pricing/): Free, Pro and Family, AI levels, the two ways to pay, when a plan starts and ends, and friend invites
 - [AI features and voice](https://rentparty-docs.aoneahsan.com/ai-features/): Rent Party's help assistant, game recaps, trade reads, table talk and voice recordings, where each one is, what each sends, the AI levels and allowances, how to switch the CPU voices off, and what happens when AI is resting
-- [New versions](https://rentparty-docs.aoneahsan.com/new-versions/): Update now, or Rent Party asks you to the next time you open it.
+- [New versions](https://rentparty-docs.aoneahsan.com/new-versions/): Why Rent Party asks you to update, what Update now and Later each do, and what to try when an update won’t start. Your games stay saved the whole time.
 - [Help and FAQ](https://rentparty-docs.aoneahsan.com/help/): common questions, the help assistant, and how to reach the team
 - [Privacy and terms](https://rentparty-docs.aoneahsan.com/privacy-and-terms/): what each legal page covers, with links
 
@@ -48,28 +50,28 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 - [Moving from Quadropoly to Rent Party](https://rentparty-docs.aoneahsan.com/compare/quadropoly/): Quadropoly is built around solo play with eight AI levels. What Rent Party's CPU characters offer instead, how to bring friends in, and the dated facts on both.
 - [Moving from Rento to Rent Party](https://rentparty-docs.aoneahsan.com/compare/rento/): Nothing carries over from Rento, and nothing needs to. How to get your Rento crew to a Rent Party table in a browser, with the dated facts on both games.
 - [Moving from Richup.io to Rent Party](https://rentparty-docs.aoneahsan.com/compare/richup-io/): Both games open in a browser, so moving from Richup.io takes one link. What stays behind, how to start a room for friends, and the dated facts on both.
-- [Moving from Rumble Avenue to Rent Party](https://rentparty-docs.aoneahsan.com/compare/rumble-avenue/): Rumble Avenue asks for no account, and Rent Party only asks for one online. How to get a table going, and the dated facts on both games.
-- [Moving from Tabletop Simulator to Rent Party](https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator/): Tabletop Simulator is a PC sandbox every player buys. Rent Party opens in a browser with the rules built in. What changes, how to start, and dated facts on both.
+- [Moving from Rumble Avenue to Rent Party](https://rentparty-docs.aoneahsan.com/compare/rumble-avenue/): Rumble Avenue asks for no account, and Rent Party only asks for one online. How to get a table going with friends, and the dated facts on both games.
+- [From Tabletop Simulator to Rent Party](https://rentparty-docs.aoneahsan.com/compare/tabletop-simulator/): Tabletop Simulator is a PC sandbox every player buys. Rent Party opens in a browser with the rules built in. What changes, how to start, and dated facts on both.
 - [Moving from Tabletopia to Rent Party](https://rentparty-docs.aoneahsan.com/compare/tabletopia/): On Tabletopia your group moves the pieces and keeps the rules. On Rent Party the game does that. What you give up, how to start, and dated facts on both.
-- [Moving from a Jackbox Party Pack to Rent Party](https://rentparty-docs.aoneahsan.com/compare/jackbox-party-packs/): Jackbox packs are quick rounds on a shared screen, and Rent Party is one long game. Keep both for different nights. How to start, with dated facts on both.
+- [Moving from Jackbox to Rent Party](https://rentparty-docs.aoneahsan.com/compare/jackbox-party-packs/): Jackbox packs are quick rounds on a shared screen, and Rent Party is one long game. Keep both for different nights. How to start, with dated facts on both.
 
 ## White-label & licensing
 
 - [White-label Rent Party](https://rentparty-docs.aoneahsan.com/white-label/): Run Rent Party under your own name, logo and domain, hosted by the Rent Party team, or buy its source code outright. What a license covers and how it differs from a buyout.
-- [What you get on each platform](https://rentparty-docs.aoneahsan.com/white-label/delivered/): What a white-label Rent Party includes on the web and on Android and iOS, and what stays the same as Rent Party itself.
-- [Setting up your Rent Party](https://rentparty-docs.aoneahsan.com/white-label/setup/): What happens between paying for a white-label license and your Rent Party going live, step by step.
-- [Updates and renewals](https://rentparty-docs.aoneahsan.com/white-label/updates-and-renewals/): The updates included with a white-label license or a buyout, what counts as an update, and how to renew with your license key.
-- [Verify a license](https://rentparty-docs.aoneahsan.com/white-label/verify-a-license/): How to check whether a white-label Rent Party is licensed, by its license key or by the domain it runs on, and what each answer means.
-- [White-label questions](https://rentparty-docs.aoneahsan.com/white-label/faq/): Answers about white-label Rent Party licenses and the source buyout, from source code and exclusivity to iOS, trademarks and payments.
+- [What you get on each platform](https://rentparty-docs.aoneahsan.com/white-label/delivered/): What a white-label Rent Party includes on the web and on Android and iOS, what changes with your brand, and what stays the same as Rent Party itself.
+- [Setting up your Rent Party](https://rentparty-docs.aoneahsan.com/white-label/setup/): What happens between paying for a white-label license and your Rent Party going live: the license key, your domain, your name, logo and colors, then launch.
+- [Updates and renewals](https://rentparty-docs.aoneahsan.com/white-label/updates-and-renewals/): The updates included with a white-label license or a buyout, what counts as an update, how to renew with your license key and when the renewal starts.
+- [Verify a license](https://rentparty-docs.aoneahsan.com/white-label/verify-a-license/): How anyone can check whether a white-label Rent Party is licensed, by its license key or by the domain it runs on, and what each of the five answers means.
+- [White-label questions](https://rentparty-docs.aoneahsan.com/white-label/faq/): Answers about white-label Rent Party licenses and the source buyout, from source code and exclusivity to the iPhone app, bundles, trademarks and payments.
 - [White-label prices](https://rentparty.aoneahsan.com/white-label/pricing): the current prices and the total for the platforms you pick, on the game's site
 
 ## Developers
 
-- [Rent Party for developers](https://rentparty-docs.aoneahsan.com/developers/): reading your own records and results with an access token, an AI assistant through MCP, or webhooks; nothing can change a game in progress or reach another player's private data
-- [Access tokens](https://rentparty-docs.aoneahsan.com/developers/authentication/): making a token, read scopes and the separate saved-game remove scope, the 10-minute rule for seeing one again, 30, 90 or 365-day expiry, OAuth consent, 120 requests a minute per token plus a daily account total (5,000 on Free, 50,000 on Pro and Family), and the error shape
+- [Rent Party for developers](https://rentparty-docs.aoneahsan.com/developers/): reading your own records and results with an access key, an AI assistant through MCP, or webhooks; nothing can change a game in progress or reach another player's private data
+- [Access keys](https://rentparty-docs.aoneahsan.com/developers/authentication/): making a key, read scopes and the separate saved-game remove scope, the 10-minute rule for seeing one again, 30, 90 or 365-day expiry, OAuth consent, 120 requests a minute per key plus a daily account total (5,000 on Free, 50,000 on Pro and Family), and the error shape
 - [The API](https://rentparty-docs.aoneahsan.com/developers/api/): the base address, what it reads, pagination (20 a page by default, 50 at most) and the OpenAPI file at /v1/openapi.json and /v1/openapi.md
 - [AI assistants (MCP)](https://rentparty-docs.aoneahsan.com/developers/mcp/): the MCP server address, connecting Claude, ChatGPT, Claude Code and Cursor, the consent page, and confirming a saved-game removal inside Rent Party
-- [Webhooks](https://rentparty-docs.aoneahsan.com/developers/webhooks/): game.finished, achievement.earned, saved_game.created and saved_game.deleted, Standard Webhooks signatures with Node, Python and PHP samples, retries, test events and replay
+- [Webhooks to your own server](https://rentparty-docs.aoneahsan.com/developers/webhooks/): game.finished, achievement.earned, saved_game.created and saved_game.deleted, Standard Webhooks signatures with Node, Python and PHP samples, retries, test events and replay
 - [Two-step sign-in](https://rentparty-docs.aoneahsan.com/developers/two-step-sign-in/): authenticator codes, recovery codes, remembering a browser for 7 days, a lost phone, and why admins must use it
 - [Developer changelog](https://rentparty-docs.aoneahsan.com/developers/changelog/): changes to the API, MCP server and webhooks, newest first
 
@@ -77,42 +79,42 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 
 - [Other Zaions products](https://rentparty-docs.aoneahsan.com/ecosystem/): the full directory in grid, list and table views.
 - [About the developer](https://rentparty-docs.aoneahsan.com/about-developer/): who built Rent Party and its dated journey.
-- [LifeWell](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/): It never makes you track health or moods, so it can stay a book about your people.
-- [Native Update](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/): It never ties you to its own servers, so updates can come from yours under the documented contract.
-- [Ahsan Mahmood](https://rentparty-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/): He never quotes a job before a call, so you both know what you’re building first.
-- [LabFlow](https://rentparty-docs.aoneahsan.com/ecosystem/labflow/): It never releases a result straight from draft, so each one goes through validation first.
-- [Video Controls Plus](https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/): It never stops at the player’s volume ceiling, so quiet audio can go up to 400%.
-- [ZTools](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/): It never keeps quiet about where your file goes, so you know whether a tool stays in your browser before you use it.
-- [windowsweep](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/): It never touches a path before naming it, so you read the list before the cleanup runs.
-- [AchatAI](https://rentparty-docs.aoneahsan.com/ecosystem/achat/): It never treats a stranger as a contact: AchatAI is for the people you choose, on the web and Android.
-- [ClearHire](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/): It never shows your work history until you publish a profile or a resume link, so the timing is yours.
-- [NetCage](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/): It never cuts the whole phone off, so only the app you pick loses Wi-Fi or mobile data.
-- [HabitForge](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/): It never hides a missed day, so the rope frays where you stopped.
-- [Empora](https://rentparty-docs.aoneahsan.com/ecosystem/empora/): It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses.
-- [Trizlink](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/): It never changes a short link you have shared, so you can move where it points later.
-- [CallVault](https://rentparty-docs.aoneahsan.com/ecosystem/callvault/): It never sends a recording off your phone unless you turn on backup, so your calls stay with you.
-- [PregnancyPal](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/): It never races ahead of your week, so tracking, nutrition and exercise arrive one week at a time.
-- [Tilawah](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/): It never fixes when you study, so the recorded Tajweed and Tafseer lessons wait until you are ready.
-- [macleanup](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/): By default it never deletes from a section without asking first, so each deleting section waits for your yes.
-- [linux-cleanup](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/): It never deletes during a scan or a dry run, so you see the list before anything goes.
-- [Waylock](https://rentparty-docs.aoneahsan.com/ecosystem/waylock/): It never asks you to put the stops in order yourself, so the route comes sorted (in internal testing, no public install yet).
-- [Capacitor Auth Manager](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): It never offers a second provider in version 4.x, so Google is the one sign-in it does, everywhere.
-- [Eat This](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/): It never answers a question that belongs with a doctor, so it tells you when to ask one.
-- [SlackVault](https://rentparty-docs.aoneahsan.com/ecosystem/slackvault/): It never posts, edits or deletes in your Slack, because every permission it asks for is read-only.
-- [SMS App](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/): It never sends before you release the job, so you can check every number first.
-- [Strata Storage](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/): It never brings a dependency along, so one storage API adds nothing else to your web or mobile build.
+- [LifeWell](https://rentparty-docs.aoneahsan.com/ecosystem/lifewell/): LifeWell is one record of the people you know and the days you’ve had, with photos, notes and a family tree. Nobody else sees an entry unless you share it.
+- [Native Update](https://rentparty-docs.aoneahsan.com/ecosystem/native-update/): Native Update sends over-the-air updates to a Capacitor app, so a fix arrives while the store release takes its time. Use its servers or one of your own.
+- [Ahsan Mahmood](https://rentparty-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/): Ahsan Mahmood builds web apps, Android apps and browser extensions, Rent Party among them. He takes over code others started and never quotes before a call.
+- [LabFlow](https://rentparty-docs.aoneahsan.com/ecosystem/labflow/): LabFlow runs a diagnostic lab end to end, with patients, orders, samples and results in one system. Every result goes through validation before it’s released.
+- [Video Controls Plus](https://rentparty-docs.aoneahsan.com/ecosystem/video-controls-plus/): Video Controls Plus works on any HTML5 video: speeds from 0.1× to 16×, an A–B loop, frame-step, and volume up to 400% when the audio is too quiet.
+- [ZTools](https://rentparty-docs.aoneahsan.com/ecosystem/ztools/): ZTools keeps formatters, converters, encoders and generators in one place. Each tool tells you whether it runs in your browser or sends your file to a server.
+- [windowsweep](https://rentparty-docs.aoneahsan.com/ecosystem/windowsweep/): windowsweep shows you a Windows cleanup before it does one. A scan or a dry run names every path and removes nothing, and you pick personal files row by row.
+- [AchatAI](https://rentparty-docs.aoneahsan.com/ecosystem/achat/): AchatAI is a messaging app for the people you choose, on the web and Android. Find someone by username, invite link or QR code, with no phone number needed.
+- [ClearHire](https://rentparty-docs.aoneahsan.com/ecosystem/clearhire/): ClearHire builds resumes from one profile, as PDF or DOCX, and can ask a past employer to confirm a job. Your work history shows only once you publish it.
+- [NetCage](https://rentparty-docs.aoneahsan.com/ecosystem/netcage/): NetCage takes one Android app offline while the rest of the phone stays online. Pick the app, then choose whether the rule blocks Wi-Fi, mobile data or both.
+- [HabitForge](https://rentparty-docs.aoneahsan.com/ecosystem/habitforge/): HabitForge turns consistency into a rope you can see. It thickens with every check-in and frays where you stopped, so a missed day stays in plain sight.
+- [Empora](https://rentparty-docs.aoneahsan.com/ecosystem/empora/): Empora puts WooCommerce store modules in one WordPress plugin. You choose which modules to switch on, so your store carries only the ones it uses.
+- [Trizlink](https://rentparty-docs.aoneahsan.com/ecosystem/trizlink/): Trizlink makes short links with a slug you choose, each with its own QR code and click count. Change where a link goes, and the one you’ve sent still works.
+- [CallVault](https://rentparty-docs.aoneahsan.com/ecosystem/callvault/): CallVault records calls on Android into a library on your phone, with playback, search, notes and export. Recordings stay there unless you turn on backup.
+- [PregnancyPal](https://rentparty-docs.aoneahsan.com/ecosystem/pregnancypal/): PregnancyPal tracks your pregnancy week by week, with food, water and movement alongside. Log symptoms, kicks and visits, and keep questions for your doctor.
+- [Tilawah](https://rentparty-docs.aoneahsan.com/ecosystem/tilawah/): Tilawah has recorded lessons in Tajweed, the rules of recitation, and Tafseer, what the verses mean. Study when you like, or book a live one-on-one session.
+- [macleanup](https://rentparty-docs.aoneahsan.com/ecosystem/macleanup/): macleanup splits a Mac cleanup into numbered sections, from developer caches to old build output. Each section that deletes asks first; a dry run only looks.
+- [linux-cleanup](https://rentparty-docs.aoneahsan.com/ecosystem/linux-cleanup/): linux-cleanup previews the cache paths it can remove, so you see the list before anything goes. Scans and dry runs never delete; the real removal comes last.
+- [Waylock](https://rentparty-docs.aoneahsan.com/ecosystem/waylock/): Waylock is a route planner for Android that puts your stops in order and opens them in Google Maps. It’s in internal testing, so you can’t install it yet.
+- [Capacitor Auth Manager](https://rentparty-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): Capacitor Auth Manager gives an app one Google sign-in call for web, Android and iOS. Version 4.x has that one provider only, and it doesn’t need Firebase.
+- [Eat This](https://rentparty-docs.aoneahsan.com/ecosystem/eatthis/): Eat This looks up food by nutrient, feeling or time of day and shows how much of a nutrient one serving gives. When a question is for a doctor, it says so.
+- [SlackVault](https://rentparty-docs.aoneahsan.com/ecosystem/slackvault/): SlackVault copies the messages, threads and reactions your Slack plan still shows into a Firebase project your team owns, with read-only permissions in Slack.
+- [SMS App](https://rentparty-docs.aoneahsan.com/ecosystem/smsapp/): SMS App makes your phone the sender. Build a job from contacts, a CSV file or numbers you type, check the count, and nothing goes out until you release it.
+- [Strata Storage](https://rentparty-docs.aoneahsan.com/ecosystem/strata-storage/): Strata Storage puts one API over localStorage, IndexedDB, cookies and native storage, the iOS Keychain included, and adds no runtime dependencies to your build.
 
 ## What's new
 
 - [What's new](https://rentparty-docs.aoneahsan.com/blog/): changes to the docs, newest first
-- [Eleven rivals, fairer auctions and ten languages](https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/): New in the Rent Party docs since October: eleven CPU characters, every bid on show, mutes, the your-turn sound, Not for trade, ten languages and new pages.
-- [Table records, coins, Online now and Community](https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/): the five new pages and the 2-minute offline rule
+- [New rivals, fairer auctions, ten languages](https://rentparty-docs.aoneahsan.com/blog/table-life-and-ten-languages/): New in the Rent Party docs since October: eleven CPU characters, every bid on show, mutes, the your-turn sound, Not for trade, ten languages and new pages.
+- [Table records, coins and a community feed](https://rentparty-docs.aoneahsan.com/blog/table-records-coins-and-community/): the five new pages and the 2-minute offline rule
 - [The Rent Party docs are here](https://rentparty-docs.aoneahsan.com/blog/rent-party-docs-are-here/): the first post, on what the docs cover
-- [Feed](https://rentparty-docs.aoneahsan.com/feed/): every post, newest first, with the RSS and Atom links
+- [New posts and the RSS feed](https://rentparty-docs.aoneahsan.com/feed/): every post, newest first, with the RSS and Atom links
 - [feed.xml](https://rentparty-docs.aoneahsan.com/feed.xml): new posts, for a feed reader
 - [RSS feed](https://rentparty-docs.aoneahsan.com/blog/rss.xml): the same posts as feed.xml, at the blog's address
 - [Atom feed](https://rentparty-docs.aoneahsan.com/blog/atom.xml): the same posts in Atom
-- [Sitemap](https://rentparty-docs.aoneahsan.com/sitemap/): every page, grouped and searchable
+- [Sitemap: find any page on this site](https://rentparty-docs.aoneahsan.com/sitemap/): every page, grouped and searchable
 - [sitemap.xml](https://rentparty-docs.aoneahsan.com/sitemap.xml): every page, in the format search engines read
 
 ## The game
