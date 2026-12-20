@@ -5,6 +5,7 @@ import { seoRedirects } from './plugins/seo-redirects.mts';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, { withLastmod, withLocaleAlternates } from './plugins/site-pages';
 import localeProof from './plugins/locale-proof';
+import lazyHighlighter from './plugins/lazy-highlighter';
 import faqPage from './plugins/faq-page';
 import markLoneLinks from './plugins/lone-links';
 import searchWords from './plugins/search-words';
@@ -229,6 +230,7 @@ const config: Config = {
   // `/sitemap` and `/feed` for people, and `/feed.xml` beside `/sitemap.xml` for machines.
   plugins: [
     localeProof,
+    lazyHighlighter,
     sitePages({ blogPath: BLOG_PATH }),
     searchWords,
     // Retired tag and author pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build.

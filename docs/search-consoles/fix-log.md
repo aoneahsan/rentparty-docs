@@ -3,6 +3,13 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## projects-finalization-record#4, check SEO-34 — the docs home blocked a phone for 290 to 370 ms · 2026-12-21
+Status: published from `main`, live run below. `yarn build` (with `seo:contract`) passes for 10 locales, and the built pages are the live ones byte for byte, asset names aside.
+
+| Box | SA | What was wrong (evidence) | Root fix (file) | Contract test | Live proof |
+|---|---|---|---|---|---|
+| SEO-34 Total Blocking Time at most 200 ms | none | Lighthouse on the live home: 290, 297 and 360 ms, a long page 370 ms. A CPU profile of the home on a 4x slowed phone: the start-up script ran 239 ms, 124 of them evaluating Prism and its grammars, on a page with no code (4 developer pages of 82 have a code block) | `plugins/lazy-highlighter.ts` swaps the classic theme's start-up module for `plugins/empty-start-module.ts`; `src/theme/MDXComponents/Code/index.tsx` requires the code block, and Prism with it, when a page renders its first block | the audit's Lighthouse check (`seo-audit.mjs --live --lighthouse`); the build stops if `prism.additionalLanguages` is set, since nothing would add those languages now | start-up script 104 to 106 ms (was 239); local build, home 30 to 180 ms over 6 runs, a long page 40, a code page 190, the Arabic home 180 |
+
 ## projects-finalization-record#2 (A)+(B), rentparty-docs#1 — docs home Google won't index · 2026-12-18 · live 2026-12-19
 Status: live. `yarn build` (with `seo:contract`) passes for 10 locales.
 
@@ -80,3 +87,10 @@ curl -s "$H/" | grep -oE '"@type":"(Person|Organization|WebSite)"' | sort -u
 curl -s "$H/blog/archive/" | grep -c noindex   # 0
 curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 ```
+
+### 2026-12-20 · seo-submit · docs
+
+- IndexNow: 820 addresses, 200
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
