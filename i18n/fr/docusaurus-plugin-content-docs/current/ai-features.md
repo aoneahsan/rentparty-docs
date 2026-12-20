@@ -98,6 +98,8 @@ Uniquement celles nécessaires à la demande, uniquement quand vous la faites. N
 - **Nouvelles répliques :** les noms et courts portraits des personnages, ainsi que l’événement et la place concernés pour chaque moment. Aucun montant ni nom de joueur.
 - **Enregistrement vocal :** l’audio va à notre service de transcription. Les mots reconnus, les mots entendus par votre navigateur et la page d’enregistrement vont ensuite à notre service de rédaction. Sur le site Web, lorsque les mots s’affichent pendant que vous parlez, le service vocal du navigateur vous entend aussi. L’application Android n’utilise pas ce service du navigateur.
 
+Un résumé, une analyse d’échange et de nouvelles répliques transmettent aussi la langue de votre application, afin de vous revenir dans cette langue.
+
 Jusqu’à sa suppression, l’enregistrement reste dans un fichier privé de notre service de fichiers et d’e-mail. La lecture à voix haute des répliques utilise uniquement la voix de votre appareil : aucune donnée n’est envoyée pour cela. Sans voix intégrée, les bulles apparaissent sans son.
 
 Nous ne conservons ni votre question, ni sa réponse, ni l’analyse d’un échange. Un résumé reste associé à sa partie. La politique de confidentialité nomme chaque service et décrit précisément les données envoyées : [Données des fonctions IA](https://rentparty.aoneahsan.com/privacy#ai-features). [Confidentialité et conditions](./privacy-and-terms.md#privacy) en donne un aperçu.
