@@ -1104,6 +1104,8 @@ Apenas o necessário para aquele recurso e somente quando você solicita. Nosso 
 
 - Gravação de voz: o áudio vai ao nosso serviço de transcrição. Depois, o texto reconhecido por ele, o texto reconhecido pelo navegador e a página da gravação vão ao nosso serviço de escrita. No site, onde as palavras aparecem enquanto você fala, o serviço de reconhecimento de fala do navegador também escuta. O aplicativo Android não usa esse serviço do navegador.
 
+Um resumo de partida, uma análise de troca e as novas falas também enviam o idioma em que o seu aplicativo está, para chegarem nesse idioma.
+
 Antes da exclusão, a gravação fica como arquivo privado no nosso serviço de arquivos e e-mail. As falas lidas em voz alta usam apenas uma voz do seu dispositivo. Nada é enviado para ler uma fala; navegadores e celulares sem voz própria mostram os balões sem som.
 
 Não guardamos sua pergunta, a resposta nem uma análise de troca. O resumo permanece com a partida. A página de privacidade identifica cada serviço e explica exatamente o fluxo dos dados: Quais dados os recursos de IA enviam e para onde?. Privacidade e termos resume essa página.

@@ -1102,6 +1102,8 @@ Only what that feature needs, and only when you ask. Our server sends each reque
 
 - A voice recording: the audio goes to our transcription service, then what it heard, what your browser heard and the page you recorded on go to our writing service. On the website, where your words show up as you speak, your browser’s own speech service hears you too. The Android app doesn’t use one.
 
+A recap, a trade read and fresh lines also send which language your app is in, so they come back in that language.
+
 Until it’s deleted, a recording waits as a private file with our own email and file service. Lines read aloud use only a voice on your device. Nothing is sent to read a line, and a browser or phone with no voice of its own shows the bubbles without sound.
 
 We don’t keep your question, its answer or a trade read. A recap stays with its game. The privacy page names each service and lists exactly what goes where: What do the AI features send, and where? Privacy and terms sums up the privacy page.

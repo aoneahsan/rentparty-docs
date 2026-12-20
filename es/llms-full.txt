@@ -1104,6 +1104,8 @@ Solo los que necesita, y solo cuando la usas. Nuestro servidor envía las solici
 
 - Grabación de voz: el audio llega a nuestro servicio de transcripción. Después, lo que este reconoció, lo que reconoció el navegador y la página donde grabaste llegan al servicio de redacción. En el sitio web, donde las palabras aparecen mientras hablas, también escucha el servicio de voz del navegador. La aplicación de Android no utiliza ese servicio.
 
+Un resumen de partida, un análisis de oferta y las frases nuevas también envían el idioma en que está tu app, para que lleguen en ese idioma.
+
 Hasta que se borra, la grabación permanece como archivo privado en nuestro servicio de archivos y correo. Las frases leídas en voz alta usan una voz del dispositivo: no se envía nada para leerlas. Si no hay voz disponible, se muestran los globos sin sonido.
 
 No conservamos tu pregunta, la respuesta ni el análisis de un intercambio. El resumen permanece con la partida. La página de privacidad identifica los servicios y los datos enviados: ¿Qué datos envían las funciones de IA y adónde?. Privacidad y términos resume esa página.
