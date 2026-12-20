@@ -1138,7 +1138,7 @@ Antes de cada solicitud se hace una comprobación rápida para confirmar que ere
 
 ### ¿Qué pasa cuando la IA descansa?​
 
-Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No se cobra nada mientras tanto y cada pantalla indica cuándo vuelve el crédito. El juego continúa:
+Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No se cobra nada mientras tanto. Si se sabe cuándo vuelven, la pantalla lo indica. El juego continúa:
 
 - el asistente te dirige a las guías y al equipo;
 
@@ -1161,7 +1161,7 @@ Para bloquear el micrófono, quita el permiso de Rent Party en los ajustes de tu
 ¿Tienes una pregunta ahora? Pregunta al asistente de ayuda.
 
 Editar esta página
-Última actualización en 17 dic 2026
+Última actualización en 20 dic 2026
 
 ## Es hora de actualizar
 

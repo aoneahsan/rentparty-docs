@@ -1136,7 +1136,7 @@ Before each request, a quick check makes sure you’re a person. The privacy pag
 
 ### What happens when AI is resting?​
 
-The AI features run on a free AI credit. When it’s used up, they rest. Nothing is charged while they rest, and each sheet shows when the credit comes back. The game goes on:
+The AI features run on a free AI credit. When it’s used up, they rest. Nothing is charged while they rest. If we know when they’re back, the sheet says so. The game goes on:
 
 - the help assistant points you to the docs and the team;
 
@@ -1159,7 +1159,7 @@ To block the microphone, switch it off for Rent Party in your phone’s or brows
 Got a question right now? Ask the help assistant.
 
 Edit this page
-Last updated on Dec 17, 2026
+Last updated on Dec 20, 2026
 
 ## Time for a new version
 

@@ -1136,7 +1136,7 @@ Avant chaque requête, une vérification rapide confirme que vous êtes une pers
 
 ### Que se passe-t-il quand l’IA se repose ?​
 
-Les fonctions IA utilisent un crédit gratuit. Lorsqu’il est épuisé, elles se mettent en pause. Rien n’est facturé pendant cette période ; chaque panneau indique quand le crédit reviendra. Le jeu continue :
+Les fonctions IA utilisent un crédit gratuit. Lorsqu’il est épuisé, elles se mettent en pause. Rien n’est facturé pendant cette période. Si l’heure de leur retour est connue, le panneau l’indique. Le jeu continue :
 
 - l’assistant d’aide vous oriente vers la documentation et l’équipe ;
 
@@ -1159,7 +1159,7 @@ Pour bloquer le microphone, retirez son autorisation à Rent Party dans les rég
 Besoin d’une réponse tout de suite ? Poser une question à l’assistant d’aide.
 
 Éditer cette page
-Dernière mise à jour le 17 déc. 2026
+Dernière mise à jour le 20 déc. 2026
 
 ## Une nouvelle version vous attend
 
