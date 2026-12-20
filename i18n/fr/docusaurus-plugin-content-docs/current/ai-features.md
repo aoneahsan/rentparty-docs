@@ -142,7 +142,7 @@ Avant chaque requête, une vérification rapide confirme que vous êtes une pers
 
 ## Que se passe-t-il quand l’IA se repose ? {#resting}
 
-Les fonctions IA utilisent un crédit gratuit. Lorsqu’il est épuisé, elles se mettent en pause. Rien n’est facturé pendant cette période ; chaque panneau indique quand le crédit reviendra. Le jeu continue :
+Les fonctions IA utilisent un crédit gratuit. Lorsqu’il est épuisé, elles se mettent en pause. Rien n’est facturé pendant cette période. Si l’heure de leur retour est connue, le panneau l’indique. Le jeu continue :
 
 - l’assistant d’aide vous oriente vers la documentation et l’équipe ;
 - le résumé attend, car les coups de la partie sont conservés ;

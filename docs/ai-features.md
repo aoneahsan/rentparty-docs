@@ -142,7 +142,7 @@ Before each request, a quick check makes sure you’re a person. The privacy pag
 
 ## What happens when AI is resting? {#resting}
 
-The AI features run on a free AI credit. When it’s used up, they rest. Nothing is charged while they rest, and each sheet shows when the credit comes back. The game goes on:
+The AI features run on a free AI credit. When it’s used up, they rest. Nothing is charged while they rest. If we know when they’re back, the sheet says so. The game goes on:
 
 - the help assistant points you to the docs and the team;
 - a recap waits, because the game’s moves are kept;

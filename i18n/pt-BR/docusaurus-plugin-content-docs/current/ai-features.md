@@ -142,7 +142,7 @@ Antes de cada solicitação, uma verificação rápida confirma que você é uma
 
 ## O que acontece quando a IA está em pausa? {#resting}
 
-Os recursos de IA usam um crédito gratuito. Quando ele acaba, entram em pausa. Nada é cobrado durante esse período, e cada janela mostra quando o crédito volta. A partida continua:
+Os recursos de IA usam um crédito gratuito. Quando ele acaba, entram em pausa. Nada é cobrado durante esse período. Quando se sabe a hora da volta, a janela mostra. A partida continua:
 
 - o assistente de ajuda indica a documentação e a equipe;
 - o resumo espera, porque as jogadas permanecem registradas;

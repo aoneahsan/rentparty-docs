@@ -142,7 +142,7 @@ Antes de cada solicitud se hace una comprobación rápida para confirmar que ere
 
 ## ¿Qué pasa cuando la IA descansa? {#resting}
 
-Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No se cobra nada mientras tanto y cada pantalla indica cuándo vuelve el crédito. El juego continúa:
+Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No se cobra nada mientras tanto. Si se sabe cuándo vuelven, la pantalla lo indica. El juego continúa:
 
 - el asistente te dirige a las guías y al equipo;
 - el resumen espera, porque se conservan los movimientos;
