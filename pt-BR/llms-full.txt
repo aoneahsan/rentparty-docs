@@ -68,6 +68,124 @@ Quando a página Começar uma partida oferecer Instalar Rent Party, escolha Inst
 
 Dá. Escolha personagens CPU na página de iniciar partida e preencha os outros lugares com adversários no Fácil, Normal, Difícil ou Especialista. Não é preciso ter conta e cada jogada fica salva no seu dispositivo, então uma partida solo também espera por você. Conheça os adversários antes de escolher.
 
+### Sua primeira partida, turno a turno​
+
+Aqui está uma partida inteira, do primeiro lançamento à última falência, na ordem em que você vai encontrar cada regra. Cada passo leva à regra completa, para você conferir antes de os dados rolarem de novo.
+
+#### Antes do primeiro lançamento​
+
+Todo mundo começa com 1.500 em dinheiro do jogo e uma peça, e o tabuleiro começa vazio: cada rua, estação e companhia de serviços é do banco. Se você escolheu uma combinação em Regras da casa, ela vale a partida toda. O modo Rápida é a exceção: dá 2 escrituras aleatórias a cada pessoa e termina depois de 20 rodadas.
+
+No mesmo aparelho, o celular vai para quem está na vez. Entre os turnos, uma tela de passagem cobre o tabuleiro, para que as trocas e os lances da próxima pessoa fiquem só com ela. Passe o aparelho, deixe a pessoa tocar para continuar e não olhe as ofertas dela, como bom anfitrião.
+
+#### Sua vez​
+
+Lance dois dados e sua peça anda no sentido horário o total tirado. Passou pela Partida ou parou nela, o banco paga 200. Tirou dados iguais, joga de novo depois de terminar este movimento, mas dados iguais pela terceira vez no mesmo turno levam você à Prisão. Como funciona um turno tem a sequência completa.
+
+A maioria das casas é rua. O resto são estações, companhias de serviços, os dois baralhos, dois impostos e os quatro cantos: Partida, Prisão, Praça da Cidade e Vá para a prisão. O imposto municipal custa 200 e o imposto da festa, 100.
+
+#### Cartas e cantos​
+
+Parou numa casa de Boa Sorte ou de Correio do Bairro, você tira uma carta daquele baralho. Uma carta pode mover você pelo tabuleiro, pagar você, cobrar você ou mandar a conta dos consertos de cada casa e hotel que você tem, o que dói mais quanto mais você construiu. Tirou uma carta de saída da Prisão, pode guardá-la até precisar ou trocá-la com alguém. A Praça da Cidade é o canto de descanso: nada acontece ali, a não ser que a mesa tenha ligado a regra da casa Cofrinho, que junta impostos e taxas para quem parar nela. Os baralhos e a Praça da Cidade têm os detalhes.
+
+#### Comprar, recusar e leiloar​
+
+Parou numa rua, estação ou companhia de serviços sem dono, você escolhe: comprar pelo preço da escritura ou recusar. Se recusar, ela vai a leilão na hora, com os lances passando pela mesa a partir da próxima pessoa, você incluído. Você não pode dar um lance maior do que o dinheiro do jogo que tem. Se ninguém der lance, a rua fica com o banco para a próxima pessoa que parar nela. Leilões explica a ordem dos lances e os lances secretos.
+
+Uma dica para a primeira partida: no começo, comprar quase tudo em que você para raramente é um erro. Ruas que você não quer ainda valem alguma coisa numa troca mais tarde.
+
+#### Pagar aluguel​
+
+Parou na escritura de outra pessoa, você paga aluguel a ela. O aluguel de uma rua está na escritura e dobra em cada rua sem construções de um conjunto de cores completo. Estações cobram 25, 50, 100 ou 200 conforme o dono tenha de 1 a 4. Companhias de serviços cobram 4 vezes o seu lançamento, ou 10 vezes quando o dono tem as duas. Uma escritura hipotecada não cobra nada. A tabela completa está em Como funciona o aluguel.
+
+A Prisão para a sua peça, não as suas escrituras. Lá de dentro você continua recebendo aluguel, construindo e negociando. Para sair, pague 50, use uma carta de saída ou tire dados iguais; depois de 3 tentativas sem dados iguais, você paga os 50 e anda. A Prisão explica também a regra da casa que solta você de graça na terceira tentativa.
+
+#### Construir​
+
+Quando você tem todas as ruas de um conjunto de cores, pode construir. As casas sobem uma de cada vez e de modo equilibrado: nenhuma rua ganha a segunda casa antes de todas as ruas do conjunto terem a primeira. Um hotel substitui 4 casas. O banco tem 32 casas e 12 hotéis, e quando acabam ninguém pode construir, o que já é uma estratégia. Construir tem o resto.
+
+#### Negociar​
+
+Você pode trocar ruas, estações, companhias de serviços, dinheiro do jogo e cartas de saída da Prisão com qualquer pessoa, a qualquer momento, a não ser que a regra da casa de troca só na sua vez esteja ligada. Faça uma oferta; a pessoa aceita ou recusa. Uma rua não pode ser trocada enquanto o conjunto de cores dela tiver construções. Se alguém não para de mandar ofertas que você não quer, toque no lugar dessa pessoa e bloqueie as ofertas, ou ligue Sem ofertas por enquanto para dar um tempo da mesa toda. Negociar explica o botão Fora de troca e as escrituras hipotecadas.
+
+#### Quando falta dinheiro do jogo​
+
+Deve mais do que tem? Junte o dinheiro primeiro. Venda construções ao banco por metade do preço, hipoteque escrituras por metade do preço impresso ou troque alguma coisa. Quitar uma hipoteca custa o que você pegou mais 10%. Você só vai à falência quando nada disso basta. Se devia a outra pessoa, ela fica com o que sobrou; se devia ao banco, suas escrituras vão a leilão. Hipotecas e dívidas têm os detalhes.
+
+#### Como termina​
+
+Vence a última pessoa que não estiver falida. No modo Rápida, vence o maior patrimônio líquido depois de 20 rodadas: seu dinheiro do jogo, mais as escrituras não hipotecadas pelo preço impresso e as construções pelo que custaram, com as escrituras hipotecadas valendo metade. Online, a mesa também pode escolher Terminar por acordo, e vence o maior patrimônio líquido se todos concordarem.
+
+Toda partida terminada tem um cartão de resultado, uma gravação da partida com cada jogada pública em 1×, 2× ou 4× e um botão de revanche. A página de resultados pode ser compartilhada com um link que qualquer pessoa abre.
+
+### Como jogar online com amigos?​
+
+Entre com o Google, abra uma sala, mande o convite e comece quando todas as pessoas sentadas tocarem em Marcar Pronto. É isso; o resto desta seção conta o que acontece no caminho.
+
+Uma sala é Ao vivo, em que todo mundo joga ao mesmo tempo com turnos de 90 segundos, ou Ao longo de dias, em que cada turno tem um prazo de 8, 12, 24 ou 48 horas e você recebe um aviso quando é a sua vez. Uma sala ao longo de dias sempre usa lances secretos. O anfitrião também escolhe quem pode encontrar a sala: só por convite, amigos ou qualquer pessoa. Sala ao vivo ou partida ao longo de dias? compara as duas.
+
+O convite é um link, um código QR ou um código de sala de 6 caracteres, e funciona enquanto a sala espera no saguão, 24 horas por padrão. Seus amigos entram por Entrar em uma sala na página Começar uma partida. No saguão, o anfitrião pode remover alguém, e se o anfitrião sair, o papel passa para a próxima pessoa sentada. Começar é liberado quando todos sentados estão prontos e pelo menos 2 lugares estão ocupados.
+
+Perdeu um turno, o jogo joga por você com jogadas seguras. Isso conta como uma falta: 3 seguidas são desistência numa sala ao vivo, 2 seguidas ao longo de dias. Deixar o tempo acabar num lance ou numa oferta de troca nunca custa uma falta. Numa partida ao vivo, quem fica 2 minutos sem conexão sai do jogo; partidas pausadas e partidas ao longo de dias não são afetadas. E se você perder um turno? lista cada cronômetro.
+
+Qualquer pessoa pode pedir pausa, e todos precisam concordar. Uma partida pausada guarda cada lugar por 14 dias. Depois disso, quem estiver pronto pode iniciar uma chamada final de 48 horas, e quem ainda não estiver pronto quando ela terminar desiste. Se ninguém iniciar, a partida fecha, sem classificação, depois de 21 dias. Sair de uma partida online conta como desistência, pausada ou não. Pausar uma partida explica a votação e a chamada final.
+
+Quando a partida acaba, a mesa toda vê a mesma página de resultados. Depois de uma partida online, Escrever o resumo conta como foi, e o anfitrião pode oferecer revanche à mesma turma. Como termina uma partida? fala também das partidas classificadas.
+
+### O que fazer quando algo parece errado?​
+
+Comece pela linha que combina com o que você vê. Se nenhuma servir, o formulário da página de Ajuda do jogo vai direto para a equipe do Rent Party.
+
+Você percebeTente istoA página que explicaUm código de sala não funcionaLeia a mensagem abaixo do código: sala inexistente, saguão fechado, sala cheia ou partida começada, cada uma tem sua soluçãoConvitesSumiu uma partida que você jogouPartidas sem conta ficam salvas só no aparelho em que você jogou; limpar os dados do site ou desinstalar apagaOnde minhas partidas ficam salvas?Suas partidas não estão no celular novoEntre com a mesma conta Google; uma partida salva só no aparelho antigo fica nelePosso trocar de aparelho?Nenhum aviso da sua vezVeja primeiro a Caixa de entrada, depois as notificações em Configurações e seu horário de silêncioAvisos de vezUma partida online parouProvavelmente está pausada: abra em Partidas e toque em Marcar ProntoPausar uma partidaO jogo pede uma versão mais novaUse o botão de atualizar do avisoNovas versõesVocê não consegue comprar um plano no app para AndroidOs planos são comprados no site; o app mostra o plano que você temPlanos e preçosAlguém está sendo grosseiroEscolha Denunciar no perfil, na mensagem ou na sala, e bloqueie a pessoa se quiserDenúnciasUma regra parece erradaConfira as regras da casa que a mesa ligou e depois as regras completasRegras da casaVocê tem uma pergunta sobre o jogoPergunte ao assistente de ajuda na página de Ajuda ou no menu de pausaFazer uma pergunta
+
+### Ideias e palavras que você vai encontrar​
+
+O Rent Party tem algumas ideias próprias. Aqui estão em poucas linhas cada uma, com a página que vai mais fundo.
+
+#### Dinheiro do jogo e moedas​
+
+O dinheiro do jogo vale dentro de uma partida: você começa com 1.500 e ele some quando a partida acaba. As moedas são da sua conta. Você ganha moedas jogando com a conta conectada (partidas online, partidas contra CPU até um limite diário, emblemas, o desafio diário e convites a amigos confirmados) e as gasta em visuais na loja, como os nomes de ruas de uma cidade ou uma peça nova. No site você também pode comprar um pacote de moedas, a 200 moedas por dólar americano; o app para Android não vende nenhum. Moedas não têm valor em dinheiro, e nada na loja muda um lançamento, um preço ou um aluguel. Moedas tem a lista completa.
+
+#### Free, Pro e Family​
+
+Free tem o jogo completo: todos os modos, todas as regras da casa, os personagens CPU e partidas online com amigos. Pro e Family aumentam os limites do que custa dinheiro manter, como quantas partidas ao vivo e ao longo de dias você pode ter ao mesmo tempo, os salvamentos na nuvem, as gravações salvas e os extras de IA. Um plano nunca muda como o jogo funciona. Planos e preços mostra cada limite e cada preço.
+
+#### Tabuleiros de cidade​
+
+Kettleford vem com o jogo. Vinte tabuleiros de cidade, de Lahore a Sydney, dão nomes locais às ruas, estações e cartas e mantêm os preços e as regras. Os visuais de cada cidade são conseguidos com moedas na loja. Tabuleiros de cidade lista as vinte.
+
+#### Personagens CPU​
+
+Onze rivais com manias próprias, cada um em Fácil, Normal, Difícil ou Especialista, mais um lugar Aleatório e um Vizinho misterioso que muda a cada turno. Um personagem CPU só vê o que uma pessoa naquele lugar veria e segue as regras. Personagens CPU apresenta todos eles.
+
+#### Registros de mesa​
+
+Ainda joga num tabuleiro de papelão? Um registro de mesa guarda as escrituras, o dinheiro do jogo e as casas de um tabuleiro de verdade de uma noite para outra, confere as contas no caminho e pode levar a partida para online quando a turma se dispersa. Registros de mesa mostra como.
+
+#### Seus dados​
+
+Não vendemos seus dados pessoais, e o Rent Party não mostra anúncios de terceiros. Partidas no mesmo aparelho e contra CPU ficam no seu aparelho, a não ser que você as salve na nuvem. As gravações de voz dos recursos de IA são apagadas em até 24 horas. Você pode excluir sua conta em Configurações quando quiser; a exclusão é imediata e não pode ser desfeita. Privacidade e termos traz a versão simples e o link para a política completa.
+
+#### Um glossário curto​
+
+- Conjunto de cores: todas as ruas de uma cor. Tenha todas e você pode construir.
+
+- Boa Sorte e Correio do Bairro: os dois baralhos, com 16 cartas cada.
+
+- Praça da Cidade: o canto de descanso, tranquilo a não ser que a regra da casa Cofrinho esteja ligada.
+
+- Cofrinho: uma regra da casa que junta impostos e taxas para quem parar na Praça da Cidade.
+
+- Lance secreto: um lance de leilão que ninguém vê até a revelação.
+
+- Falta: um turno online que o jogo precisou jogar por você.
+
+- Chamada final: a contagem regressiva de 48 horas que uma pessoa pronta pode iniciar depois que uma partida online pausada esperou 14 dias.
+
+- Tela de passagem: o que a partida no mesmo aparelho mostra entre os turnos para que as escolhas da próxima pessoa continuem privadas.
+
+Nomes do Rent Party reúne cada nome que o jogo usa para suas casas e cartas.
+
 ### Guias mais lidos​
 
 - As regras, do começo ao fim, antes da noite de jogos.
