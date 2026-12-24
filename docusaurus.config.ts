@@ -56,6 +56,13 @@ const SITE_TITLE = localeWords('docusaurus-theme-classic/navbar.json', 'title', 
 /** This build's home page: the root for English, `/<locale>/` for the other nine. */
 const SITE_HOME = `${SITE_URL}/${LOCALE === 'en' ? '' : `${LOCALE}/`}`;
 
+// Build values come from a git-ignored `.env`; without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env
+}
+
 /**
  * Analytics stay off unless the build environment names an ID, and each provider is skipped entirely when its
  * value is empty or malformed: no script tag, nothing loaded. A build never needs a secret to succeed.
@@ -138,6 +145,10 @@ const config: Config = {
     { tagName: 'script', attributes: { type: 'application/ld+json' }, innerHTML: JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://aoneahsan.com/#person", "name": "Ahsan Mahmood", "alternateName": ["Ahsan", "aoneahsan", "a1ahsan", "A1 Ahsan", "AOne Ahsan"], "url": "https://aoneahsan.com", "jobTitle": "Founder and developer, Zaions", "worksFor": {"@id": "https://zaions.com/#organization"}, "sameAs": ["https://aoneahsan.com", "https://zaions.com", "https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan", "https://www.npmjs.com/~aoneahsan", "https://www.upwork.com/freelancers/aoneahsan", "https://orcid.org/0009-0006-2311-8687"]}, {"@type": "Organization", "@id": "https://zaions.com/#organization", "name": "Zaions", "alternateName": ["Zaions products", "Zaions projects"], "url": "https://zaions.com", "logo": "https://zaions.com/assets/logos/zaions-mark.png", "founder": {"@id": "https://aoneahsan.com/#person"}, "sameAs": ["https://zaions.com", "https://github.com/aoneahsan"]}, {"@type": "WebSite", "@id": `${SITE_HOME}#website`, "name": LOCALE === 'en' ? 'Rent Party Docs' : SITE_TITLE, "url": SITE_HOME, "inLanguage": LOCALE, "publisher": {"@id": "https://zaions.com/#organization"}, "author": {"@id": "https://aoneahsan.com/#person"}, "about": {"@type": "SoftwareApplication", "name": "Rent Party", "url": "https://rentparty.aoneahsan.com"}}]}) },
     ...(clarityTags ?? []),
   ],
+
+  customFields: { pageCount: { id: GA_MEASUREMENT_ID } },
+
+  clientModules: ['./src/clientModules/pageCount.ts'],
 
   presets: [
     [
@@ -222,7 +233,6 @@ const config: Config = {
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) =>
             withLocaleAlternates(withLastmod(await defaultCreateSitemapItems(params), BLOG_PATH)),
         },
-        ...(GA_MEASUREMENT_ID ? { gtag: { trackingID: GA_MEASUREMENT_ID, anonymizeIP: true } } : {}),
       } satisfies Preset.Options,
     ],
   ],
