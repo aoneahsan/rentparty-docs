@@ -5,11 +5,11 @@ sidebar_position: 6
 topics: [help]
 ---
 
-Voici les réponses aux questions les plus fréquentes. Vous avez encore besoin d’aide ? Interrogez l’assistant sur la [page Aide du jeu](https://rentparty.aoneahsan.com/help), par écrit ou à voix haute, ou [écrivez à l’équipe](#write-to-the-team).
+Voici les réponses aux questions les plus fréquentes. Vous avez encore besoin d’aide ? Interrogez l’assistant sur la [page Aide du jeu](https://playrentparty.com/help), par écrit ou à voix haute, ou [écrivez à l’équipe](#write-to-the-team).
 
 :::note[Les nombres sur cette page]
 
-Ils correspondent aux réglages actuels du jeu. La [page Aide](https://rentparty.aoneahsan.com/help) intégrée au jeu affiche toujours les données les plus récentes.
+Ils correspondent aux réglages actuels du jeu. La [page Aide](https://playrentparty.com/help) intégrée au jeu affiche toujours les données les plus récentes.
 
 :::
 
@@ -31,7 +31,7 @@ Ouvrez-la depuis Parties et appuyez sur **Donner mon feu vert**. Elle reprend lo
 
 ## Comment acheter Pro ou Family ? {#buy-a-plan}
 
-Sur le site Rent Party, depuis [Tarifs](https://rentparty.aoneahsan.com/pricing). Un paiement par carte prend effet dès sa validation. L’équipe vérifie manuellement tout paiement que vous déclarez ; il prend effet le jour de sa confirmation. Nous vous écrivons lorsqu’il est en cours d’examen, puis lorsqu’il est confirmé. Voir [Abonnements et tarifs](./plans-and-pricing.md#buying).
+Sur le site Rent Party, depuis [Tarifs](https://playrentparty.com/pricing). Un paiement par carte prend effet dès sa validation. L’équipe vérifie manuellement tout paiement que vous déclarez ; il prend effet le jour de sa confirmation. Nous vous écrivons lorsqu’il est en cours d’examen, puis lorsqu’il est confirmé. Voir [Abonnements et tarifs](./plans-and-pricing.md#buying).
 
 ## Pourquoi n’ai-je pas reçu d’alerte pour mon tour ? {#alerts}
 
@@ -39,7 +39,7 @@ Les notifications push doivent être autorisées sur cet appareil et activées d
 
 ## Comment supprimer mon compte ? {#delete-account}
 
-Depuis Paramètres ou la [page Supprimer le compte](https://rentparty.aoneahsan.com/delete-account). Vous confirmez avec Google ; la suppression est immédiate et irréversible. Nous vous envoyons un e-mail après l’opération. La page détaille les données supprimées et celles conservées.
+Depuis Paramètres ou la [page Supprimer le compte](https://playrentparty.com/delete-account). Vous confirmez avec Google ; la suppression est immédiate et irréversible. Nous vous envoyons un e-mail après l’opération. La page détaille les données supprimées et celles conservées.
 
 ## Comment signaler quelqu’un ? {#report}
 
@@ -53,11 +53,11 @@ La page [Obtenir Rent Party](./apps.mdx) réunit les liens vers le navigateur et
 
 ## Puis-je poser une question au jeu ? {#help-assistant}
 
-Oui. Sur la [page Aide](https://rentparty.aoneahsan.com/help), choisissez **Poser une question**, ou utilisez le menu de pause pendant une partie. L’assistant répond uniquement à partir de cette documentation et de la page Aide, en nommant ses sources pour que vous puissiez vérifier. Vous préférez parler ? Choisissez **Poser une question à voix haute**, dites votre question et relisez les mots reconnus avant l’envoi. Voir [Fonctions IA et voix](./ai-features.md#help-assistant).
+Oui. Sur la [page Aide](https://playrentparty.com/help), choisissez **Poser une question**, ou utilisez le menu de pause pendant une partie. L’assistant répond uniquement à partir de cette documentation et de la page Aide, en nommant ses sources pour que vous puissiez vérifier. Vous préférez parler ? Choisissez **Poser une question à voix haute**, dites votre question et relisez les mots reconnus avant l’envoi. Voir [Fonctions IA et voix](./ai-features.md#help-assistant).
 
 ## Comment joindre l’équipe ? {#write-to-the-team}
 
-Racontez-nous ce qui s’est passé ou ce que vous aimeriez voir. Le formulaire de la [page Aide](https://rentparty.aoneahsan.com/help) arrive directement à l’équipe Rent Party. Choisissez un sujet : Mon compte, Un problème technique, Une question sur le jeu, Une idée, Abonnements et paiements ou Autre chose.
+Racontez-nous ce qui s’est passé ou ce que vous aimeriez voir. Le formulaire de la [page Aide](https://playrentparty.com/help) arrive directement à l’équipe Rent Party. Choisissez un sujet : Mon compte, Un problème technique, Une question sur le jeu, Une idée, Abonnements et paiements ou Autre chose.
 
 Vous pouvez aussi parler. Choisissez **Poser une question à voix haute** sur la page Aide et dites-nous ce que l’équipe doit savoir. Vous relisez le message avant son envoi, et l’enregistrement est supprimé sous 24 heures.
 

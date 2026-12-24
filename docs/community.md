@@ -5,10 +5,10 @@ description: "Rent Party’s community feed: writing a post, choosing who sees i
 sidebar_position: 4.5
 topics: [community]
 last_update:
-  date: 2026-12-15
+  date: 2026-12-24
 ---
 
-[Community](https://rentparty.aoneahsan.com/community) is for game-night stories, rematch calls and the odd building tip from the people you play with.
+[Community](https://playrentparty.com/community) is for game-night stories, rematch calls and the odd building tip from the people you play with.
 
 ## How do you post? {#post}
 
@@ -37,7 +37,7 @@ You can delete your own posts and comments. A deleted post has an **Undo**.
 
 Open the post’s menu, the **More** button, and choose:
 
-- **Report**, for a post or a comment that breaks the rules in the [Terms](https://rentparty.aoneahsan.com/terms). Pick a reason and add details if you like.
+- **Report**, for a post or a comment that breaks the rules in the [Terms](https://playrentparty.com/terms). Pick a reason and add details if you like.
 - **Block**, with the person’s name. Posts from people you’ve blocked never show here.
 
 If the team hides one of your posts, you see why on the post, and only you can see it.

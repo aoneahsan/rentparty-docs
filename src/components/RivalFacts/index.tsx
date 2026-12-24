@@ -34,7 +34,7 @@ type Rival = {
 
 const RIVALS = facts.competitors as unknown as readonly Rival[];
 const OURS = facts.ours as Readonly<Record<string, Row>>;
-const GAME = 'https://rentparty.aoneahsan.com';
+const GAME = 'https://playrentparty.com';
 
 /** A fact in the page's language; English, the data file's own words, when a language has none. */
 function factWord(id: string, english: string): string {

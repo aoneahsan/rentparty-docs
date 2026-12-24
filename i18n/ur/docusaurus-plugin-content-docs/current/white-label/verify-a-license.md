@@ -5,10 +5,10 @@ description: وائٹ لیبل Rent Party کا لائسنس کلید یا ڈوم
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-کوئی بھی [لائسنس جانچنے کے صفحے](https://rentparty.aoneahsan.com/verify-license) پر وائٹ لیبل Rent Party کو جانچ سکتا ہے۔ تصدیق ہماری لائسنسنگ سروس کرتی ہے۔
+کوئی بھی [لائسنس جانچنے کے صفحے](https://playrentparty.com/verify-license) پر وائٹ لیبل Rent Party کو جانچ سکتا ہے۔ تصدیق ہماری لائسنسنگ سروس کرتی ہے۔
 
 ## کلید سے کیسے جانچوں؟ {#by-key}
 

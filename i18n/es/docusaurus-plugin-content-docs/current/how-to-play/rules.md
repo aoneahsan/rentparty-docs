@@ -9,7 +9,7 @@ Tiras dos dados, compras las calles sin dueño donde caes, negocias para complet
 
 :::note[Las cifras de esta página]
 
-Corresponden a la configuración actual. La página [Cómo jugar](https://rentparty.aoneahsan.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
+Corresponden a la configuración actual. La página [Cómo jugar](https://playrentparty.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
 
 :::
 
@@ -146,4 +146,4 @@ Ya nadie tiene que quedarse despierto hasta la una de la madrugada para conocer 
 
 ¿Quieres saber qué reglas aplica otro juego por ti? Las [guías comparativas](../compare/index.mdx) muestran Rent Party junto a once mesas distintas.
 
-¿Prefieres aprender jugando? [Practicar contra un personaje CPU](https://rentparty.aoneahsan.com/play).
+¿Prefieres aprender jugando? [Practicar contra un personaje CPU](https://playrentparty.com/play).

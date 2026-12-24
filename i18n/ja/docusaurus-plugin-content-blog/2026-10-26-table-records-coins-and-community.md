@@ -4,7 +4,7 @@ title: テーブルの記録、コイン、オンライン中、コミュニテ�
 description: テーブルの記録、オンライン中のプレイヤーと対戦、評判と連続記録、コイン、コミュニティの5ページと、ライブゲームでの2分間のオフラインルールを追加しました。
 authors:
   - name: "Rent Partyチーム"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

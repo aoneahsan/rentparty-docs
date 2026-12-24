@@ -5,7 +5,7 @@ description: As atualizações incluídas em uma licença de marca própria ou c
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
 Toda licença e compra integral inclui seis meses de atualizações a partir da data da compra. A renovação acrescenta mais tempo.
@@ -20,7 +20,7 @@ Seu Rent Party continua funcionando na última versão recebida. Nada é desativ
 
 ## Como renovar? {#renew}
 
-Escolha uma opção na [página de atualizações](https://rentparty.aoneahsan.com/white-label/updates) e informe sua chave de licença e o e-mail usado na compra. Há opções de três, seis ou doze meses; a página mostra o preço atual de cada uma.
+Escolha uma opção na [página de atualizações](https://playrentparty.com/white-label/updates) e informe sua chave de licença e o e-mail usado na compra. Há opções de três, seis ou doze meses; a página mostra o preço atual de cada uma.
 
 ## Quando a renovação começa? {#start}
 

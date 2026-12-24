@@ -5,7 +5,7 @@ sidebar_position: 4.5
 topics: [community]
 ---
 
-La [comunidad](https://rentparty.aoneahsan.com/community) reúne historias de noches de juego, pedidos de revancha y algún consejo de construcción de las personas con quienes juegas.
+La [comunidad](https://playrentparty.com/community) reúne historias de noches de juego, pedidos de revancha y algún consejo de construcción de las personas con quienes juegas.
 
 ## ¿Cómo publicas algo? {#post}
 
@@ -34,7 +34,7 @@ Puedes eliminar tus publicaciones y comentarios. Si borras una publicación, apa
 
 Abre el menú de la publicación con el botón **Más** y elige:
 
-- **Denunciar** si una publicación o un comentario incumple los [Términos](https://rentparty.aoneahsan.com/terms). Elige un motivo y añade detalles si quieres.
+- **Denunciar** si una publicación o un comentario incumple los [Términos](https://playrentparty.com/terms). Elige un motivo y añade detalles si quieres.
 - **Bloquear** para impedir que aparezcan aquí las publicaciones de una persona. La opción muestra su nombre.
 
 Si el equipo oculta una de tus publicaciones, verás el motivo en ella y solo tú podrás verla.

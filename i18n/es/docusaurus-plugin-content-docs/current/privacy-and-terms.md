@@ -5,7 +5,7 @@ sidebar_position: 7
 topics: [legal]
 ---
 
-Estas son guías breves sobre las páginas legales del juego, no las páginas legales mismas. Las que se encuentran en rentparty.aoneahsan.com son las aplicables; cada una muestra su última fecha de actualización.
+Estas son guías breves sobre las páginas legales del juego, no las páginas legales mismas. Las que se encuentran en playrentparty.com son las aplicables; cada una muestra su última fecha de actualización.
 
 ## Privacidad {#privacy}
 
@@ -19,13 +19,13 @@ Algunas respuestas que encontrarás allí:
 - Las grabaciones de voz y el texto reconocido se borran en un máximo de 24 horas, o de inmediato desde la pantalla de grabación. Los demás jugadores nunca las oyen.
 - Una imagen que añades a tu avatar pasa primero por una revisión con IA. Solo la ven las personas con la sesión iniciada, y puedes quitarla cuando quieras.
 - Las publicaciones de la comunidad solo llegan a quienes las compartes. Una publicación o comentario que eliminas desaparece definitivamente 30 días después. En Ajustes decides si apareces en la lista En línea ahora.
-- Las funciones de IA envían solo los datos que necesitan y solo cuando las usas. La página de privacidad detalla [qué envía cada función y adónde](https://rentparty.aoneahsan.com/privacy#ai-features); [Funciones de IA y voz](./ai-features.md#what-is-sent) lo resume.
+- Las funciones de IA envían solo los datos que necesitan y solo cuando las usas. La página de privacidad detalla [qué envía cada función y adónde](https://playrentparty.com/privacy#ai-features); [Funciones de IA y voz](./ai-features.md#what-is-sent) lo resume.
 
-[Lee la política de privacidad](https://rentparty.aoneahsan.com/privacy).
+[Lee la política de privacidad](https://playrentparty.com/privacy).
 
 ## Términos {#terms}
 
-Los términos son las reglas para usar Rent Party tanto en rentparty.aoneahsan.com como en la aplicación de Android. Al jugar, los aceptas. Explican:
+Los términos son las reglas para usar Rent Party tanto en playrentparty.com como en la aplicación de Android. Al jugar, los aceptas. Explican:
 
 - quién puede usar Rent Party;
 - qué es gratis, qué añaden los planes y cómo se compran un plan y un plan Family;
@@ -39,20 +39,20 @@ Los términos son las reglas para usar Rent Party tanto en rentparty.aoneahsan.c
 - quién es responsable si algo sale mal y qué legislación se aplica;
 - cómo se te avisará de los cambios y cómo contactar al equipo.
 
-[Lee los términos](https://rentparty.aoneahsan.com/terms).
+[Lee los términos](https://playrentparty.com/terms).
 
 ## Permisos {#permissions}
 
 Rent Party pide permiso para notificaciones, micrófono y cámara solo después de que eliges una función que lo requiere. Activa las alertas para que se soliciten las notificaciones. Pulsa Empezar para grabar o Micrófono en la mesa para que se solicite el micrófono. Toca Escanear código al entrar a una sala para que se solicite la cámara; también puedes escribir el código. Al cerrar el escáner, la cámara se detiene.
 
-La página de permisos enumera los que usan la aplicación de Android y el sitio web, para qué sirven, cuándo se solicitan y qué pasa si los rechazas. [Consulta los permisos](https://rentparty.aoneahsan.com/permissions).
+La página de permisos enumera los que usan la aplicación de Android y el sitio web, para qué sirven, cuándo se solicitan y qué pasa si los rechazas. [Consulta los permisos](https://playrentparty.com/permissions).
 
 ## Eliminar tu cuenta {#delete-account}
 
 Puedes borrar tu cuenta de Rent Party cuando quieras desde Ajustes, en el sitio web o en Android. La eliminación es inmediata e irreversible. La página Eliminar cuenta indica qué se borra de inmediato y qué permanece; [Tu cuenta](./account.md#delete-account) lo resume.
 
-[Abre la página Eliminar cuenta](https://rentparty.aoneahsan.com/delete-account).
+[Abre la página Eliminar cuenta](https://playrentparty.com/delete-account).
 
 ## ¿Cómo contactas al equipo? {#contact}
 
-Para solicitudes sobre privacidad o asuntos legales, escribe a la dirección indicada en la página de privacidad. Para todo lo demás, contáctanos desde [Ayuda](https://rentparty.aoneahsan.com/help).
+Para solicitudes sobre privacidad o asuntos legales, escribe a la dirección indicada en la página de privacidad. Para todo lo demás, contáctanos desde [Ayuda](https://playrentparty.com/help).

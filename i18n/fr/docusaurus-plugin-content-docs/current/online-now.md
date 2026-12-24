@@ -5,7 +5,7 @@ sidebar_position: 3.2
 topics: [online]
 ---
 
-[En ligne maintenant](https://rentparty.aoneahsan.com/online-now) vous montre qui est présent. Défiez un ami, invitez quelqu’un dans votre salon ou laissez Rent Party vous trouver une partie.
+[En ligne maintenant](https://playrentparty.com/online-now) vous montre qui est présent. Défiez un ami, invitez quelqu’un dans votre salon ou laissez Rent Party vous trouver une partie.
 
 Connectez-vous pour ouvrir cette page.
 
@@ -17,7 +17,7 @@ Chaque carte montre l’avatar de la personne, son nom, qui ouvre son profil, et
 
 ## Comment masquer ma présence ? {#hide}
 
-Dans [Paramètres](https://rentparty.aoneahsan.com/settings), sous **En ligne et pièces**, désactivez **M’afficher dans En ligne maintenant**.
+Dans [Paramètres](https://playrentparty.com/settings), sous **En ligne et pièces**, désactivez **M’afficher dans En ligne maintenant**.
 
 Personne ne vous verra dans cette liste, mais vous pourrez toujours la consulter. Vous restez disponible pour une rencontre lorsque vous en cherchez une.
 

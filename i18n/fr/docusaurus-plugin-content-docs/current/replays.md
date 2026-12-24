@@ -6,7 +6,7 @@ sidebar_position: 3.7
 topics: [basics, online]
 ---
 
-Votre partie vient de se terminer et sa rediffusion vous attend déjà : **Voir la rediffusion** sur la page de résultats ou sous **Historique** dans [Parties](https://rentparty.aoneahsan.com/games). Ouvrez-la pour revoir tout le jeu, de la table initiale à la dernière action. Cela vaut pour les parties en ligne, à tour de rôle et contre le CPU.
+Votre partie vient de se terminer et sa rediffusion vous attend déjà : **Voir la rediffusion** sur la page de résultats ou sous **Historique** dans [Parties](https://playrentparty.com/games). Ouvrez-la pour revoir tout le jeu, de la table initiale à la dernière action. Cela vaut pour les parties en ligne, à tour de rôle et contre le CPU.
 
 ## Comment ouvrir une rediffusion ? {#open}
 
@@ -36,7 +36,7 @@ Si vous y avez joué, il figure sous **Le récit de la partie** sur la page de r
 
 Une rediffusion en ligne non enregistrée est gardée un nombre fixé de jours après la fin de la partie, identique pour tous les abonnements. Ensuite, elle affiche *Cette rediffusion a expiré. Ses résultats sont toujours dans Parties.*
 
-Pour la garder plus longtemps, choisissez **Enregistrer la rediffusion**. Elle reste alors disponible selon votre abonnement : la ligne **Durée de conservation des rediffusions** dans [Abonnements et tarifs](./plans-and-pricing.md#limits) indique cette période. Vous verrez *Enregistrée. Conservée jusqu’au* suivi de la date. La ligne **Rediffusions enregistrées** indique combien vous pouvez en garder à la fois ; la [page des tarifs](https://rentparty.aoneahsan.com/pricing) montre les valeurs actuelles. Plus de place ? Supprimez-en une pour en enregistrer une autre.
+Pour la garder plus longtemps, choisissez **Enregistrer la rediffusion**. Elle reste alors disponible selon votre abonnement : la ligne **Durée de conservation des rediffusions** dans [Abonnements et tarifs](./plans-and-pricing.md#limits) indique cette période. Vous verrez *Enregistrée. Conservée jusqu’au* suivi de la date. La ligne **Rediffusions enregistrées** indique combien vous pouvez en garder à la fois ; la [page des tarifs](https://playrentparty.com/pricing) montre les valeurs actuelles. Plus de place ? Supprimez-en une pour en enregistrer une autre.
 
 La suppression de votre compte efface immédiatement vos rediffusions enregistrées. La page [Votre compte](./account.md#delete-account) liste les autres données concernées.
 
@@ -46,4 +46,4 @@ Oui. La partie est reconstruite sur l’appareil à partir de sa propre copie, o
 
 Ces rediffusions n’ont ni bouton **Enregistrer la rediffusion** ni mention des dés équitables. Elles viennent de l’appareil, qui a lui-même lancé les dés.
 
-Envie d’en avoir une autre à revoir ? [S’entraîner contre un personnage CPU](https://rentparty.aoneahsan.com/play).
+Envie d’en avoir une autre à revoir ? [S’entraîner contre un personnage CPU](https://playrentparty.com/play).

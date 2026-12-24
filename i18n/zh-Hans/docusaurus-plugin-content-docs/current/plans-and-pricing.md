@@ -7,7 +7,7 @@ topics: [plans]
 
 免费版就包含完整游戏。所有模式和自定规则都可以免费使用。Pro 和 Family 会提高那些需要我们投入运行成本的额度，包括 AI 功能的使用量，也会提升 AI 功能的等级。方案之间的区别只有额度与 AI 等级，不会锁住游戏功能。
 
-[价格页面](https://rentparty.aoneahsan.com/pricing)显示当前价格和额度，并标有设置日期。
+[价格页面](https://playrentparty.com/pricing)显示当前价格和额度，并标有设置日期。
 
 ## Rent Party 免费吗？ {#free}
 
@@ -21,7 +21,7 @@ topics: [plans]
 | Pro | 按月 | 为你提高额度，AI 先为 Pulse，随后可升至 Surge。 |
 | Family | 按成员、按月 | 方案内的每位成员都享最高额度，AI 等级为 Surge。 |
 
-当前价格请见[比较方案](https://rentparty.aoneahsan.com/pricing)。
+当前价格请见[比较方案](https://playrentparty.com/pricing)。
 
 ## Pro 和 Family 增加了什么？ {#limits}
 
@@ -56,18 +56,18 @@ Family 按座位付费，你本人也占一个座位。价格页面显示可容�
 
 ## 怎样购买方案？ {#buying}
 
-在 Rent Party 网站的[价格](https://rentparty.aoneahsan.com/pricing)页面购买。结账页面会显示可用的两种付款方式。
+在 Rent Party 网站的[价格](https://playrentparty.com/pricing)页面购买。结账页面会显示可用的两种付款方式。
 
 - **银行卡**。选择**用银行卡付款**。你会前往支付合作方的页面付款，并收到对方的确认邮件。付款成功后，方案立即开始。
 - **申报付款**。结账页面提供此选项时，可以通过其他方式付款，再填写参考号进行申报。团队会人工核对。确认当天方案开始。申报进入审核和确认完成时，我们都会发邮件通知你。
 
 方案只在 Rent Party 网站销售。Android 应用会显示你已有的方案，但不会在应用内销售。方案开始后，在任何已登录的设备上都可使用，包括 Android 应用。
 
-方案不会自动续期。[服务条款](https://rentparty.aoneahsan.com/terms#how-do-you-buy-a-plan)中“怎样购买方案？”一节列有完整购买规则。
+方案不会自动续期。[服务条款](https://playrentparty.com/terms#how-do-you-buy-a-plan)中“怎样购买方案？”一节列有完整购买规则。
 
 ## 方案什么时候开始？ {#plan-start}
 
-银行卡付款成功时开始。申报付款由 Rent Party 团队人工确认后开始。无论哪种方式，确认邮件都会写明截止日期：每付一个月，就获得一个月。如果申报付款未获确认，方案保持原样，我们会发邮件告知。如果一直没有收到邮件，请通过[帮助页面](https://rentparty.aoneahsan.com/help)联系我们。
+银行卡付款成功时开始。申报付款由 Rent Party 团队人工确认后开始。无论哪种方式，确认邮件都会写明截止日期：每付一个月，就获得一个月。如果申报付款未获确认，方案保持原样，我们会发邮件告知。如果一直没有收到邮件，请通过[帮助页面](https://playrentparty.com/help)联系我们。
 
 ## 方案结束后会怎样？ {#plan-end}
 
@@ -77,4 +77,4 @@ Family 按座位付费，你本人也占一个座位。价格页面显示可容�
 
 可以。成功邀请好友可以获得 Pro 月份，但任意 365 天内有领取上限；当前数值见价格页面。每次邀请还会获得游戏币和徽章。好友创建账号且邮箱得到确认后，邀请才计入奖励。如果你已经使用 Pro 或 Family，奖励会延长现有方案。
 
-先从 Free 开始，需要更多空间时再选 Pro。[比较方案](https://rentparty.aoneahsan.com/pricing)。
+先从 Free 开始，需要更多空间时再选 Pro。[比较方案](https://playrentparty.com/pricing)。

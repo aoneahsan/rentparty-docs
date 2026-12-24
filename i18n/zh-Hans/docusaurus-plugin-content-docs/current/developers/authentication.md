@@ -5,7 +5,7 @@ sidebar_position: 2
 description: 了解自己的代码如何证明有权读取 Rent Party 记录：访问密钥与权限范围、重新显示密钥的十分钟规则、到期日期、应用 OAuth、请求上限及错误格式。
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-24
 ---
 
 访问密钥是一串较长的机密字符串，你的代码在每次请求中以 `Authorization: Bearer <key>` 的形式发送。你在**设置 → 其他应用**中创建它，勾选它可以查看的内容，选择它何时失效，并可随时移除。代你连接的应用则使用 OAuth，你无需把密钥交给它。
@@ -57,7 +57,7 @@ last_update:
 
 ## 应用怎样不用密钥也能连接？ {#oauth}
 
-通过 OAuth 2.1，方式与 AI 助手登录相同。应用会带你前往 Rent Party 的授权页面 `https://rentparty.aoneahsan.com/oauth/consent`，页面会显示：
+通过 OAuth 2.1，方式与 AI 助手登录相同。应用会带你前往 Rent Party 的授权页面 `https://playrentparty.com/oauth/consent`，页面会显示：
 
 - 应用名称，以及完成后返回的地址；
 - 即将访问的 Rent Party 账号；

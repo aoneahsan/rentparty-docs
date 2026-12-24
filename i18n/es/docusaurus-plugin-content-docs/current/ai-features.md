@@ -16,7 +16,7 @@ Hay cinco: asistente de ayuda, resúmenes de partidas, análisis de ofertas, fra
 
 | Función | Dónde está | Qué recibes |
 |---|---|---|
-| Asistente de ayuda | **Hacer una pregunta** en [Ayuda](https://rentparty.aoneahsan.com/help) o en el menú de pausa de una partida | Una respuesta basada en estas guías y la página de Ayuda, con enlaces a las páginas consultadas. |
+| Asistente de ayuda | **Hacer una pregunta** en [Ayuda](https://playrentparty.com/help) o en el menú de pausa de una partida | Una respuesta basada en estas guías y la página de Ayuda, con enlaces a las páginas consultadas. |
 | Resumen de partida | **Escribir el resumen**, bajo Así terminó, en los resultados o la repetición de una partida en línea terminada | Un relato breve, igual para todos los participantes. |
 | Análisis de oferta | **Analizar esta oferta** en la ventana de negociación | Qué cambia en los grupos de color, alquileres y billetes, con una recomendación. |
 | Frases nuevas en la mesa | **Frases nuevas para cada partida** en Ajustes | Frases de los personajes CPU escritas para esa partida. |
@@ -86,7 +86,7 @@ Nada se envía hasta que pulses el botón correspondiente.
 
 ## ¿Se conservan las grabaciones? {#voice-kept}
 
-No por mucho tiempo. Bajo **Lo que entendimos**, **Eliminar esta grabación** la elimina de inmediato. Si no la eliminas, la grabación, el texto reconocido y el resultado se eliminan en un máximo de 24 horas. Los demás jugadores nunca la escuchan ni ven su texto. Consulta [qué sucede con una grabación de voz](https://rentparty.aoneahsan.com/privacy#voice-recordings) en la página de privacidad.
+No por mucho tiempo. Bajo **Lo que entendimos**, **Eliminar esta grabación** la elimina de inmediato. Si no la eliminas, la grabación, el texto reconocido y el resultado se eliminan en un máximo de 24 horas. Los demás jugadores nunca la escuchan ni ven su texto. Consulta [qué sucede con una grabación de voz](https://playrentparty.com/privacy#voice-recordings) en la página de privacidad.
 
 ## ¿Qué datos envía cada función? {#what-is-sent}
 
@@ -102,7 +102,7 @@ Un resumen de partida, un análisis de oferta y las frases nuevas también enví
 
 Hasta que se borra, la grabación permanece como archivo privado en nuestro servicio de archivos y correo. Las frases leídas en voz alta usan una voz del dispositivo: no se envía nada para leerlas. Si no hay voz disponible, se muestran los globos sin sonido.
 
-No conservamos tu pregunta, la respuesta ni el análisis de un intercambio. El resumen permanece con la partida. La página de privacidad identifica los servicios y los datos enviados: [¿Qué datos envían las funciones de IA y adónde?](https://rentparty.aoneahsan.com/privacy#ai-features). [Privacidad y términos](./privacy-and-terms.md#privacy) resume esa página.
+No conservamos tu pregunta, la respuesta ni el análisis de un intercambio. El resumen permanece con la partida. La página de privacidad identifica los servicios y los datos enviados: [¿Qué datos envían las funciones de IA y adónde?](https://playrentparty.com/privacy#ai-features). [Privacidad y términos](./privacy-and-terms.md#privacy) resume esa página.
 
 Una imagen que añades a tu avatar también pasa por una revisión con IA. La revisión recibe el cuadrado pequeño que recortaste y nada más sobre ti. El resto está en [¿Puedes usar una imagen propia?](./account.md#own-picture)
 
@@ -116,13 +116,13 @@ Spark, Pulse y Surge son los tres niveles. Determinan cuánto análisis se dedic
 | Pro | Pulse; después Surge, tras cierta cantidad de meses pagados consecutivos, indicada en la página de precios. |
 | Family | Surge |
 
-Con Pro, solo los meses pagados cuentan para llegar a Surge; los meses ganados por invitaciones no. Si dejas de pagar un mes, la cuenta vuelve a empezar, aunque una pausa breve entre meses pagados conserva la racha. La [página de tu plan](https://rentparty.aoneahsan.com/plan) muestra tu situación.
+Con Pro, solo los meses pagados cuentan para llegar a Surge; los meses ganados por invitaciones no. Si dejas de pagar un mes, la cuenta vuelve a empezar, aunque una pausa breve entre meses pagados conserva la racha. La [página de tu plan](https://playrentparty.com/plan) muestra tu situación.
 
 El nivel es el máximo disponible para tu plan. Si hay menos crédito de IA, las funciones pueden funcionar temporalmente en un nivel inferior. [Planes y precios](./plans-and-pricing.md#ai-level) explica los planes.
 
 ## ¿Cuánto puedes usar cada función? {#allowances}
 
-Todos los planes incluyen cierta cantidad de usos; Pro y Family incluyen más. Consulta los números actuales en [Precios](https://rentparty.aoneahsan.com/pricing) y tu consumo en la página de tu plan.
+Todos los planes incluyen cierta cantidad de usos; Pro y Family incluyen más. Consulta los números actuales en [Precios](https://playrentparty.com/pricing) y tu consumo en la página de tu plan.
 
 | Función | Se cuenta por |
 |---|---|
@@ -140,7 +140,7 @@ Al agotarse un límite, esa función espera al próximo día, mes o partida. El 
 
 Sí, todas excepto los resúmenes, en nivel Spark. Sus límites se basan en el plan Free y se renuevan cada día. Cada pantalla muestra cuánto queda hoy.
 
-Antes de cada solicitud se hace una comprobación rápida para confirmar que eres una persona. La página de privacidad explica [qué conserva Rent Party cuando un invitado usa estas funciones](https://rentparty.aoneahsan.com/privacy#guests-and-ai).
+Antes de cada solicitud se hace una comprobación rápida para confirmar que eres una persona. La página de privacidad explica [qué conserva Rent Party cuando un invitado usa estas funciones](https://playrentparty.com/privacy#guests-and-ai).
 
 ## ¿Qué pasa cuando la IA descansa? {#resting}
 
@@ -157,6 +157,6 @@ Estas funciones usan un crédito gratuito de IA. Cuando se agota, descansan. No 
 
 Desactiva **Los personajes CPU hablan en voz alta** en Ajustes → Apariencia o **Voces de la CPU** en el menú de pausa. Los otros dos controles de charlas están junto al primero. El asistente, los resúmenes, los análisis y la voz no tienen interruptor: cada función se ejecuta solo cuando pulsas su botón.
 
-Para bloquear el micrófono, quita el permiso de Rent Party en los ajustes de tu teléfono o navegador. La [página de permisos](https://rentparty.aoneahsan.com/permissions#microphone) explica cuándo se utiliza.
+Para bloquear el micrófono, quita el permiso de Rent Party en los ajustes de tu teléfono o navegador. La [página de permisos](https://playrentparty.com/permissions#microphone) explica cuándo se utiliza.
 
-¿Tienes una pregunta ahora? [Pregunta al asistente de ayuda](https://rentparty.aoneahsan.com/help?help=open).
+¿Tienes una pregunta ahora? [Pregunta al asistente de ayuda](https://playrentparty.com/help?help=open).

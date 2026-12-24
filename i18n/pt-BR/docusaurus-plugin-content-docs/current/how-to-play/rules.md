@@ -9,7 +9,7 @@ Você lança dois dados, compra as ruas sem dono onde parar, negocia para comple
 
 :::note[Números nesta página]
 
-Eles refletem as configurações atuais do jogo. A página [Como jogar](https://rentparty.aoneahsan.com/how-to-play) do próprio jogo sempre mostra os dados mais recentes.
+Eles refletem as configurações atuais do jogo. A página [Como jogar](https://playrentparty.com/how-to-play) do próprio jogo sempre mostra os dados mais recentes.
 
 :::
 
@@ -146,4 +146,4 @@ Ninguém precisa ficar acordado até 1h da manhã para descobrir quem venceu. [C
 
 Quer saber quais regras outro jogo resolve por você? Os [guias jogo a jogo](../compare/index.mdx) colocam o Rent Party ao lado de outras onze mesas.
 
-Prefere aprender jogando? [Treinar contra um personagem CPU](https://rentparty.aoneahsan.com/play).
+Prefere aprender jogando? [Treinar contra um personagem CPU](https://playrentparty.com/play).

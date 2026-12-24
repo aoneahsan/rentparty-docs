@@ -5,7 +5,7 @@ description: Qué sucede, paso a paso, desde el pago de una licencia de marca bl
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-28
+  date: 2026-12-24
 ---
 
 La configuración sigue el orden que aparece a continuación. En cada paso te diremos qué necesitamos.
@@ -30,4 +30,4 @@ Cuando tu dominio responda y hayamos aplicado tu marca, publicamos el juego y te
 
 ## ¿Y si quiero cambios durante la configuración? {#changes}
 
-Los cambios hechos exclusivamente para ti son trabajo a medida y se presupuestan aparte. Envíanoslos desde la [página de trabajo a medida](https://rentparty.aoneahsan.com/white-label/custom-work) y responderemos por correo.
+Los cambios hechos exclusivamente para ti son trabajo a medida y se presupuestan aparte. Envíanoslos desde la [página de trabajo a medida](https://playrentparty.com/white-label/custom-work) y responderemos por correo.

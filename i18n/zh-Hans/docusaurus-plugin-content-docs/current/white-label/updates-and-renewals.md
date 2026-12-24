@@ -5,7 +5,7 @@ description: 了解白标授权或买断包含哪些更新、什么算作更新�
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-12-06
+  date: 2026-12-24
 ---
 
 每份授权和买断都从购买当天起包含六个月更新。续期可延长更新期。
@@ -20,7 +20,7 @@ last_update:
 
 ## 如何续期？ {#renew}
 
-在[更新页面](https://rentparty.aoneahsan.com/white-label/updates)选择续期方案，然后输入授权密钥和购买时使用的邮箱。可续期 3、6 或 12 个月；页面会显示各方案的当前价格。
+在[更新页面](https://playrentparty.com/white-label/updates)选择续期方案，然后输入授权密钥和购买时使用的邮箱。可续期 3、6 或 12 个月；页面会显示各方案的当前价格。
 
 ## 续期从什么时候开始？ {#start}
 

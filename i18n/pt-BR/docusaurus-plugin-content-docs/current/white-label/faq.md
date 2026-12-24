@@ -5,14 +5,14 @@ description: Respostas sobre licenças de marca própria do Rent Party e a compr
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 Comece pela [visão geral da marca própria](./index.md) se você ainda está decidindo entre uma licença hospedada e a compra integral do código-fonte. Depois da escolha, o [guia de configuração](./setup.md) trata do domínio e dos arquivos da marca.
 
 ## Recebo o código-fonte com a licença? {#source-code}
 
-Não. Com a licença, hospedamos e operamos o Rent Party com sua marca. O código-fonte só é transferido em uma [compra integral](https://rentparty.aoneahsan.com/white-label/buyout).
+Não. Com a licença, hospedamos e operamos o Rent Party com sua marca. O código-fonte só é transferido em uma [compra integral](https://playrentparty.com/white-label/buyout).
 
 ## Outra pessoa também pode licenciar o Rent Party? {#others}
 
@@ -28,7 +28,7 @@ A plataforma móvel cobre Android e iOS. Entregamos a versão para iOS quando vo
 
 ## Várias plataformas juntas custam menos? {#bundle}
 
-Sim. Duas ou mais plataformas têm desconto de conjunto. A [página de preços](https://rentparty.aoneahsan.com/white-label/pricing) mostra o total das plataformas que você escolher.
+Sim. Duas ou mais plataformas têm desconto de conjunto. A [página de preços](https://playrentparty.com/white-label/pricing) mostra o total das plataformas que você escolher.
 
 ## Posso usar o nome de outro jogo? {#trademarks}
 
@@ -40,4 +40,4 @@ Sua instalação inclui a chave de licença, que qualquer pessoa pode [verificar
 
 ## Onde estão os termos de pagamento? {#payments}
 
-Licenças, renovações e compras integrais são pagas por transferência Wise. Emitimos a licença após confirmar o recebimento. Os termos completos estão nos [Termos de Serviço](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) e na [Política de Privacidade](https://rentparty.aoneahsan.com/privacy#white-label-buyers).
+Licenças, renovações e compras integrais são pagas por transferência Wise. Emitimos a licença após confirmar o recebimento. Os termos completos estão nos [Termos de Serviço](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) e na [Política de Privacidade](https://playrentparty.com/privacy#white-label-buyers).

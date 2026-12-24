@@ -5,10 +5,10 @@ description: How anyone can check whether a white-label Rent Party is licensed, 
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-Anyone can check a white-label Rent Party on the [Check a license page](https://rentparty.aoneahsan.com/verify-license). Verification is run by our licensing service.
+Anyone can check a white-label Rent Party on the [Check a license page](https://playrentparty.com/verify-license). Verification is run by our licensing service.
 
 ## How do I check by key? {#by-key}
 

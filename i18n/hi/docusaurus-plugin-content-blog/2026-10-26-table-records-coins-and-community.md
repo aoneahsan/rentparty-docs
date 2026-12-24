@@ -4,7 +4,7 @@ title: मेज़ के रिकॉर्ड, सिक्के, अभी 
 description: "Rent Party की पाँच नई गाइड: मेज़ के रिकॉर्ड, अभी ऑनलाइन और मैच, प्रतिष्ठा और सिलसिला, सिक्के और समुदाय फ़ीड, साथ ही 2 मिनट का ऑफ़लाइन नियम।"
 authors:
   - name: "Rent Party की टीम"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

@@ -5,10 +5,10 @@ description: كيف تتحقق من ترخيص نسخة Rent Party بعلامة 
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-يستطيع أي شخص التحقق من نسخة Rent Party بعلامة أخرى عبر [صفحة التحقق من الترخيص](https://rentparty.aoneahsan.com/verify-license). تجري خدمة التراخيص لدينا هذا الفحص.
+يستطيع أي شخص التحقق من نسخة Rent Party بعلامة أخرى عبر [صفحة التحقق من الترخيص](https://playrentparty.com/verify-license). تجري خدمة التراخيص لدينا هذا الفحص.
 
 ## كيف أتحقق بالمفتاح؟ {#by-key}
 

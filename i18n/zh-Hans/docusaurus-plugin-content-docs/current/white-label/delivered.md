@@ -5,10 +5,10 @@ description: 了解 Rent Party 白标版在网页、Android 和 iOS 上包含什
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-12-06
+  date: 2026-12-24
 ---
 
-你获得授权的每个平台，都以你的品牌运行与 Rent Party 相同的游戏。规则、棋盘引擎和游戏模式与目前 rentparty.aoneahsan.com 上的版本一致。
+你获得授权的每个平台，都以你的品牌运行与 Rent Party 相同的游戏。规则、棋盘引擎和游戏模式与目前 playrentparty.com 上的版本一致。
 
 先看[白标版概览](./index.md)，选择授权或买断。购买后，[配置指南](./setup.md)会介绍域名、标志和配色。
 
@@ -22,10 +22,10 @@ last_update:
 
 ## 换成我的品牌后会有哪些变化？ {#brand}
 
-游戏中原本展示 Rent Party 名称、标志和颜色的位置，会换成你的品牌；域名也会换成你的。新增规则或专属棋盘等其他改动属于[定制开发](https://rentparty.aoneahsan.com/white-label/custom-work)。
+游戏中原本展示 Rent Party 名称、标志和颜色的位置，会换成你的品牌；域名也会换成你的。新增规则或专属棋盘等其他改动属于[定制开发](https://playrentparty.com/white-label/custom-work)。
 
 ## 哪些内容不包含在内？ {#left-out}
 
-授权不包含源代码，只有[买断](https://rentparty.aoneahsan.com/white-label/buyout)才包含。你选择添加的付费服务和自己的域名，费用由你承担。
+授权不包含源代码，只有[买断](https://playrentparty.com/white-label/buyout)才包含。你选择添加的付费服务和自己的域名，费用由你承担。
 
 [更新与续期](./updates-and-renewals.md)说明两种购买方式都包含的六个月更新，以及之后的安排。

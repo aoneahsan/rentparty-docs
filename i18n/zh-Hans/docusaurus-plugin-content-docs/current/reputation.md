@@ -18,7 +18,7 @@ topics: [online, account]
 | 每天回来 | 每日连续登录天数。 |
 | 使用 Rent Party 的时间 | 你的账号创建了多久。 |
 
-每一部分都占总分的一定比例。在[个人资料](https://rentparty.aoneahsan.com/profile)中，**分数怎样计算**会显示明细，只有你能看到。
+每一部分都占总分的一定比例。在[个人资料](https://playrentparty.com/profile)中，**分数怎样计算**会显示明细，只有你能看到。
 
 ## 等级是什么意思？ {#levels}
 
@@ -46,7 +46,7 @@ topics: [online, account]
 | 一周游戏夜 | 连续 7 天打开 Rent Party。 |
 | 一个月游戏夜 | 连续 30 天打开 Rent Party。 |
 
-徽章可以在[成就](https://rentparty.aoneahsan.com/achievements)页面查看。
+徽章可以在[成就](https://playrentparty.com/achievements)页面查看。
 
 ## 什么会拉低声誉？ {#left-early}
 

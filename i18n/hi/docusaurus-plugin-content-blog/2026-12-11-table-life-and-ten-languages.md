@@ -4,7 +4,7 @@ title: ग्यारह प्रतिद्वंद्वी, ज़्य�
 description: "अक्टूबर से Rent Party गाइड में नया: ग्यारह CPU किरदार, हर बोली सबके सामने, म्यूट, आपकी बारी की आवाज़, “सौदे से बाहर”, दस भाषाएँ और नए पेज।"
 authors:
   - name: "Rent Party की टीम"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

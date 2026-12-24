@@ -8,7 +8,7 @@ topics: [coins, online]
 
 Les pièces restent dans Rent Party. Elles n’ont aucune valeur monétaire et ne peuvent pas être échangées contre de l’argent.
 
-Vous en gagnez en jouant. Sur le site, vous pouvez aussi acheter un lot de pièces. Utilisez-les pour personnaliser votre apparence dans la [boutique](https://rentparty.aoneahsan.com/shop), rejoindre une table avec pièces ou en envoyer à un autre joueur.
+Vous en gagnez en jouant. Sur le site, vous pouvez aussi acheter un lot de pièces. Utilisez-les pour personnaliser votre apparence dans la [boutique](https://playrentparty.com/shop), rejoindre une table avec pièces ou en envoyer à un autre joueur.
 
 :::note[Les chiffres de cette page]
 
@@ -24,7 +24,7 @@ Sur le site, vous pouvez également acheter un [lot de pièces](#coin-packs). Ch
 
 ## Comment fonctionnent les lots de pièces ? {#coin-packs}
 
-Les lots sont vendus uniquement sur le site. Connectez-vous avec Google, ouvrez la [boutique](https://rentparty.aoneahsan.com/shop) et choisissez **Lots de pièces**. L’application Android ne vend pas de lots.
+Les lots sont vendus uniquement sur le site. Connectez-vous avec Google, ouvrez la [boutique](https://playrentparty.com/shop) et choisissez **Lots de pièces**. L’application Android ne vend pas de lots.
 
 | Lot | Pièces |
 |---|---|
@@ -39,13 +39,13 @@ Vous pouvez aussi choisir **Votre propre montant** : un nombre entier de dolla
 
 Le paiement passe par notre partenaire. Une fois le paiement confirmé, les pièces apparaissent rapidement dans votre historique.
 
-Les [Conditions d’utilisation](https://rentparty.aoneahsan.com/terms) couvrent les lots de pièces.
+Les [Conditions d’utilisation](https://playrentparty.com/terms) couvrent les lots de pièces.
 
 ## Comment fonctionnent les tables avec pièces ? {#coin-tables}
 
 À une table avec pièces, chacun verse les mêmes frais de table. La dernière personne encore en jeu récupère la table.
 
-Ouvrez [Tables avec pièces](https://rentparty.aoneahsan.com/coin-tables) et choisissez une table. Les frais vont de 50 à 1 000 pièces. Chaque carte affiche ses frais, ses places, les personnes qui cherchent une partie, le total à gagner et, s’il y en a un, le niveau de réputation requis.
+Ouvrez [Tables avec pièces](https://playrentparty.com/coin-tables) et choisissez une table. Les frais vont de 50 à 1 000 pièces. Chaque carte affiche ses frais, ses places, les personnes qui cherchent une partie, le total à gagner et, s’il y en a un, le niveau de réputation requis.
 
 1. Choisissez **Rejoindre pour** avec les frais indiqués sur sa carte, puis **Verser** pour confirmer.
 2. Les pièces quittent votre solde au début de la partie. Rien n’est prélevé pendant l’attente.
@@ -71,7 +71,7 @@ La [règle des deux minutes hors ligne](./online-play.md#offline) s’applique a
 
 Un défi avec pièces est une table avec pièces réservée à vous et à vos amis. Chacun verse les mêmes frais et la dernière personne encore en jeu récupère la table.
 
-Sur la page [Tables avec pièces](https://rentparty.aoneahsan.com/coin-tables), sous **Défi avec pièces** :
+Sur la page [Tables avec pièces](https://playrentparty.com/coin-tables), sous **Défi avec pièces** :
 
 1. Choisissez les frais de table et les personnes invitées. Un défi accueille jusqu’à 8 personnes, vous compris, et affiche le total de pièces à la table.
 2. Choisissez **Envoyer le défi**. Chaque ami choisit **Verser** ou **Pas cette fois**.
@@ -83,7 +83,7 @@ Vous pouvez aussi défier un ami depuis [En ligne maintenant](./online-now.md#ch
 
 ## Comment envoyer des pièces ? {#sending}
 
-Ouvrez [Envoyer des pièces](https://rentparty.aoneahsan.com/coins/send). Vous pouvez en envoyer à n’importe quel joueur de Rent Party.
+Ouvrez [Envoyer des pièces](https://playrentparty.com/coins/send). Vous pouvez en envoyer à n’importe quel joueur de Rent Party.
 
 1. Saisissez les trois premières lettres de son nom, ou son code d’invitation complet, puis choisissez **Trouver**.
 2. Choisissez un montant par dizaines : 10, 20, 30, et ainsi de suite.
@@ -101,6 +101,6 @@ Vous ne pouvez pas envoyer de pièces à une personne que vous avez bloquée ou 
 
 ## Comment définir un code PIN de transfert ? {#pin}
 
-Dans [Paramètres](https://rentparty.aoneahsan.com/settings), sous **En ligne et pièces**, choisissez **Définir un code**. Utilisez 4 à 6 chiffres, sans choisir votre date de naissance. Si votre dernière connexion est trop ancienne, reconnectez-vous d’abord.
+Dans [Paramètres](https://playrentparty.com/settings), sous **En ligne et pièces**, choisissez **Définir un code**. Utilisez 4 à 6 chiffres, sans choisir votre date de naissance. Si votre dernière connexion est trop ancienne, reconnectez-vous d’abord.
 
 Le code PIN confirme chaque transfert de pièces que vous envoyez. Après trop de tentatives erronées, il se bloque temporairement ; vous pouvez alors vous reconnecter pour confirmer un transfert. Vous pouvez modifier ou supprimer le code au même endroit. Sans code PIN, Rent Party vous demande de vous reconnecter.

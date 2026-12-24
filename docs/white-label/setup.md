@@ -5,7 +5,7 @@ description: "What happens between paying for a white-label license and your Ren
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-11-28
+  date: 2026-12-24
 ---
 
 Setup runs in the order below. We tell you at each step what we need next.
@@ -30,4 +30,4 @@ Once your domain answers and your brand is applied, we deploy it and tell you it
 
 ## What if I want changes during setup? {#changes}
 
-Changes made only for you are custom work, quoted on their own. Send them from the [custom work page](https://rentparty.aoneahsan.com/white-label/custom-work) and we'll reply by email.
+Changes made only for you are custom work, quoted on their own. Send them from the [custom work page](https://playrentparty.com/white-label/custom-work) and we'll reply by email.

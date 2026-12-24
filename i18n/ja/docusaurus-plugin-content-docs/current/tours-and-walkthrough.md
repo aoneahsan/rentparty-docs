@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-Rent Partyには、ページごとのツアーと、ゲーム全体を6画面で紹介する[Rent Party の仕組み](https://rentparty.aoneahsan.com/how-rent-party-works)があります。後者は約1分で見られ、途中でいつでも閉じられます。
+Rent Partyには、ページごとのツアーと、ゲーム全体を6画面で紹介する[Rent Party の仕組み](https://playrentparty.com/how-rent-party-works)があります。後者は約1分で見られ、途中でいつでも閉じられます。
 
 ## ページツアーを始めるには？ {#page-tour}
 
@@ -16,14 +16,14 @@ Rent Partyには、ページごとのツアーと、ゲーム全体を6画面で
 
 | ページ | 案内する内容 |
 |---|---|
-| [ホーム](https://rentparty.aoneahsan.com/) | どのゲームも一時停止できること、遊び方、ゲーム会の流れ、対戦相手 |
-| [遊ぶ](https://rentparty.aoneahsan.com/play) | 遊び方の選択、持ち回りプレイ、ルームへの参加、Rent Partyのインストール |
-| [あなたのゲーム](https://rentparty.aoneahsan.com/games) | 始めたゲームを遊び方ごとに整理した一覧 |
-| [オンラインで遊ぶ](https://rentparty.aoneahsan.com/online) | ルームの作成、コードでの参加、公開ルーム |
-| [ショップ](https://rentparty.aoneahsan.com/shop) | プレイで得たコインで買えるコマ、ボード、サイコロ、フレーム |
-| [ランキング](https://rentparty.aoneahsan.com/leaderboard) | 自分の順位とレーティングの仕組み |
-| [プロフィール](https://rentparty.aoneahsan.com/profile) | テーブルでの名前、アバター、装備中の見た目、プレイ記録 |
-| [設定](https://rentparty.aoneahsan.com/settings) | アカウント、お知らせ、見た目、データ |
+| [ホーム](https://playrentparty.com/) | どのゲームも一時停止できること、遊び方、ゲーム会の流れ、対戦相手 |
+| [遊ぶ](https://playrentparty.com/play) | 遊び方の選択、持ち回りプレイ、ルームへの参加、Rent Partyのインストール |
+| [あなたのゲーム](https://playrentparty.com/games) | 始めたゲームを遊び方ごとに整理した一覧 |
+| [オンラインで遊ぶ](https://playrentparty.com/online) | ルームの作成、コードでの参加、公開ルーム |
+| [ショップ](https://playrentparty.com/shop) | プレイで得たコインで買えるコマ、ボード、サイコロ、フレーム |
+| [ランキング](https://playrentparty.com/leaderboard) | 自分の順位とレーティングの仕組み |
+| [プロフィール](https://playrentparty.com/profile) | テーブルでの名前、アバター、装備中の見た目、プレイ記録 |
+| [設定](https://playrentparty.com/settings) | アカウント、お知らせ、見た目、データ |
 
 ## 手順を飛ばしたり、途中で閉じたりできますか？ {#controls}
 
@@ -42,4 +42,4 @@ Rent Partyには、ページごとのツアーと、ゲーム全体を6画面で
 
 サイトのフッターまたはアカウントメニューの**Rent Party の仕組み**から開けます。初期設定の最後のステップにも「Rent Partyは初めてですか？仕組みを見る」と表示されます。
 
-準備ができたら、[ゲームを始める](https://rentparty.aoneahsan.com/play)へ。
+準備ができたら、[ゲームを始める](https://playrentparty.com/play)へ。

@@ -18,7 +18,7 @@ Votre score est calculé sur 100 points et comporte quatre parties :
 | Présence quotidienne | Votre série de jours consécutifs. |
 | Ancienneté | Le temps écoulé depuis la création de votre compte. |
 
-Chaque partie contribue au total sur 100 points. Votre [profil](https://rentparty.aoneahsan.com/profile) présente le détail sous **Comment votre score est calculé** ; ce détail n’est visible que par vous.
+Chaque partie contribue au total sur 100 points. Votre [profil](https://playrentparty.com/profile) présente le détail sous **Comment votre score est calculé** ; ce détail n’est visible que par vous.
 
 ## Que signifient les niveaux ? {#levels}
 
@@ -46,7 +46,7 @@ Elle permet de gagner deux badges :
 | Une semaine de soirées jeux | Ouvrir Rent Party 7 jours de suite. |
 | Un mois de soirées jeux | Ouvrir Rent Party 30 jours de suite. |
 
-Retrouvez vos badges dans les [succès](https://rentparty.aoneahsan.com/achievements).
+Retrouvez vos badges dans les [succès](https://playrentparty.com/achievements).
 
 ## Qu’est-ce qui réduit ma réputation ? {#left-early}
 

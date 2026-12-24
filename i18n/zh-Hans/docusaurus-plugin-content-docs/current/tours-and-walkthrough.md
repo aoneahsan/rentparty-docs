@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-第一次来？Rent Party 有两种方式带你熟悉游戏。页面导览介绍当前页面；[Rent Party 怎么玩](https://rentparty.aoneahsan.com/how-rent-party-works)则用六个画面带你走过整场游戏。大约一分钟就能看完，也可以随时退出。
+第一次来？Rent Party 有两种方式带你熟悉游戏。页面导览介绍当前页面；[Rent Party 怎么玩](https://playrentparty.com/how-rent-party-works)则用六个画面带你走过整场游戏。大约一分钟就能看完，也可以随时退出。
 
 ## 怎样开始页面导览？ {#page-tour}
 
@@ -16,14 +16,14 @@ topics: [help]
 
 | 页面 | 导览内容 |
 |---|---|
-| [主页](https://rentparty.aoneahsan.com/) | 游戏可以暂停、几种玩法、游戏夜的过程和对手 |
-| [开始游戏](https://rentparty.aoneahsan.com/play) | 选择玩法、轮流传机、加入房间、安装 Rent Party |
-| [你的游戏](https://rentparty.aoneahsan.com/games) | 你开始过的游戏，按玩法分类 |
-| [线上玩](https://rentparty.aoneahsan.com/online) | 创建房间、用代码加入、公开房间 |
-| [商店](https://rentparty.aoneahsan.com/shop) | 用玩游戏赚得的游戏币购买棋子、棋盘、骰子和边框 |
-| [排行榜](https://rentparty.aoneahsan.com/leaderboard) | 你的名次以及评分方式 |
-| [个人资料](https://rentparty.aoneahsan.com/profile) | 棋桌上的名字、头像、已装备物品和统计数据 |
-| [设置](https://rentparty.aoneahsan.com/settings) | 账号、提醒、游戏外观和你的数据 |
+| [主页](https://playrentparty.com/) | 游戏可以暂停、几种玩法、游戏夜的过程和对手 |
+| [开始游戏](https://playrentparty.com/play) | 选择玩法、轮流传机、加入房间、安装 Rent Party |
+| [你的游戏](https://playrentparty.com/games) | 你开始过的游戏，按玩法分类 |
+| [线上玩](https://playrentparty.com/online) | 创建房间、用代码加入、公开房间 |
+| [商店](https://playrentparty.com/shop) | 用玩游戏赚得的游戏币购买棋子、棋盘、骰子和边框 |
+| [排行榜](https://playrentparty.com/leaderboard) | 你的名次以及评分方式 |
+| [个人资料](https://playrentparty.com/profile) | 棋桌上的名字、头像、已装备物品和统计数据 |
+| [设置](https://playrentparty.com/settings) | 账号、提醒、游戏外观和你的数据 |
 
 ## 可以跳过步骤或退出导览吗？ {#controls}
 
@@ -42,4 +42,4 @@ topics: [help]
 
 从网站页脚或账号菜单中的 **Rent Party 怎么玩**打开。新手引导的最后一步也有入口：*第一次玩 Rent Party？看看怎么玩*。
 
-准备开局了？[开始游戏](https://rentparty.aoneahsan.com/play)。
+准备开局了？[开始游戏](https://playrentparty.com/play)。

@@ -5,11 +5,11 @@ sidebar_position: 6
 topics: [help]
 ---
 
-这里汇集了玩家最常问的问题。还没解决？到游戏的[帮助页面](https://rentparty.aoneahsan.com/help)打字或说话询问帮助助手，或[写信给团队](#write-to-the-team)。
+这里汇集了玩家最常问的问题。还没解决？到游戏的[帮助页面](https://playrentparty.com/help)打字或说话询问帮助助手，或[写信给团队](#write-to-the-team)。
 
 :::note[本页数值]
 
-这里的数值对应游戏的当前设置。请以游戏内[帮助](https://rentparty.aoneahsan.com/help)页面显示的最新信息为准。
+这里的数值对应游戏的当前设置。请以游戏内[帮助](https://playrentparty.com/help)页面显示的最新信息为准。
 
 :::
 
@@ -31,7 +31,7 @@ topics: [help]
 
 ## 怎样购买 Pro 或 Family？ {#buy-a-plan}
 
-在 Rent Party 网站的[价格](https://rentparty.aoneahsan.com/pricing)页面购买。银行卡付款成功后立即生效。你申报的其他付款方式由团队人工核对，在确认当天生效。申报进入审核和最终确认时，我们都会发邮件通知。[方案与价格](./plans-and-pricing.md#buying)介绍了两种付款方式。
+在 Rent Party 网站的[价格](https://playrentparty.com/pricing)页面购买。银行卡付款成功后立即生效。你申报的其他付款方式由团队人工核对，在确认当天生效。申报进入审核和最终确认时，我们都会发邮件通知。[方案与价格](./plans-and-pricing.md#buying)介绍了两种付款方式。
 
 ## 为什么没有收到回合提醒？ {#alerts}
 
@@ -39,7 +39,7 @@ topics: [help]
 
 ## 怎样删除账号？ {#delete-account}
 
-在“设置”或[删除账号页面](https://rentparty.aoneahsan.com/delete-account)操作。通过 Google 确认后，账号会立即删除，无法撤销。完成后我们会发邮件通知。删除账号页面列出了会删除和保留的内容。
+在“设置”或[删除账号页面](https://playrentparty.com/delete-account)操作。通过 Google 确认后，账号会立即删除，无法撤销。完成后我们会发邮件通知。删除账号页面列出了会删除和保留的内容。
 
 ## 怎样举报某人？ {#report}
 
@@ -53,11 +53,11 @@ topics: [help]
 
 ## 可以向游戏提问吗？ {#help-assistant}
 
-可以。在游戏的[帮助页面](https://rentparty.aoneahsan.com/help)选择**提出问题**；游戏中则从暂停菜单打开。帮助助手只根据这份文档和帮助页面回答，并列出所依据的页面，方便你核对。想直接说出来？选择**用语音提问**，说完先核对识别出的文字，再发送问题。[AI 功能与语音](./ai-features.md#help-assistant)有详细说明。
+可以。在游戏的[帮助页面](https://playrentparty.com/help)选择**提出问题**；游戏中则从暂停菜单打开。帮助助手只根据这份文档和帮助页面回答，并列出所依据的页面，方便你核对。想直接说出来？选择**用语音提问**，说完先核对识别出的文字，再发送问题。[AI 功能与语音](./ai-features.md#help-assistant)有详细说明。
 
 ## 怎样联系团队？ {#write-to-the-team}
 
-告诉我们发生了什么，或你希望增加什么。游戏[帮助页面](https://rentparty.aoneahsan.com/help)上的表单会直接送到 Rent Party 团队。请选择问题类型：我的账号、功能故障、游戏问题、建议、方案与付款，或其他。
+告诉我们发生了什么，或你希望增加什么。游戏[帮助页面](https://playrentparty.com/help)上的表单会直接送到 Rent Party 团队。请选择问题类型：我的账号、功能故障、游戏问题、建议、方案与付款，或其他。
 
 也可以说出来。在帮助页面选择**用语音提问**，告诉我们你想对团队说什么。发送前你会核对留言；录音会在 24 小时内删除。
 

@@ -4,7 +4,7 @@ title: Одиннадцать соперников, более честные а
 description: "С октября в документации Rent Party: 11 компьютерных соперников, ставки на виду, выключение голосов, звук хода, «Не для обмена», 10 языков и новые страницы."
 authors:
   - name: "Команда Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

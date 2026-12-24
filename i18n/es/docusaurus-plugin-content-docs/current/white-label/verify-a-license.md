@@ -5,10 +5,10 @@ description: Cómo comprobar si una versión de Rent Party con marca blanca tien
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-Cualquier persona puede comprobar una versión de Rent Party con marca blanca en la [página Verificar una licencia](https://rentparty.aoneahsan.com/verify-license). La comprobación la realiza nuestro servicio de licencias.
+Cualquier persona puede comprobar una versión de Rent Party con marca blanca en la [página Verificar una licencia](https://playrentparty.com/verify-license). La comprobación la realiza nuestro servicio de licencias.
 
 ## ¿Cómo compruebo una clave? {#by-key}
 

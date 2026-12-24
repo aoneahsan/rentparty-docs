@@ -5,7 +5,7 @@ sidebar_position: 4
 description: "Connect Claude, ChatGPT, Claude Code or Cursor to your Rent Party records over MCP: the address, the consent page, confirming a removal and disconnecting."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 The Rent Party MCP server lets an AI assistant read your records when you ask. *“How many of my last ten games did I win?”* *“Which saved games haven’t I touched in a month?”* Give the assistant one address, sign in to Rent Party, and choose on the consent page what it may see. It works with Claude, ChatGPT, Claude Code, Cursor and any other assistant that speaks MCP.
@@ -60,7 +60,7 @@ Cursor asks you to sign in the first time it uses it.
 
 ## What does the consent page ask? {#consent}
 
-Before an assistant sees anything, Rent Party shows you, at `https://rentparty.aoneahsan.com/oauth/consent`:
+Before an assistant sees anything, Rent Party shows you, at `https://playrentparty.com/oauth/consent`:
 
 - **which app is asking**, and the address it’ll send you back to;
 - **which Rent Party account** it’s about to reach, worth a look if you have more than one Google account;

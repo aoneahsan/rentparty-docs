@@ -5,14 +5,14 @@ description: "Ответы о лицензиях Rent Party под вашим б
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 Если ещё выбираете между лицензией на нашем хостинге и полным выкупом, начните с [обзора](./index.md). После выбора [руководство по настройке](./setup.md) объяснит, какие нужны домен и файлы бренда.
 
 ## Я получу исходный код по лицензии? {#source-code}
 
-Нет. По лицензии мы размещаем и поддерживаем Rent Party под вашим брендом. Исходный код передаётся только при [полном выкупе](https://rentparty.aoneahsan.com/white-label/buyout).
+Нет. По лицензии мы размещаем и поддерживаем Rent Party под вашим брендом. Исходный код передаётся только при [полном выкупе](https://playrentparty.com/white-label/buyout).
 
 ## Кто-то ещё может получить лицензию на Rent Party? {#others}
 
@@ -28,7 +28,7 @@ last_update:
 
 ## Несколько платформ вместе стоят дешевле? {#bundle}
 
-Да. При покупке двух или более платформ действует скидка за комплект. На [странице цен](https://rentparty.aoneahsan.com/white-label/pricing) показана итоговая сумма для вашего выбора.
+Да. При покупке двух или более платформ действует скидка за комплект. На [странице цен](https://playrentparty.com/white-label/pricing) показана итоговая сумма для вашего выбора.
 
 ## Можно поставить на игру название другого продукта? {#trademarks}
 
@@ -40,4 +40,4 @@ last_update:
 
 ## Где условия оплаты? {#payments}
 
-Лицензии, продления и выкуп оплачиваются переводом Wise. Лицензия выдаётся после подтверждения перевода. Полные условия изложены в [Условиях использования](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) и [Политике конфиденциальности](https://rentparty.aoneahsan.com/privacy#white-label-buyers).
+Лицензии, продления и выкуп оплачиваются переводом Wise. Лицензия выдаётся после подтверждения перевода. Полные условия изложены в [Условиях использования](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) и [Политике конфиденциальности](https://playrentparty.com/privacy#white-label-buyers).

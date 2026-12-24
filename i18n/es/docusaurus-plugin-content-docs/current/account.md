@@ -32,7 +32,7 @@ Tu nombre visible, avatar, estadísticas e insignias; el tablero, los dados y el
 
 ## ¿Cómo cambias tu avatar? {#avatar}
 
-Abre tu [perfil](https://rentparty.aoneahsan.com/profile), elige **Cambiar avatar** y escoge una ficha. Dale color y ponle un fondo con un estampado sacado de las calles del tablero. Cada cuenta viene con 80 fichas, y en la tienda esperan más.
+Abre tu [perfil](https://playrentparty.com/profile), elige **Cambiar avatar** y escoge una ficha. Dale color y ponle un fondo con un estampado sacado de las calles del tablero. Cada cuenta viene con 80 fichas, y en la tienda esperan más.
 
 No hay dos personas con el mismo. Si alguien ya lleva el tuyo, la página te lo dice. Cambia cualquier parte y será tuyo. ¿Prefieres dejarlo a la suerte? **Lanzar el dado** te reparte otro.
 
@@ -48,7 +48,7 @@ Cuando [la IA descansa](./ai-features.md#resting), tu imagen espera y los demás
 
 ## ¿Quién puede ver tu imagen? {#who-sees-your-picture}
 
-Todas las personas con la sesión iniciada, una vez que pasa la revisión. Las demás ven tu ficha, igual que todos en la [página de una partida compartida](./sharing-a-game.md). Para quitarla, abre **Imagen** otra vez, elige **Quitarla** y guarda. La página de privacidad explica [qué pasa con una imagen que añades](https://rentparty.aoneahsan.com/privacy#pictures).
+Todas las personas con la sesión iniciada, una vez que pasa la revisión. Las demás ven tu ficha, igual que todos en la [página de una partida compartida](./sharing-a-game.md). Para quitarla, abre **Imagen** otra vez, elige **Quitarla** y guarda. La página de privacidad explica [qué pasa con una imagen que añades](https://playrentparty.com/privacy#pictures).
 
 ## ¿Dónde llegan los avisos? {#inbox-and-notifications}
 
@@ -80,13 +80,13 @@ Abre Amigos, pulsa Mensaje en la fila de esa persona y salúdala. Solo los amigo
 
 Sí. En Ajustes → Tus datos, **Descargar mis datos** te entrega un archivo con todo lo vinculado a tu cuenta: perfil, ajustes, estadísticas, monedas, colección, insignias, historial de planes y pagos, amigos, bloqueos, partidas y mensajes al equipo. Si tu avatar es una imagen, el archivo incluye su dirección web.
 
-Rent Party cuenta el uso anónimo del juego para mejorarlo. Los detalles están en la [Política de privacidad](https://rentparty.aoneahsan.com/privacy).
+Rent Party cuenta el uso anónimo del juego para mejorarlo. Los detalles están en la [Política de privacidad](https://playrentparty.com/privacy).
 
 [Privacidad y términos en estas guías](./privacy-and-terms.md) reúne las respuestas sobre la cuenta y los datos de juego.
 
 ## ¿Cómo eliminas tu cuenta? {#delete-account}
 
-Desde Ajustes o la [página Eliminar cuenta](https://rentparty.aoneahsan.com/delete-account). Confirmas con Google; la cuenta se borra de inmediato y no se puede recuperar. Te enviamos un correo al terminar. Si quieres conservar tus datos, descárgalos primero.
+Desde Ajustes o la [página Eliminar cuenta](https://playrentparty.com/delete-account). Confirmas con Google; la cuenta se borra de inmediato y no se puede recuperar. Te enviamos un correo al terminar. Si quieres conservar tus datos, descárgalos primero.
 
 - **Se borra de inmediato:** perfil y la imagen de tu avatar, partidas en la nube, repeticiones guardadas, amigos, bloqueos, monedas, colección, progreso de desafíos diarios, suscripciones push, grabaciones de voz, recuentos de uso de IA, y tus claves de acceso, apps conectadas, direcciones de webhook, códigos de recuperación y navegadores de confianza. Un plan pagado termina con la cuenta.
 - **Permanece:** las partidas en línea terminadas conservan tu lugar como «Exjugador». Los registros de pago se conservan solo durante el tiempo exigido por la legislación fiscal, sin datos de juego. Las denuncias hechas por ti o sobre ti conservan un identificador anónimo. Un resumen que solicitaste permanece con la partida para el resto de la mesa, sin vincularte a ti. La página compartida de una partida en línea terminada sigue abierta mientras alguien más que jugó la comparta, y muestra tu lugar solo como una ficha.

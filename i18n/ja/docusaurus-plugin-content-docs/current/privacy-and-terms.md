@@ -5,7 +5,7 @@ sidebar_position: 7
 topics: [legal]
 ---
 
-これはゲームの法的ページへの短い案内です。適用されるのはrentparty.aoneahsan.comにある各ページで、それぞれ最終更新日が表示されます。
+これはゲームの法的ページへの短い案内です。適用されるのはplayrentparty.comにある各ページで、それぞれ最終更新日が表示されます。
 
 ## プライバシー {#privacy}
 
@@ -19,13 +19,13 @@ topics: [legal]
 - 音声録音と聞き取った言葉は24時間以内に、または録音画面からすぐに削除できます。ほかのプレイヤーが聞くことはありません。
 - アバターに追加した画像は、まずAIがチェックします。見られるのはログインしている人だけで、いつでも外せます。
 - コミュニティ投稿は選んだ公開範囲の人にだけ届きます。削除した投稿やコメントは30日後に完全に消えます。「現在オンライン」に表示されるかどうかは設定で選べます。
-- AI機能は、あなたが使ったときだけ必要な情報を送ります。[機能ごとの送信内容と送信先](https://rentparty.aoneahsan.com/privacy#ai-features)はプライバシーページに、概要は[AI機能と音声](./ai-features.md#what-is-sent)に載っています。
+- AI機能は、あなたが使ったときだけ必要な情報を送ります。[機能ごとの送信内容と送信先](https://playrentparty.com/privacy#ai-features)はプライバシーページに、概要は[AI機能と音声](./ai-features.md#what-is-sent)に載っています。
 
-[プライバシーポリシーを読む](https://rentparty.aoneahsan.com/privacy)。
+[プライバシーポリシーを読む](https://playrentparty.com/privacy)。
 
 ## 利用規約 {#terms}
 
-ウェブサイトrentparty.aoneahsan.comとAndroidアプリでRent Partyを利用する際のルールです。プレイすると同意したことになります。内容には次が含まれます。
+ウェブサイトplayrentparty.comとAndroidアプリでRent Partyを利用する際のルールです。プレイすると同意したことになります。内容には次が含まれます。
 
 - 利用できる人
 - 無料で使えるもの、プランで増えるもの、プランとFamilyプランの購入方法
@@ -39,20 +39,20 @@ topics: [legal]
 - 問題が起きた場合の責任と適用法
 - 規約変更のお知らせとチームへの連絡方法
 
-[利用規約を読む](https://rentparty.aoneahsan.com/terms)。
+[利用規約を読む](https://playrentparty.com/terms)。
 
 ## 権限 {#permissions}
 
 Rent Partyが通知、マイク、カメラの許可を求めるのは、それを使う機能を選んだ後だけです。手番通知をオンにすると通知、録音の**開始**やテーブルの**マイク**を押すとマイク、ルーム参加の**コードを読み取る**を押すとカメラの許可を求めます。ルームコードは手入力もできます。読み取り画面を閉じるとカメラも止まります。
 
-権限ページには、Androidアプリとウェブサイトで使う権限、その目的、求めるタイミング、拒否した場合の動作が載っています。[権限を見る](https://rentparty.aoneahsan.com/permissions)。
+権限ページには、Androidアプリとウェブサイトで使う権限、その目的、求めるタイミング、拒否した場合の動作が載っています。[権限を見る](https://playrentparty.com/permissions)。
 
 ## アカウントの削除 {#delete-account}
 
 ウェブサイトやAndroidアプリの設定から、いつでもRent Partyアカウントを削除できます。削除は直ちに行われ、元に戻せません。削除ページに消えるものと残るものが列挙され、[アカウント](./account.md#delete-account)にも概要があります。
 
-[アカウント削除ページを開く](https://rentparty.aoneahsan.com/delete-account)。
+[アカウント削除ページを開く](https://playrentparty.com/delete-account)。
 
 ## チームへの連絡方法 {#contact}
 
-プライバシーや法的な依頼に使う連絡先はプライバシーページにあります。それ以外は[ヘルプページ](https://rentparty.aoneahsan.com/help)からご連絡ください。
+プライバシーや法的な依頼に使う連絡先はプライバシーページにあります。それ以外は[ヘルプページ](https://playrentparty.com/help)からご連絡ください。

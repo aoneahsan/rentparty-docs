@@ -8,7 +8,7 @@ topics: [coins, online]
 
 游戏币留在 Rent Party 内，没有现金价值，也不能兑换成钱。
 
-你可以通过玩游戏赚取游戏币，也可以在网站购买游戏币包。游戏币能在[商店](https://rentparty.aoneahsan.com/shop)购买外观、投入游戏币桌，或赠送给其他玩家。
+你可以通过玩游戏赚取游戏币，也可以在网站购买游戏币包。游戏币能在[商店](https://playrentparty.com/shop)购买外观、投入游戏币桌，或赠送给其他玩家。
 
 :::note[本页数值]
 
@@ -24,7 +24,7 @@ topics: [coins, online]
 
 ## 游戏币包怎么买？ {#coin-packs}
 
-游戏币包只在网站销售。用 Google 登录，打开[商店](https://rentparty.aoneahsan.com/shop)，选择**游戏币包**。Android 应用内没有游戏币包。
+游戏币包只在网站销售。用 Google 登录，打开[商店](https://playrentparty.com/shop)，选择**游戏币包**。Android 应用内没有游戏币包。
 
 | 价格 | 游戏币 |
 |---|---|
@@ -39,13 +39,13 @@ topics: [coins, online]
 
 结账由支付合作方处理。付款成功后，游戏币很快会进入你的游戏币历史。
 
-游戏币包的条款见[服务条款](https://rentparty.aoneahsan.com/terms)。
+游戏币包的条款见[服务条款](https://playrentparty.com/terms)。
 
 ## 游戏币桌怎样运作？ {#coin-tables}
 
 同一张游戏币桌上的每个人都投入相同的入桌费。最后留在场上的玩家拿走整桌游戏币。
 
-打开[游戏币桌](https://rentparty.aoneahsan.com/coin-tables)选一桌。入桌费为 50 至 1,000 枚游戏币。每张卡片都会显示费用、座位数、当前寻找对手的人数、桌上的总额，以及适用时的声誉等级门槛。
+打开[游戏币桌](https://playrentparty.com/coin-tables)选一桌。入桌费为 50 至 1,000 枚游戏币。每张卡片都会显示费用、座位数、当前寻找对手的人数、桌上的总额，以及适用时的声誉等级门槛。
 
 1. 在卡片上选择**支付相应费用加入**，再选择**投入**确认。
 2. 开局时才从余额扣除入桌费；等待期间不会预扣。
@@ -71,7 +71,7 @@ topics: [coins, online]
 
 游戏币挑战是你和好友一起玩的游戏币桌。每个人投入相同费用，最后留在场上的玩家拿走整桌游戏币。
 
-在[游戏币桌](https://rentparty.aoneahsan.com/coin-tables)的**游戏币挑战**下：
+在[游戏币桌](https://playrentparty.com/coin-tables)的**游戏币挑战**下：
 
 1. 选定入桌费和邀请对象。一桌最多 8 人，包括你自己；页面会显示游戏币总额。
 2. 选择**发送挑战**。每位好友可选**投入**或**这次不参加**。
@@ -83,7 +83,7 @@ topics: [coins, online]
 
 ## 怎样赠送游戏币？ {#sending}
 
-打开[赠送游戏币](https://rentparty.aoneahsan.com/coins/send)。你可以向 Rent Party 中的任何玩家赠送游戏币。
+打开[赠送游戏币](https://playrentparty.com/coins/send)。你可以向 Rent Party 中的任何玩家赠送游戏币。
 
 1. 输入对方名字的前三个字母，或完整邀请码，选择**查找**。
 2. 选择 10、20、30 等以 10 为单位的金额。
@@ -101,6 +101,6 @@ topics: [coins, online]
 
 ## 怎样设置转赠 PIN？ {#pin}
 
-在[设置](https://rentparty.aoneahsan.com/settings)的**线上游戏与游戏币**中选择**设置 PIN**。PIN 为 4 至 6 位数字，别用生日。如果上次登录距今较久，需先重新登录。
+在[设置](https://playrentparty.com/settings)的**线上游戏与游戏币**中选择**设置 PIN**。PIN 为 4 至 6 位数字，别用生日。如果上次登录距今较久，需先重新登录。
 
 每次赠送游戏币都要用 PIN 确认。多次输错后 PIN 会暂时锁定；此时仍可重新登录来确认转赠。你可以在同一位置修改或移除 PIN。没有 PIN 时，Rent Party 会要求重新登录。

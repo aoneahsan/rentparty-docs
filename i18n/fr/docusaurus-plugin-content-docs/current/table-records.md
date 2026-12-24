@@ -7,7 +7,7 @@ topics: [basics, online]
 
 Vous jouez sur un vrai plateau pendant plusieurs soirées ? Gardez les titres, les billets et le contenu de la boîte dans un registre de table : plus besoin de se rappeler qui possédait quoi.
 
-Ouvrez [Registres de table](https://rentparty.aoneahsan.com/table-records), puis choisissez **Nouveau registre**. Donnez-lui un nom de 2 à 40 caractères que votre table reconnaîtra, par exemple « Table de la cuisine, vendredi soir ».
+Ouvrez [Registres de table](https://playrentparty.com/table-records), puis choisissez **Nouveau registre**. Donnez-lui un nom de 2 à 40 caractères que votre table reconnaîtra, par exemple « Table de la cuisine, vendredi soir ».
 
 ## Que contient un registre ? {#what-goes-in}
 

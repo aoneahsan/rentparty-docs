@@ -11,7 +11,7 @@ Dinner’s on the table? Pause.
 
 :::note[Numbers on this page]
 
-They match the game’s current settings. The game’s own [How to play](https://rentparty.aoneahsan.com/how-to-play) page always shows the latest.
+They match the game’s current settings. The game’s own [How to play](https://playrentparty.com/how-to-play) page always shows the latest.
 
 :::
 

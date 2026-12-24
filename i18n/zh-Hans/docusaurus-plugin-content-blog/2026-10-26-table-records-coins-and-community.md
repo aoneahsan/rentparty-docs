@@ -4,7 +4,7 @@ title: 游戏桌记录、游戏币、在线玩家与社区
 description: Rent Party 文档新增五个页面，介绍游戏桌记录、在线玩家与匹配、声望与连续参与、游戏币和社区信息流，以及实时游戏的两分钟离线规则。
 authors:
   - name: "Rent Party 团队"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

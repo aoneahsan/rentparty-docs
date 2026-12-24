@@ -6,12 +6,12 @@ sidebar_position: 1
 description: 认识 Rent Party 的三种玩法，了解有无账号时如何开始第一局游戏。
 topics: [basics]
 last_update:
-  date: 2026-12-21
+  date: 2026-12-24
 ---
 
 Rent Party 是一款适合亲友的地产交易派对游戏，随时可以暂停，过几天再接着玩完。你可以在线和朋友较量，围着一部手机轮流玩，也可以挑战电脑角色。只有在线玩才需要账号。
 
-**获取 Rent Party**：在手机、平板或电脑上[打开浏览器开始玩](https://rentparty.aoneahsan.com/play) · [查看所有入口](/apps)
+**获取 Rent Party**：在手机、平板或电脑上[打开浏览器开始玩](https://playrentparty.com/play) · [查看所有入口](/apps)
 
 这些页面是写给玩家的指南，读者是张罗游戏之夜的那个人：发邀请的朋友、把一部手机在沙发上传来传去的家长，还有想在下一次掷骰前查一条规则的玩家。这里写的都是游戏今天在浏览器和 Android 应用里的真实样子。
 
@@ -36,7 +36,7 @@ Rent Party 是一款适合亲友的地产交易派对游戏，随时可以暂停
 
 ## 怎样开始一局？ {#start-a-game}
 
-1. 打开[开始游戏](https://rentparty.aoneahsan.com/play)，选择在线、轮流传机或电脑角色。
+1. 打开[开始游戏](https://playrentparty.com/play)，选择在线、轮流传机或电脑角色。
 2. **玩家**。谁来坐这桌？总共 2 至 8 人，其中最多 5 个电脑角色。每个座位都有名字和棋子。
 3. **棋盘**。游戏自带凯特尔福德。其他[城市棋盘](./city-boards.md)可以在商店用游戏币解锁。每张棋盘的规则都一样。
 4. **自定规则**。选一套预设，或逐条开关。[自定规则](./how-to-play/house-rules.md)列出了全部选项。
@@ -126,7 +126,7 @@ Rent Party 可以在手机、平板和电脑的现代浏览器中运行，也支
 
 ## 觉得哪里不对时怎么办？ {#troubleshooting}
 
-先找和你看到的情况相符的那一行。都不相符的话，游戏[帮助页](https://rentparty.aoneahsan.com/help)上的表单会直接送到 Rent Party 团队。
+先找和你看到的情况相符的那一行。都不相符的话，游戏[帮助页](https://playrentparty.com/help)上的表单会直接送到 Rent Party 团队。
 
 | 你注意到 | 试试这样做 | 讲解的页面 |
 |---|---|---|
@@ -195,4 +195,4 @@ Kettleford 随游戏附带。从 Lahore 到 Sydney 的二十块城市棋盘，�
 - [页面导览](./tours-and-walkthrough.md)：第一次掷骰前，先找到要用的按钮。
 - [开发者文档](./developers/index.md)：把自己的统计和结果接入代码或 AI 助手。
 
-想边玩边学？[和电脑角色练一局](https://rentparty.aoneahsan.com/play)。
+想边玩边学？[和电脑角色练一局](https://playrentparty.com/play)。

@@ -22,7 +22,7 @@ Cualquiera con el enlace, mientras tengas **Compartir mis partidas** activado. V
 
 ## ¿Cómo dejo de compartir? {#turn-off}
 
-Apaga **Compartir mis partidas** en cualquier página de resultados o en [Ajustes](https://rentparty.aoneahsan.com/settings?tab=play), en **En línea y monedas**. Si alguien más que jugó sigue compartiendo, la página sigue abierta y te muestra como tu ficha; si nadie lo hace, se cierra y dice *Esta partida ya no se comparte*. Vuelve a activarlo y los mismos enlaces funcionan otra vez.
+Apaga **Compartir mis partidas** en cualquier página de resultados o en [Ajustes](https://playrentparty.com/settings?tab=play), en **En línea y monedas**. Si alguien más que jugó sigue compartiendo, la página sigue abierta y te muestra como tu ficha; si nadie lo hace, se cierra y dice *Esta partida ya no se comparte*. Vuelve a activarlo y los mismos enlaces funcionan otra vez.
 
 ## ¿Cuánto duran el gráfico y la repetición? {#how-long}
 
@@ -36,4 +36,4 @@ Sí, una vez que inicies sesión. Va a tus partidas guardadas en la nube, y su p
 
 Sí, en cuanto su enlace se publique abiertamente. Las páginas de las partidas nunca están en nuestro mapa del sitio.
 
-¿Acabas de terminar? [Abre tus resultados](https://rentparty.aoneahsan.com/games) y pulsa **Compartir**.
+¿Acabas de terminar? [Abre tus resultados](https://playrentparty.com/games) y pulsa **Compartir**.

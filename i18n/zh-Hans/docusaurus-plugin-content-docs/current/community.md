@@ -5,7 +5,7 @@ sidebar_position: 4.5
 topics: [community]
 ---
 
-[社区](https://rentparty.aoneahsan.com/community)是你和同桌玩家分享游戏夜趣事、约下一局，或交流建房心得的地方。
+[社区](https://playrentparty.com/community)是你和同桌玩家分享游戏夜趣事、约下一局，或交流建房心得的地方。
 
 ## 怎样发帖？ {#post}
 
@@ -34,7 +34,7 @@ topics: [community]
 
 打开帖子上的**更多**菜单，选择：
 
-- **举报**：如果帖子或评论违反[服务条款](https://rentparty.aoneahsan.com/terms)，选择原因，也可以补充详情。
+- **举报**：如果帖子或评论违反[服务条款](https://playrentparty.com/terms)，选择原因，也可以补充详情。
 - **屏蔽**：菜单会显示对方的名字。被你屏蔽的人发布的帖子不会在这里出现。
 
 如果团队隐藏了你的帖子，你会在帖子上看到原因；此时只有你能看到这篇帖子。

@@ -6,7 +6,7 @@ sidebar_position: 1.6
 topics: [help]
 ---
 
-Learn the game is the real Rent Party game screen on a demo table, with a coach that walks you through every control in 16 steps and then takes you to set up a practice game. Open it at [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn). Nothing on the demo table is saved.
+Learn the game is the real Rent Party game screen on a demo table, with a coach that walks you through every control in 16 steps and then takes you to set up a practice game. Open it at [playrentparty.com/learn](https://playrentparty.com/learn). Nothing on the demo table is saved.
 
 ## What does Learn the game show? {#steps}
 
@@ -41,7 +41,7 @@ The first time you open a game, a short note offers it: *Your first roll can wai
 
 ## Can I skip steps or leave? {#controls}
 
-Yes, at any step. **Next** and **Back** move one step, and **All steps** lists all 16 so you can jump straight to one. **Skip** or **Close** ends it and takes you to [How to play](https://rentparty.aoneahsan.com/how-to-play). Escape does the same.
+Yes, at any step. **Next** and **Back** move one step, and **All steps** lists all 16 so you can jump straight to one. **Skip** or **Close** ends it and takes you to [How to play](https://playrentparty.com/how-to-play). Escape does the same.
 
 Each step puts a ring around one control, and the table stays live, so you can press what the step points at and see what it does.
 
@@ -53,4 +53,4 @@ No. Sunday night is a demo with Noor, Maya, Sam and Pip the CPU character at the
 
 **Play a practice game** takes you to set up a practice game against a CPU character, where the next roll counts.
 
-Ready when you are. [Learn the game](https://rentparty.aoneahsan.com/learn).
+Ready when you are. [Learn the game](https://playrentparty.com/learn).

@@ -21,7 +21,7 @@
   },
   "link.item.label.Rent Party web app": {
     "message": "Aplicativo web do Rent Party",
-    "description": "The label of footer link with label=Rent Party web app linking to https://rentparty.aoneahsan.com"
+    "description": "The label of footer link with label=Rent Party web app linking to https://playrentparty.com"
   },
   "link.item.label.Google Play": {
     "message": "Google Play",
@@ -37,7 +37,7 @@
   },
   "link.item.label.How to play": {
     "message": "Como jogar",
-    "description": "The label of footer link with label=How to play linking to https://rentparty.aoneahsan.com/how-to-play"
+    "description": "The label of footer link with label=How to play linking to https://playrentparty.com/how-to-play"
   },
   "link.item.label.Online play": {
     "message": "Jogo online",
@@ -61,35 +61,35 @@
   },
   "link.item.label.Start a game": {
     "message": "Começar uma partida",
-    "description": "The label of footer link with label=Start a game linking to https://rentparty.aoneahsan.com/play"
+    "description": "The label of footer link with label=Start a game linking to https://playrentparty.com/play"
   },
   "link.item.label.Play online": {
     "message": "Jogar online",
-    "description": "The label of footer link with label=Play online linking to https://rentparty.aoneahsan.com/online"
+    "description": "The label of footer link with label=Play online linking to https://playrentparty.com/online"
   },
   "link.item.label.Pricing": {
     "message": "Preços",
-    "description": "The label of footer link with label=Pricing linking to https://rentparty.aoneahsan.com/pricing"
+    "description": "The label of footer link with label=Pricing linking to https://playrentparty.com/pricing"
   },
   "link.item.label.Help": {
     "message": "Ajuda",
-    "description": "The label of footer link with label=Help linking to https://rentparty.aoneahsan.com/help"
+    "description": "The label of footer link with label=Help linking to https://playrentparty.com/help"
   },
   "link.item.label.Privacy": {
     "message": "Privacidade",
-    "description": "The label of footer link with label=Privacy linking to https://rentparty.aoneahsan.com/privacy"
+    "description": "The label of footer link with label=Privacy linking to https://playrentparty.com/privacy"
   },
   "link.item.label.Terms": {
     "message": "Termos",
-    "description": "The label of footer link with label=Terms linking to https://rentparty.aoneahsan.com/terms"
+    "description": "The label of footer link with label=Terms linking to https://playrentparty.com/terms"
   },
   "link.item.label.Permissions": {
     "message": "Permissões",
-    "description": "The label of footer link with label=Permissions linking to https://rentparty.aoneahsan.com/permissions"
+    "description": "The label of footer link with label=Permissions linking to https://playrentparty.com/permissions"
   },
   "link.item.label.Delete account": {
     "message": "Excluir conta",
-    "description": "The label of footer link with label=Delete account linking to https://rentparty.aoneahsan.com/delete-account"
+    "description": "The label of footer link with label=Delete account linking to https://playrentparty.com/delete-account"
   },
   "link.item.label.More from Zaions": {
     "message": "Mais da Zaions",

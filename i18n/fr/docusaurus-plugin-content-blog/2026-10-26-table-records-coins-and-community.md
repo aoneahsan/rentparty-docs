@@ -4,7 +4,7 @@ title: "Registres de table, pièces, joueurs en ligne et communauté"
 description: "Cinq nouvelles pages : registres de table, joueurs en ligne et rencontres, réputation et séries, pièces, fil de la communauté et règle des 2 minutes hors ligne."
 authors:
   - name: "L’équipe Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

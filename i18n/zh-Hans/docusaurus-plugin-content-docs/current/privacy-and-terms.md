@@ -5,7 +5,7 @@ sidebar_position: 7
 topics: [legal]
 ---
 
-这里简要介绍游戏的法律页面，并不代替那些页面。以 rentparty.aoneahsan.com 上的页面为准；每个页面都标有最近更新日期。
+这里简要介绍游戏的法律页面，并不代替那些页面。以 playrentparty.com 上的页面为准；每个页面都标有最近更新日期。
 
 ## 隐私 {#privacy}
 
@@ -19,13 +19,13 @@ topics: [legal]
 - 录音及识别出的文字会在 24 小时内删除，也可以在录音面板立即删除。其他玩家听不到录音。
 - 你给头像添加的图片会先由 AI 检查。只有已登录的人能看到它，你随时可以撤下。
 - 社区帖子只向你选择的人展示。你删除的帖子或评论会在 30 天后彻底清除。是否出现在“当前在线”由“设置”决定。
-- AI 功能只在你主动使用时发送各项功能必需的内容。隐私政策列出[每项功能发送什么、发往哪里](https://rentparty.aoneahsan.com/privacy#ai-features)；[AI 功能与语音](./ai-features.md#what-is-sent)也有摘要。
+- AI 功能只在你主动使用时发送各项功能必需的内容。隐私政策列出[每项功能发送什么、发往哪里](https://playrentparty.com/privacy#ai-features)；[AI 功能与语音](./ai-features.md#what-is-sent)也有摘要。
 
-[阅读隐私政策](https://rentparty.aoneahsan.com/privacy)。
+[阅读隐私政策](https://playrentparty.com/privacy)。
 
 ## 条款 {#terms}
 
-服务条款规定了如何使用 Rent Party，适用于 rentparty.aoneahsan.com 网站和 Android 应用。玩游戏即表示你同意这些条款。其中涵盖：
+服务条款规定了如何使用 Rent Party，适用于 playrentparty.com 网站和 Android 应用。玩游戏即表示你同意这些条款。其中涵盖：
 
 - 谁有资格使用 Rent Party；
 - 免费内容、方案增加的功能，以及购买普通和家庭方案的方式；
@@ -39,20 +39,20 @@ topics: [legal]
 - 出现问题时的责任和适用法律；
 - 条款更新时如何通知你，以及如何联系团队。
 
-[阅读服务条款](https://rentparty.aoneahsan.com/terms)。
+[阅读服务条款](https://playrentparty.com/terms)。
 
 ## 权限 {#permissions}
 
 Rent Party 只会在你选择相应功能后请求通知、麦克风或相机权限。开启提醒时会请求通知权限；按“开始”录音或在棋桌上按“麦克风”时会请求麦克风权限；选择“扫码”加入房间时会请求相机权限，你也可以直接输入房间代码。关闭扫描器后，相机会停止使用。
 
-权限页面列出了 Android 应用和网站使用的每项权限、用途、请求时机，以及拒绝后会怎样。[查看权限说明](https://rentparty.aoneahsan.com/permissions)。
+权限页面列出了 Android 应用和网站使用的每项权限、用途、请求时机，以及拒绝后会怎样。[查看权限说明](https://playrentparty.com/permissions)。
 
 ## 删除账号 {#delete-account}
 
 你随时可以通过网站或 Android 应用中的“设置”删除 Rent Party 账号。删除会立即生效，且无法撤销。删除账号页面列出了会删除和保留的内容；[你的账号](./account.md#delete-account)也有摘要。
 
-[前往删除账号页面](https://rentparty.aoneahsan.com/delete-account)。
+[前往删除账号页面](https://playrentparty.com/delete-account)。
 
 ## 如何联系团队？ {#contact}
 
-有关隐私和法律事务，隐私政策提供了联系邮箱。其他问题可通过[帮助页面](https://rentparty.aoneahsan.com/help)联系我们。
+有关隐私和法律事务，隐私政策提供了联系邮箱。其他问题可通过[帮助页面](https://playrentparty.com/help)联系我们。

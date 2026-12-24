@@ -7,7 +7,7 @@ topics: [plans]
 
 El plan Free incluye el juego completo: todos los modos y todas las reglas de la casa. Pro y Family aumentan los límites de los servicios que nos cuesta mantener, incluida la capacidad de IA. También elevan el nivel de las funciones de IA. Las diferencias entre planes son límites o niveles de IA; ninguna función del juego queda reservada a un plan.
 
-La página [Precios](https://rentparty.aoneahsan.com/pricing) muestra los importes y límites vigentes, con la fecha en que se establecieron.
+La página [Precios](https://playrentparty.com/pricing) muestra los importes y límites vigentes, con la fecha en que se establecieron.
 
 ## ¿Rent Party es gratis? {#free}
 
@@ -21,7 +21,7 @@ Sí. Puedes jugar de principio a fin con el plan Free. Pro y Family aumentan lí
 | Pro | Mensual | Límites más altos para ti, con IA Pulse y después Surge. |
 | Family | Mensual, por lugar | Los límites más altos para todas las personas del plan, con IA Surge. |
 
-[Comparar planes](https://rentparty.aoneahsan.com/pricing) muestra los precios actuales.
+[Comparar planes](https://playrentparty.com/pricing) muestra los precios actuales.
 
 ## ¿Qué añaden Pro y Family? {#limits}
 
@@ -56,18 +56,18 @@ Family se paga por lugar, incluido el tuyo. La página de precios indica cuánto
 
 ## ¿Cómo compras un plan? {#buying}
 
-Desde la [página de precios](https://rentparty.aoneahsan.com/pricing) del sitio web de Rent Party. Hay dos formas de pagar y el proceso de compra indica cuáles tienes disponibles.
+Desde la [página de precios](https://playrentparty.com/pricing) del sitio web de Rent Party. Hay dos formas de pagar y el proceso de compra indica cuáles tienes disponibles.
 
 - **Con tarjeta.** Elige **Pagar con tarjeta**. Pagas en la página de nuestro socio de pagos, que te envía una confirmación por correo. El plan empieza cuando se procesa el pago.
 - **Con un pago que registras.** Si se ofrece esta opción, haces el pago por otro medio y lo registras allí con su referencia. El equipo revisa manualmente el pago registrado. Tu plan empieza el día en que se confirma. Te enviamos un correo cuando entra en revisión y otro al confirmarlo.
 
 Los planes solo se venden en el sitio web de Rent Party. La aplicación de Android muestra tu plan, pero no vende planes. Una vez activado, funciona en todos los dispositivos donde inicies sesión, incluida la aplicación de Android.
 
-Los planes no se renuevan automáticamente. La sección «¿Cómo compras un plan?» de los [Términos](https://rentparty.aoneahsan.com/terms#how-do-you-buy-a-plan) explica el proceso completo.
+Los planes no se renuevan automáticamente. La sección «¿Cómo compras un plan?» de los [Términos](https://playrentparty.com/terms#how-do-you-buy-a-plan) explica el proceso completo.
 
 ## ¿Cuándo empieza un plan? {#plan-start}
 
-Cuando se procesa el pago con tarjeta. Si registras un pago, empieza cuando el equipo de Rent Party lo confirma manualmente. En ambos casos, el correo de confirmación indica la fecha de finalización: un mes por cada mes pagado. Si no se confirma un pago registrado, tu plan sigue igual y te enviamos un correo. Escríbenos desde [Ayuda](https://rentparty.aoneahsan.com/help) si no recibes ninguno.
+Cuando se procesa el pago con tarjeta. Si registras un pago, empieza cuando el equipo de Rent Party lo confirma manualmente. En ambos casos, el correo de confirmación indica la fecha de finalización: un mes por cada mes pagado. Si no se confirma un pago registrado, tu plan sigue igual y te enviamos un correo. Escríbenos desde [Ayuda](https://playrentparty.com/help) si no recibes ninguno.
 
 ## ¿Qué ocurre cuando termina un plan? {#plan-end}
 
@@ -77,4 +77,4 @@ Tu cuenta vuelve a Free y te avisamos antes por correo. No se borra nada al camb
 
 Sí. Las invitaciones confirmadas a amigos te dan meses de Pro, hasta un máximo dentro de cualquier período de 365 días. La página de precios muestra los límites actuales. Cada invitación también da monedas y una insignia. Cuenta cuando tu amigo tiene una cuenta y confirma su correo. Si ya tienes Pro o Family, la recompensa prolonga tu plan.
 
-Empieza con Free y elige Pro cuando necesites más espacio. [Comparar planes](https://rentparty.aoneahsan.com/pricing).
+Empieza con Free y elige Pro cuando necesites más espacio. [Comparar planes](https://playrentparty.com/pricing).

@@ -4,7 +4,7 @@ title: میز کے ریکارڈ، سکے، آن لائن دوست اور کمی�
 description: "Rent Party کی رہنمائی میں پانچ نئے صفحات: میز کے ریکارڈ، آن لائن دوست اور مقابلے، درجہ اور سلسلہ، سکے اور کمیونٹی، نیز 2 منٹ آف لائن کا قاعدہ۔"
 authors:
   - name: "Rent Party ٹیم"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

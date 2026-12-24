@@ -5,14 +5,14 @@ description: Answers about white-label Rent Party licenses and the source buyout
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-11-28
+  date: 2026-12-24
 ---
 
 Start with the [white-label overview](./index.md) if you are still deciding between a hosted license and a source buyout. After you choose, the [setup guide](./setup.md) covers the domain and brand files.
 
 ## Do I get the source code with a license? {#source-code}
 
-No. With a license we host and run Rent Party under your brand. The source code changes hands only with a [buyout](https://rentparty.aoneahsan.com/white-label/buyout).
+No. With a license we host and run Rent Party under your brand. The source code changes hands only with a [buyout](https://playrentparty.com/white-label/buyout).
 
 ## Can someone else license Rent Party too? {#others}
 
@@ -28,7 +28,7 @@ The mobile platform covers Android and iOS. We deliver iOS once you provide or f
 
 ## Do several platforms cost less together? {#bundle}
 
-Yes. Two or more platforms come with a bundle discount. The [prices page](https://rentparty.aoneahsan.com/white-label/pricing) shows the total for the platforms you pick.
+Yes. Two or more platforms come with a bundle discount. The [prices page](https://playrentparty.com/white-label/pricing) shows the total for the platforms you pick.
 
 ## Can I put another game's name on it? {#trademarks}
 
@@ -40,4 +40,4 @@ Your deployment carries its license key, and anyone can [check it](./verify-a-li
 
 ## Where are the terms for payments? {#payments}
 
-Licenses, renewals and buyouts are paid by Wise transfer, and a license is issued once we've confirmed the transfer. The full terms are in the [Terms of Service](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) and the [Privacy Policy](https://rentparty.aoneahsan.com/privacy#white-label-buyers).
+Licenses, renewals and buyouts are paid by Wise transfer, and a license is issued once we've confirmed the transfer. The full terms are in the [Terms of Service](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) and the [Privacy Policy](https://playrentparty.com/privacy#white-label-buyers).

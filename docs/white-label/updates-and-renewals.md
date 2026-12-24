@@ -5,7 +5,7 @@ description: The updates included with a white-label license or a buyout, what c
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
 Every license and buyout includes six months of updates from the day you buy. A renewal adds more.
@@ -20,7 +20,7 @@ Your Rent Party keeps running on the last version it had. Nothing is switched of
 
 ## How do I renew? {#renew}
 
-Pick a renewal plan on the [updates page](https://rentparty.aoneahsan.com/white-label/updates), then enter your license key and the email the license was bought with. Plans add 3, 6 or 12 months; that page shows each plan's current price.
+Pick a renewal plan on the [updates page](https://playrentparty.com/white-label/updates), then enter your license key and the email the license was bought with. Plans add 3, 6 or 12 months; that page shows each plan's current price.
 
 ## When does a renewal start? {#start}
 

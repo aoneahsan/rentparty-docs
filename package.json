@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Player docs for Rent Party: the rules, online play, your account, plans and help.",
-  "homepage": "https://rentparty-docs.aoneahsan.com",
+  "homepage": "https://docs.playrentparty.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aoneahsan/rentparty-docs.git"

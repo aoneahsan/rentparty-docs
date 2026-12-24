@@ -4,7 +4,7 @@ title: Registros de mesa, moedas, Online agora e Comunidade
 description: "Cinco páginas novas: registros de mesa, Online agora e partidas, reputação e sequências, moedas e o feed da comunidade, e a regra dos 2 minutos sem conexão."
 authors:
   - name: "Equipe Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

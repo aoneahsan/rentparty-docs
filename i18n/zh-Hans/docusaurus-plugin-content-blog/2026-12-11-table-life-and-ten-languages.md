@@ -4,7 +4,7 @@ title: 十一位对手、更公平的拍卖和十种语言
 description: Rent Party 文档自 10 月以来的新内容：十一位电脑角色、每次出价一目了然、静音、轮到你的提示音、屏蔽报价和“不参与交易”、十种语言，以及从“学习玩法”到“开发者指南”的一批新页面。
 authors:
   - name: "Rent Party 团队"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

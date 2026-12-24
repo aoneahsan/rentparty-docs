@@ -9,7 +9,7 @@ Avant de commencer, choisissez un préréglage ou activez les règles maison une
 
 :::note[Les chiffres de cette page]
 
-Ils reflètent les paramètres actuels du jeu. La page [Comment jouer](https://rentparty.aoneahsan.com/how-to-play) du jeu indique toujours les valeurs les plus récentes.
+Ils reflètent les paramètres actuels du jeu. La page [Comment jouer](https://playrentparty.com/how-to-play) du jeu indique toujours les valeurs les plus récentes.
 
 :::
 

@@ -5,7 +5,7 @@ sidebar_position: 3.2
 topics: [online]
 ---
 
-[Online agora](https://rentparty.aoneahsan.com/online-now) mostra quem está por perto neste momento. Desafie um amigo, convide alguém para sua sala ou deixe o Rent Party encontrar uma partida para você.
+[Online agora](https://playrentparty.com/online-now) mostra quem está por perto neste momento. Desafie um amigo, convide alguém para sua sala ou deixe o Rent Party encontrar uma partida para você.
 
 É preciso entrar na conta para usar Online agora.
 
@@ -17,7 +17,7 @@ Cada cartão mostra o avatar da pessoa, o nome dela, que abre o perfil, e o [ní
 
 ## Como ocultar minha presença? {#hide}
 
-Em [Configurações](https://rentparty.aoneahsan.com/settings), na seção **Online e moedas**, desligue **Mostrar-me em Online agora**.
+Em [Configurações](https://playrentparty.com/settings), na seção **Online e moedas**, desligue **Mostrar-me em Online agora**.
 
 Assim, ninguém vê você na lista, embora você ainda possa ver os outros. Quando você procura uma partida, a busca continua encontrando você.
 

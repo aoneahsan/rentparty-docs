@@ -5,7 +5,7 @@ description: "Les mises à jour comprises dans une licence ou un rachat de Rent 
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-12-17
+  date: 2026-12-24
 ---
 
 Chaque licence et chaque rachat comprennent six mois de mises à jour à compter de l’achat. Un renouvellement prolonge cette période.
@@ -20,7 +20,7 @@ Votre Rent Party continue de fonctionner avec la dernière version reçue. Rien 
 
 ## Comment renouveler ? {#renew}
 
-Choisissez une durée de renouvellement sur la [page des mises à jour](https://rentparty.aoneahsan.com/white-label/updates), puis saisissez votre clé de licence et l’adresse e-mail utilisée pour l’achat. Les renouvellements ajoutent 3, 6 ou 12 mois ; cette page affiche leur tarif actuel.
+Choisissez une durée de renouvellement sur la [page des mises à jour](https://playrentparty.com/white-label/updates), puis saisissez votre clé de licence et l’adresse e-mail utilisée pour l’achat. Les renouvellements ajoutent 3, 6 ou 12 mois ; cette page affiche leur tarif actuel.
 
 ## Quand le renouvellement commence-t-il ? {#start}
 

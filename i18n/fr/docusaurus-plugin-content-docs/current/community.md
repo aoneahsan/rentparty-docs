@@ -5,7 +5,7 @@ sidebar_position: 4.5
 topics: [community]
 ---
 
-La [communauté](https://rentparty.aoneahsan.com/community) accueille vos récits de soirées jeux, vos demandes de revanche et les petits conseils immobiliers des personnes avec qui vous jouez.
+La [communauté](https://playrentparty.com/community) accueille vos récits de soirées jeux, vos demandes de revanche et les petits conseils immobiliers des personnes avec qui vous jouez.
 
 ## Comment publier ? {#post}
 
@@ -34,7 +34,7 @@ Vous pouvez supprimer vos publications et commentaires. Après la suppression d�
 
 Ouvrez le menu de la publication avec le bouton **Plus**, puis choisissez :
 
-- **Signaler** pour une publication ou un commentaire contraire aux [Conditions d’utilisation](https://rentparty.aoneahsan.com/terms). Choisissez un motif et ajoutez des précisions si vous le souhaitez.
+- **Signaler** pour une publication ou un commentaire contraire aux [Conditions d’utilisation](https://playrentparty.com/terms). Choisissez un motif et ajoutez des précisions si vous le souhaitez.
 - **Bloquer** suivi du nom de la personne. Ses publications n’apparaîtront plus ici.
 
 Si l’équipe masque l’une de vos publications, vous voyez la raison sur celle-ci ; elle n’est plus visible que par vous.

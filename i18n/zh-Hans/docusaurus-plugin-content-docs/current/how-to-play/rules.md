@@ -9,7 +9,7 @@ topics: [rules]
 
 :::note[本页数值]
 
-这里的数值对应游戏的当前设置。游戏内的[玩法说明](https://rentparty.aoneahsan.com/how-to-play)始终显示最新信息。
+这里的数值对应游戏的当前设置。游戏内的[玩法说明](https://playrentparty.com/how-to-play)始终显示最新信息。
 
 :::
 
@@ -146,4 +146,4 @@ Maya 刚停在你的车站，而你四个车站全有。Maya，这次要付 200 
 
 想知道其他游戏会替你处理哪些规则？[逐个游戏的指南](../compare/index.mdx)把 Rent Party 和另外十一款游戏放在一起比较。
 
-想边玩边学？[和电脑角色练一局](https://rentparty.aoneahsan.com/play)。
+想边玩边学？[和电脑角色练一局](https://playrentparty.com/play)。

@@ -5,7 +5,7 @@ description: "Les étapes entre le paiement de votre licence en marque blanche e
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-12-17
+  date: 2026-12-24
 ---
 
 La mise en place suit les étapes ci-dessous. Nous vous indiquons à chaque fois ce dont nous avons besoin.
@@ -30,4 +30,4 @@ Dès que votre domaine fonctionne et que votre marque est appliquée, nous dépl
 
 ## Et si je souhaite modifier le jeu pendant cette étape ? {#changes}
 
-Les modifications réservées à votre version font l’objet d’un devis distinct. Décrivez-les sur la [page des adaptations](https://rentparty.aoneahsan.com/white-label/custom-work) ; nous vous répondrons par e-mail.
+Les modifications réservées à votre version font l’objet d’un devis distinct. Décrivez-les sur la [page des adaptations](https://playrentparty.com/white-label/custom-work) ; nous vous répondrons par e-mail.

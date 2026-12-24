@@ -5,10 +5,10 @@ description: 了解如何用授权密钥或运行域名核验 Rent Party 白标�
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-12-06
+  date: 2026-12-24
 ---
 
-任何人都可以在[授权核验页面](https://rentparty.aoneahsan.com/verify-license)查询 Rent Party 白标版。查询由我们的授权服务处理。
+任何人都可以在[授权核验页面](https://playrentparty.com/verify-license)查询 Rent Party 白标版。查询由我们的授权服务处理。
 
 ## 如何用密钥核验？ {#by-key}
 

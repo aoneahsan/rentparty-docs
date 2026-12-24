@@ -4,7 +4,7 @@ title: Registros de mesa, monedas, En línea ahora y Comunidad
 description: "Cinco guías nuevas: registros de mesa, En línea ahora y emparejamiento, reputación y rachas, monedas, comunidad y la regla de 2 minutos sin conexión."
 authors:
   - name: "El equipo de Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

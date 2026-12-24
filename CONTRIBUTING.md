@@ -1,6 +1,6 @@
 # Contributing to the Rent Party docs
 
-Thanks for helping. This repository is the source of [rentparty-docs.aoneahsan.com](https://rentparty-docs.aoneahsan.com), the player docs for Rent Party. Every change here ends up on the public site, so this guide covers how to report a problem, how the site is built, the writing rules every page follows, and how a pull request gets merged.
+Thanks for helping. This repository is the source of [docs.playrentparty.com](https://docs.playrentparty.com), the player docs for Rent Party. Every change here ends up on the public site, so this guide covers how to report a problem, how the site is built, the writing rules every page follows, and how a pull request gets merged.
 
 **🧭 Contents**
 
@@ -28,7 +28,7 @@ Thanks for helping. This repository is the source of [rentparty-docs.aoneahsan.c
 
 This repository holds the docs only. The game's own code isn't here, so:
 
-- a problem with a game, your account or a plan goes to the game's [Help page](https://rentparty.aoneahsan.com/help);
+- a problem with a game, your account or a plan goes to the game's [Help page](https://playrentparty.com/help);
 - an idea for the game itself goes there too, under "An idea".
 
 <a id="reporting-a-problem"></a>
@@ -112,8 +112,8 @@ topics: [online]
 - **Every second-level heading carries an explicit id**, like `## How does Jail work? {#jail}`, so links to it survive when the wording changes.
 - **A page whose headings are mostly questions gets FAQPage data by itself** (`plugins/faq-page.ts`): each question and what stands under it, code blocks included, in the page's own language. There is nothing to add by hand, and the build fails a page whose data no longer matches its headings. The More from Zaions pages (`topics: [ecosystem]`) never get it, because they advertise other products. Don't copy a question and its answer onto a second page; link to it instead, or the build fails.
 - **Answer first.** The first sentence under a heading answers it; the detail follows.
-- **Link between docs pages with relative file links**, like `[Jail](./rules.md#jail)`, so the build can check them. Link into the game with its full address, like `https://rentparty.aoneahsan.com/help`.
-- **Numbers the team can change stay on the game's pages.** Prices and plan limits are never copied here; link to [Pricing](https://rentparty.aoneahsan.com/pricing) instead. A page that quotes a game setting, such as a turn timer, carries the "Numbers on this page" note that links to the game's own page.
+- **Link between docs pages with relative file links**, like `[Jail](./rules.md#jail)`, so the build can check them. Link into the game with its full address, like `https://playrentparty.com/help`.
+- **Numbers the team can change stay on the game's pages.** Prices and plan limits are never copied here; link to [Pricing](https://playrentparty.com/pricing) instead. A page that quotes a game setting, such as a turn timer, carries the "Numbers on this page" note that links to the game's own page.
 - **Anything you can list goes in a table**, and notes use Docusaurus admonitions such as `:::note[Title]`.
 
 <a id="voice-and-words"></a>
@@ -124,7 +124,7 @@ The docs sound like the game: a warm host and a fair referee. In practice:
 - **Talk to the reader.** Second person, contractions, short sentences. US spelling. At most one exclamation mark on a page, and only for a real game moment.
 - **Write numbers in digits** inside the game: 3 houses, 200 bucks.
 - **Rent Party is two words**, both capitalized.
-- **Use the game's own names.** Street, deed, station, utility, Start, Jail, just passing by, Town Square, Go to jail, Lucky Break, Neighborhood Mail, Jail pass, bucks, coins and CPU characters. The [names page](https://rentparty-docs.aoneahsan.com/how-to-play/names) lists them.
+- **Use the game's own names.** Street, deed, station, utility, Start, Jail, just passing by, Town Square, Go to jail, Lucky Break, Neighborhood Mail, Jail pass, bucks, coins and CPU characters. The [names page](https://docs.playrentparty.com/how-to-play/names) lists them.
 - **Never use another board game's names**: its brand, its streets, its tokens or its card decks.
 - **No gambling words.** Bucks are play money; never bet, wager, jackpot or cash out.
 - **Say earn or collect**, never unlock. The computer opponents are CPU characters, never bots.
@@ -169,7 +169,7 @@ This repository is public, so anything committed here is public at once, and del
 <a id="getting-help"></a>
 ## 💬 Getting help&nbsp;[#](#getting-help)
 
-- Questions about a game, your account or a plan: the game's [Help page](https://rentparty.aoneahsan.com/help).
+- Questions about a game, your account or a plan: the game's [Help page](https://playrentparty.com/help).
 - Questions about these docs or this guide: [open an issue](https://github.com/aoneahsan/rentparty-docs/issues/new/choose).
 
 <a id="supporting-the-team"></a>
@@ -180,4 +180,4 @@ Like the docs? You can support the Rent Party team at [aoneahsan.com/payment](ht
 <a id="code-of-conduct"></a>
 ## 🤝 Code of conduct&nbsp;[#](#code-of-conduct)
 
-Be kind and assume good intent. The rules for what you can say in the game's names, rooms and chat, in the [Terms](https://rentparty.aoneahsan.com/terms), apply to issues and pull requests here too. The team may close or lock anything that breaks them.
+Be kind and assume good intent. The rules for what you can say in the game's names, rooms and chat, in the [Terms](https://playrentparty.com/terms), apply to issues and pull requests here too. The team may close or lock anything that breaks them.

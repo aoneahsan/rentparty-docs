@@ -325,7 +325,7 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           `> ${pricing.description}`,
           '',
           `- [${pricing.title}](${servedHref(pricing.permalink, siteConfig.url)})`,
-          `- [Rent Party](https://rentparty.aoneahsan.com${base}/pricing.md)`,
+          `- [Rent Party](https://playrentparty.com${base}/pricing.md)`,
           '',
         ].join('\n'), 'utf8');
         const { currentLocale: locale } = context.i18n;

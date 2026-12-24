@@ -5,12 +5,12 @@ description: Where Rent Party coins come from, coin packs on the website, coin t
 sidebar_position: 3.8
 topics: [coins, online]
 last_update:
-  date: 2026-12-15
+  date: 2026-12-24
 ---
 
 Coins stay in Rent Party. They have no cash value and can’t be exchanged for money.
 
-You earn coins by playing, and on the website you can also get a coin pack. Spend them on looks in the [shop](https://rentparty.aoneahsan.com/shop), put them in at a coin table, or send some to another player.
+You earn coins by playing, and on the website you can also get a coin pack. Spend them on looks in the [shop](https://playrentparty.com/shop), put them in at a coin table, or send some to another player.
 
 :::note[Numbers on this page]
 
@@ -26,7 +26,7 @@ On the website you can also get a [coin pack](#coin-packs). Every coin in and ou
 
 ## How do coin packs work? {#coin-packs}
 
-Coin packs are on the website only. Sign in with Google, open the [shop](https://rentparty.aoneahsan.com/shop) and choose **Coin packs**. The Android app has no coin packs.
+Coin packs are on the website only. Sign in with Google, open the [shop](https://playrentparty.com/shop) and choose **Coin packs**. The Android app has no coin packs.
 
 | Pack | Coins |
 |---|---|
@@ -41,13 +41,13 @@ Or pick **Your own amount**: any whole number of dollars from $21, at the same 2
 
 Checkout goes through our payment partner. Once the payment goes through, the coins land in your coin history in a moment.
 
-The [Terms](https://rentparty.aoneahsan.com/terms) cover coin packs.
+The [Terms](https://playrentparty.com/terms) cover coin packs.
 
 ## How do coin tables work? {#coin-tables}
 
 Everyone at a coin table puts in the same table fee. The last one standing collects the table.
 
-Open [Coin tables](https://rentparty.aoneahsan.com/coin-tables) and pick a table. Fees run from 50 to 1,000 coins, and each card shows its fee, its seats, how many are looking now, what the table collects, and the reputation level it opens at, if any.
+Open [Coin tables](https://playrentparty.com/coin-tables) and pick a table. Fees run from 50 to 1,000 coins, and each card shows its fee, its seats, how many are looking now, what the table collects, and the reputation level it opens at, if any.
 
 1. Choose **Join for** the fee on its card, then **Put in** the fee to confirm.
 2. Your fee leaves your balance when the game starts. Nothing is held while you wait.
@@ -73,7 +73,7 @@ The [2-minute offline rule](./online-play.md#offline) applies at coin tables, as
 
 A coin challenge is a coin table for you and your friends. Everyone puts in the same fee, and the last one standing collects the table.
 
-On [Coin tables](https://rentparty.aoneahsan.com/coin-tables), under **Coin challenge**:
+On [Coin tables](https://playrentparty.com/coin-tables), under **Coin challenge**:
 
 1. Pick the table fee and who’s invited. A coin challenge seats up to 8 people, you included, and shows how many coins the table holds.
 2. Choose **Send the challenge**. Each friend chooses **Put in** the fee, or **Not this time**.
@@ -85,7 +85,7 @@ You can also send a coin challenge to one friend from [Online now](./online-now.
 
 ## How do you send coins? {#sending}
 
-Open [Send coins](https://rentparty.aoneahsan.com/coins/send). You can send coins to anyone in Rent Party.
+Open [Send coins](https://playrentparty.com/coins/send). You can send coins to anyone in Rent Party.
 
 1. Type the first 3 letters of their name, or their whole invite code, and choose **Find**.
 2. Pick an amount, in tens: 10, 20, 30 and up.
@@ -103,6 +103,6 @@ You can’t send coins to someone you’ve blocked or who blocked you, or while 
 
 ## How do you set a transfer PIN? {#pin}
 
-In [Settings](https://rentparty.aoneahsan.com/settings), under **Online and coins**, choose **Set a PIN**. Use 4 to 6 digits, and don’t use your birthday. If your last sign-in isn’t recent, you sign in again first.
+In [Settings](https://playrentparty.com/settings), under **Online and coins**, choose **Set a PIN**. Use 4 to 6 digits, and don’t use your birthday. If your last sign-in isn’t recent, you sign in again first.
 
 The PIN confirms every coin transfer you send. Too many wrong tries locks it for a while, and you can still sign in again to confirm a transfer. You can change or remove it in the same place. Without a PIN, Rent Party asks you to sign in again.

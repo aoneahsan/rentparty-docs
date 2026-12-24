@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-पहली बार यहाँ? Rent Party दो तरह से रास्ता दिखाता है। पेज की छोटी सैर उसी पेज को समझाती है जहाँ आप हैं। [Rent Party कैसे चलता है](https://rentparty.aoneahsan.com/how-rent-party-works) छह स्क्रीन में पूरा खेल दिखाता है। लगभग एक मिनट लगता है, और इसे किसी भी कदम पर छोड़ा जा सकता है।
+पहली बार यहाँ? Rent Party दो तरह से रास्ता दिखाता है। पेज की छोटी सैर उसी पेज को समझाती है जहाँ आप हैं। [Rent Party कैसे चलता है](https://playrentparty.com/how-rent-party-works) छह स्क्रीन में पूरा खेल दिखाता है। लगभग एक मिनट लगता है, और इसे किसी भी कदम पर छोड़ा जा सकता है।
 
 ## पेज की सैर कैसे शुरू करें? {#page-tour}
 
@@ -16,14 +16,14 @@ topics: [help]
 
 | पेज | क्या दिखता है |
 |---|---|
-| [मुखपृष्ठ](https://rentparty.aoneahsan.com/) | हर खेल रुक सकता है, खेलने के तरीके, शाम कैसे चलती है और प्रतिद्वंद्वी |
-| [खेलें](https://rentparty.aoneahsan.com/play) | अपनी तरह की खेल की रात चुनें, बारी-बारी से खेलें, कमरे में आएँ, Rent Party इंस्टॉल करें |
-| [आपके खेल](https://rentparty.aoneahsan.com/games) | शुरू किए हर खेल, उनके तरीके के अनुसार |
-| [ऑनलाइन खेलें](https://rentparty.aoneahsan.com/online) | कमरा बनाना, कोड से जुड़ना, सार्वजनिक कमरे |
-| [दुकान](https://rentparty.aoneahsan.com/shop) | गोटियाँ, बोर्ड, पासे और फ़्रेम, जो खेलकर कमाए सिक्कों से खरीदे जाते हैं |
-| [लीडरबोर्ड](https://rentparty.aoneahsan.com/leaderboard) | आपकी जगह और रेटिंग कैसे काम करती है |
-| [प्रोफ़ाइल](https://rentparty.aoneahsan.com/profile) | मेज़ पर आपका नाम, आपका अवतार, चुनी चीज़ें, आँकड़े |
-| [सेटिंग](https://rentparty.aoneahsan.com/settings) | खाता, सूचनाएँ, खेल का रूप और आपका डेटा |
+| [मुखपृष्ठ](https://playrentparty.com/) | हर खेल रुक सकता है, खेलने के तरीके, शाम कैसे चलती है और प्रतिद्वंद्वी |
+| [खेलें](https://playrentparty.com/play) | अपनी तरह की खेल की रात चुनें, बारी-बारी से खेलें, कमरे में आएँ, Rent Party इंस्टॉल करें |
+| [आपके खेल](https://playrentparty.com/games) | शुरू किए हर खेल, उनके तरीके के अनुसार |
+| [ऑनलाइन खेलें](https://playrentparty.com/online) | कमरा बनाना, कोड से जुड़ना, सार्वजनिक कमरे |
+| [दुकान](https://playrentparty.com/shop) | गोटियाँ, बोर्ड, पासे और फ़्रेम, जो खेलकर कमाए सिक्कों से खरीदे जाते हैं |
+| [लीडरबोर्ड](https://playrentparty.com/leaderboard) | आपकी जगह और रेटिंग कैसे काम करती है |
+| [प्रोफ़ाइल](https://playrentparty.com/profile) | मेज़ पर आपका नाम, आपका अवतार, चुनी चीज़ें, आँकड़े |
+| [सेटिंग](https://playrentparty.com/settings) | खाता, सूचनाएँ, खेल का रूप और आपका डेटा |
 
 ## क्या कोई चरण छोड़ने या सैर बीच में बंद करने का विकल्प है? {#controls}
 
@@ -42,4 +42,4 @@ topics: [help]
 
 साइट के फ़ुटर या खाते के मेन्यू में **Rent Party कैसे चलता है** से खोलें। शुरुआती सेटअप के आखिरी कदम पर भी है: *Rent Party पहली बार? देखें यह कैसे चलता है।*
 
-खेलने को तैयार? [खेल शुरू करें](https://rentparty.aoneahsan.com/play)।
+खेलने को तैयार? [खेल शुरू करें](https://playrentparty.com/play)।

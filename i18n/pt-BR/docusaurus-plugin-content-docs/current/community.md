@@ -5,7 +5,7 @@ sidebar_position: 4.5
 topics: [community]
 ---
 
-A [Comunidade](https://rentparty.aoneahsan.com/community) é o espaço para histórias da noite de jogos, convites para revanche e aquela dica de construção de quem joga com você.
+A [Comunidade](https://playrentparty.com/community) é o espaço para histórias da noite de jogos, convites para revanche e aquela dica de construção de quem joga com você.
 
 ## Como publicar? {#post}
 
@@ -34,7 +34,7 @@ Você pode excluir suas próprias publicações e comentários. Uma publicação
 
 Abra o menu da publicação pelo botão **Mais** e escolha:
 
-- **Denunciar**, se uma publicação ou comentário violar as regras dos [Termos](https://rentparty.aoneahsan.com/terms). Selecione o motivo e, se quiser, acrescente detalhes.
+- **Denunciar**, se uma publicação ou comentário violar as regras dos [Termos](https://playrentparty.com/terms). Selecione o motivo e, se quiser, acrescente detalhes.
 - **Bloquear**, junto do nome da pessoa. As publicações de pessoas bloqueadas deixam de aparecer aqui.
 
 Se a equipe ocultar uma das suas publicações, você verá o motivo nela, e só você poderá vê-la.

@@ -5,7 +5,7 @@ description: "What a shared Rent Party game shows, whose names appear on it, how
 sidebar_position: 3.75
 topics: [basics, online]
 last_update:
-  date: 2026-12-15
+  date: 2026-12-24
 ---
 
 Every finished game can have its own page for friends who weren’t at the table.
@@ -24,7 +24,7 @@ Anyone with the link, while your **Share my games** is on. It starts on. Switch 
 
 ## How do I stop sharing? {#turn-off}
 
-Switch off **Share my games** on any results page, or in [Settings](https://rentparty.aoneahsan.com/settings?tab=play), under **Online and coins**. If someone else who played still shares, the page stays open and shows you as your token; if nobody does, it closes and reads *This game isn’t shared anymore*. Switch it back on and the same links work.
+Switch off **Share my games** on any results page, or in [Settings](https://playrentparty.com/settings?tab=play), under **Online and coins**. If someone else who played still shares, the page stays open and shows you as your token; if nobody does, it closes and reads *This game isn’t shared anymore*. Switch it back on and the same links work.
 
 ## How long do the graph and replay stay? {#how-long}
 
@@ -38,4 +38,4 @@ Yes, once you’re signed in. It goes to your cloud saves, and its page works fr
 
 Yes, once its link is posted publicly. Game pages are never in our sitemap.
 
-Just finished? [Open your results](https://rentparty.aoneahsan.com/games) and press **Share**.
+Just finished? [Open your results](https://playrentparty.com/games) and press **Share**.

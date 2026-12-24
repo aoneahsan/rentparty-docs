@@ -4,7 +4,7 @@ title: Once rivales, subastas más justas y diez idiomas
 description: "Desde octubre en las guías de Rent Party: once personajes CPU, pujas visibles, silencios, sonido de turno, «No se intercambia», diez idiomas y páginas nuevas."
 authors:
   - name: "El equipo de Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

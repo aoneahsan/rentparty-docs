@@ -9,7 +9,7 @@ Antes de empezar, elige un ajuste predefinido o activa las reglas de la casa una
 
 :::note[Las cifras de esta página]
 
-Corresponden a la configuración actual del juego. La página [Cómo jugar](https://rentparty.aoneahsan.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
+Corresponden a la configuración actual del juego. La página [Cómo jugar](https://playrentparty.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
 
 :::
 

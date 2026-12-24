@@ -4,7 +4,7 @@ sidebar_position: 6
 description: "Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 7 días y qué hacer si pierdes el teléfono."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 La verificación en dos pasos pide un código de seis dígitos de una app de autenticación después de iniciar sesión con Google. Si alguien entra en tu cuenta de Google, aún necesita tu teléfono para quitarte tu asiento, tus monedas y tus partidas guardadas. Activarla en tu cuenta es decisión tuya. Para las cuentas de administración de Rent Party es obligatoria.
@@ -44,7 +44,7 @@ Incluso en un navegador de confianza se pide un código para mostrar una clave d
 
 ## ¿Perdiste el teléfono y los códigos? {#lost-everything}
 
-Escríbenos desde [Ayuda](https://rentparty.aoneahsan.com/help). Antes de desactivar la verificación de una cuenta, el equipo comprueba que realmente sea tuya. Ese proceso tarda más que usar un código de recuperación a propósito: una persona desconocida tendría que superar la misma comprobación.
+Escríbenos desde [Ayuda](https://playrentparty.com/help). Antes de desactivar la verificación de una cuenta, el equipo comprueba que realmente sea tuya. Ese proceso tarda más que usar un código de recuperación a propósito: una persona desconocida tendría que superar la misma comprobación.
 
 ## ¿Los administradores deben usarla? {#admins}
 

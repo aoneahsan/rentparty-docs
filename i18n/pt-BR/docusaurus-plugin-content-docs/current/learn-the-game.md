@@ -6,7 +6,7 @@ sidebar_position: 1.6
 topics: [help]
 ---
 
-Aprender a jogar é a tela real de partida do Rent Party numa mesa de demonstração, com um guia que apresenta cada controle em 16 etapas e depois leva você a preparar uma partida de treino. Abra em [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn). Nada do que você faz na mesa de demonstração é salvo.
+Aprender a jogar é a tela real de partida do Rent Party numa mesa de demonstração, com um guia que apresenta cada controle em 16 etapas e depois leva você a preparar uma partida de treino. Abra em [playrentparty.com/learn](https://playrentparty.com/learn). Nada do que você faz na mesa de demonstração é salvo.
 
 ## O que aparece em Aprender a jogar? {#steps}
 
@@ -41,7 +41,7 @@ Na primeira vez que você abrir uma partida, um aviso curto oferece o guia: *Seu
 
 ## Posso pular etapas ou sair? {#controls}
 
-Sim, em qualquer etapa. **Próximo** e **Voltar** mudam uma etapa, e **Todas as etapas** lista as 16 para você ir direto a uma delas. **Pular** ou **Fechar** encerra o guia e leva você à página [Como jogar](https://rentparty.aoneahsan.com/how-to-play). Escape faz o mesmo.
+Sim, em qualquer etapa. **Próximo** e **Voltar** mudam uma etapa, e **Todas as etapas** lista as 16 para você ir direto a uma delas. **Pular** ou **Fechar** encerra o guia e leva você à página [Como jogar](https://playrentparty.com/how-to-play). Escape faz o mesmo.
 
 Cada etapa destaca um controle, e a mesa continua funcionando: você pode tocar no que a etapa aponta e ver o que acontece.
 
@@ -53,4 +53,4 @@ Não. Domingo à noite é uma demonstração com Noor, Maya, Sam e Pip, o person
 
 **Jogar uma partida de treino** leva você a preparar uma partida de treino contra um personagem CPU, em que o próximo lançamento conta.
 
-Quando quiser, é só abrir: [Aprender a jogar](https://rentparty.aoneahsan.com/learn).
+Quando quiser, é só abrir: [Aprender a jogar](https://playrentparty.com/learn).

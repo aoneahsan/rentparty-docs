@@ -6,18 +6,18 @@
 
 **The player docs for Rent Party, a property-trading party game for friends and family.**
 
-[Docs site](https://rentparty-docs.aoneahsan.com) · [Play Rent Party](https://rentparty.aoneahsan.com) · [Contributing](./CONTRIBUTING.md) · [Support the team](https://aoneahsan.com/payment?project-id=rent-party&project-identifier=com.aoneahsan.rentparty)
+[Docs site](https://docs.playrentparty.com) · [Play Rent Party](https://playrentparty.com) · [Contributing](./CONTRIBUTING.md) · [Support the team](https://aoneahsan.com/payment?project-id=rent-party&project-identifier=com.aoneahsan.rentparty)
 
 </div>
 
 This repository is the source of the Rent Party docs: the rules, house rules, pausing, online play, your account, plans and help. It's a [Docusaurus](https://docusaurus.io) site, published to GitHub Pages.
 
-The game's own code isn't here. For help with a game, your account or a plan, use the game's [Help page](https://rentparty.aoneahsan.com/help).
+The game's own code isn't here. For help with a game, your account or a plan, use the game's [Help page](https://playrentparty.com/help).
 
 <a id="documentation"></a>
 ## 📚 Documentation&nbsp;[#](#documentation)
 
-Read the docs at [rentparty-docs.aoneahsan.com](https://rentparty-docs.aoneahsan.com). AI agents can start from [llms.txt](https://rentparty-docs.aoneahsan.com/llms.txt), a short index of every page.
+Read the docs at [docs.playrentparty.com](https://docs.playrentparty.com). AI agents can start from [llms.txt](https://docs.playrentparty.com/llms.txt), a short index of every page.
 
 <a id="requirements"></a>
 ## 📋 Requirements&nbsp;[#](#requirements)
@@ -72,15 +72,15 @@ Corrections and missing answers are welcome.
 ## 💬 Support&nbsp;[#](#support)
 
 - A mistake in the docs, or an answer that's missing: [open an issue](https://github.com/aoneahsan/rentparty-docs/issues/new/choose).
-- A game, your account or a plan: the game's [Help page](https://rentparty.aoneahsan.com/help).
+- A game, your account or a plan: the game's [Help page](https://playrentparty.com/help).
 - To support the Rent Party team: [aoneahsan.com/payment](https://aoneahsan.com/payment?project-id=rent-party&project-identifier=com.aoneahsan.rentparty).
 
 <a id="links"></a>
 ## 🔗 Links&nbsp;[#](#links)
 
-[Docs](https://rentparty-docs.aoneahsan.com) · [Rent Party](https://rentparty.aoneahsan.com) · [How to play](https://rentparty.aoneahsan.com/how-to-play) · [Pricing](https://rentparty.aoneahsan.com/pricing) · [Privacy](https://rentparty.aoneahsan.com/privacy) · [Terms](https://rentparty.aoneahsan.com/terms)
+[Docs](https://docs.playrentparty.com) · [Rent Party](https://playrentparty.com) · [How to play](https://playrentparty.com/how-to-play) · [Pricing](https://playrentparty.com/pricing) · [Privacy](https://playrentparty.com/privacy) · [Terms](https://playrentparty.com/terms)
 
 <a id="more-from-zaions"></a>
 ## 🌐 More from Zaions&nbsp;[#](#more-from-zaions)
 
-[See all products from Zaions](https://rentparty.aoneahsan.com/ecosystem) · [About the developer](https://rentparty.aoneahsan.com/about-developer)
+[See all products from Zaions](https://playrentparty.com/ecosystem) · [About the developer](https://playrentparty.com/about-developer)

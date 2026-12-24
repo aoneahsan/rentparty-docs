@@ -32,7 +32,7 @@ Votre nom affiché, avatar, statistiques et badges ; le plateau, les dés et l
 
 ## Comment changer d’avatar ? {#avatar}
 
-Ouvrez votre [profil](https://rentparty.aoneahsan.com/profile), choisissez **Changer d’avatar**, puis prenez un pion. Mettez-le en couleur et donnez-lui un fond avec un motif tiré des rues du plateau. Chaque compte comprend 80 pions, et d’autres attendent dans la boutique.
+Ouvrez votre [profil](https://playrentparty.com/profile), choisissez **Changer d’avatar**, puis prenez un pion. Mettez-le en couleur et donnez-lui un fond avec un motif tiré des rues du plateau. Chaque compte comprend 80 pions, et d’autres attendent dans la boutique.
 
 Deux personnes n’ont jamais le même. Si quelqu’un porte déjà le vôtre, la page vous le dit. Changez un seul élément et il est à vous. Vous préférez le hasard ? **Lancer le dé** vous en distribue un autre.
 
@@ -48,7 +48,7 @@ Quand [l’IA se repose](./ai-features.md#resting), votre image attend et les au
 
 ## Qui peut voir mon image ? {#who-sees-your-picture}
 
-Toutes les personnes connectées, une fois la vérification passée. Les autres voient votre pion, comme tout le monde sur la [page d’une partie partagée](./sharing-a-game.md). Pour la retirer, rouvrez **Image**, choisissez **La retirer** et enregistrez. La page de confidentialité explique [ce que devient une image que vous ajoutez](https://rentparty.aoneahsan.com/privacy#pictures).
+Toutes les personnes connectées, une fois la vérification passée. Les autres voient votre pion, comme tout le monde sur la [page d’une partie partagée](./sharing-a-game.md). Pour la retirer, rouvrez **Image**, choisissez **La retirer** et enregistrez. La page de confidentialité explique [ce que devient une image que vous ajoutez](https://playrentparty.com/privacy#pictures).
 
 ## Où arrivent les alertes ? {#inbox-and-notifications}
 
@@ -80,13 +80,13 @@ Ouvrez Amis, appuyez sur **Message** sur sa ligne et écrivez-lui. Seuls les ami
 
 Oui. Dans Paramètres → Vos données, **Télécharger mes données** produit un fichier contenant tout ce qui est lié à votre compte : profil, réglages, statistiques, pièces, collection, badges, historique des abonnements et paiements, amis, blocages, historique des parties et messages à l’équipe. Si votre avatar est une image, le fichier indique son adresse web.
 
-Rent Party mesure l’utilisation anonyme du jeu pour l’améliorer. Les détails figurent dans la [Politique de confidentialité](https://rentparty.aoneahsan.com/privacy).
+Rent Party mesure l’utilisation anonyme du jeu pour l’améliorer. Les détails figurent dans la [Politique de confidentialité](https://playrentparty.com/privacy).
 
 La page [Confidentialité et conditions d’utilisation](./privacy-and-terms.md) de cette documentation rassemble au même endroit les réponses sur le compte et les données de jeu.
 
 ## Comment supprimer mon compte ? {#delete-account}
 
-Depuis Paramètres ou la [page Supprimer le compte](https://rentparty.aoneahsan.com/delete-account). Vous confirmez avec Google. La suppression est immédiate et irréversible ; nous vous envoyons un e-mail après l’opération. Téléchargez vos données avant si vous souhaitez en conserver une copie.
+Depuis Paramètres ou la [page Supprimer le compte](https://playrentparty.com/delete-account). Vous confirmez avec Google. La suppression est immédiate et irréversible ; nous vous envoyons un e-mail après l’opération. Téléchargez vos données avant si vous souhaitez en conserver une copie.
 
 - **Supprimés immédiatement :** votre profil et l’image de votre avatar, sauvegardes cloud, rediffusions enregistrées, amis, blocages, pièces, collection, progression des défis quotidiens, abonnements aux notifications push, enregistrements vocaux, compteurs de quotas IA, ainsi que vos clés d’accès, applications connectées, adresses de webhook, codes de récupération et navigateurs de confiance. Tout abonnement payant se termine avec votre compte.
 - **Conservés :** les parties en ligne terminées gardent votre place sous « Ancien joueur ». Les données de paiement restent uniquement pendant la durée exigée par la loi fiscale, sans données de jeu. Les signalements envoyés ou reçus conservent un identifiant anonyme. Un résumé que vous avez demandé reste associé à la partie pour les autres joueurs, sans lien vers vous. La page partagée d’une partie en ligne terminée reste ouverte tant qu’une autre personne qui a joué la partage, et n’affiche votre place que sous forme de pion.

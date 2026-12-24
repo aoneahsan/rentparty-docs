@@ -4,7 +4,7 @@ title: 11人の対戦相手、より公平な競売、10の言語
 description: 10月以降のRent Partyドキュメントの新着です。11人のCPUキャラクター、全員の入札の表示、ミュート、手番の通知音、提案のブロックと「取引に出さない」、10の言語、そして「遊び方を学ぶ」から「開発者向けRent Party」までの新しいページを紹介します。
 authors:
   - name: "Rent Partyチーム"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

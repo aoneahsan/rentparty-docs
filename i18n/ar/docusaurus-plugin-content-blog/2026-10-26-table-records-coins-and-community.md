@@ -4,7 +4,7 @@ title: سجلات الطاولة والعملات والمتصلون الآن و
 description: خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.
 authors:
   - name: "فريق Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-10-26
 ---
 

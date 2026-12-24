@@ -6,7 +6,7 @@ sidebar_position: 1.6
 topics: [help]
 ---
 
-Aprender a jugar usa la pantalla real de una partida de Rent Party, con una mesa de demostración. Una guía te muestra todos los controles en 16 pasos y luego te ayuda a preparar una partida de práctica. Ábrela en [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn). Nada de lo que hagas en la mesa de demostración se guarda.
+Aprender a jugar usa la pantalla real de una partida de Rent Party, con una mesa de demostración. Una guía te muestra todos los controles en 16 pasos y luego te ayuda a preparar una partida de práctica. Ábrela en [playrentparty.com/learn](https://playrentparty.com/learn). Nada de lo que hagas en la mesa de demostración se guarda.
 
 ## ¿Qué muestra Aprender a jugar? {#steps}
 
@@ -41,7 +41,7 @@ La primera vez que abres una partida, una nota ofrece la guía: *Tu primera tira
 
 ## ¿Puedo saltar pasos o salir? {#controls}
 
-Sí, en cualquier momento. **Siguiente** y **Atrás** avanzan un paso; **Todos los pasos** enumera los 16 para que vayas directamente a cualquiera. **Omitir** o **Cerrar** termina la guía y abre [Cómo jugar](https://rentparty.aoneahsan.com/how-to-play). Escape hace lo mismo.
+Sí, en cualquier momento. **Siguiente** y **Atrás** avanzan un paso; **Todos los pasos** enumera los 16 para que vayas directamente a cualquiera. **Omitir** o **Cerrar** termina la guía y abre [Cómo jugar](https://playrentparty.com/how-to-play). Escape hace lo mismo.
 
 Cada paso resalta un control con un anillo. La mesa sigue activa: puedes pulsar el control señalado y ver qué hace.
 
@@ -53,4 +53,4 @@ No. Noche de domingo es una demostración con Noor, Maya, Sam y Pip, el personaj
 
 **Jugar una partida de práctica** te lleva a preparar una partida contra un personaje CPU. En esa sí cuenta tu siguiente tirada.
 
-Cuando quieras. [Aprender a jugar](https://rentparty.aoneahsan.com/learn).
+Cuando quieras. [Aprender a jugar](https://playrentparty.com/learn).

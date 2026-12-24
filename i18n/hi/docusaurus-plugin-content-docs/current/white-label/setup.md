@@ -5,7 +5,7 @@ description: व्हाइट लेबल लाइसेंस का भु
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 सेटअप नीचे दिए क्रम में चलता है। हर कदम पर हम बताते हैं कि अगली कौन-सी चीज़ चाहिए।
@@ -30,4 +30,4 @@ last_update:
 
 ## सेटअप के दौरान बदलाव चाहिए तो? {#changes}
 
-केवल आपके लिए बदलाव अलग काम हैं, जिनकी कीमत अलग तय होती है। [अलग काम वाले पेज](https://rentparty.aoneahsan.com/white-label/custom-work) से भेजें; हम ईमेल से जवाब देंगे।
+केवल आपके लिए बदलाव अलग काम हैं, जिनकी कीमत अलग तय होती है। [अलग काम वाले पेज](https://playrentparty.com/white-label/custom-work) से भेजें; हम ईमेल से जवाब देंगे।

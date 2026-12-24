@@ -18,7 +18,7 @@ topics: [online, account]
 | 毎日の再訪 | 毎日の連続記録。 |
 | Rent Partyの利用期間 | アカウントを持っている長さ。 |
 
-各要素が100点の一部を占めます。[プロフィール](https://rentparty.aoneahsan.com/profile)の**スコアの内訳**には、あなただけが見られる詳しい内訳が表示されます。
+各要素が100点の一部を占めます。[プロフィール](https://playrentparty.com/profile)の**スコアの内訳**には、あなただけが見られる詳しい内訳が表示されます。
 
 ## レベルは何を意味しますか？ {#levels}
 
@@ -46,7 +46,7 @@ topics: [online, account]
 | 1週間のゲーム会 | 7日連続でRent Partyを開く。 |
 | 1か月のゲーム会 | 30日連続でRent Partyを開く。 |
 
-バッジは[実績](https://rentparty.aoneahsan.com/achievements)で確認できます。
+バッジは[実績](https://playrentparty.com/achievements)で確認できます。
 
 ## 評判が下がるのはどんなとき？ {#left-early}
 

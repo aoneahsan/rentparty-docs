@@ -5,7 +5,7 @@ sidebar_position: 4
 description: "Подключите Claude, ChatGPT, Claude Code или Cursor к записям Rent Party через MCP: адрес, страница согласия, подтверждение удаления и отключение."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 Сервер MCP Rent Party позволяет ИИ-помощнику читать ваши записи по вашему запросу. *«Сколько побед у меня в последних десяти партиях?»* *«Какие сохранения не открывались уже месяц?»* Вы даёте помощнику один адрес, входите в Rent Party и выбираете на странице согласия, что ему разрешено видеть. Подключаются Claude, ChatGPT, Claude Code, Cursor и другие помощники с поддержкой MCP.
@@ -60,7 +60,7 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 
 ## О чём спрашивает страница согласия? {#consent}
 
-Прежде чем помощник увидит какие-либо данные, Rent Party покажет страницу `https://rentparty.aoneahsan.com/oauth/consent`. На ней указано:
+Прежде чем помощник увидит какие-либо данные, Rent Party покажет страницу `https://playrentparty.com/oauth/consent`. На ней указано:
 
 - **какое приложение запрашивает доступ** и куда оно вернёт вас после входа;
 - **к какому аккаунту Rent Party** оно подключится — проверьте его, если у вас несколько аккаунтов Google;

@@ -5,7 +5,7 @@ sidebar_position: 4
 description: 通过 MCP 服务器让 Claude、ChatGPT、Claude Code 或 Cursor 访问你的 Rent Party 记录。了解地址、授权页面、删除存档时的确认步骤，以及如何断开连接。
 topics: [account]
 last_update:
-  date: 2026-12-06
+  date: 2026-12-24
 ---
 
 Rent Party MCP 服务器让 AI 助手在你提出请求时读取你的记录。*“最近十局我赢了几局？”* *“哪些存档已经一个月没碰了？”* 给助手一个地址，登录 Rent Party，再在授权页面选择它可查看什么。Claude、ChatGPT、Claude Code、Cursor 及其他支持 MCP 的助手都能连接。
@@ -60,7 +60,7 @@ Cursor 第一次使用时会要求登录。
 
 ## 授权页面会询问什么？ {#consent}
 
-助手读取任何内容前，Rent Party 会在 `https://rentparty.aoneahsan.com/oauth/consent` 向你展示：
+助手读取任何内容前，Rent Party 会在 `https://playrentparty.com/oauth/consent` 向你展示：
 
 - **哪个应用在请求访问**，以及授权后返回的地址；
 - **将访问哪个 Rent Party 账号**，如果你有多个 Google 账号，请仔细核对；

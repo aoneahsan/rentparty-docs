@@ -5,14 +5,14 @@ description: إجابات عن تراخيص Rent Party بعلامة العميل
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 ابدأ من [النظرة العامة على الترخيص بعلامتك](./index.md) إن كنت ما زلت تختار بين ترخيص نستضيفه وشراء الشفرة المصدرية. وبعد أن تختار، يشرح [دليل الإعداد](./setup.md) النطاق وملفات العلامة.
 
 ## هل أحصل على الشفرة المصدرية مع الترخيص؟ {#source-code}
 
-لا. في الترخيص نستضيف Rent Party ونشغّله بعلامتك. لا تنتقل ملكية الشفرة المصدرية إلا مع [شراء الملكية الكامل](https://rentparty.aoneahsan.com/white-label/buyout).
+لا. في الترخيص نستضيف Rent Party ونشغّله بعلامتك. لا تنتقل ملكية الشفرة المصدرية إلا مع [شراء الملكية الكامل](https://playrentparty.com/white-label/buyout).
 
 ## هل يستطيع شخص آخر ترخيص Rent Party أيضًا؟ {#others}
 
@@ -28,7 +28,7 @@ last_update:
 
 ## هل يقل سعر عدة منصات معًا؟ {#bundle}
 
-نعم. تحصل منصتان أو أكثر على خصم الحزمة. تعرض [صفحة الأسعار](https://rentparty.aoneahsan.com/white-label/pricing) المجموع للمنصات التي تختارها.
+نعم. تحصل منصتان أو أكثر على خصم الحزمة. تعرض [صفحة الأسعار](https://playrentparty.com/white-label/pricing) المجموع للمنصات التي تختارها.
 
 ## هل يمكنني وضع اسم لعبة أخرى عليه؟ {#trademarks}
 
@@ -40,4 +40,4 @@ last_update:
 
 ## أين شروط الدفع؟ {#payments}
 
-تُدفع التراخيص والتجديدات وعمليات شراء الملكية بتحويل Wise، ويُصدر الترخيص بعد تأكيد التحويل. الشروط الكاملة في [شروط الخدمة](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) و[سياسة الخصوصية](https://rentparty.aoneahsan.com/privacy#white-label-buyers).
+تُدفع التراخيص والتجديدات وعمليات شراء الملكية بتحويل Wise، ويُصدر الترخيص بعد تأكيد التحويل. الشروط الكاملة في [شروط الخدمة](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) و[سياسة الخصوصية](https://playrentparty.com/privacy#white-label-buyers).

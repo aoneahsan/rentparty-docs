@@ -11,7 +11,7 @@ Puedes pausar una partida de pasar y jugar o contra la CPU cuando quieras y reto
 
 :::note[Las cifras de esta página]
 
-Corresponden a la configuración actual del juego. La página [Cómo jugar](https://rentparty.aoneahsan.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
+Corresponden a la configuración actual del juego. La página [Cómo jugar](https://playrentparty.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
 
 :::
 

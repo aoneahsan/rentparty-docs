@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-¿Acabas de llegar? Rent Party te ofrece dos maneras de orientarte. El recorrido de una página te muestra dónde está cada cosa, y [Cómo funciona Rent Party](https://rentparty.aoneahsan.com/how-rent-party-works) explica el juego entero en seis pantallas. Toma alrededor de un minuto y puedes salir en cualquier momento.
+¿Acabas de llegar? Rent Party te ofrece dos maneras de orientarte. El recorrido de una página te muestra dónde está cada cosa, y [Cómo funciona Rent Party](https://playrentparty.com/how-rent-party-works) explica el juego entero en seis pantallas. Toma alrededor de un minuto y puedes salir en cualquier momento.
 
 ## ¿Cómo inicio el recorrido de una página? {#page-tour}
 
@@ -16,14 +16,14 @@ Pulsa **Recorrer esta página** en el encabezado. En el teléfono está en la ba
 
 | Página | Qué muestra el recorrido |
 |---|---|
-| [Inicio](https://rentparty.aoneahsan.com/) | Las pausas, las formas de jugar, cómo transcurre una noche de juego y los rivales. |
-| [Jugar](https://rentparty.aoneahsan.com/play) | Elige cómo jugar esta noche, Pasar y jugar, Unirse a una sala e Instalar Rent Party. |
-| [Tus partidas](https://rentparty.aoneahsan.com/games) | Todas tus partidas, ordenadas según cómo las jugaste. |
-| [Jugar en línea](https://rentparty.aoneahsan.com/online) | Abre una sala, Entrar con un código y las salas públicas. |
-| [Tienda](https://rentparty.aoneahsan.com/shop) | Fichas, tableros, dados y marcos que compras con las monedas ganadas jugando. |
-| [Tabla de posiciones](https://rentparty.aoneahsan.com/leaderboard) | Tu lugar y cómo funciona la puntuación. |
-| [Perfil](https://rentparty.aoneahsan.com/profile) | Tu nombre en la mesa, tu avatar, tus accesorios y tus estadísticas. |
-| [Ajustes](https://rentparty.aoneahsan.com/settings) | Tu cuenta, alertas, apariencia del juego y datos. |
+| [Inicio](https://playrentparty.com/) | Las pausas, las formas de jugar, cómo transcurre una noche de juego y los rivales. |
+| [Jugar](https://playrentparty.com/play) | Elige cómo jugar esta noche, Pasar y jugar, Unirse a una sala e Instalar Rent Party. |
+| [Tus partidas](https://playrentparty.com/games) | Todas tus partidas, ordenadas según cómo las jugaste. |
+| [Jugar en línea](https://playrentparty.com/online) | Abre una sala, Entrar con un código y las salas públicas. |
+| [Tienda](https://playrentparty.com/shop) | Fichas, tableros, dados y marcos que compras con las monedas ganadas jugando. |
+| [Tabla de posiciones](https://playrentparty.com/leaderboard) | Tu lugar y cómo funciona la puntuación. |
+| [Perfil](https://playrentparty.com/profile) | Tu nombre en la mesa, tu avatar, tus accesorios y tus estadísticas. |
+| [Ajustes](https://playrentparty.com/settings) | Tu cuenta, alertas, apariencia del juego y datos. |
 
 ## ¿Puedo saltar pasos o salir? {#controls}
 
@@ -42,4 +42,4 @@ Una explicación rápida en seis pantallas:
 
 Ábrela desde **Cómo funciona Rent Party** en el pie del sitio o en el menú de tu cuenta. También aparece al terminar la introducción: *¿Es tu primera vez en Rent Party? Mira cómo funciona.*
 
-¿Todo listo para jugar? [Empezar una partida](https://rentparty.aoneahsan.com/play).
+¿Todo listo para jugar? [Empezar una partida](https://playrentparty.com/play).

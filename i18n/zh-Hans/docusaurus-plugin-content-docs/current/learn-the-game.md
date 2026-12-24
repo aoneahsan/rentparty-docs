@@ -6,7 +6,7 @@ sidebar_position: 1.6
 topics: [help]
 ---
 
-“学习玩法”会在演示棋桌上打开真正的 Rent Party 游戏画面。引导会用 16 步介绍每个操作，最后带你设置一局对战电脑角色的练习赛。从 [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn) 打开。演示棋桌上的操作不会保存。
+“学习玩法”会在演示棋桌上打开真正的 Rent Party 游戏画面。引导会用 16 步介绍每个操作，最后带你设置一局对战电脑角色的练习赛。从 [playrentparty.com/learn](https://playrentparty.com/learn) 打开。演示棋桌上的操作不会保存。
 
 ## “学习玩法”会展示什么？ {#steps}
 
@@ -41,7 +41,7 @@ topics: [help]
 
 ## 可以跳过步骤或退出吗？ {#controls}
 
-可以，随时都行。**下一步**和**返回**每次移动一步；**全部步骤**会列出所有 16 步，方便直接跳转。选择**跳过**或**关闭**会结束引导，并带你前往[玩法说明](https://rentparty.aoneahsan.com/how-to-play)。按 Esc 也一样。
+可以，随时都行。**下一步**和**返回**每次移动一步；**全部步骤**会列出所有 16 步，方便直接跳转。选择**跳过**或**关闭**会结束引导，并带你前往[玩法说明](https://playrentparty.com/how-to-play)。按 Esc 也一样。
 
 每一步都会圈出一个操作控件；棋桌仍可操作，你可以试着按下高亮的控件，看看会发生什么。
 
@@ -53,4 +53,4 @@ topics: [help]
 
 选择**玩一局练习赛**，就能设置一局对战电脑角色的游戏。这次掷骰就会算数了。
 
-准备好了吗？[学习玩法](https://rentparty.aoneahsan.com/learn)。
+准备好了吗？[学习玩法](https://playrentparty.com/learn)。

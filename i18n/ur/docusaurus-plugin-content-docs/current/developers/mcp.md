@@ -5,7 +5,7 @@ sidebar_position: 4
 description: "Claude، ChatGPT، Claude Code یا Cursor کو MCP سے اپنے Rent Party ریکارڈ سے جوڑیں: پتہ، اجازت کا صفحہ، ہٹانے کی تصدیق اور رابطہ منقطع کرنا۔"
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 Rent Party کا MCP سرور، آپ کے کہنے پر، AI معاون کو آپ کے ریکارڈ پڑھنے دیتا ہے۔ *”اپنے آخری دس کھیلوں میں کتنے جیتے؟“* *”کون سے محفوظ کھیل میں نے ایک ماہ سے نہیں کھولے؟“* معاون کو ایک پتہ دیں، Rent Party میں سائن اِن کریں، اور اجازت کے صفحے پر چنیں کہ وہ کیا دیکھ سکتا ہے۔ یہ Claude، ChatGPT، Claude Code، Cursor اور MCP سمجھنے والے دوسرے معاونین کے ساتھ چلتا ہے۔
@@ -60,7 +60,7 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 
 ## اجازت کا صفحہ کیا پوچھتا ہے؟ {#consent}
 
-کسی معاون کو کچھ بھی دکھانے سے پہلے Rent Party، `https://rentparty.aoneahsan.com/oauth/consent` پر، یہ دکھاتا ہے:
+کسی معاون کو کچھ بھی دکھانے سے پہلے Rent Party، `https://playrentparty.com/oauth/consent` پر، یہ دکھاتا ہے:
 
 - **درخواست کرنے والی ایپ کون سی ہے،** اور واپسی کا پتہ؛
 - **Rent Party کا کون سا اکاؤنٹ** کھلے گا، خاص طور پر اگر کئی Google اکاؤنٹس ہوں؛

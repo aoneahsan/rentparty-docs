@@ -5,14 +5,14 @@ description: ホワイトラベル版Rent Partyのライセンスとソース買
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-11-28
+  date: 2026-12-24
 ---
 
 ホスト型ライセンスとソース買収のどちらにするか迷っている場合は、[ホワイトラベルの概要](./index.md)からご覧ください。選んだ後のドメインとブランドファイルは[設定ガイド](./setup.md)で説明します。
 
 ## ライセンスでソースコードを受け取れますか？ {#source-code}
 
-いいえ。ライセンスでは私たちがRent Partyをあなたのブランドでホスト・運用します。ソースコードを引き渡すのは[買収](https://rentparty.aoneahsan.com/white-label/buyout)の場合だけです。
+いいえ。ライセンスでは私たちがRent Partyをあなたのブランドでホスト・運用します。ソースコードを引き渡すのは[買収](https://playrentparty.com/white-label/buyout)の場合だけです。
 
 ## ほかの人もRent Partyのライセンスを受けられますか？ {#others}
 
@@ -28,7 +28,7 @@ last_update:
 
 ## 複数のプラットフォームをまとめると安くなりますか？ {#bundle}
 
-はい。2つ以上にはセット割引があります。選んだ組み合わせの合計は[料金ページ](https://rentparty.aoneahsan.com/white-label/pricing)で確認できます。
+はい。2つ以上にはセット割引があります。選んだ組み合わせの合計は[料金ページ](https://playrentparty.com/white-label/pricing)で確認できます。
 
 ## ほかのゲームの名前を使えますか？ {#trademarks}
 
@@ -40,4 +40,4 @@ last_update:
 
 ## 支払い条件はどこにありますか？ {#payments}
 
-ライセンス、更新、買収はWise送金で支払います。入金を確認した後にライセンスを発行します。詳しい条件は[利用規約](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover)と[プライバシーポリシー](https://rentparty.aoneahsan.com/privacy#white-label-buyers)をご覧ください。
+ライセンス、更新、買収はWise送金で支払います。入金を確認した後にライセンスを発行します。詳しい条件は[利用規約](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover)と[プライバシーポリシー](https://playrentparty.com/privacy#white-label-buyers)をご覧ください。

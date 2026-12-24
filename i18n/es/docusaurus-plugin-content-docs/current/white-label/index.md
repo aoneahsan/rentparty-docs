@@ -5,12 +5,12 @@ description: Usa Rent Party bajo tu nombre, logotipo y dominio, alojado por noso
 slug: /white-label
 topics: [white-label]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 Una licencia de marca blanca pone tu nombre en Rent Party. Nosotros alojamos el juego, lo publicamos, conectamos tu dominio y aplicamos tu nombre, logotipo y colores; tú lo ofreces a tus jugadores. Ellos reciben el juego completo: mesas en vivo, partidas que duran días, turnos en un dispositivo y personajes CPU.
 
-Los precios actuales y el total de las plataformas que elijas están en la [página de precios de marca blanca](https://rentparty.aoneahsan.com/white-label/pricing). Esta guía explica qué recibes; esa página contiene los importes vigentes.
+Los precios actuales y el total de las plataformas que elijas están en la [página de precios de marca blanca](https://playrentparty.com/white-label/pricing). Esta guía explica qué recibes; esa página contiene los importes vigentes.
 
 Antes de comprar, lee las [preguntas sobre la licencia](./faq.md) y los [pasos de configuración](./setup.md). Así tendrás listos el dominio y los archivos de marca cuando se emita la licencia.
 
@@ -18,7 +18,7 @@ Antes de comprar, lee las [preguntas sobre la licencia](./faq.md) y los [pasos d
 
 Con una **licencia**, nosotros alojamos el juego. No se entrega el código fuente y otras personas también pueden obtener licencias hasta que alguien compre el juego completo.
 
-La **compra del código** te entrega el código fuente de todos los repositorios necesarios para crear las aplicaciones web y Android. Después dejamos de vender Rent Party a otras personas; las licencias anteriores conservan sus condiciones. También pagas una regalía del 7 % de los ingresos brutos que genere Rent Party, cada trimestre y mientras genere ingresos. La [página de compra del código](https://rentparty.aoneahsan.com/white-label/buyout) explica los detalles y el precio.
+La **compra del código** te entrega el código fuente de todos los repositorios necesarios para crear las aplicaciones web y Android. Después dejamos de vender Rent Party a otras personas; las licencias anteriores conservan sus condiciones. También pagas una regalía del 7 % de los ingresos brutos que genere Rent Party, cada trimestre y mientras genere ingresos. La [página de compra del código](https://playrentparty.com/white-label/buyout) explica los detalles y el precio.
 
 ## ¿Qué plataformas puedo licenciar? {#platforms}
 
@@ -30,10 +30,10 @@ Sí, siempre que tengas derecho a usarlos. La licencia no cubre nombres, marcas 
 
 ## ¿Pueden cambiar el juego para mis jugadores? {#custom-work}
 
-Sí. Una regla propia, un tablero de tu ciudad o una función exclusiva son trabajo a medida, con presupuesto y pago aparte. Solicítalo en la [página de trabajo a medida](https://rentparty.aoneahsan.com/white-label/custom-work).
+Sí. Una regla propia, un tablero de tu ciudad o una función exclusiva son trabajo a medida, con presupuesto y pago aparte. Solicítalo en la [página de trabajo a medida](https://playrentparty.com/white-label/custom-work).
 
 ## ¿Dónde están las condiciones completas? {#terms}
 
-La [licencia en palabras sencillas](https://rentparty.aoneahsan.com/white-label/license-terms) es la versión breve; los [Términos de servicio](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) son el acuerdo completo.
+La [licencia en palabras sencillas](https://playrentparty.com/white-label/license-terms) es la versión breve; los [Términos de servicio](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) son el acuerdo completo.
 
 [Actualizaciones y renovaciones](./updates-and-renewals.md) explica qué sucede al terminar el período de actualizaciones incluido.

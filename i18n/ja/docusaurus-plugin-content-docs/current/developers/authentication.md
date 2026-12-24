@@ -5,7 +5,7 @@ sidebar_position: 2
 description: 自分のコードがRent Partyの記録を読み取るための認証方法。アクセスキーと権限、再表示の10分間ルール、有効期限、アプリ向けのOAuth、回数制限、エラー形式。
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-24
 ---
 
 アクセスキーは、コードが各リクエストの`Authorization: Bearer <key>`に入れる長い秘密情報です。**設定 → 他のアプリ**で作成し、表示できるものと有効期限を選び、いつでも削除できます。接続済みアプリは代わりにOAuthを使うので、キーを渡す必要はありません。
@@ -57,7 +57,7 @@ Rent Partyアカウントを削除すると、すべてのキー、接続済み�
 
 ## キーなしでアプリを連携するには？ {#oauth}
 
-AIアシスタントと同じOAuth 2.1を使います。アプリは`https://rentparty.aoneahsan.com/oauth/consent`にあるRent Partyの同意画面へ送ります。画面には次が表示されます。
+AIアシスタントと同じOAuth 2.1を使います。アプリは`https://playrentparty.com/oauth/consent`にあるRent Partyの同意画面へ送ります。画面には次が表示されます。
 
 - アプリ名と戻り先アドレス
 - アクセス対象のRent Partyアカウント

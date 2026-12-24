@@ -9,7 +9,7 @@ topics: [rules]
 
 :::note[このページの数値]
 
-現在のゲーム設定に合わせています。最新の設定はゲーム内の[遊び方](https://rentparty.aoneahsan.com/how-to-play)で確認できます。
+現在のゲーム設定に合わせています。最新の設定はゲーム内の[遊び方](https://playrentparty.com/how-to-play)で確認できます。
 
 :::
 
@@ -146,4 +146,4 @@ Mayaがあなたの駅に止まり、あなたが4駅すべて持っているな
 
 ほかのゲームとのルールの違いが気になる場合は、[ゲームごとの比較ガイド](../compare/index.mdx)でRent Partyとほかの11のテーブルを見比べられます。
 
-遊びながら覚えるなら、[CPU キャラクターと練習する](https://rentparty.aoneahsan.com/play)へ。
+遊びながら覚えるなら、[CPU キャラクターと練習する](https://playrentparty.com/play)へ。

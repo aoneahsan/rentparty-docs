@@ -6,7 +6,7 @@ sidebar_position: 3.7
 topics: [basics, online]
 ---
 
-Tu partida acaba de terminar y la repetición ya está disponible: **Ver repetición** en la página de resultados o en **Historial** dentro de [Partidas](https://rentparty.aoneahsan.com/games). Ábrela para volver a ver la partida desde el inicio hasta el último movimiento. Funciona en línea, en pasar y jugar y contra personajes CPU.
+Tu partida acaba de terminar y la repetición ya está disponible: **Ver repetición** en la página de resultados o en **Historial** dentro de [Partidas](https://playrentparty.com/games). Ábrela para volver a ver la partida desde el inicio hasta el último movimiento. Funciona en línea, en pasar y jugar y contra personajes CPU.
 
 ## ¿Cómo abro una repetición? {#open}
 
@@ -36,7 +36,7 @@ Si participaste, aparece bajo **Así terminó** en los resultados y en la repeti
 
 Una repetición en línea sin guardar se conserva durante cierto número de días después de terminar la partida, igual en todos los planes. Después se muestra *Esta repetición ha caducado. Los resultados siguen en Partidas.*
 
-Para conservarla más tiempo, selecciona **Guardar repetición**. Permanecerá disponible durante el período que permita tu plan; consulta la fila **Tiempo que se conservan las repeticiones** en [Planes y precios](./plans-and-pricing.md#limits). Verás *Guardada. Se conservará hasta* y la fecha. La fila **Repeticiones guardadas** indica cuántas puedes guardar a la vez; la [página de precios](https://rentparty.aoneahsan.com/pricing) muestra las cifras vigentes. Si no queda espacio, borra una antes de guardar otra.
+Para conservarla más tiempo, selecciona **Guardar repetición**. Permanecerá disponible durante el período que permita tu plan; consulta la fila **Tiempo que se conservan las repeticiones** en [Planes y precios](./plans-and-pricing.md#limits). Verás *Guardada. Se conservará hasta* y la fecha. La fila **Repeticiones guardadas** indica cuántas puedes guardar a la vez; la [página de precios](https://playrentparty.com/pricing) muestra las cifras vigentes. Si no queda espacio, borra una antes de guardar otra.
 
 Al eliminar tu cuenta, tus repeticiones guardadas se borran inmediatamente. [Tu cuenta](./account.md#delete-account) enumera los demás datos afectados.
 
@@ -46,4 +46,4 @@ Sí. Una partida jugada en un dispositivo se reconstruye allí a partir de su pr
 
 Estas repeticiones no tienen **Guardar repetición** ni la línea de dados justos. Proceden de la copia del dispositivo y los dados se tiraron allí.
 
-¿Quieres otra partida para volver a verla? [Practicar contra un personaje CPU](https://rentparty.aoneahsan.com/play).
+¿Quieres otra partida para volver a verla? [Practicar contra un personaje CPU](https://playrentparty.com/play).

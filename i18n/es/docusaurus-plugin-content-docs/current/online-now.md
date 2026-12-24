@@ -5,7 +5,7 @@ sidebar_position: 3.2
 topics: [online]
 ---
 
-[En línea ahora](https://rentparty.aoneahsan.com/online-now) muestra quién está por aquí ahora mismo. Reta a un amigo, invita a alguien a tu sala o deja que Rent Party busque una partida para ti.
+[En línea ahora](https://playrentparty.com/online-now) muestra quién está por aquí ahora mismo. Reta a un amigo, invita a alguien a tu sala o deja que Rent Party busque una partida para ti.
 
 Necesitas iniciar sesión para usar En línea ahora.
 
@@ -17,7 +17,7 @@ Cada tarjeta muestra el avatar de la persona, su [nivel de reputación](./reputa
 
 ## ¿Cómo te ocultas? {#hide}
 
-En [Ajustes](https://rentparty.aoneahsan.com/settings), dentro de **En línea y monedas**, desactiva **Mostrarme en la lista En línea ahora**.
+En [Ajustes](https://playrentparty.com/settings), dentro de **En línea y monedas**, desactiva **Mostrarme en la lista En línea ahora**.
 
 Así nadie te verá en la lista, aunque tú seguirás viendo a los demás. Si buscas partida, el emparejamiento aún puede encontrarte un rival.
 

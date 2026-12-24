@@ -5,14 +5,14 @@ description: The four presets and every house rule you can switch on before a Re
 sidebar_position: 2
 topics: [rules]
 last_update:
-  date: 2026-11-27
+  date: 2026-12-24
 ---
 
 Before a game starts, pick a preset or switch house rules on one at a time. They’re set at the House rules step when you [start a game](../intro.md#start-a-game).
 
 :::note[Numbers on this page]
 
-They match the game’s current settings. The game’s own [How to play](https://rentparty.aoneahsan.com/how-to-play) page always shows the latest.
+They match the game’s current settings. The game’s own [How to play](https://playrentparty.com/how-to-play) page always shows the latest.
 
 :::
 

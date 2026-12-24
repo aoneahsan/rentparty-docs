@@ -22,7 +22,7 @@ topics: [basics, online]
 
 ## 怎样停止分享？ {#turn-off}
 
-在任意结果页面上，或在[设置](https://rentparty.aoneahsan.com/settings?tab=play)的**线上游戏与游戏币**下，关闭**分享我的游戏**。如果还有其他参加过的人在分享，页面会继续开放，并把你显示为棋子；如果没人分享，页面就会关闭，并显示*这局游戏已不再分享*。重新打开后，原来的链接照样能用。
+在任意结果页面上，或在[设置](https://playrentparty.com/settings?tab=play)的**线上游戏与游戏币**下，关闭**分享我的游戏**。如果还有其他参加过的人在分享，页面会继续开放，并把你显示为棋子；如果没人分享，页面就会关闭，并显示*这局游戏已不再分享*。重新打开后，原来的链接照样能用。
 
 ## 图表和回放能保留多久？ {#how-long}
 
@@ -36,4 +36,4 @@ topics: [basics, online]
 
 能，只要它的链接被公开发布。游戏页面从不列入我们的站点地图。
 
-刚打完一局？[打开你的结果](https://rentparty.aoneahsan.com/games)，然后点**分享**。
+刚打完一局？[打开你的结果](https://playrentparty.com/games)，然后点**分享**。

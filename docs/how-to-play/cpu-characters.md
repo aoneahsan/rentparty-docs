@@ -25,7 +25,7 @@ Every rival talks back, and one of them holds grudges. You can hear them out lou
 | Pip | Never forgets an auction. | Expert | “You outbid me. I’ll remember that.” |
 | Professor Hoot | Knows every rule, and quotes most of them. | Expert | “Patience. The rules reward it, eventually.” |
 
-Ten of them will sit at any table. Auntie Fern takes her time. She joins once whoever sets up the game has earned The long game, the badge for finishing a game that took a week or more. Your badges are on [Achievements](https://rentparty.aoneahsan.com/achievements).
+Ten of them will sit at any table. Auntie Fern takes her time. She joins once whoever sets up the game has earned The long game, the badge for finishing a game that took a week or more. Your badges are on [Achievements](https://playrentparty.com/achievements).
 
 ## How do you play against them? {#playing}
 
@@ -46,4 +46,4 @@ Two more picks sit at the end of the character list, after the rivals you alread
 
 The seat tells you who’s playing right now, such as “Mystery neighbor, as Pip this turn,” so you know whose habits you’re up against. It never wears a face that’s already on the board, so no two tokens look alike. It keeps the level you picked. In an online room, the host fills the CPU seats in the lobby, where a Random seat reads Random until the game starts.
 
-Get a round in before game night. [Practice against a CPU character](https://rentparty.aoneahsan.com/play).
+Get a round in before game night. [Practice against a CPU character](https://playrentparty.com/play).

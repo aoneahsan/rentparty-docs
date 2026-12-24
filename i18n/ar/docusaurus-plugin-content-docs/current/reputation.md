@@ -18,7 +18,7 @@ topics: [online, account]
 | العودة كل يوم | سلسلة حضورك اليومي. |
 | الوقت في Rent Party | المدة منذ إنشاء حسابك. |
 
-لكل جزء حصة من المئة نقطة. يعرض [ملفك الشخصي](https://rentparty.aoneahsan.com/profile) التفصيل تحت **كيف تُحسب نتيجتك**، ولا يراه غيرك.
+لكل جزء حصة من المئة نقطة. يعرض [ملفك الشخصي](https://playrentparty.com/profile) التفصيل تحت **كيف تُحسب نتيجتك**، ولا يراه غيرك.
 
 ## ماذا تعني المستويات؟ {#levels}
 
@@ -46,7 +46,7 @@ topics: [online, account]
 | أسبوع من ليالي اللعب | افتح Rent Party سبعة أيام متتالية. |
 | شهر من ليالي اللعب | افتح Rent Party ثلاثين يومًا متتاليًا. |
 
-تجد شاراتك في [الإنجازات](https://rentparty.aoneahsan.com/achievements).
+تجد شاراتك في [الإنجازات](https://playrentparty.com/achievements).
 
 ## ما الذي يخفض السمعة؟ {#left-early}
 

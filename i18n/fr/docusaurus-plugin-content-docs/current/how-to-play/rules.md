@@ -9,7 +9,7 @@ Lancez deux dés, achetez les rues libres où vous arrivez, échangez pour réun
 
 :::note[Les nombres sur cette page]
 
-Ils correspondent aux réglages actuels du jeu. La [page Comment jouer](https://rentparty.aoneahsan.com/how-to-play) intégrée au jeu affiche toujours les données les plus récentes.
+Ils correspondent aux réglages actuels du jeu. La [page Comment jouer](https://playrentparty.com/how-to-play) intégrée au jeu affiche toujours les données les plus récentes.
 
 :::
 
@@ -134,4 +134,4 @@ Plus personne n’a besoin de veiller jusqu’à une heure du matin pour savoir 
 
 Vous vous demandez quelles règles un autre jeu gère à votre place ? Les [guides jeu par jeu](../compare/index.mdx) placent Rent Party à côté de onze autres tables.
 
-Vous préférez apprendre en jouant ? [S’entraîner contre un personnage CPU](https://rentparty.aoneahsan.com/play).
+Vous préférez apprendre en jouant ? [S’entraîner contre un personnage CPU](https://playrentparty.com/play).

@@ -5,7 +5,7 @@ sidebar_position: 3.2
 topics: [online]
 ---
 
-[Online now](https://rentparty.aoneahsan.com/online-now) shows who’s around right now. Challenge a friend, invite someone to your room, or let Rent Party find you a match.
+[Online now](https://playrentparty.com/online-now) shows who’s around right now. Challenge a friend, invite someone to your room, or let Rent Party find you a match.
 
 Online now needs you to be signed in.
 
@@ -17,7 +17,7 @@ Each card shows the person’s avatar, their name, which opens their profile, an
 
 ## How do you hide yourself? {#hide}
 
-In [Settings](https://rentparty.aoneahsan.com/settings), under **Online and coins**, switch off **Show me on Online now**.
+In [Settings](https://playrentparty.com/settings), under **Online and coins**, switch off **Show me on Online now**.
 
 When it’s off, nobody sees you on the Online now list, and you can still see them. Matches still find you when you look for one.
 

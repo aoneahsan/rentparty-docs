@@ -182,12 +182,12 @@
   "socials": [],
   "sites": {
     "product": {
-      "origin": "https://rentparty.aoneahsan.com",
+      "origin": "https://playrentparty.com",
       "indexNowKey": "b6af1c091943097a6e4804b026067b9e",
       "touchIcon": "/icons/apple-touch-icon.png"
     },
     "docs": {
-      "origin": "https://rentparty-docs.aoneahsan.com",
+      "origin": "https://docs.playrentparty.com",
       "indexNowKey": "b6af1c091943097a6e4804b026067b9e",
       "touchIcon": "/img/apple-touch-icon.png",
       "ecosystem": "/ecosystem/"

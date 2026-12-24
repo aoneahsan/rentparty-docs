@@ -5,7 +5,7 @@ sidebar_position: 4
 description: "Conecta Claude, ChatGPT, Claude Code o Cursor a tus datos de Rent Party por MCP: la dirección, el consentimiento, confirmar un borrado y desconectar."
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 El servidor MCP de Rent Party permite que un asistente de IA consulte tus datos cuando se lo pides. *«¿Cuántas de mis últimas diez partidas gané?»* *«¿Qué partidas guardadas no he tocado en un mes?»* Dale al asistente una dirección, inicia sesión en Rent Party y elige en la página de consentimiento lo que podrá ver. Funciona con Claude, ChatGPT, Claude Code, Cursor y otros asistentes compatibles con MCP.
@@ -60,7 +60,7 @@ Cursor te pedirá iniciar sesión la primera vez que lo use.
 
 ## ¿Qué pregunta la página de consentimiento? {#consent}
 
-Antes de que el asistente vea nada, Rent Party muestra en `https://rentparty.aoneahsan.com/oauth/consent`:
+Antes de que el asistente vea nada, Rent Party muestra en `https://playrentparty.com/oauth/consent`:
 
 - **qué app solicita acceso** y la dirección a la que volverás;
 - **a qué cuenta de Rent Party** accederá, algo que conviene comprobar si tienes varias cuentas de Google;

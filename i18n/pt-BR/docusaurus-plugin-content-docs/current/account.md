@@ -32,7 +32,7 @@ Seu nome exibido, avatar, estatísticas, medalhas, o tabuleiro, os dados e a mol
 
 ## Como mudar meu avatar? {#avatar}
 
-Abra seu [perfil](https://rentparty.aoneahsan.com/profile), escolha **Mudar avatar** e pegue uma peça. Pinte do seu jeito e dê a ela um fundo com uma estampa tirada das ruas do tabuleiro. Cada conta vem com 80 peças, e outras esperam na loja.
+Abra seu [perfil](https://playrentparty.com/profile), escolha **Mudar avatar** e pegue uma peça. Pinte do seu jeito e dê a ela um fundo com uma estampa tirada das ruas do tabuleiro. Cada conta vem com 80 peças, e outras esperam na loja.
 
 Duas pessoas nunca usam o mesmo. Se alguém já está com o seu, a página avisa. Mude qualquer parte e ele é seu. Prefere deixar na sorte? **Lançar o dado** entrega outro.
 
@@ -48,7 +48,7 @@ Quando [a IA está em pausa](./ai-features.md#resting), sua imagem espera e todo
 
 ## Quem pode ver minha imagem? {#who-sees-your-picture}
 
-Todas as pessoas com a conta conectada, depois que ela passa na verificação. As outras veem sua peça, assim como todos na [página de uma partida compartilhada](./sharing-a-game.md). Para tirá-la, abra **Imagem** de novo, escolha **Retirar** e salve. A página de privacidade explica [o que acontece com uma imagem que você adiciona](https://rentparty.aoneahsan.com/privacy#pictures).
+Todas as pessoas com a conta conectada, depois que ela passa na verificação. As outras veem sua peça, assim como todos na [página de uma partida compartilhada](./sharing-a-game.md). Para tirá-la, abra **Imagem** de novo, escolha **Retirar** e salve. A página de privacidade explica [o que acontece com uma imagem que você adiciona](https://playrentparty.com/privacy#pictures).
 
 ## Para onde vão os alertas? {#inbox-and-notifications}
 
@@ -80,13 +80,13 @@ Abra Amigos, escolha Mensagem na linha do seu amigo e diga oi. Só amigos podem 
 
 Sim. Em Configurações, na seção Seus dados, **Baixar meus dados** fornece um arquivo com tudo o que está vinculado à sua conta: perfil, configurações, estatísticas, moedas, coleção, medalhas, histórico de planos, pagamentos, amigos, bloqueios, histórico de partidas e mensagens enviadas à equipe. Se seu avatar for uma imagem, o arquivo traz o endereço dela na web.
 
-O Rent Party contabiliza o uso anônimo do jogo para melhorá-lo. Os detalhes estão na [Política de Privacidade](https://rentparty.aoneahsan.com/privacy).
+O Rent Party contabiliza o uso anônimo do jogo para melhorá-lo. Os detalhes estão na [Política de Privacidade](https://playrentparty.com/privacy).
 
 [Privacidade e termos nesta documentação](./privacy-and-terms.md) reúne num só lugar as respostas sobre a conta e os dados do jogo.
 
 ## Como apagar minha conta? {#delete-account}
 
-Acesse Configurações ou a [página Apagar conta](https://rentparty.aoneahsan.com/delete-account). Você confirma a ação com Google; a conta é excluída imediatamente e não pode ser restaurada. Enviamos um e-mail quando a exclusão termina. Se quiser guardar seus dados, baixe-os antes.
+Acesse Configurações ou a [página Apagar conta](https://playrentparty.com/delete-account). Você confirma a ação com Google; a conta é excluída imediatamente e não pode ser restaurada. Enviamos um e-mail quando a exclusão termina. Se quiser guardar seus dados, baixe-os antes.
 
 - **Excluídos imediatamente:** perfil e a imagem do seu avatar, partidas salvas na nuvem, gravações de partidas que você salvou, amigos, bloqueios, moedas, coleção, progresso dos desafios diários, inscrições em notificações push, gravações de voz, contagens da sua cota de IA e também suas chaves de acesso, aplicativos conectados, endereços de webhook, códigos de recuperação e navegadores confiáveis. Um plano pago termina com a conta.
 - **O que permanece:** partidas online concluídas mantêm seu lugar com a identificação “Ex-jogador”. Registros de pagamento ficam apenas pelo tempo exigido pela legislação tributária, sem dados das partidas. Denúncias feitas por você ou contra você mantêm um identificador anônimo. Um resumo solicitado por você permanece com a partida para os demais jogadores, sem vínculo com sua conta. A página compartilhada de uma partida online concluída continua aberta enquanto outra pessoa que jogou a compartilhar, e mostra seu lugar apenas como uma peça.

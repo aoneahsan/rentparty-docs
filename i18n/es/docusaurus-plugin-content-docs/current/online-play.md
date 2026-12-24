@@ -13,7 +13,7 @@ Después del último turno, las [repeticiones](./replays.md) permiten a quienes 
 
 :::note[Las cifras de esta página]
 
-Corresponden a la configuración actual. La página [Cómo jugar](https://rentparty.aoneahsan.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
+Corresponden a la configuración actual. La página [Cómo jugar](https://playrentparty.com/how-to-play) dentro del juego siempre muestra la versión más reciente.
 
 :::
 
@@ -28,7 +28,7 @@ En una sala en vivo, todos están conectados a la vez, como los viernes de antes
 
 ## ¿Cómo abres una sala? {#start-a-room}
 
-En [Jugar en línea](https://rentparty.aoneahsan.com/online), en **Abre una sala**, elige En vivo o Durante días y quién puede encontrarla, y después **Sala nueva**. Configura los jugadores, el tablero y las reglas de la casa como en cualquier partida. El último paso es **Crear sala**.
+En [Jugar en línea](https://playrentparty.com/online), en **Abre una sala**, elige En vivo o Durante días y quién puede encontrarla, y después **Sala nueva**. Configura los jugadores, el tablero y las reglas de la casa como en cualquier partida. El último paso es **Crear sala**.
 
 | Quién puede encontrarla | Significado |
 |---|---|
@@ -36,7 +36,7 @@ En [Jugar en línea](https://rentparty.aoneahsan.com/online), en **Abre una sala
 | Amigos | Aparece para tus amigos. Los demás necesitan tu enlace o código. |
 | Cualquiera | Aparece entre las salas públicas para que cualquiera pueda entrar. |
 
-Una Mesa clasificatoria en [Empezar una partida](https://rentparty.aoneahsan.com/play) tiene las mismas tres opciones. Aunque aparezca para tus amigos o para cualquiera, cada persona paga la cuota de mesa antes de ocupar su asiento.
+Una Mesa clasificatoria en [Empezar una partida](https://playrentparty.com/play) tiene las mismas tres opciones. Aunque aparezca para tus amigos o para cualquiera, cada persona paga la cuota de mesa antes de ocupar su asiento.
 
 El anfitrión también configura los asientos, el plazo de cada turno en una partida durante días, si se admiten espectadores y si la partida es [clasificatoria](#rated-games). Solo el anfitrión puede cambiarlos.
 
@@ -46,7 +46,7 @@ Tu plan limita cuántas partidas en vivo y durante días puedes tener a la vez. 
 
 Envía a cada amigo una invitación a la partida: un enlace, un código QR o el código de sala de 6 caracteres. La invitación funciona mientras la sala está en espera, 24 horas por defecto.
 
-Quien tenga un código entra desde [Empezar una partida](https://rentparty.aoneahsan.com/play), en **Unirse a una sala**, que acepta el código de 6 caracteres o el enlace completo de invitación o para ver la partida. Jugar en línea también tiene **Entrar con un código**.
+Quien tenga un código entra desde [Empezar una partida](https://playrentparty.com/play), en **Unirse a una sala**, que acepta el código de 6 caracteres o el enlace completo de invitación o para ver la partida. Jugar en línea también tiene **Entrar con un código**.
 
 Junto a Entrar, **Escanear código** abre la cámara: apúntala al código QR de la página de sala del anfitrión y la sala se abre. La imagen se queda en tu teléfono. En la aplicación Android, Escanear código necesita la actualización que incorpora la cámara; mientras tanto, escribe el código.
 
@@ -124,7 +124,7 @@ Sí, cuando el anfitrión lo permite. Los espectadores entran con el enlace para
 
 ## ¿Cómo funciona el chat? {#chat}
 
-Habla con la mesa con mensajes escritos, chat rápido y reacciones. Si el chat escrito está desactivado, el chat rápido y las reacciones siguen funcionando. Elige **Denunciar mensaje** en cualquier mensaje que incumpla las reglas de chat de los [Términos](https://rentparty.aoneahsan.com/terms).
+Habla con la mesa con mensajes escritos, chat rápido y reacciones. Si el chat escrito está desactivado, el chat rápido y las reacciones siguen funcionando. Elige **Denunciar mensaje** en cualquier mensaje que incumpla las reglas de chat de los [Términos](https://playrentparty.com/terms).
 
 Los mensajes escritos se conservan con la partida hasta que se elimine. Mientras el chat está cerrado, un contador en el botón **Chat de la partida** muestra cuántos mensajes nuevos te esperan, y el más reciente aparece con **Leer**. Quien está sentado a la mesa pero no tiene la partida abierta recibe una alerta, y una notificación push donde las alertas están activadas, para que nadie se pierda lo que se dice en la mesa.
 
@@ -137,7 +137,7 @@ Sí. Quienes juegan tienen dos botones junto al chat:
 | **Micrófono** | Empieza apagado. Tócalo para hablarle a la mesa; tócalo otra vez para callarte. |
 | **Altavoz** | Empieza encendido. Tócalo para dejar de escuchar; tócalo otra vez para oír a la mesa. |
 
-El primer toque en Micrófono es cuando tu navegador, o Android, pide permiso para usar el micrófono. Si la voz no está disponible en ese momento, cualquiera de los dos botones vuelve a intentarlo. El sonido que un navegador retiene empieza con tu siguiente toque en cualquier parte del juego. Los espectadores no entran en la voz, y nunca oyes a alguien que bloqueaste o que te bloqueó. Nada de lo que dices se graba; [Privacidad](https://rentparty.aoneahsan.com/privacy) explica qué pasa cuando hablas en la mesa.
+El primer toque en Micrófono es cuando tu navegador, o Android, pide permiso para usar el micrófono. Si la voz no está disponible en ese momento, cualquiera de los dos botones vuelve a intentarlo. El sonido que un navegador retiene empieza con tu siguiente toque en cualquier parte del juego. Los espectadores no entran en la voz, y nunca oyes a alguien que bloqueaste o que te bloqueó. Nada de lo que dices se graba; [Privacidad](https://playrentparty.com/privacy) explica qué pasa cuando hablas en la mesa.
 
 ¿Alguien habla demasiado alto? Toca su asiento y elige **Silenciar para mí**: no oirás a esa persona en esta partida, y nadie más se entera. El anfitrión también tiene **Silenciar para la mesa**, que vale para todos hasta que quite el silencio, haga lo que haga esa persona con su propio Micrófono. La persona silenciada ve que la silenció el anfitrión. Los mismos dos controles sirven para las voces de los personajes CPU, y el menú **Más** del anfitrión incluye **Silenciar a todos los personajes CPU para toda la mesa**.
 
@@ -153,7 +153,7 @@ Sí. **Intercambiar** funciona en el turno de cualquiera, salvo que la mesa haya
 
 Una partida puede ser clasificatoria cuando todos los asientos los ocupan personas y usa las reglas Oficial o Torneo. En una partida clasificatoria, renunciar o quedar fuera cuenta como una derrota que afecta tu puntuación.
 
-Cada partida clasificatoria que termines da puntos en la tabla de posiciones: 10 por ganar, 4 por el segundo lugar, 2 por el tercero y 1 por cualquier otro lugar. La [tabla de posiciones](https://rentparty.aoneahsan.com/leaderboard) ordena por puntos, luego por victorias y después por puntuación. Apareces en ella desde tu primera partida clasificatoria, salvo que la desactives en [tu perfil](./account.md#profile); tus partidas clasificatorias suman puntos y cambian tu puntuación en ambos casos.
+Cada partida clasificatoria que termines da puntos en la tabla de posiciones: 10 por ganar, 4 por el segundo lugar, 2 por el tercero y 1 por cualquier otro lugar. La [tabla de posiciones](https://playrentparty.com/leaderboard) ordena por puntos, luego por victorias y después por puntuación. Apareces en ella desde tu primera partida clasificatoria, salvo que la desactives en [tu perfil](./account.md#profile); tus partidas clasificatorias suman puntos y cambian tu puntuación en ambos casos.
 
 ## ¿Cómo termina una partida? {#results}
 

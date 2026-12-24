@@ -5,7 +5,7 @@ description: ホワイトラベルライセンスの支払いから、あなた�
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-12-06
+  date: 2026-12-24
 ---
 
 設定は以下の順に進みます。各段階で次に必要なものをお知らせします。
@@ -30,4 +30,4 @@ last_update:
 
 ## 設定中に変更したい場合は？ {#changes}
 
-あなただけの変更は個別制作として別途見積もります。[個別制作ページ](https://rentparty.aoneahsan.com/white-label/custom-work)から送っていただくと、メールで返事をします。
+あなただけの変更は個別制作として別途見積もります。[個別制作ページ](https://playrentparty.com/white-label/custom-work)から送っていただくと、メールで返事をします。

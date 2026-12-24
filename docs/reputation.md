@@ -18,7 +18,7 @@ Your score is out of 100, and it’s made of four parts:
 | Coming back each day | Your daily streak. |
 | Time on Rent Party | How long you’ve had your account. |
 
-Each part counts for a share of every 100 points. Your [profile](https://rentparty.aoneahsan.com/profile) shows the breakdown under **How your score is made**, and only you see that part.
+Each part counts for a share of every 100 points. Your [profile](https://playrentparty.com/profile) shows the breakdown under **How your score is made**, and only you see that part.
 
 ## What do the levels mean? {#levels}
 
@@ -46,7 +46,7 @@ Two badges come from it:
 | A week of game nights | Open Rent Party 7 days in a row. |
 | A month of game nights | Open Rent Party 30 days in a row. |
 
-Your badges are on [Achievements](https://rentparty.aoneahsan.com/achievements).
+Your badges are on [Achievements](https://playrentparty.com/achievements).
 
 ## What counts against it? {#left-early}
 

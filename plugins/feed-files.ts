@@ -15,6 +15,18 @@ import { postTopics, topicWords } from './topics';
 
 const ATOM_NAMESPACE = 'http://www.w3.org/2005/Atom';
 
+/** The docs' address until 2026-12-24, and the posts published there. Feed readers know each one by the id it had. */
+const FIRST_ORIGIN = 'https://rentparty-docs.aoneahsan.com';
+const POSTS_FROM_FIRST_ORIGIN = ['rent-party-docs-are-here', 'table-records-coins-and-community', 'table-life-and-ten-languages'];
+
+/** Gives those posts their published id back, or every reader shows them as new. Their links keep the current address. */
+export function keepFirstPostIds(xml: string): string {
+  return xml.replace(/<(guid|id)\b[^>]*>https:\/\/[^/<]+(\/[^<]*)<\/\1>/g, (whole: string, tag: string, route: string) => {
+    if (!POSTS_FROM_FIRST_ORIGIN.some((slug) => route.replace(/\/$/, '').endsWith(`/${slug}`))) return whole;
+    return `<${tag}${tag === 'guid' ? ' isPermaLink="false"' : ''}>${FIRST_ORIGIN}${route}</${tag}>`;
+  });
+}
+
 /** What each post is about: its topics' words by its route, slashless. */
 export type FeedTopics = ReadonlyMap<string, readonly string[]>;
 
@@ -134,7 +146,7 @@ export async function finishFeeds({
   const blogDir = path.join(outDir, blogPath);
   const atomPath = path.join(blogDir, 'atom.xml');
   const atom = await readWritten(atomPath, '</feed>', "The blog's Atom feed (feedOptions.type)");
-  await writeFile(atomPath, withCategories(atom, topics), 'utf8');
+  await writeFile(atomPath, keepFirstPostIds(withCategories(atom, topics)), 'utf8');
 
   const rssPath = path.join(blogDir, 'rss.xml');
   const written = await readWritten(rssPath, '</rss>', "The blog's RSS feed (feedOptions.type)");
@@ -143,7 +155,7 @@ export async function finishFeeds({
   if (!inLanguage.includes(`<language>${language}</language>`)) {
     throw new Error('feed-files: RSS channel has no language field.');
   }
-  const rss = withCategories(inLanguage, topics);
+  const rss = keepFirstPostIds(withCategories(inLanguage, topics));
   await writeFile(rssPath, rss, 'utf8');
   const feed = rootFeed({ rss, selfUrl: new URL(`${base}/feed.xml`, siteUrl).href, stylesheetDir: `${base}${blogPath}/` });
   await writeFile(path.join(outDir, 'feed.xml'), feed, 'utf8');

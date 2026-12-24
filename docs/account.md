@@ -32,7 +32,7 @@ Your display name, avatar, stats and badges, the board, dice and frame you have 
 
 ## How do you change your avatar? {#avatar}
 
-Open your [profile](https://rentparty.aoneahsan.com/profile), choose **Change avatar**, then pick a token, color it in and give it a background with a pattern from the board’s own streets. Every account comes with 80 tokens, and more wait in the shop.
+Open your [profile](https://playrentparty.com/profile), choose **Change avatar**, then pick a token, color it in and give it a background with a pattern from the board’s own streets. Every account comes with 80 tokens, and more wait in the shop.
 
 No two people wear the same one. If somebody already has yours, the page says so. Change any part to make it your own. Rather leave it to luck? **Roll a look** deals you another.
 
@@ -48,7 +48,7 @@ When [AI is resting](./ai-features.md#resting), your picture waits and everyone 
 
 ## Who can see your picture? {#who-sees-your-picture}
 
-Everyone who’s signed in, once it’s through its check. Anyone else sees your token, and so does everyone on a [shared game’s page](./sharing-a-game.md). To take it down, open **Picture** again, choose **Take it down** and save. The privacy page says [what happens to a picture you add](https://rentparty.aoneahsan.com/privacy#pictures).
+Everyone who’s signed in, once it’s through its check. Anyone else sees your token, and so does everyone on a [shared game’s page](./sharing-a-game.md). To take it down, open **Picture** again, choose **Take it down** and save. The privacy page says [what happens to a picture you add](https://playrentparty.com/privacy#pictures).
 
 ## Where do alerts go? {#inbox-and-notifications}
 
@@ -80,13 +80,13 @@ Open Friends, press Message on a friend’s row and say hi. Only friends can mes
 
 Yes. In Settings, under Your data, **Download my data** gives you one file with everything tied to your account: profile, settings, stats, coins, collection, badges, plan history, payments, friends, blocks, game history and messages to the team. If your avatar is a picture, the file gives its web address.
 
-Rent Party counts anonymous use of the game to make it better. The details are in the [Privacy Policy](https://rentparty.aoneahsan.com/privacy).
+Rent Party counts anonymous use of the game to make it better. The details are in the [Privacy Policy](https://playrentparty.com/privacy).
 
 [Privacy and terms in these docs](./privacy-and-terms.md) collects the account and game-data answers in one place.
 
 ## How do you delete your account? {#delete-account}
 
-From Settings, or on the [Delete account page](https://rentparty.aoneahsan.com/delete-account). You confirm with Google, and the account is deleted at once and can’t be undone. We email you when it’s done. To keep a copy of your data, download it first.
+From Settings, or on the [Delete account page](https://playrentparty.com/delete-account). You confirm with Google, and the account is deleted at once and can’t be undone. We email you when it’s done. To keep a copy of your data, download it first.
 
 - **Deleted at once:** your profile and the picture in your avatar, cloud saves, saved replays, friends, blocks, coins, collection, daily-challenge progress and push subscriptions, voice recordings, AI allowance counts, and your access keys, connected apps, webhook addresses, recovery codes and trusted browsers. A paid plan ends with the account.
 - **What stays:** finished online games keep your seat as “Former player”. Payment records stay only as long as tax law requires, with no game data. Reports you made or received keep an anonymous id. A recap you asked for stays with its game for the rest of the table, with no link to you. A shared page of a finished online game stays open while someone else who played shares it, and shows your seat only as a token.

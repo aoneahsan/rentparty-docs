@@ -5,10 +5,10 @@ description: Как проверить лицензию версии Rent Party 
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-Любой желающий может проверить версию Rent Party под другим брендом на [странице проверки лицензии](https://rentparty.aoneahsan.com/verify-license). Проверку проводит наш сервис лицензирования.
+Любой желающий может проверить версию Rent Party под другим брендом на [странице проверки лицензии](https://playrentparty.com/verify-license). Проверку проводит наш сервис лицензирования.
 
 ## Как проверить по ключу? {#by-key}
 

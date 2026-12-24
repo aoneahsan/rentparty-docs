@@ -8,7 +8,7 @@ topics: [coins, online]
 
 Las monedas solo se usan dentro de Rent Party. No tienen valor en efectivo ni se pueden cambiar por dinero.
 
-Las consigues jugando, y en el sitio web también puedes comprar un paquete de monedas. Gástalas en estilos de la [tienda](https://rentparty.aoneahsan.com/shop), paga con ellas la cuota de una mesa con monedas o envía algunas a otra persona.
+Las consigues jugando, y en el sitio web también puedes comprar un paquete de monedas. Gástalas en estilos de la [tienda](https://playrentparty.com/shop), paga con ellas la cuota de una mesa con monedas o envía algunas a otra persona.
 
 :::note[Las cifras de esta página]
 
@@ -24,7 +24,7 @@ En el sitio web también puedes comprar un [paquete de monedas](#coin-packs). To
 
 ## ¿Cómo funcionan los paquetes de monedas? {#coin-packs}
 
-Solo se venden en el sitio web. Inicia sesión con Google, abre la [tienda](https://rentparty.aoneahsan.com/shop) y selecciona **Paquetes de monedas**. La aplicación de Android no los ofrece.
+Solo se venden en el sitio web. Inicia sesión con Google, abre la [tienda](https://playrentparty.com/shop) y selecciona **Paquetes de monedas**. La aplicación de Android no los ofrece.
 
 | Paquete | Monedas |
 |---|---|
@@ -39,13 +39,13 @@ O usa **Elige tu cantidad**: cualquier cantidad entera de dólares a partir de U
 
 El pago se hace en la página de nuestro socio de pagos. Cuando se procesa, las monedas aparecen poco después en tu historial.
 
-Los [Términos](https://rentparty.aoneahsan.com/terms) explican las condiciones de los paquetes.
+Los [Términos](https://playrentparty.com/terms) explican las condiciones de los paquetes.
 
 ## ¿Cómo funcionan las mesas con monedas? {#coin-tables}
 
 En una mesa con monedas, todos pagan la misma cuota de mesa. La última persona que siga jugando recibe todas las cuotas.
 
-Abre [Mesas con monedas](https://rentparty.aoneahsan.com/coin-tables) y elige una mesa. Las cuotas van de 50 a 1,000 monedas, y cada tarjeta muestra su cuota, sus asientos, cuántas personas buscan ahora, lo que reúne la mesa y el nivel de reputación desde el que abre, si lo hay.
+Abre [Mesas con monedas](https://playrentparty.com/coin-tables) y elige una mesa. Las cuotas van de 50 a 1,000 monedas, y cada tarjeta muestra su cuota, sus asientos, cuántas personas buscan ahora, lo que reúne la mesa y el nivel de reputación desde el que abre, si lo hay.
 
 1. Elige **Entrar por** la cuota que indica su tarjeta y luego **Pagar** para confirmar.
 2. La cuota sale de tu saldo cuando empieza la partida. Mientras esperas, no se retiene nada.
@@ -71,7 +71,7 @@ La [regla de los 2 minutos sin conexión](./online-play.md#offline) se aplica en
 
 Un reto con monedas es una mesa con monedas para ti y tus amigos. Todos pagan la misma cuota, y la última persona que siga jugando recibe todas las cuotas.
 
-En [Mesas con monedas](https://rentparty.aoneahsan.com/coin-tables), en **Reto con monedas**:
+En [Mesas con monedas](https://playrentparty.com/coin-tables), en **Reto con monedas**:
 
 1. Elige la cuota de mesa y a quién invitas. Un reto con monedas admite hasta 8 personas, incluyéndote, y muestra cuántas monedas reúne la mesa.
 2. Elige **Enviar reto**. Cada amigo elige **Pagar** o **Esta vez no**.
@@ -83,7 +83,7 @@ También puedes enviar un reto con monedas a un amigo desde [En línea ahora](./
 
 ## ¿Cómo envías monedas? {#sending}
 
-Abre [Enviar monedas](https://rentparty.aoneahsan.com/coins/send). Puedes enviarlas a cualquier persona de Rent Party.
+Abre [Enviar monedas](https://playrentparty.com/coins/send). Puedes enviarlas a cualquier persona de Rent Party.
 
 1. Escribe las primeras 3 letras de su nombre o su código de invitación completo y selecciona **Buscar**.
 2. Elige una cantidad, en decenas: 10, 20, 30 y más.
@@ -101,6 +101,6 @@ No puedes enviar monedas a una persona que hayas bloqueado o que te haya bloquea
 
 ## ¿Cómo configuras el PIN de transferencias? {#pin}
 
-En [Ajustes](https://rentparty.aoneahsan.com/settings), dentro de **En línea y monedas**, selecciona **Configurar PIN**. Usa de 4 a 6 dígitos y no uses tu fecha de cumpleaños. Si no iniciaste sesión recientemente, primero tendrás que volver a hacerlo.
+En [Ajustes](https://playrentparty.com/settings), dentro de **En línea y monedas**, selecciona **Configurar PIN**. Usa de 4 a 6 dígitos y no uses tu fecha de cumpleaños. Si no iniciaste sesión recientemente, primero tendrás que volver a hacerlo.
 
 El PIN confirma cada transferencia de monedas que envías. Tras demasiados intentos incorrectos se bloquea por un tiempo, y aun así puedes volver a iniciar sesión para confirmar una transferencia. Puedes cambiarlo o quitarlo en el mismo lugar. Si no tienes PIN, Rent Party te pide iniciar sesión otra vez.

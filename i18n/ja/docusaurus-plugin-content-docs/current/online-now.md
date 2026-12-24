@@ -5,7 +5,7 @@ sidebar_position: 3.2
 topics: [online]
 ---
 
-[現在オンライン](https://rentparty.aoneahsan.com/online-now)には、今遊べる人が表示されます。友達に対戦を申し込んだり、ルームに招待したり、Rent Partyに相手を探してもらったりできます。
+[現在オンライン](https://playrentparty.com/online-now)には、今遊べる人が表示されます。友達に対戦を申し込んだり、ルームに招待したり、Rent Partyに相手を探してもらったりできます。
 
 利用するにはログインが必要です。
 
@@ -17,7 +17,7 @@ topics: [online]
 
 ## 自分を隠すには？ {#hide}
 
-[設定](https://rentparty.aoneahsan.com/settings)の**オンラインとコイン**にある、**「現在オンライン」に表示する**をオフにします。
+[設定](https://playrentparty.com/settings)の**オンラインとコイン**にある、**「現在オンライン」に表示する**をオフにします。
 
 オフにすると、ほかの人の一覧にあなたは表示されません。自分からは一覧を見られ、対戦相手を探せばマッチングもできます。
 

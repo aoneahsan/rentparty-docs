@@ -5,7 +5,7 @@ description: "Rent Party online: live rooms or games over days, invites, room co
 sidebar_position: 3
 topics: [online]
 last_update:
-  date: 2026-12-15
+  date: 2026-12-24
 ---
 
 Start a room for your friends, or join one with a code. Same table, any distance.
@@ -16,7 +16,7 @@ After the last turn, [replays](./replays.md) let the people at the table watch i
 
 :::note[Numbers on this page]
 
-They match the game’s current settings. The game’s own [How to play](https://rentparty.aoneahsan.com/how-to-play) page always shows the latest.
+They match the game’s current settings. The game’s own [How to play](https://playrentparty.com/how-to-play) page always shows the latest.
 
 :::
 
@@ -31,7 +31,7 @@ In a live room, everyone’s on at once, like the old Fridays. In a game over da
 
 ## How do you start a room? {#start-a-room}
 
-On [Play online](https://rentparty.aoneahsan.com/online), under Start a room, choose Live or Over days and who can find it, then choose **New room**. Set up the players, board and house rules as for any game. The last step is **Create room**.
+On [Play online](https://playrentparty.com/online), under Start a room, choose Live or Over days and who can find it, then choose **New room**. Set up the players, board and house rules as for any game. The last step is **Create room**.
 
 | Who can find it | Means |
 |---|---|
@@ -39,7 +39,7 @@ On [Play online](https://rentparty.aoneahsan.com/online), under Start a room, ch
 | Friends | Listed for your friends. Anyone else needs your link or code. |
 | Anyone | Listed under public rooms for anyone to join. |
 
-A Ranked Table on [Start a game](https://rentparty.aoneahsan.com/play) has the same three choices. Listed for friends or for anyone, it still asks each person for the table fee before they sit down.
+A Ranked Table on [Start a game](https://playrentparty.com/play) has the same three choices. Listed for friends or for anyone, it still asks each person for the table fee before they sit down.
 
 The host’s game settings also cover the seats, the turn deadline for a game over days, whether people can watch, and whether the game is [rated](#rated-games). Only the host can change these.
 
@@ -49,7 +49,7 @@ Your plan sets how many live games and games over days you can be in at once. Wh
 
 Send each friend a game invite: a link, a QR code or a 6-character room code. The invite works while the room waits in its lobby, 24 hours by default.
 
-A friend with a code joins from [Start a game](https://rentparty.aoneahsan.com/play), under **Join a room**, which takes the 6-character code, or the whole invite or Watch link. Play online has **Join with a code** too.
+A friend with a code joins from [Start a game](https://playrentparty.com/play), under **Join a room**, which takes the 6-character code, or the whole invite or Watch link. Play online has **Join with a code** too.
 
 Next to Join, **Scan code** opens the camera: hold it up to the QR code on the host’s room page and the room opens. The picture stays on your phone. In the Android app, Scan code needs the update that adds the camera; until then, type the code.
 
@@ -127,7 +127,7 @@ Yes, when the host lets people watch. Spectators join with the Watch link, and y
 
 ## How does chat work? {#chat}
 
-Say something to the table with typed messages, quick chat and emotes. If typed chat is off, quick chat and emotes still work. Choose **Report message** on any message that breaks the chat rules in the [Terms](https://rentparty.aoneahsan.com/terms).
+Say something to the table with typed messages, quick chat and emotes. If typed chat is off, quick chat and emotes still work. Choose **Report message** on any message that breaks the chat rules in the [Terms](https://playrentparty.com/terms).
 
 Typed messages stay with the game until it’s deleted. While Game chat is closed, a count on the **Game chat** button shows how many new messages are waiting, and the newest one pops up with **Read**. A seated player who doesn’t have the game open gets an alert, and a push where alerts are on, so nobody misses the table talking.
 
@@ -140,7 +140,7 @@ Yes. Seated players have two buttons beside Chat:
 | **Mic** | Starts off. Tap to talk to the table; tap again to go quiet. |
 | **Speaker** | Starts on. Tap to stop listening; tap again to hear the table. |
 
-The first tap on Mic is when your browser, or Android, asks to use the microphone. If voice isn’t on right now, either button tries again. Sound that a browser holds back starts with your next tap anywhere on the game. Spectators don’t join the voice, and you never hear a player you’ve blocked, or who blocked you. Nothing you say is recorded; [Privacy](https://rentparty.aoneahsan.com/privacy) explains what happens when you talk at the table.
+The first tap on Mic is when your browser, or Android, asks to use the microphone. If voice isn’t on right now, either button tries again. Sound that a browser holds back starts with your next tap anywhere on the game. Spectators don’t join the voice, and you never hear a player you’ve blocked, or who blocked you. Nothing you say is recorded; [Privacy](https://playrentparty.com/privacy) explains what happens when you talk at the table.
 
 Someone too loud? Tap their seat and choose **Mute for me**: you won’t hear them in this game, and nobody else is told. The host also has **Mute for the table**, which holds for everyone until the host lifts it, whatever that player does with their own Mic. The muted player sees that the host muted them. CPU characters take the same two switches for their voices, and the host’s **More** menu has **Mute every CPU for the table**.
 
@@ -156,7 +156,7 @@ Yes. **Trade** works on anyone’s turn, unless the table switched on turn-only 
 
 A game can be rated when every seat is a person and it uses Official or Tournament rules. A forfeit in a rated game counts as a rated loss.
 
-Every rated game you finish earns leaderboard points: 10 for a win, 4 for second, 2 for third and 1 for any other place. The [leaderboard](https://rentparty.aoneahsan.com/leaderboard) ranks by points, then wins, then rating. You’re on it from your first rated game unless you switch it off in [your profile](./account.md#profile); your games earn points and move your rating either way.
+Every rated game you finish earns leaderboard points: 10 for a win, 4 for second, 2 for third and 1 for any other place. The [leaderboard](https://playrentparty.com/leaderboard) ranks by points, then wins, then rating. You’re on it from your first rated game unless you switch it off in [your profile](./account.md#profile); your games earn points and move your rating either way.
 
 ## How does a game end? {#results}
 

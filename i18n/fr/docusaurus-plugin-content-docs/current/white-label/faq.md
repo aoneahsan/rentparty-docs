@@ -5,14 +5,14 @@ description: "Réponses sur les licences en marque blanche et le rachat du code 
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-17
+  date: 2026-12-24
 ---
 
 Commencez par la [présentation de la marque blanche](./index.md) si vous hésitez encore entre une licence hébergée et le rachat du code source. Une fois votre choix fait, le [guide de mise en place](./setup.md) explique le domaine et les fichiers de votre marque.
 
 ## Une licence comprend-elle le code source ? {#source-code}
 
-Non. Avec une licence, nous hébergeons Rent Party sous votre marque. Le code source est transféré uniquement lors d’un [rachat](https://rentparty.aoneahsan.com/white-label/buyout).
+Non. Avec une licence, nous hébergeons Rent Party sous votre marque. Le code source est transféré uniquement lors d’un [rachat](https://playrentparty.com/white-label/buyout).
 
 ## Une autre personne peut-elle aussi obtenir une licence ? {#others}
 
@@ -28,7 +28,7 @@ La plateforme mobile couvre Android et iOS. Nous livrons l’application iOS lor
 
 ## Plusieurs plateformes coûtent-elles moins cher ensemble ? {#bundle}
 
-Oui. Une remise s’applique dès deux plateformes. La [page des tarifs](https://rentparty.aoneahsan.com/white-label/pricing) affiche le total pour celles que vous choisissez.
+Oui. Une remise s’applique dès deux plateformes. La [page des tarifs](https://playrentparty.com/white-label/pricing) affiche le total pour celles que vous choisissez.
 
 ## Puis-je utiliser le nom d’un autre jeu ? {#trademarks}
 
@@ -40,4 +40,4 @@ Votre version déployée porte sa clé de licence, que chacun peut [vérifier](.
 
 ## Où trouver les conditions de paiement ? {#payments}
 
-Les licences, renouvellements et rachats se paient par virement Wise. La licence est délivrée après confirmation du virement. Les conditions complètes figurent dans les [Conditions d’utilisation](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) et la [Politique de confidentialité](https://rentparty.aoneahsan.com/privacy#white-label-buyers).
+Les licences, renouvellements et rachats se paient par virement Wise. La licence est délivrée après confirmation du virement. Les conditions complètes figurent dans les [Conditions d’utilisation](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) et la [Politique de confidentialité](https://playrentparty.com/privacy#white-label-buyers).

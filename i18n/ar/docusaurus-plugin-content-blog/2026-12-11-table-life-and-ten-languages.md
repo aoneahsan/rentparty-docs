@@ -4,7 +4,7 @@ title: أحد عشر خصمًا، ومزادات أعدل، وعشر لغات
 description: "الجديد في أدلة Rent Party منذ أكتوبر: إحدى عشرة شخصية كمبيوتر، ومزايدات ظاهرة للجميع، والكتم، وصوت دورك، و«ليس للمبادلة»، وعشر لغات، وصفحات جديدة."
 authors:
   - name: "فريق Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

@@ -6,12 +6,12 @@ sidebar_position: 1
 description: What Rent Party is, the three ways to play, how to start your first game with or without an account, which devices it runs on and the guides to read next.
 topics: [basics]
 last_update:
-  date: 2026-12-21
+  date: 2026-12-24
 ---
 
 Rent Party is a property-trading party game for friends and family that you can pause any time and finish days later. Play friends online, pass one phone around the table, or take on CPU characters. Only online play needs an account.
 
-**Get Rent Party:** [play in your browser](https://rentparty.aoneahsan.com/play) on any phone, tablet or computer · [all apps](/apps)
+**Get Rent Party:** [play in your browser](https://playrentparty.com/play) on any phone, tablet or computer · [all apps](/apps)
 
 These pages are the player’s guide to it, written for whoever is setting up game night: the friend who sends the invite, the parent passing one phone around the couch, the player who wants to check a rule before the next roll. Everything here describes the game as it plays today, in a browser and in the Android app.
 
@@ -34,7 +34,7 @@ Here you can read the full rules and the house rules you can switch on, learn ho
 
 ## How do you start a game? {#start-a-game}
 
-1. Open [Start a game](https://rentparty.aoneahsan.com/play) and pick your kind of game night: Online, Pass-and-play or CPU characters.
+1. Open [Start a game](https://playrentparty.com/play) and pick your kind of game night: Online, Pass-and-play or CPU characters.
 2. **Players.** Who’s at the table? 2 to 8 players, up to 5 of them CPU characters. Every seat gets a name and a token.
 3. **Board.** Kettleford comes with the game. The other [city boards](./city-boards.md) are earned with coins in the shop. Every board plays by the same rules.
 4. **House rules.** Pick a preset or switch rules on one at a time. [House rules](./how-to-play/house-rules.md) lists them all.
@@ -124,7 +124,7 @@ When the game ends, everyone at the table sees the same results page. After an o
 
 ## What should you do when something looks wrong? {#troubleshooting}
 
-Start with the row below that matches what you see. If none of them fits, the form on the game’s [Help page](https://rentparty.aoneahsan.com/help) goes straight to the Rent Party team.
+Start with the row below that matches what you see. If none of them fits, the form on the game’s [Help page](https://playrentparty.com/help) goes straight to the Rent Party team.
 
 | You notice | Try this | The page that explains it |
 |---|---|---|
@@ -193,4 +193,4 @@ We don’t sell your personal data, and Rent Party shows no third-party ads. Pas
 - [Page tours](./tours-and-walkthrough.md), to find a control before your first roll.
 - [Developers](./developers/index.md), to pull your stats and results into your own code or an AI assistant.
 
-Rather learn by playing? [Practice against a CPU character](https://rentparty.aoneahsan.com/play).
+Rather learn by playing? [Practice against a CPU character](https://playrentparty.com/play).

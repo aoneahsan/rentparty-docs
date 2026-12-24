@@ -6,7 +6,7 @@ sidebar_position: 1.6
 topics: [help]
 ---
 
-「遊び方を学ぶ」は、実際のRent Partyのゲーム画面にデモテーブルを開き、16手順で各操作を案内した後に練習ゲームの設定へ進みます。[rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn)から開けます。デモテーブルの操作は保存されません。
+「遊び方を学ぶ」は、実際のRent Partyのゲーム画面にデモテーブルを開き、16手順で各操作を案内した後に練習ゲームの設定へ進みます。[playrentparty.com/learn](https://playrentparty.com/learn)から開けます。デモテーブルの操作は保存されません。
 
 ## どんな操作を案内しますか？ {#steps}
 
@@ -41,7 +41,7 @@ topics: [help]
 
 ## 手順を飛ばしたり閉じたりできますか？ {#controls}
 
-はい、いつでもできます。**次へ**と**戻る**で1手順ずつ移動し、**すべての手順**から16手順の好きな場所へ移れます。**スキップ**、**閉じる**、Escapeキーで終了し、[遊び方](https://rentparty.aoneahsan.com/how-to-play)に進みます。
+はい、いつでもできます。**次へ**と**戻る**で1手順ずつ移動し、**すべての手順**から16手順の好きな場所へ移れます。**スキップ**、**閉じる**、Escapeキーで終了し、[遊び方](https://playrentparty.com/how-to-play)に進みます。
 
 各手順では操作の周りが強調され、テーブルも操作できるので、示されたボタンを押して動きを確認できます。
 
@@ -53,4 +53,4 @@ topics: [help]
 
 **練習ゲームで遊ぶ**からCPUキャラクター相手のゲームを設定できます。そこから先のサイコロは実際のゲームに反映されます。
 
-準備ができたら、[遊び方を学ぶ](https://rentparty.aoneahsan.com/learn)を開いてください。
+準備ができたら、[遊び方を学ぶ](https://playrentparty.com/learn)を開いてください。

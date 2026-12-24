@@ -5,7 +5,7 @@ sidebar_position: 7
 topics: [legal]
 ---
 
-Ce guide présente brièvement les pages juridiques du jeu ; il ne les remplace pas. Les textes applicables se trouvent sur rentparty.aoneahsan.com. Chacun indique sa date de dernière mise à jour.
+Ce guide présente brièvement les pages juridiques du jeu ; il ne les remplace pas. Les textes applicables se trouvent sur playrentparty.com. Chacun indique sa date de dernière mise à jour.
 
 ## Confidentialité {#privacy}
 
@@ -19,13 +19,13 @@ Quelques points à retenir :
 - Les enregistrements vocaux, ainsi que les paroles qu’ils contiennent, sont supprimés sous 24 heures, ou immédiatement depuis la fiche d’enregistrement. Les autres joueurs ne les entendent jamais.
 - Une image que vous ajoutez à votre avatar passe d’abord par une vérification par IA. Seules les personnes connectées la voient, et vous pouvez la retirer quand vous voulez.
 - Les publications de la communauté ne sont visibles que par les personnes avec qui vous les partagez. Une publication ou un commentaire supprimé disparaît définitivement 30 jours plus tard. Votre présence dans En ligne maintenant se règle dans Paramètres.
-- Les fonctions d’IA n’envoient que les données nécessaires à chacune, et seulement à votre demande. La politique détaille [ce que chacune envoie et où](https://rentparty.aoneahsan.com/privacy#ai-features) ; le guide [Fonctions d’IA et voix](./ai-features.md#what-is-sent) le résume.
+- Les fonctions d’IA n’envoient que les données nécessaires à chacune, et seulement à votre demande. La politique détaille [ce que chacune envoie et où](https://playrentparty.com/privacy#ai-features) ; le guide [Fonctions d’IA et voix](./ai-features.md#what-is-sent) le résume.
 
-[Lire la politique de confidentialité](https://rentparty.aoneahsan.com/privacy).
+[Lire la politique de confidentialité](https://playrentparty.com/privacy).
 
 ## Conditions d’utilisation {#terms}
 
-Les conditions d’utilisation fixent les règles de Rent Party, sur le site rentparty.aoneahsan.com et dans l’application Android. En jouant, vous les acceptez. Elles expliquent :
+Les conditions d’utilisation fixent les règles de Rent Party, sur le site playrentparty.com et dans l’application Android. En jouant, vous les acceptez. Elles expliquent :
 
 - qui peut utiliser Rent Party ;
 - ce qui est gratuit, ce qu’ajoutent les abonnements payants et comment acheter un abonnement individuel ou Family ;
@@ -39,20 +39,20 @@ Les conditions d’utilisation fixent les règles de Rent Party, sur le site ren
 - les responsabilités en cas de problème et le droit applicable ;
 - comment vous saurez que les conditions ont changé, et comment joindre l’équipe.
 
-[Lire les conditions d’utilisation](https://rentparty.aoneahsan.com/terms).
+[Lire les conditions d’utilisation](https://playrentparty.com/terms).
 
 ## Autorisations {#permissions}
 
 Rent Party ne demande l’accès aux notifications, au microphone et à la caméra que lorsque vous choisissez une fonction qui en a besoin. Activez les alertes : l’autorisation des notifications vous sera alors demandée. Appuyez sur Démarrer l’enregistrement ou sur Mic à la table pour autoriser le microphone. Appuyez sur Scanner le code pour rejoindre un salon afin d’autoriser la caméra ; vous pouvez aussi saisir le code du salon. Fermer le scanner coupe la caméra.
 
-La page des autorisations détaille chaque accès utilisé par l’application Android et le site, son rôle, le moment où il est demandé et ce qui se passe si vous le refusez. [Voir les autorisations](https://rentparty.aoneahsan.com/permissions).
+La page des autorisations détaille chaque accès utilisé par l’application Android et le site, son rôle, le moment où il est demandé et ce qui se passe si vous le refusez. [Voir les autorisations](https://playrentparty.com/permissions).
 
 ## Supprimer votre compte {#delete-account}
 
 Vous pouvez supprimer votre compte Rent Party à tout moment depuis Paramètres, sur le site ou dans l’application Android. La suppression est immédiate et irréversible. La page Supprimer le compte indique ce qui disparaît aussitôt et ce qui reste ; [Votre compte](./account.md#delete-account) le résume.
 
-[Ouvrir la page Supprimer le compte](https://rentparty.aoneahsan.com/delete-account).
+[Ouvrir la page Supprimer le compte](https://playrentparty.com/delete-account).
 
 ## Contacter l’équipe {#contact}
 
-Pour les demandes relatives à la confidentialité ou aux questions juridiques, la politique indique l’adresse à utiliser. Pour toute autre question, écrivez-nous depuis la [page d’aide](https://rentparty.aoneahsan.com/help).
+Pour les demandes relatives à la confidentialité ou aux questions juridiques, la politique indique l’adresse à utiliser. Pour toute autre question, écrivez-nous depuis la [page d’aide](https://playrentparty.com/help).

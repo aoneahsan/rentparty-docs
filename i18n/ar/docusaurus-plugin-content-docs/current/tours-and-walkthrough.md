@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-جديد هنا؟ يعرّفك Rent Party على المكان بطريقتين. تمر جولة الصفحة بما تراه فيها، ويشرح [كيف يعمل Rent Party](https://rentparty.aoneahsan.com/how-rent-party-works) اللعبة كاملةً في ست شاشات. يستغرق نحو دقيقة ويمكنك الخروج في أي خطوة.
+جديد هنا؟ يعرّفك Rent Party على المكان بطريقتين. تمر جولة الصفحة بما تراه فيها، ويشرح [كيف يعمل Rent Party](https://playrentparty.com/how-rent-party-works) اللعبة كاملةً في ست شاشات. يستغرق نحو دقيقة ويمكنك الخروج في أي خطوة.
 
 ## كيف أبدأ جولة في الصفحة؟ {#page-tour}
 
@@ -16,14 +16,14 @@ topics: [help]
 
 | الصفحة | ما تعرضه الجولة |
 |---|---|
-| [الرئيسية](https://rentparty.aoneahsan.com/) | إمكانية إيقاف كل لعبة، وطرق اللعب، وسير ليلة اللعب، والخصوم |
-| [اللعب](https://rentparty.aoneahsan.com/play) | اختيار ليلة اللعب، والتناوب على جهاز، والانضمام إلى غرفة، وتثبيت Rent Party |
-| [ألعابك](https://rentparty.aoneahsan.com/games) | كل لعبة بدأتها، مرتبة بحسب طريقة اللعب |
-| [العب عبر الإنترنت](https://rentparty.aoneahsan.com/online) | فتح غرفة، والانضمام برمز، والغرف العامة |
-| [المتجر](https://rentparty.aoneahsan.com/shop) | القطع واللوحات والنرد والإطارات التي تشتريها بالعملات المكتسبة من اللعب |
-| [لوحة المتصدرين](https://rentparty.aoneahsan.com/leaderboard) | مركزك وكيف يعمل التصنيف |
-| [الملف الشخصي](https://rentparty.aoneahsan.com/profile) | اسمك على الطاولة وصورتك الرمزية ومظهرك المجهز وإحصاءاتك |
-| [الإعدادات](https://rentparty.aoneahsan.com/settings) | حسابك والتنبيهات ومظهر اللعبة وبياناتك |
+| [الرئيسية](https://playrentparty.com/) | إمكانية إيقاف كل لعبة، وطرق اللعب، وسير ليلة اللعب، والخصوم |
+| [اللعب](https://playrentparty.com/play) | اختيار ليلة اللعب، والتناوب على جهاز، والانضمام إلى غرفة، وتثبيت Rent Party |
+| [ألعابك](https://playrentparty.com/games) | كل لعبة بدأتها، مرتبة بحسب طريقة اللعب |
+| [العب عبر الإنترنت](https://playrentparty.com/online) | فتح غرفة، والانضمام برمز، والغرف العامة |
+| [المتجر](https://playrentparty.com/shop) | القطع واللوحات والنرد والإطارات التي تشتريها بالعملات المكتسبة من اللعب |
+| [لوحة المتصدرين](https://playrentparty.com/leaderboard) | مركزك وكيف يعمل التصنيف |
+| [الملف الشخصي](https://playrentparty.com/profile) | اسمك على الطاولة وصورتك الرمزية ومظهرك المجهز وإحصاءاتك |
+| [الإعدادات](https://playrentparty.com/settings) | حسابك والتنبيهات ومظهر اللعبة وبياناتك |
 
 ## هل يمكنني تخطي خطوات أو مغادرة الجولة؟ {#controls}
 
@@ -42,4 +42,4 @@ topics: [help]
 
 افتحه من **كيف يعمل Rent Party** في تذييل الموقع أو قائمة حسابك. ويظهر أيضًا في الخطوة الأخيرة من التهيئة: *جديد في Rent Party؟ تعرّف على طريقة عمله.*
 
-جاهز للعب؟ [ابدأ لعبة](https://rentparty.aoneahsan.com/play).
+جاهز للعب؟ [ابدأ لعبة](https://playrentparty.com/play).

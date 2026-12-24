@@ -20,9 +20,9 @@ export interface Platform {
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'Rent Party web app', href: 'https://rentparty.aoneahsan.com', title: 'In your browser', text: 'Play online with friends, pass one phone around the couch, or take on the CPU characters. It installs to your home screen too.', cta: 'Start a game', primary: true, verified: '2026-11-20'},
+  {id: 'web', name: 'Rent Party web app', href: 'https://playrentparty.com', title: 'In your browser', text: 'Play online with friends, pass one phone around the couch, or take on the CPU characters. It installs to your home screen too.', cta: 'Start a game', primary: true, verified: '2026-11-20'},
   {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty', title: 'On Android', text: 'The same game on your home screen, with a buzz when it’s your turn online. Your account and saved games come with you.', cta: 'Get it on Google Play', verified: '2026-11-21'},
-  {id: 'docs', name: 'Documentation', href: 'https://rentparty-docs.aoneahsan.com', title: 'These docs', text: 'The rules, the house rules, online rooms, coins and plans, one page each.', cta: 'Read the docs', verified: '2026-11-20'},
+  {id: 'docs', name: 'Documentation', href: 'https://docs.playrentparty.com', title: 'These docs', text: 'The rules, the house rules, online rooms, coins and plans, one page each.', cta: 'Read the docs', verified: '2026-11-20'},
 ];
 
 /** This site is the docs surface. */

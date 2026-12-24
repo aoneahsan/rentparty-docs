@@ -5,7 +5,7 @@ description: Las actualizaciones que incluye una licencia de marca blanca o una 
 topics: [white-label]
 sidebar_position: 4
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
 Todas las licencias y compras del código fuente incluyen seis meses de actualizaciones desde el día de la compra. Una renovación amplía ese período.
@@ -20,7 +20,7 @@ Tu versión de Rent Party sigue funcionando. Conservas la última versión recib
 
 ## ¿Cómo renuevo? {#renew}
 
-Elige un plan en la [página de actualizaciones](https://rentparty.aoneahsan.com/white-label/updates). Ingresa tu clave de licencia y el correo usado al comprarla. Puedes añadir 3, 6 o 12 meses; esa página muestra el precio vigente de cada opción.
+Elige un plan en la [página de actualizaciones](https://playrentparty.com/white-label/updates). Ingresa tu clave de licencia y el correo usado al comprarla. Puedes añadir 3, 6 o 12 meses; esa página muestra el precio vigente de cada opción.
 
 ## ¿Cuándo empieza una renovación? {#start}
 

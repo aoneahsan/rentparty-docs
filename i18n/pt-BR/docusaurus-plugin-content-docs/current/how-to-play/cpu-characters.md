@@ -25,7 +25,7 @@ Todos respondem aos acontecimentos da partida, e um deles guarda rancor. Você t
 | Pip | Nunca esquece um leilão. | Especialista | “Você cobriu meu lance. Vou lembrar disso.” |
 | Professor Hoot | Sabe todas as regras, e cita quase todas. | Especialista | “Paciência. As regras recompensam, uma hora ou outra.” |
 
-Dez deles se sentam a qualquer mesa. Auntie Fern não tem pressa. Ela só entra quando quem prepara a partida já ganhou a medalha Partida longa, por terminar uma partida que durou uma semana ou mais. Suas medalhas ficam em [Conquistas](https://rentparty.aoneahsan.com/achievements).
+Dez deles se sentam a qualquer mesa. Auntie Fern não tem pressa. Ela só entra quando quem prepara a partida já ganhou a medalha Partida longa, por terminar uma partida que durou uma semana ou mais. Suas medalhas ficam em [Conquistas](https://playrentparty.com/achievements).
 
 ## Como jogar contra eles? {#playing}
 
@@ -46,4 +46,4 @@ Mais duas escolhas ficam no fim da lista de personagens, depois dos adversários
 
 O lugar mostra quem está jogando agora, por exemplo “Vizinho misterioso, como Pip nesta jogada”, para você saber com que manias está lidando. Ele nunca usa um rosto que já esteja no tabuleiro, então não há duas peças iguais. E mantém o nível que você escolheu. Numa sala online, o anfitrião preenche os lugares de CPU no saguão, onde um lugar Aleatório aparece como Aleatório até a partida começar.
 
-Jogue uma rodada antes da próxima noite de jogos. [Treinar contra um personagem CPU](https://rentparty.aoneahsan.com/play).
+Jogue uma rodada antes da próxima noite de jogos. [Treinar contra um personagem CPU](https://playrentparty.com/play).

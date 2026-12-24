@@ -7,7 +7,7 @@ topics: [basics, online]
 
 Playing on a real board over several nights? Keep the deeds, the bucks and the box in a table record, so nobody has to remember who owned what.
 
-Open [Table records](https://rentparty.aoneahsan.com/table-records) and choose **New record**. Give it a name of 2 to 40 characters, something the table will recognize, like “Kitchen table, Friday nights”.
+Open [Table records](https://playrentparty.com/table-records) and choose **New record**. Give it a name of 2 to 40 characters, something the table will recognize, like “Kitchen table, Friday nights”.
 
 ## What goes in a record? {#what-goes-in}
 

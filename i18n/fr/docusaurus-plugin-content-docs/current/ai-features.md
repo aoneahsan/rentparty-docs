@@ -16,7 +16,7 @@ Il y en a cinq : assistant d’aide, résumés, analyses d’échanges, nouvel
 
 | Fonction | Où la trouver | Ce qu’elle donne |
 |---|---|---|
-| Assistant d’aide | **Poser une question** sur la [page Aide](https://rentparty.aoneahsan.com/help) ou dans le menu de pause | Une réponse fondée sur la documentation et la page Aide, avec ses sources. |
+| Assistant d’aide | **Poser une question** sur la [page Aide](https://playrentparty.com/help) ou dans le menu de pause | Une réponse fondée sur la documentation et la page Aide, avec ses sources. |
 | Résumé de partie | **Rédiger le résumé**, sous Le récit de la partie, sur les résultats et la rediffusion d’une partie en ligne terminée | Un court récit partagé par tous les participants. |
 | Analyse d’échange | **Analyser cet échange**, dans la fenêtre d’échange | Les conséquences sur les ensembles de couleurs, loyers et billets, avec un conseil. |
 | Nouvelles répliques | **Nouvelles répliques à chaque partie**, dans Paramètres | De nouvelles répliques pour les personnages CPU, écrites pour cette partie. |
@@ -86,7 +86,7 @@ Vous préférez écrire ? Si le microphone est bloqué ou que l’enregistreme
 
 ## Mes enregistrements vocaux sont-ils conservés ? {#voice-kept}
 
-Pas longtemps. Sous **Mots reconnus**, **Supprimer cet enregistrement** l’efface immédiatement. Sinon, le son, sa transcription et le résultat obtenu sont supprimés sous 24 heures. Les autres joueurs ne peuvent ni l’entendre ni lire ses mots. La [politique de confidentialité](https://rentparty.aoneahsan.com/privacy#voice-recordings) donne les détails.
+Pas longtemps. Sous **Mots reconnus**, **Supprimer cet enregistrement** l’efface immédiatement. Sinon, le son, sa transcription et le résultat obtenu sont supprimés sous 24 heures. Les autres joueurs ne peuvent ni l’entendre ni lire ses mots. La [politique de confidentialité](https://playrentparty.com/privacy#voice-recordings) donne les détails.
 
 ## Quelles données chaque fonction envoie-t-elle ? {#what-is-sent}
 
@@ -102,7 +102,7 @@ Un résumé, une analyse d’échange et de nouvelles répliques transmettent au
 
 Jusqu’à sa suppression, l’enregistrement reste dans un fichier privé de notre service de fichiers et d’e-mail. La lecture à voix haute des répliques utilise uniquement la voix de votre appareil : aucune donnée n’est envoyée pour cela. Sans voix intégrée, les bulles apparaissent sans son.
 
-Nous ne conservons ni votre question, ni sa réponse, ni l’analyse d’un échange. Un résumé reste associé à sa partie. La politique de confidentialité nomme chaque service et décrit précisément les données envoyées : [Données des fonctions IA](https://rentparty.aoneahsan.com/privacy#ai-features). [Confidentialité et conditions](./privacy-and-terms.md#privacy) en donne un aperçu.
+Nous ne conservons ni votre question, ni sa réponse, ni l’analyse d’un échange. Un résumé reste associé à sa partie. La politique de confidentialité nomme chaque service et décrit précisément les données envoyées : [Données des fonctions IA](https://playrentparty.com/privacy#ai-features). [Confidentialité et conditions](./privacy-and-terms.md#privacy) en donne un aperçu.
 
 Une image que vous ajoutez à votre avatar passe aussi par une vérification par IA. Celle-ci reçoit le petit carré que vous avez recadré, et rien d’autre vous concernant. La suite est dans [Puis-je utiliser ma propre image ?](./account.md#own-picture)
 
@@ -116,13 +116,13 @@ Spark, Pulse et Surge sont les trois niveaux. Le vôtre détermine la profondeur
 | Pro | Pulse, puis Surge après un nombre de mois payés consécutifs indiqué sur la page Tarifs |
 | Family | Surge |
 
-Avec Pro, seuls les mois payés comptent pour atteindre Surge ; ceux gagnés par invitation ne comptent pas. Un mois payé manqué remet le compteur à zéro, sauf si l’écart entre deux mois payés reste court. Votre [page d’abonnement](https://rentparty.aoneahsan.com/plan) montre votre progression.
+Avec Pro, seuls les mois payés comptent pour atteindre Surge ; ceux gagnés par invitation ne comptent pas. Un mois payé manqué remet le compteur à zéro, sauf si l’écart entre deux mois payés reste court. Votre [page d’abonnement](https://playrentparty.com/plan) montre votre progression.
 
 Le niveau est le maximum associé à votre abonnement. Si le crédit IA disponible baisse, une fonction peut fonctionner temporairement à un niveau inférieur. Voir [Abonnements et tarifs](./plans-and-pricing.md#ai-level).
 
 ## Quelles sont les limites d’utilisation ? {#allowances}
 
-Chaque abonnement comprend un quota pour chaque fonction ; Pro et Family en proposent davantage. La [page Tarifs](https://rentparty.aoneahsan.com/pricing) indique les nombres actuels, et votre page d’abonnement montre votre consommation.
+Chaque abonnement comprend un quota pour chaque fonction ; Pro et Family en proposent davantage. La [page Tarifs](https://playrentparty.com/pricing) indique les nombres actuels, et votre page d’abonnement montre votre consommation.
 
 | Fonction | Période de calcul |
 |---|---|
@@ -140,7 +140,7 @@ Quand un quota est épuisé, seule cette fonction attend le jour, le mois ou la 
 
 Oui, toutes sauf les résumés, au niveau Spark. Leurs quotas sont calculés d’après Free et se renouvellent chaque jour. Chaque panneau indique le solde du jour.
 
-Avant chaque requête, une vérification rapide confirme que vous êtes une personne. La politique de confidentialité explique les [données conservées lors de l’utilisation par un invité](https://rentparty.aoneahsan.com/privacy#guests-and-ai).
+Avant chaque requête, une vérification rapide confirme que vous êtes une personne. La politique de confidentialité explique les [données conservées lors de l’utilisation par un invité](https://playrentparty.com/privacy#guests-and-ai).
 
 ## Que se passe-t-il quand l’IA se repose ? {#resting}
 
@@ -157,6 +157,6 @@ Les fonctions IA utilisent un crédit gratuit. Lorsqu’il est épuisé, elles s
 
 Dans Paramètres → Apparence, désactivez **Faire parler les personnages CPU**, ou **Voix des personnages CPU** dans le menu de pause. Les deux autres réglages des répliques sont juste à côté. L’assistant, les résumés, les analyses et la voix ne nécessitent aucun interrupteur : ils fonctionnent seulement quand vous appuyez sur leur bouton.
 
-Pour bloquer le microphone, retirez son autorisation à Rent Party dans les réglages du téléphone ou du navigateur. La [page des autorisations](https://rentparty.aoneahsan.com/permissions#microphone) explique quand il est utilisé.
+Pour bloquer le microphone, retirez son autorisation à Rent Party dans les réglages du téléphone ou du navigateur. La [page des autorisations](https://playrentparty.com/permissions#microphone) explique quand il est utilisé.
 
-Besoin d’une réponse tout de suite ? [Poser une question à l’assistant d’aide](https://rentparty.aoneahsan.com/help?help=open).
+Besoin d’une réponse tout de suite ? [Poser une question à l’assistant d’aide](https://playrentparty.com/help?help=open).

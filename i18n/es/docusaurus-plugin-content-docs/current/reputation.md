@@ -18,7 +18,7 @@ Tu puntuación de reputación va de 0 a 100 y tiene cuatro partes:
 | Volver cada día | Tu racha diaria. |
 | Tiempo en Rent Party | La antigüedad de tu cuenta. |
 
-Cada parte aporta una proporción de los 100 puntos. En tu [perfil](https://rentparty.aoneahsan.com/profile), **Cómo se calcula tu puntuación de reputación** muestra el desglose. Solo tú puedes verlo.
+Cada parte aporta una proporción de los 100 puntos. En tu [perfil](https://playrentparty.com/profile), **Cómo se calcula tu puntuación de reputación** muestra el desglose. Solo tú puedes verlo.
 
 ## ¿Qué significan los niveles? {#levels}
 
@@ -46,7 +46,7 @@ Puedes ganar dos insignias:
 | Una semana de noches de juego | Abre Rent Party siete días seguidos. |
 | Un mes de noches de juego | Abre Rent Party 30 días seguidos. |
 
-Encontrarás tus insignias en [Logros](https://rentparty.aoneahsan.com/achievements).
+Encontrarás tus insignias en [Logros](https://playrentparty.com/achievements).
 
 ## ¿Qué perjudica mi reputación? {#left-early}
 

@@ -4,7 +4,7 @@ title: Onze adversários, leilões mais justos e dez idiomas
 description: "Novo na documentação do Rent Party desde outubro: onze personagens CPU, lances à vista, silenciar, som da sua vez, Fora de troca, dez idiomas e páginas novas."
 authors:
   - name: "Equipe Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

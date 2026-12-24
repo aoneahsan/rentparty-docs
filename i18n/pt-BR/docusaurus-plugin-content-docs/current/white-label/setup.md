@@ -5,7 +5,7 @@ description: O que acontece entre o pagamento de uma licença de marca própria 
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 A configuração segue a ordem abaixo. Em cada etapa, informamos o que precisamos de você.
@@ -30,4 +30,4 @@ Assim que seu domínio estiver respondendo e a marca tiver sido aplicada, public
 
 ## E se eu quiser mudanças durante a configuração? {#changes}
 
-Alterações feitas apenas para você são trabalho personalizado, com orçamento separado. Envie a solicitação pela [página de trabalho personalizado](https://rentparty.aoneahsan.com/white-label/custom-work) e responderemos por e-mail.
+Alterações feitas apenas para você são trabalho personalizado, com orçamento separado. Envie a solicitação pela [página de trabalho personalizado](https://playrentparty.com/white-label/custom-work) e responderemos por e-mail.

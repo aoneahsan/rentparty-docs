@@ -5,7 +5,7 @@ sidebar_position: 4
 description: صِل Claude أو ChatGPT أو Claude Code أو Cursor بسجلاتك في Rent Party عبر خادم MCP. العنوان، وصفحة الموافقة، وتأكيد إزالة لعبة محفوظة، وطريقة قطع الاتصال.
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 يتيح خادم MCP في Rent Party لمساعد ذكاء اصطناعي قراءة سجلاتك حين تطلب منه ذلك. *«كم لعبة فزت بها من آخر عشر ألعاب؟»* *«أي ألعاب محفوظة لم أفتحها منذ شهر؟»* أعطه عنوانًا واحدًا، وسجّل الدخول إلى Rent Party، واختر في صفحة الموافقة ما يمكنه رؤيته. يعمل مع Claude وChatGPT وClaude Code وCursor وأي مساعد آخر يدعم MCP.
@@ -60,7 +60,7 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 
 ## ماذا تطلب صفحة الموافقة؟ {#consent}
 
-قبل أن يرى المساعد أي شيء، يعرض لك Rent Party عند `https://rentparty.aoneahsan.com/oauth/consent`:
+قبل أن يرى المساعد أي شيء، يعرض لك Rent Party عند `https://playrentparty.com/oauth/consent`:
 
 - **التطبيق الذي يطلب الوصول** والعنوان الذي سيعيدك إليه؛
 - **حساب Rent Party** الذي سيتصل به، فراجعه إذا كانت لديك عدة حسابات Google؛

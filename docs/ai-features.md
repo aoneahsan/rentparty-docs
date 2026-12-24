@@ -16,7 +16,7 @@ Five, and each one waits for you: the help assistant, game recaps, trade reads, 
 
 | Feature | Where you find it | What you get |
 |---|---|---|
-| Help assistant | **Ask a question** on the game’s [Help page](https://rentparty.aoneahsan.com/help), or in a game’s pause menu | An answer from these docs and the Help page, naming the pages it used |
+| Help assistant | **Ask a question** on the game’s [Help page](https://playrentparty.com/help), or in a game’s pause menu | An answer from these docs and the Help page, naming the pages it used |
 | Game recap | **Write the recap**, under How it went, on a finished online game’s results and on its replay | One short story of the game, the same for everyone who played |
 | Trade read | **Read this trade**, in the trade window of any game | What the deal does to color sets, rent and bucks, with a line of advice |
 | Fresh table-talk lines | **Fresh lines for each game**, in Settings | New lines for the CPU characters, written for that game |
@@ -86,7 +86,7 @@ Rather type? When the microphone is blocked, or a recording doesn’t work, **Ty
 
 ## Are your voice recordings kept? {#voice-kept}
 
-Not for long. Under **What we heard**, **Delete this recording** removes it at once. Otherwise the recording, the words heard in it and what it became are deleted within 24 hours. Other players never hear it, and never see its words. The privacy page has [what happens to a voice recording](https://rentparty.aoneahsan.com/privacy#voice-recordings).
+Not for long. Under **What we heard**, **Delete this recording** removes it at once. Otherwise the recording, the words heard in it and what it became are deleted within 24 hours. Other players never hear it, and never see its words. The privacy page has [what happens to a voice recording](https://playrentparty.com/privacy#voice-recordings).
 
 ## What does each feature send? {#what-is-sent}
 
@@ -102,7 +102,7 @@ A recap, a trade read and fresh lines also send which language your app is in, s
 
 Until it’s deleted, a recording waits as a private file with our own email and file service. Lines read aloud use only a voice on your device. Nothing is sent to read a line, and a browser or phone with no voice of its own shows the bubbles without sound.
 
-We don’t keep your question, its answer or a trade read. A recap stays with its game. The privacy page names each service and lists exactly what goes where: [What do the AI features send, and where?](https://rentparty.aoneahsan.com/privacy#ai-features) [Privacy and terms](./privacy-and-terms.md#privacy) sums up the privacy page.
+We don’t keep your question, its answer or a trade read. A recap stays with its game. The privacy page names each service and lists exactly what goes where: [What do the AI features send, and where?](https://playrentparty.com/privacy#ai-features) [Privacy and terms](./privacy-and-terms.md#privacy) sums up the privacy page.
 
 A picture you add to your avatar goes through an AI check too. The check gets the small square you cropped, and nothing else about you. [Can you use a picture of your own?](./account.md#own-picture) has the rest.
 
@@ -116,13 +116,13 @@ Spark, Pulse and Surge are the three AI levels, and yours sets how much thought 
 | Pro | Pulse, then Surge after a set number of paid months in a row, shown on the Pricing page |
 | Family | Surge |
 
-On Pro, only months you paid for count toward Surge, so months earned with friend invites don’t. Miss a paid month and the count starts again, though a short gap between paid months keeps the run going. Your [plan page](https://rentparty.aoneahsan.com/plan) shows where you stand.
+On Pro, only months you paid for count toward Surge, so months earned with friend invites don’t. Miss a paid month and the count starts again, though a short gap between paid months keeps the run going. Your [plan page](https://playrentparty.com/plan) shows where you stand.
 
 A level is the highest your plan runs at. When there’s less AI credit to go round, the features can run at a lower level for a while. [Plans and pricing](./plans-and-pricing.md#ai-level) covers the plans themselves.
 
 ## How much of each feature can you use? {#allowances}
 
-Every plan includes an allowance of each feature, and Pro and Family include more. The [Pricing page](https://rentparty.aoneahsan.com/pricing) has the current numbers, and your plan page shows how many you’ve used.
+Every plan includes an allowance of each feature, and Pro and Family include more. The [Pricing page](https://playrentparty.com/pricing) has the current numbers, and your plan page shows how many you’ve used.
 
 | Feature | Counted per |
 |---|---|
@@ -140,7 +140,7 @@ When an allowance runs out, that feature waits for the next day, month or game, 
 
 Yes, all but recaps, at Spark. A guest’s allowances are worked out from the Free plan’s numbers and start fresh each day. Each sheet shows what’s left today.
 
-Before each request, a quick check makes sure you’re a person. The privacy page says [what Rent Party keeps when a guest uses them](https://rentparty.aoneahsan.com/privacy#guests-and-ai).
+Before each request, a quick check makes sure you’re a person. The privacy page says [what Rent Party keeps when a guest uses them](https://playrentparty.com/privacy#guests-and-ai).
 
 ## What happens when AI is resting? {#resting}
 
@@ -157,6 +157,6 @@ The AI features run on a free AI credit. When it’s used up, they rest. Nothing
 
 To quiet the CPU characters, turn off **CPU characters speak out loud** in Settings, under Appearance, or **CPU voices** in the pause menu. Table talk’s other two switches sit beside the first one in Settings. The help assistant, recaps, trade reads and voice have nothing to switch off: each runs only when you press its button.
 
-To block the microphone, switch it off for Rent Party in your phone’s or browser’s settings, and the [permissions page](https://rentparty.aoneahsan.com/permissions#microphone) says when the microphone is used.
+To block the microphone, switch it off for Rent Party in your phone’s or browser’s settings, and the [permissions page](https://playrentparty.com/permissions#microphone) says when the microphone is used.
 
-Got a question right now? [Ask the help assistant](https://rentparty.aoneahsan.com/help?help=open).
+Got a question right now? [Ask the help assistant](https://playrentparty.com/help?help=open).

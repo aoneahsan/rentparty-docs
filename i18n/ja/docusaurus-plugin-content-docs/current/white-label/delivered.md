@@ -5,10 +5,10 @@ description: ホワイトラベル版Rent Partyのウェブ、Android、iOSで�
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
-ライセンスを受けた各プラットフォームでは、あなたのブランド名でRent Partyと同じゲームが動きます。ルール、ボードのエンジン、ゲームモードは、現在rentparty.aoneahsan.comで使えるものです。
+ライセンスを受けた各プラットフォームでは、あなたのブランド名でRent Partyと同じゲームが動きます。ルール、ボードのエンジン、ゲームモードは、現在playrentparty.comで使えるものです。
 
 ライセンスと買収の選択は[ホワイトラベルの概要](./index.md)から始められます。購入後のドメイン、ロゴ、色については[設定ガイド](./setup.md)をご覧ください。
 
@@ -22,10 +22,10 @@ last_update:
 
 ## ブランドで何が変わりますか？ {#brand}
 
-現在のRent Partyの名前、ロゴ、色をあなたのものに替え、ドメインもあなたのものにします。新しいルールや独自のボードなど、それを超える変更は[個別制作](https://rentparty.aoneahsan.com/white-label/custom-work)です。
+現在のRent Partyの名前、ロゴ、色をあなたのものに替え、ドメインもあなたのものにします。新しいルールや独自のボードなど、それを超える変更は[個別制作](https://playrentparty.com/white-label/custom-work)です。
 
 ## 含まれないものはありますか？ {#left-out}
 
-ライセンスにはソースコードが含まれません。受け取れるのは[買収](https://rentparty.aoneahsan.com/white-label/buyout)の場合だけです。あなたが追加する有料サービスやドメインの費用は、あなたが負担します。
+ライセンスにはソースコードが含まれません。受け取れるのは[買収](https://playrentparty.com/white-label/buyout)の場合だけです。あなたが追加する有料サービスやドメインの費用は、あなたが負担します。
 
 どちらの購入にも含まれる6か月間の更新と、その後については[更新と延長](./updates-and-renewals.md)をご覧ください。

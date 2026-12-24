@@ -5,10 +5,10 @@ description: Como verificar se um Rent Party com marca própria tem licença pel
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-Qualquer pessoa pode verificar um Rent Party com marca própria na [página Verificar uma licença](https://rentparty.aoneahsan.com/verify-license). Nosso serviço de licenciamento realiza a verificação.
+Qualquer pessoa pode verificar um Rent Party com marca própria na [página Verificar uma licença](https://playrentparty.com/verify-license). Nosso serviço de licenciamento realiza a verificação.
 
 ## Como verificar pela chave? {#by-key}
 

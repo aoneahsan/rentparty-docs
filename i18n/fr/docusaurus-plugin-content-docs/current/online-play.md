@@ -13,7 +13,7 @@ Après le dernier tour, les [rediffusions](./replays.md) permettent aux joueurs 
 
 :::note[Les nombres sur cette page]
 
-Ils correspondent aux réglages actuels du jeu. La [page Comment jouer](https://rentparty.aoneahsan.com/how-to-play) intégrée au jeu affiche toujours les données les plus récentes.
+Ils correspondent aux réglages actuels du jeu. La [page Comment jouer](https://playrentparty.com/how-to-play) intégrée au jeu affiche toujours les données les plus récentes.
 
 :::
 
@@ -28,7 +28,7 @@ Dans un salon en direct, tout le monde est présent à la fois, comme autour d�
 
 ## Comment ouvrir un salon ? {#start-a-room}
 
-Sur [Jouer en ligne](https://rentparty.aoneahsan.com/online), dans la section Ouvrir un salon, choisissez En direct ou Sur plusieurs jours et qui peut trouver le salon, puis appuyez sur **Nouveau salon**. Configurez joueurs, plateau et règles maison comme pour toute partie. La dernière étape est **Ouvrir un salon**.
+Sur [Jouer en ligne](https://playrentparty.com/online), dans la section Ouvrir un salon, choisissez En direct ou Sur plusieurs jours et qui peut trouver le salon, puis appuyez sur **Nouveau salon**. Configurez joueurs, plateau et règles maison comme pour toute partie. La dernière étape est **Ouvrir un salon**.
 
 | Visibilité | Signification |
 |---|---|
@@ -36,7 +36,7 @@ Sur [Jouer en ligne](https://rentparty.aoneahsan.com/online), dans la section Ou
 | Amis | Visible par vos amis ; les autres ont besoin du lien ou du code. |
 | Tout le monde | Visible dans la liste des salons publics. |
 
-Une Table classée sur [Commencer une partie](https://rentparty.aoneahsan.com/play) offre les mêmes choix. Même lorsqu’elle est visible des amis ou de tous, chaque joueur doit payer ses frais avant de prendre place.
+Une Table classée sur [Commencer une partie](https://playrentparty.com/play) offre les mêmes choix. Même lorsqu’elle est visible des amis ou de tous, chaque joueur doit payer ses frais avant de prendre place.
 
 L’hôte règle aussi le nombre de places, le délai par tour pour une partie sur plusieurs jours, l’accès des spectateurs et le [classement](#rated-games). Lui seul peut modifier ces choix.
 
@@ -46,7 +46,7 @@ Votre abonnement limite le nombre de parties en direct et sur plusieurs jours au
 
 Envoyez à chaque ami une invitation à jouer : un lien, un code QR ou un code de salon à 6 caractères. L’invitation fonctionne tant que le salon attend dans son hall, 24 heures par défaut.
 
-Avec un code, votre ami rejoint depuis [Commencer une partie](https://rentparty.aoneahsan.com/play) → **Rejoindre un salon**. Le champ accepte le code à 6 caractères, une invitation entière ou un lien de visionnage. La page Jouer en ligne propose aussi **Rejoindre avec un code**.
+Avec un code, votre ami rejoint depuis [Commencer une partie](https://playrentparty.com/play) → **Rejoindre un salon**. Le champ accepte le code à 6 caractères, une invitation entière ou un lien de visionnage. La page Jouer en ligne propose aussi **Rejoindre avec un code**.
 
 À côté du bouton Rejoindre, **Scanner le code** ouvre l’appareil photo : visez le code QR de la page du salon de l’hôte. L’image reste sur votre téléphone. Dans l’application Android, cette fonction exige la mise à jour qui ajoute l’appareil photo ; en attendant, saisissez le code.
 
@@ -124,7 +124,7 @@ Oui, si l’hôte autorise les spectateurs. Ils rejoignent avec le lien de visio
 
 ## Comment fonctionne le chat ? {#chat}
 
-Parlez à la table avec des messages écrits, des messages rapides et des réactions. Si le chat écrit est désactivé, les deux autres restent disponibles. Choisissez **Signaler le message** pour tout message contraire aux règles de chat des [Conditions d’utilisation](https://rentparty.aoneahsan.com/terms).
+Parlez à la table avec des messages écrits, des messages rapides et des réactions. Si le chat écrit est désactivé, les deux autres restent disponibles. Choisissez **Signaler le message** pour tout message contraire aux règles de chat des [Conditions d’utilisation](https://playrentparty.com/terms).
 
 Les messages écrits restent associés à la partie jusqu’à sa suppression. Lorsque le chat est fermé, un compteur sur le bouton **Chat de la partie** indique les nouveaux messages et le plus récent apparaît avec **Lire**. Un joueur assis qui n’a pas la partie ouverte reçoit une alerte et, s’il les a activées, une notification push.
 
@@ -137,7 +137,7 @@ Oui. Deux boutons apparaissent à côté du chat pour les joueurs assis :
 | **Microphone** | Désactivé au départ. Appuyez pour parler à la table ; appuyez à nouveau pour couper le son. |
 | **Haut-parleur** | Activé au départ. Appuyez pour ne plus écouter ; appuyez à nouveau pour entendre la table. |
 
-Le navigateur ou Android demande l’accès au microphone lors du premier appui sur Microphone. Si la voix n’est pas disponible à cet instant, l’un ou l’autre bouton réessaie. Si le navigateur retient le son, votre prochain appui dans le jeu le lance. Les spectateurs ne participent pas à la conversation. Vous n’entendez jamais une personne que vous avez bloquée ou qui a bloqué votre compte. Vos paroles ne sont pas enregistrées ; la [politique de confidentialité](https://rentparty.aoneahsan.com/privacy) explique le fonctionnement de la voix à la table.
+Le navigateur ou Android demande l’accès au microphone lors du premier appui sur Microphone. Si la voix n’est pas disponible à cet instant, l’un ou l’autre bouton réessaie. Si le navigateur retient le son, votre prochain appui dans le jeu le lance. Les spectateurs ne participent pas à la conversation. Vous n’entendez jamais une personne que vous avez bloquée ou qui a bloqué votre compte. Vos paroles ne sont pas enregistrées ; la [politique de confidentialité](https://playrentparty.com/privacy) explique le fonctionnement de la voix à la table.
 
 Quelqu’un parle trop fort ? Appuyez sur sa place et choisissez **Couper pour moi** : vous ne l’entendrez plus dans cette partie, et personne d’autre n’est prévenu. L’hôte dispose aussi de **Couper pour la table**, qui vaut pour tout le monde jusqu’à ce que l’hôte rétablisse le son, quoi que ce joueur fasse de son propre bouton Microphone. La personne concernée voit que l’hôte lui a coupé le son. Les deux mêmes options existent pour la voix des personnages CPU, et le menu **Plus** de l’hôte propose **Couper tous les personnages CPU pour la table**.
 
@@ -153,7 +153,7 @@ Oui. **Échanger** fonctionne pendant n’importe quel tour, sauf si la table a 
 
 Une partie peut être classée si chaque place est occupée par une personne et si les règles Officielles ou Tournoi sont utilisées. Un forfait y compte comme une défaite classée.
 
-Chaque partie classée terminée rapporte des points : 10 pour une victoire, 4 pour la deuxième place, 2 pour la troisième et 1 pour les suivantes. Le [classement](https://rentparty.aoneahsan.com/leaderboard) trie par points, puis victoires, puis cote. Vous y apparaissez dès votre première partie classée, sauf si vous le désactivez dans [votre profil](./account.md#profile). Vos parties rapportent des points et font évoluer votre cote même si vous masquez votre présence.
+Chaque partie classée terminée rapporte des points : 10 pour une victoire, 4 pour la deuxième place, 2 pour la troisième et 1 pour les suivantes. Le [classement](https://playrentparty.com/leaderboard) trie par points, puis victoires, puis cote. Vous y apparaissez dès votre première partie classée, sauf si vous le désactivez dans [votre profil](./account.md#profile). Vos parties rapportent des points et font évoluer votre cote même si vous masquez votre présence.
 
 ## Comment se termine une partie ? {#results}
 

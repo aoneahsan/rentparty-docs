@@ -5,14 +5,14 @@ description: 解答 Rent Party 白标授权及源代码买断的问题，包括�
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-06
+  date: 2026-12-24
 ---
 
 如果你还在托管授权和源代码买断之间犹豫，先看[白标版概览](./index.md)。做出选择后，[配置指南](./setup.md)会介绍域名和品牌文件。
 
 ## 获得授权后能拿到源代码吗？ {#source-code}
 
-不能。获得授权后，我们以你的品牌托管并运行 Rent Party。只有[买断](https://rentparty.aoneahsan.com/white-label/buyout)才会交付源代码。
+不能。获得授权后，我们以你的品牌托管并运行 Rent Party。只有[买断](https://playrentparty.com/white-label/buyout)才会交付源代码。
 
 ## 其他人也能获得授权吗？ {#others}
 
@@ -28,7 +28,7 @@ last_update:
 
 ## 同时选择多个平台会更便宜吗？ {#bundle}
 
-会。选择两个或更多平台可享组合折扣。[价格页面](https://rentparty.aoneahsan.com/white-label/pricing)会显示所选平台的总价。
+会。选择两个或更多平台可享组合折扣。[价格页面](https://playrentparty.com/white-label/pricing)会显示所选平台的总价。
 
 ## 可以用其他游戏的名字吗？ {#trademarks}
 
@@ -40,4 +40,4 @@ last_update:
 
 ## 付款条款在哪里？ {#payments}
 
-授权、续期和买断通过 Wise 转账付款。确认到账后，我们会发放授权。完整条款见[服务条款](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover)及[隐私政策](https://rentparty.aoneahsan.com/privacy#white-label-buyers)。
+授权、续期和买断通过 Wise 转账付款。确认到账后，我们会发放授权。完整条款见[服务条款](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover)及[隐私政策](https://playrentparty.com/privacy#white-label-buyers)。

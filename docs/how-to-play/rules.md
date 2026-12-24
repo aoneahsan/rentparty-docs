@@ -5,14 +5,14 @@ description: How a Rent Party game plays, rule by rule. Turns, buying, auctions,
 sidebar_position: 1
 topics: [rules]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-24
 ---
 
 You roll two dice, buy the unowned streets you land on, trade for full color sets, and build houses and hotels so the rent on your streets keeps climbing. The game runs the bank, and play can pause and pick up again over several evenings. The last player who isn’t bankrupt wins.
 
 :::note[Numbers on this page]
 
-They match the game’s current settings. The game’s own [How to play](https://rentparty.aoneahsan.com/how-to-play) page always shows the latest.
+They match the game’s current settings. The game’s own [How to play](https://playrentparty.com/how-to-play) page always shows the latest.
 
 :::
 
@@ -149,4 +149,4 @@ Nobody has to stay up till 1 a.m. to see who wins anymore. [Pausing a game](./pa
 
 Wondering which rules another game handles for you? The [game-by-game guides](../compare/index.mdx) put Rent Party beside eleven other tables.
 
-Rather learn by playing? [Practice against a CPU character](https://rentparty.aoneahsan.com/play).
+Rather learn by playing? [Practice against a CPU character](https://playrentparty.com/play).

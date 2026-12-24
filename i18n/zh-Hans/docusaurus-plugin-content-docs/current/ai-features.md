@@ -16,7 +16,7 @@ topics: [help]
 
 | 功能 | 在哪里找到 | 会得到什么 |
 |---|---|---|
-| 帮助助手 | 游戏[帮助页面](https://rentparty.aoneahsan.com/help)上的**提出问题**，或游戏暂停菜单 | 根据这份文档和帮助页面回答，并列出依据的页面 |
+| 帮助助手 | 游戏[帮助页面](https://playrentparty.com/help)上的**提出问题**，或游戏暂停菜单 | 根据这份文档和帮助页面回答，并列出依据的页面 |
 | 游戏回顾 | 已结束在线对局的结果和回放中，“这一局的故事”下方的**写一段回顾** | 一段简短的对局故事，所有参赛者看到同一份 |
 | 交易分析 | 任意游戏交易窗口中的**分析这笔交易** | 对颜色组、租金和游戏现金的影响，以及一条建议 |
 | 新台词 | “设置”中的**每局生成新台词** | 为这局游戏写给电脑角色的新台词 |
@@ -86,7 +86,7 @@ topics: [help]
 
 ## 录音会保留吗？ {#voice-kept}
 
-不会保留太久。在**我们听到的内容**下选择**删除这段录音**，可以立即删除。否则，录音、识别出的文字及生成的内容都会在 24 小时内删除。其他玩家听不到录音，也看不到识别结果。隐私政策说明了[录音会怎样处理](https://rentparty.aoneahsan.com/privacy#voice-recordings)。
+不会保留太久。在**我们听到的内容**下选择**删除这段录音**，可以立即删除。否则，录音、识别出的文字及生成的内容都会在 24 小时内删除。其他玩家听不到录音，也看不到识别结果。隐私政策说明了[录音会怎样处理](https://playrentparty.com/privacy#voice-recordings)。
 
 ## 各项功能会发送什么？ {#what-is-sent}
 
@@ -102,7 +102,7 @@ topics: [help]
 
 删除之前，录音会作为私密文件暂存在我们自己的邮件和文件服务中。朗读台词只使用你设备上的声音。朗读时不会发送内容；浏览器或手机没有语音功能时，只显示对话气泡。
 
-我们不保留你的问题、回答或交易分析。游戏回顾会随游戏保存。隐私政策列出了各项服务及发送内容：[AI 功能会发送什么信息，发送到哪里？](https://rentparty.aoneahsan.com/privacy#ai-features) [隐私与条款](./privacy-and-terms.md#privacy)也概述了相关内容。
+我们不保留你的问题、回答或交易分析。游戏回顾会随游戏保存。隐私政策列出了各项服务及发送内容：[AI 功能会发送什么信息，发送到哪里？](https://playrentparty.com/privacy#ai-features) [隐私与条款](./privacy-and-terms.md#privacy)也概述了相关内容。
 
 你给头像添加的图片也会经过 AI 检查。检查只会收到你裁剪出的小方图，不会收到关于你的任何其他信息。其余内容见[可以用自己的图片吗？](./account.md#own-picture)
 
@@ -116,13 +116,13 @@ Spark、Pulse 和 Surge 是三个 AI 等级，决定帮助回答、游戏回顾�
 | Pro | 先为 Pulse，连续付费达到价格页面所列月数后升至 Surge |
 | Family | Surge |
 
-Pro 只有实际付费月份计入升至 Surge 的进度，好友邀请获得的月份不算。漏掉一个付费月，进度会重新计算；不过两个付费月之间的短暂间隔仍可保持续计。[你的方案页面](https://rentparty.aoneahsan.com/plan)会显示当前进度。
+Pro 只有实际付费月份计入升至 Surge 的进度，好友邀请获得的月份不算。漏掉一个付费月，进度会重新计算；不过两个付费月之间的短暂间隔仍可保持续计。[你的方案页面](https://playrentparty.com/plan)会显示当前进度。
 
 AI 等级是方案可使用的最高等级。如果可用 AI 额度暂时不足，功能可能短时间降到较低等级。[方案与价格](./plans-and-pricing.md#ai-level)进一步介绍方案。
 
 ## 每项功能可以用多少？ {#allowances}
 
-每个方案都包含各项功能的用量，Pro 和 Family 额度更高。[价格页面](https://rentparty.aoneahsan.com/pricing)列出当前数值，方案页面会显示你已使用的数量。
+每个方案都包含各项功能的用量，Pro 和 Family 额度更高。[价格页面](https://playrentparty.com/pricing)列出当前数值，方案页面会显示你已使用的数量。
 
 | 功能 | 计算周期 |
 |---|---|
@@ -140,7 +140,7 @@ AI 等级是方案可使用的最高等级。如果可用 AI 额度暂时不足�
 
 可以，除了游戏回顾，其他功能都能以 Spark 等级使用。访客额度按 Free 方案数值计算，每天重置。每个功能面板会显示今天的剩余额度。
 
-每次请求前，系统会快速确认你是真人。隐私政策说明[访客使用 AI 功能时 Rent Party 会保留什么](https://rentparty.aoneahsan.com/privacy#guests-and-ai)。
+每次请求前，系统会快速确认你是真人。隐私政策说明[访客使用 AI 功能时 Rent Party 会保留什么](https://playrentparty.com/privacy#guests-and-ai)。
 
 ## AI 功能暂时休息时会怎样？ {#resting}
 
@@ -157,6 +157,6 @@ AI 功能使用免费的 AI 额度。额度用完时，它们会暂时休息。�
 
 想让电脑角色安静些，可以在“设置”→“外观”关闭**让电脑角色说出声音**，或从暂停菜单关闭**电脑角色语音**。桌边闲聊的另外两个开关也在“设置”的同一处。帮助助手、游戏回顾、交易分析和录音都不需要关闭：只有你按下对应按钮时，它们才会运行。
 
-想禁用麦克风，可以在手机或浏览器设置中禁止 Rent Party 使用。[权限页面](https://rentparty.aoneahsan.com/permissions#microphone)说明了麦克风的使用时机。
+想禁用麦克风，可以在手机或浏览器设置中禁止 Rent Party 使用。[权限页面](https://playrentparty.com/permissions#microphone)说明了麦克风的使用时机。
 
-现在就有问题？[问问帮助助手](https://rentparty.aoneahsan.com/help?help=open)。
+现在就有问题？[问问帮助助手](https://playrentparty.com/help?help=open)。

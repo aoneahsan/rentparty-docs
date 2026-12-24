@@ -22,7 +22,7 @@ Qualquer pessoa com o link, enquanto **Compartilhar minhas partidas** estiver li
 
 ## Como paro de compartilhar? {#turn-off}
 
-Desligue **Compartilhar minhas partidas** em qualquer página de resultados ou em [Configurações](https://rentparty.aoneahsan.com/settings?tab=play), em **Online e moedas**. Se outra pessoa que jogou ainda compartilha, a página continua aberta e mostra você como sua peça; se ninguém compartilha, ela fecha e mostra *Esta partida não está mais compartilhada*. Ligue de novo e os mesmos links voltam a funcionar.
+Desligue **Compartilhar minhas partidas** em qualquer página de resultados ou em [Configurações](https://playrentparty.com/settings?tab=play), em **Online e moedas**. Se outra pessoa que jogou ainda compartilha, a página continua aberta e mostra você como sua peça; se ninguém compartilha, ela fecha e mostra *Esta partida não está mais compartilhada*. Ligue de novo e os mesmos links voltam a funcionar.
 
 ## Quanto tempo o gráfico e a gravação ficam? {#how-long}
 
@@ -36,4 +36,4 @@ Sim, depois de entrar na conta. Ela vai para suas partidas salvas na nuvem, e a 
 
 Sim, depois que o link dela é publicado abertamente. As páginas das partidas nunca entram no nosso mapa do site.
 
-Acabou de jogar? [Abra seus resultados](https://rentparty.aoneahsan.com/games) e toque em **Compartilhar**.
+Acabou de jogar? [Abra seus resultados](https://playrentparty.com/games) e toque em **Compartilhar**.

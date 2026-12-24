@@ -6,12 +6,12 @@ sidebar_position: 1
 description: "Rent Party, les trois façons de jouer et comment lancer votre première partie, avec ou sans compte."
 topics: [basics]
 last_update:
-  date: 2026-12-21
+  date: 2026-12-24
 ---
 
 Rent Party est un jeu de fête et d’échanges immobiliers pour les amis et la famille, que vous pouvez mettre en pause à tout moment et terminer plusieurs jours plus tard. Affrontez vos proches en ligne ou autour d’un seul téléphone, ou jouez contre des personnages CPU. Un compte n’est nécessaire que pour jouer en ligne.
 
-**Obtenir Rent Party :** [jouez dans votre navigateur](https://rentparty.aoneahsan.com/play) sur téléphone, tablette ou ordinateur · [toutes les applications](/apps)
+**Obtenir Rent Party :** [jouez dans votre navigateur](https://playrentparty.com/play) sur téléphone, tablette ou ordinateur · [toutes les applications](/apps)
 
 Ces pages sont le guide du joueur, écrites pour la personne qui organise la soirée : l’ami qui envoie l’invitation, le parent qui fait passer un seul téléphone sur le canapé, la joueuse qui veut vérifier une règle avant le prochain lancer. Tout ce qui est écrit ici décrit le jeu tel qu’il fonctionne aujourd’hui, dans un navigateur et dans l’application Android.
 
@@ -36,7 +36,7 @@ Si votre groupe hésite entre plusieurs jeux, les [onze guides consacrés à d�
 
 ## Comment commencer une partie ? {#start-a-game}
 
-1. Ouvrez [Commencer une partie](https://rentparty.aoneahsan.com/play) et choisissez votre soirée : En ligne, À tour de rôle ou Personnages CPU.
+1. Ouvrez [Commencer une partie](https://playrentparty.com/play) et choisissez votre soirée : En ligne, À tour de rôle ou Personnages CPU.
 2. **Joueurs.** Qui est à la table ? De 2 à 8 joueurs, dont jusqu’à 5 personnages CPU. Chaque place reçoit un nom et un pion.
 3. **Plateau.** Kettleford est inclus. Les autres [plateaux de ville](./city-boards.md) s’obtiennent avec des pièces dans la boutique. Tous suivent les mêmes règles.
 4. **Règles maison.** Choisissez un préréglage ou activez les règles une par une. La page [Règles maison](./how-to-play/house-rules.md) les réunit.
@@ -126,7 +126,7 @@ Tout le monde peut demander une pause, et tout le monde doit être d’accord. U
 
 ## Que faire quand quelque chose semble anormal ? {#troubleshooting}
 
-Commencez par la ligne qui correspond à ce que vous voyez. Si aucune ne convient, le formulaire de la [page Aide](https://rentparty.aoneahsan.com/help) du jeu arrive directement à l’équipe Rent Party.
+Commencez par la ligne qui correspond à ce que vous voyez. Si aucune ne convient, le formulaire de la [page Aide](https://playrentparty.com/help) du jeu arrive directement à l’équipe Rent Party.
 
 | Vous remarquez | Essayez ceci | La page qui l’explique |
 |---|---|---|
@@ -195,4 +195,4 @@ Nous ne vendons pas vos données personnelles, et Rent Party n’affiche aucune 
 - [Les visites des pages](./tours-and-walkthrough.md), pour trouver une commande avant votre premier lancer.
 - [Développeurs](./developers/index.md), pour lire vos statistiques et résultats dans votre code ou un assistant IA.
 
-Vous préférez apprendre en jouant ? [S’entraîner contre un personnage CPU](https://rentparty.aoneahsan.com/play).
+Vous préférez apprendre en jouant ? [S’entraîner contre un personnage CPU](https://playrentparty.com/play).

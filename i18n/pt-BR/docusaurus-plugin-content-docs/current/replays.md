@@ -6,7 +6,7 @@ sidebar_position: 3.7
 topics: [basics, online]
 ---
 
-Sua partida acabou e a gravação já está esperando: escolha **Rever partida** na página de resultados ou em **Histórico**, em [Partidas](https://rentparty.aoneahsan.com/games). Abra-a para acompanhar a partida inteira, do tabuleiro inicial à última jogada. Isso vale para partidas online, no mesmo aparelho e contra personagens CPU.
+Sua partida acabou e a gravação já está esperando: escolha **Rever partida** na página de resultados ou em **Histórico**, em [Partidas](https://playrentparty.com/games). Abra-a para acompanhar a partida inteira, do tabuleiro inicial à última jogada. Isso vale para partidas online, no mesmo aparelho e contra personagens CPU.
 
 ## Como abrir a gravação de uma partida? {#open}
 
@@ -36,7 +36,7 @@ Se você participou, ele aparece em **Como foi a partida** na página de resulta
 
 A gravação de uma partida online que não foi salva fica disponível por um número definido de dias após o fim da partida, igual para todos os planos. Depois, aparece a mensagem *A gravação desta partida expirou. Os resultados continuam em Partidas.*
 
-Para guardá-la por mais tempo, escolha **Salvar gravação**. Ela fica guardada pelo período que seu plano permite, indicado na linha **Gravações guardadas por** em [Planos e preços](./plans-and-pricing.md#limits). Você verá *Salva. Guardada até* junto da data. A linha **Gravações salvas** na mesma página informa quantas você pode guardar de uma vez; a [página de Preços](https://rentparty.aoneahsan.com/pricing) mostra os números atuais. Atingiu o limite? Apague uma para salvar outra.
+Para guardá-la por mais tempo, escolha **Salvar gravação**. Ela fica guardada pelo período que seu plano permite, indicado na linha **Gravações guardadas por** em [Planos e preços](./plans-and-pricing.md#limits). Você verá *Salva. Guardada até* junto da data. A linha **Gravações salvas** na mesma página informa quantas você pode guardar de uma vez; a [página de Preços](https://playrentparty.com/pricing) mostra os números atuais. Atingiu o limite? Apague uma para salvar outra.
 
 Excluir sua conta apaga imediatamente as gravações salvas. [Sua conta](./account.md#delete-account) mostra tudo o mais que será removido.
 
@@ -46,4 +46,4 @@ Sim. Uma partida jogada em um dispositivo é reconstruída nele a partir do pró
 
 Essas gravações não têm **Salvar gravação** nem a mensagem sobre dados justos. São cópias do próprio dispositivo, onde os dados foram lançados.
 
-Quer outra partida para assistir depois? [Treinar contra um personagem CPU](https://rentparty.aoneahsan.com/play).
+Quer outra partida para assistir depois? [Treinar contra um personagem CPU](https://playrentparty.com/play).

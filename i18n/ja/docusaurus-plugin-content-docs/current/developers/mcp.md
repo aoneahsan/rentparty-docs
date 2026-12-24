@@ -5,7 +5,7 @@ sidebar_position: 4
 description: MCPサーバー経由でClaude、ChatGPT、Claude Code、CursorをRent Partyの記録に接続する方法。アドレス、同意画面、保存ゲームの削除確認、切断方法。
 topics: [account]
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 Rent PartyのMCPサーバーを使うと、頼んだときにAIアシスタントが自分の記録を読めます。「直近10ゲームで何回勝った？」「1か月触っていない保存ゲームは？」などと聞けます。アシスタントにアドレスを1つ渡し、Rent Partyにログインして、同意画面で見せる範囲を選びます。Claude、ChatGPT、Claude Code、Cursorなど、MCPに対応するアシスタントで使えます。
@@ -60,7 +60,7 @@ Cursorが初めて使用するときにログインを求めます。
 
 ## 同意画面では何を確認しますか？ {#consent}
 
-アシスタントが何かを読む前に、`https://rentparty.aoneahsan.com/oauth/consent`で次の内容が表示されます。
+アシスタントが何かを読む前に、`https://playrentparty.com/oauth/consent`で次の内容が表示されます。
 
 - **要求しているアプリ**と、処理後の戻り先アドレス
 - **アクセス対象のRent Partyアカウント**。Googleアカウントを複数持っている場合は確認してください。

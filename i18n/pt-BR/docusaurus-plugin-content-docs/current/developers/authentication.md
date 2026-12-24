@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Como seu código prova que pode ler seus registros do Rent Party: chaves de acesso e escopos, a regra dos 10 minutos, datas de término, OAuth, limites e erros."
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-24
 ---
 
 Uma chave de acesso é um segredo longo que seu código envia em toda solicitação como `Authorization: Bearer <key>`. Você a cria em **Configurações → Outros aplicativos**, marca o que ela pode ver, escolhe quando ela deixa de funcionar e pode removê-la quando quiser. Um aplicativo conectado por você usa OAuth, então você nunca precisa entregar uma chave a ele.
@@ -57,7 +57,7 @@ Excluir sua conta Rent Party também remove todas as chaves, aplicativos conecta
 
 ## Como um aplicativo se conecta sem chave? {#oauth}
 
-Por OAuth 2.1, o mesmo login usado por assistentes de IA. O aplicativo leva você à página de consentimento do Rent Party em `https://rentparty.aoneahsan.com/oauth/consent`, que mostra:
+Por OAuth 2.1, o mesmo login usado por assistentes de IA. O aplicativo leva você à página de consentimento do Rent Party em `https://playrentparty.com/oauth/consent`, que mostra:
 
 - o nome do aplicativo e o endereço ao qual você voltará;
 - a conta Rent Party que ele acessará;

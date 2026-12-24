@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-نئے آئے ہیں؟ Rent Party دو طریقوں سے رہنمائی کرتا ہے۔ صفحے کی سیر موجودہ صفحہ دکھاتی ہے، جبکہ [Rent Party کیسے چلتا ہے](https://rentparty.aoneahsan.com/how-rent-party-works) چھ اسکرینوں میں پورا کھیل دکھاتا ہے۔ تقریباً ایک منٹ لگتا ہے؛ کسی بھی مرحلے پر نکل سکتے ہیں۔
+نئے آئے ہیں؟ Rent Party دو طریقوں سے رہنمائی کرتا ہے۔ صفحے کی سیر موجودہ صفحہ دکھاتی ہے، جبکہ [Rent Party کیسے چلتا ہے](https://playrentparty.com/how-rent-party-works) چھ اسکرینوں میں پورا کھیل دکھاتا ہے۔ تقریباً ایک منٹ لگتا ہے؛ کسی بھی مرحلے پر نکل سکتے ہیں۔
 
 ## صفحے کی سیر کیسے شروع کروں؟ {#page-tour}
 
@@ -16,14 +16,14 @@ topics: [help]
 
 | صفحہ | سیر میں کیا دکھتا ہے |
 |---|---|
-| [ہوم](https://rentparty.aoneahsan.com/) | ہر کھیل رک سکتا ہے، کھیلنے کے طریقے، کھیل والی شام اور حریف |
-| [کھیلیں](https://rentparty.aoneahsan.com/play) | کھیل کی قسم، ایک آلے پر باری باری، کمرے میں شامل ہونا، Rent Party انسٹال کرنا |
-| [آپ کے کھیل](https://rentparty.aoneahsan.com/games) | آپ کے شروع کیے ہوئے کھیل، کھیلنے کے طریقے کے مطابق ترتیب سے |
-| [آن لائن کھیلیں](https://rentparty.aoneahsan.com/online) | کمرہ بنانا، کوڈ سے شامل ہونا، عوامی کمرے |
-| [دکان](https://rentparty.aoneahsan.com/shop) | مہرے، بورڈ، ڈائس اور فریم، کھیل کر کمائے ہوئے سکوں سے خریداری |
-| [لیڈر بورڈ](https://rentparty.aoneahsan.com/leaderboard) | آپ کا مقام اور ریٹنگ کا طریقہ |
-| [پروفائل](https://rentparty.aoneahsan.com/profile) | میز پر آپ کا نام، آپ کا اوتار، لگائی ہوئی چیزیں، اعداد و شمار |
-| [سیٹنگز](https://rentparty.aoneahsan.com/settings) | اکاؤنٹ، اطلاعات، کھیل کی شکل اور آپ کا ڈیٹا |
+| [ہوم](https://playrentparty.com/) | ہر کھیل رک سکتا ہے، کھیلنے کے طریقے، کھیل والی شام اور حریف |
+| [کھیلیں](https://playrentparty.com/play) | کھیل کی قسم، ایک آلے پر باری باری، کمرے میں شامل ہونا، Rent Party انسٹال کرنا |
+| [آپ کے کھیل](https://playrentparty.com/games) | آپ کے شروع کیے ہوئے کھیل، کھیلنے کے طریقے کے مطابق ترتیب سے |
+| [آن لائن کھیلیں](https://playrentparty.com/online) | کمرہ بنانا، کوڈ سے شامل ہونا، عوامی کمرے |
+| [دکان](https://playrentparty.com/shop) | مہرے، بورڈ، ڈائس اور فریم، کھیل کر کمائے ہوئے سکوں سے خریداری |
+| [لیڈر بورڈ](https://playrentparty.com/leaderboard) | آپ کا مقام اور ریٹنگ کا طریقہ |
+| [پروفائل](https://playrentparty.com/profile) | میز پر آپ کا نام، آپ کا اوتار، لگائی ہوئی چیزیں، اعداد و شمار |
+| [سیٹنگز](https://playrentparty.com/settings) | اکاؤنٹ، اطلاعات، کھیل کی شکل اور آپ کا ڈیٹا |
 
 ## مراحل چھوڑ یا سیر سے باہر جا سکتا ہوں؟ {#controls}
 
@@ -42,4 +42,4 @@ topics: [help]
 
 سائٹ کے فوٹر یا اکاؤنٹ مینو میں **Rent Party کیسے چلتا ہے** سے کھولیں۔ یہ تعارفی مراحل کے آخر میں بھی ہے: *Rent Party میں نئے ہیں؟ طریقہ دیکھیں۔*
 
-کھیلنے کو تیار؟ [کھیل شروع کریں](https://rentparty.aoneahsan.com/play)۔
+کھیلنے کو تیار؟ [کھیل شروع کریں](https://playrentparty.com/play)۔

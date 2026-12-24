@@ -5,14 +5,14 @@ description: "Rent Party کے وائٹ لیبل لائسنس اور سورس ک�
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 اگر آپ ابھی لائسنس اور مکمل خریداری میں فیصلہ کر رہے ہیں تو [وائٹ لیبل کا تعارف](./index.md) پڑھیں۔ فیصلہ کرنے کے بعد ڈومین اور برانڈ کی فائلوں کے لیے [ترتیب کی رہنمائی](./setup.md) دیکھیں۔
 
 ## کیا لائسنس کے ساتھ سورس کوڈ ملتا ہے؟ {#source-code}
 
-نہیں۔ لائسنس میں ہم Rent Party کو آپ کے برانڈ کے تحت ہوسٹ اور چلاتے ہیں۔ سورس کوڈ صرف [مکمل خریداری](https://rentparty.aoneahsan.com/white-label/buyout) پر منتقل ہوتا ہے۔
+نہیں۔ لائسنس میں ہم Rent Party کو آپ کے برانڈ کے تحت ہوسٹ اور چلاتے ہیں۔ سورس کوڈ صرف [مکمل خریداری](https://playrentparty.com/white-label/buyout) پر منتقل ہوتا ہے۔
 
 ## کیا کوئی اور بھی Rent Party کا لائسنس لے سکتا ہے؟ {#others}
 
@@ -28,7 +28,7 @@ last_update:
 
 ## کئی پلیٹ فارم اکٹھے لینے سے قیمت کم ہوتی ہے؟ {#bundle}
 
-ہاں۔ دو یا زیادہ پلیٹ فارمز پر مجموعی رعایت ملتی ہے۔ [قیمتوں کا صفحہ](https://rentparty.aoneahsan.com/white-label/pricing) آپ کے منتخب پلیٹ فارمز کی کل قیمت دکھاتا ہے۔
+ہاں۔ دو یا زیادہ پلیٹ فارمز پر مجموعی رعایت ملتی ہے۔ [قیمتوں کا صفحہ](https://playrentparty.com/white-label/pricing) آپ کے منتخب پلیٹ فارمز کی کل قیمت دکھاتا ہے۔
 
 ## کیا کسی دوسرے کھیل کا نام لگا سکتا ہوں؟ {#trademarks}
 
@@ -40,4 +40,4 @@ last_update:
 
 ## ادائیگی کی شرائط کہاں ہیں؟ {#payments}
 
-لائسنس، تجدید اور مکمل خریداری کی ادائیگی Wise کے ذریعے رقم منتقل کر کے ہوتی ہے، اور ہماری طرف سے ٹرانسفر کی تصدیق کے بعد لائسنس جاری ہوتا ہے۔ مکمل شرائط [سروس کی شرائط](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) اور [رازداری کی پالیسی](https://rentparty.aoneahsan.com/privacy#white-label-buyers) میں ہیں۔
+لائسنس، تجدید اور مکمل خریداری کی ادائیگی Wise کے ذریعے رقم منتقل کر کے ہوتی ہے، اور ہماری طرف سے ٹرانسفر کی تصدیق کے بعد لائسنس جاری ہوتا ہے۔ مکمل شرائط [سروس کی شرائط](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) اور [رازداری کی پالیسی](https://playrentparty.com/privacy#white-label-buyers) میں ہیں۔

@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-Vous découvrez Rent Party ? Deux guides vous accompagnent. Une visite présente la page ouverte ; [Comment fonctionne Rent Party](https://rentparty.aoneahsan.com/how-rent-party-works) parcourt le jeu entier en six écrans. Cela prend environ une minute et vous pouvez partir à tout moment.
+Vous découvrez Rent Party ? Deux guides vous accompagnent. Une visite présente la page ouverte ; [Comment fonctionne Rent Party](https://playrentparty.com/how-rent-party-works) parcourt le jeu entier en six écrans. Cela prend environ une minute et vous pouvez partir à tout moment.
 
 ## Comment lancer une visite de page ? {#page-tour}
 
@@ -16,14 +16,14 @@ Touchez **Visiter cette page** dans l’en-tête. Sur téléphone, le bouton se 
 
 | Page | Ce que montre la visite |
 |---|---|
-| [Accueil](https://rentparty.aoneahsan.com/) | La pause possible dans chaque partie, les façons de jouer, le déroulement d’une soirée et les adversaires |
-| [Jouer](https://rentparty.aoneahsan.com/play) | Choisir sa soirée, jouer à tour de rôle, rejoindre un salon, installer Rent Party |
-| [Vos parties](https://rentparty.aoneahsan.com/games) | Toutes les parties commencées, classées par façon de jouer |
-| [Jouer en ligne](https://rentparty.aoneahsan.com/online) | Ouvrir un salon, rejoindre avec un code, salons publics |
-| [Boutique](https://rentparty.aoneahsan.com/shop) | Pions, plateaux, dés et cadres achetés avec les pièces gagnées en jouant |
-| [Classement](https://rentparty.aoneahsan.com/leaderboard) | Votre place et le fonctionnement des cotes |
-| [Profil](https://rentparty.aoneahsan.com/profile) | Votre nom à la table, votre avatar, les objets équipés et vos statistiques |
-| [Paramètres](https://rentparty.aoneahsan.com/settings) | Votre compte, les alertes, l’apparence du jeu et vos données |
+| [Accueil](https://playrentparty.com/) | La pause possible dans chaque partie, les façons de jouer, le déroulement d’une soirée et les adversaires |
+| [Jouer](https://playrentparty.com/play) | Choisir sa soirée, jouer à tour de rôle, rejoindre un salon, installer Rent Party |
+| [Vos parties](https://playrentparty.com/games) | Toutes les parties commencées, classées par façon de jouer |
+| [Jouer en ligne](https://playrentparty.com/online) | Ouvrir un salon, rejoindre avec un code, salons publics |
+| [Boutique](https://playrentparty.com/shop) | Pions, plateaux, dés et cadres achetés avec les pièces gagnées en jouant |
+| [Classement](https://playrentparty.com/leaderboard) | Votre place et le fonctionnement des cotes |
+| [Profil](https://playrentparty.com/profile) | Votre nom à la table, votre avatar, les objets équipés et vos statistiques |
+| [Paramètres](https://playrentparty.com/settings) | Votre compte, les alertes, l’apparence du jeu et vos données |
 
 ## Peut-on sauter des étapes ou quitter la visite ? {#controls}
 
@@ -42,4 +42,4 @@ Un parcours rapide du jeu en six écrans :
 
 Ouvrez ce parcours depuis **Comment fonctionne Rent Party** dans le pied de page ou le menu de votre compte. Il figure aussi à la dernière étape d’accueil : *Vous découvrez Rent Party ? Voyez comment ça marche.*
 
-Envie de jouer ? [Commencer une partie](https://rentparty.aoneahsan.com/play).
+Envie de jouer ? [Commencer une partie](https://playrentparty.com/play).

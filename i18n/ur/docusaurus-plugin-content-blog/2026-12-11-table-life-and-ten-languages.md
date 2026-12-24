@@ -4,7 +4,7 @@ title: گیارہ حریف، زیادہ منصفانہ نیلامیاں اور �
 description: "اکتوبر سے Rent Party کی رہنمائی میں نیا: گیارہ CPU کردار، ہر بولی سب کے سامنے، خاموش کرنا، آپ کی باری کی آواز، ”سودے سے باہر“، دس زبانیں اور نئے صفحات۔"
 authors:
   - name: "Rent Party ٹیم"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

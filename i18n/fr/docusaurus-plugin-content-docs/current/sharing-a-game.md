@@ -22,7 +22,7 @@ Toute personne qui a le lien, tant que **Partager mes parties** est activé chez
 
 ## Comment arrêter de partager ? {#turn-off}
 
-Désactivez **Partager mes parties** sur n’importe quelle page de résultats, ou dans [Paramètres](https://rentparty.aoneahsan.com/settings?tab=play), sous **En ligne et pièces**. Si une autre personne qui a joué partage encore, la page reste ouverte et vous montre sous votre pion ; si personne ne partage, elle se ferme et affiche *Cette partie n’est plus partagée*. Réactivez-le et les mêmes liens fonctionnent de nouveau.
+Désactivez **Partager mes parties** sur n’importe quelle page de résultats, ou dans [Paramètres](https://playrentparty.com/settings?tab=play), sous **En ligne et pièces**. Si une autre personne qui a joué partage encore, la page reste ouverte et vous montre sous votre pion ; si personne ne partage, elle se ferme et affiche *Cette partie n’est plus partagée*. Réactivez-le et les mêmes liens fonctionnent de nouveau.
 
 ## Combien de temps restent le graphique et la rediffusion ? {#how-long}
 
@@ -36,4 +36,4 @@ Oui, après connexion. Elle rejoint vos sauvegardes cloud, et sa page fonctionne
 
 Oui, dès que son lien est diffusé publiquement. Les pages des parties ne figurent jamais dans notre plan du site.
 
-Vous venez de finir ? [Ouvrez vos résultats](https://rentparty.aoneahsan.com/games) et appuyez sur **Partager**.
+Vous venez de finir ? [Ouvrez vos résultats](https://playrentparty.com/games) et appuyez sur **Partager**.

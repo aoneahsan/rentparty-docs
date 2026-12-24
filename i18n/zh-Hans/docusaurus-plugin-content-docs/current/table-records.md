@@ -7,7 +7,7 @@ topics: [basics, online]
 
 现实棋盘上的一局游戏想分几个晚上玩？把地契、游戏现金和盒中物件记进对局记录，就不用费心记谁拥有什么。
 
-打开[对局记录](https://rentparty.aoneahsan.com/table-records)，选择**新记录**。起一个 2 至 40 个字符、大家一眼就认得的名字，例如“周五晚上的厨房餐桌”。
+打开[对局记录](https://playrentparty.com/table-records)，选择**新记录**。起一个 2 至 40 个字符、大家一眼就认得的名字，例如“周五晚上的厨房餐桌”。
 
 ## 记录里有什么？ {#what-goes-in}
 

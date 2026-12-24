@@ -5,10 +5,10 @@ description: ホワイトラベル版Rent Partyのライセンスをキーまた
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-誰でも[ライセンス確認ページ](https://rentparty.aoneahsan.com/verify-license)でホワイトラベル版Rent Partyを確認できます。検証はライセンスサービスが行います。
+誰でも[ライセンス確認ページ](https://playrentparty.com/verify-license)でホワイトラベル版Rent Partyを確認できます。検証はライセンスサービスが行います。
 
 ## キーで確認するには？ {#by-key}
 

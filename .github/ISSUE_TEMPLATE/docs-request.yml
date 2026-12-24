@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Tell us what you were trying to find out. The docs cover what the game does today, so a request for a new game feature goes through the game's [Help page](https://rentparty.aoneahsan.com/help) instead.
+        Tell us what you were trying to find out. The docs cover what the game does today, so a request for a new game feature goes through the game's [Help page](https://playrentparty.com/help) instead.
   - type: textarea
     id: question
     attributes:

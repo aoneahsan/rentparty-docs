@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Créez et gérez une clé d’accès à vos données Rent Party : permissions, réaffichage pendant 10 minutes, date de fin, OAuth, limites et erreurs."
 topics: [account]
 last_update:
-  date: 2026-12-17
+  date: 2026-12-24
 ---
 
 Une clé d’accès est un long secret que votre code envoie avec chaque requête, sous la forme `Authorization: Bearer <key>`. Vous la créez dans **Paramètres → Autres applications**, cochez ce qui lui est accessible, choisissez quand elle cesse de fonctionner, et pouvez la retirer à tout moment. Une application qui se connecte à votre place utilise OAuth : vous n’avez donc jamais à lui remettre de clé.
@@ -57,7 +57,7 @@ La suppression de votre compte Rent Party retire aussi l’ensemble de vos clés
 
 ## Comment une application se connecte-t-elle sans clé ? {#oauth}
 
-Avec OAuth 2.1, comme un assistant IA. L’application vous dirige vers la page de consentement de Rent Party à `https://rentparty.aoneahsan.com/oauth/consent`, qui montre :
+Avec OAuth 2.1, comme un assistant IA. L’application vous dirige vers la page de consentement de Rent Party à `https://playrentparty.com/oauth/consent`, qui montre :
 
 - son nom et l’adresse où elle vous renverra ;
 - le compte Rent Party auquel elle demande accès ;

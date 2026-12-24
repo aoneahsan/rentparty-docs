@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "How your code proves it may read your Rent Party records: access keys and scopes, the 10-minute rule, end dates, OAuth, rate limits and errors."
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-24
 ---
 
 An access key is a long secret your code sends with every request, as `Authorization: Bearer <key>`. You make it under **Settings → Other apps**, tick what it can see, choose when it stops working, and remove it whenever you like. An app that connects for you uses OAuth instead, so you never hand it a key.
@@ -57,7 +57,7 @@ Deleting your Rent Party account removes every key, connected app and webhook al
 
 ## How does an app connect without a key? {#oauth}
 
-Through OAuth 2.1, the same sign-in an AI assistant uses. The app sends you to Rent Party’s consent page at `https://rentparty.aoneahsan.com/oauth/consent`, which shows:
+Through OAuth 2.1, the same sign-in an AI assistant uses. The app sends you to Rent Party’s consent page at `https://playrentparty.com/oauth/consent`, which shows:
 
 - the app’s name, and the address it’ll send you back to;
 - the Rent Party account it’s about to reach;

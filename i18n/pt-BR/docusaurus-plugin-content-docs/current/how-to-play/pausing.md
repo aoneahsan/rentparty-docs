@@ -11,7 +11,7 @@ O jantar está na mesa? Pause.
 
 :::note[Números nesta página]
 
-Eles refletem as configurações atuais do jogo. A página [Como jogar](https://rentparty.aoneahsan.com/how-to-play) do próprio jogo sempre mostra os dados mais recentes.
+Eles refletem as configurações atuais do jogo. A página [Como jogar](https://playrentparty.com/how-to-play) do próprio jogo sempre mostra os dados mais recentes.
 
 :::
 

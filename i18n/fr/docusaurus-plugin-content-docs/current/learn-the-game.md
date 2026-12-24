@@ -6,7 +6,7 @@ sidebar_position: 1.6
 topics: [help]
 ---
 
-Découvrir le jeu, c’est le véritable écran de jeu Rent Party, à une table de démonstration. Un guide vous présente chaque commande en 16 étapes, puis vous aide à préparer une partie d’entraînement. Ouvrez-le sur [rentparty.aoneahsan.com/learn](https://rentparty.aoneahsan.com/learn). Rien de cette table n’est sauvegardé.
+Découvrir le jeu, c’est le véritable écran de jeu Rent Party, à une table de démonstration. Un guide vous présente chaque commande en 16 étapes, puis vous aide à préparer une partie d’entraînement. Ouvrez-le sur [playrentparty.com/learn](https://playrentparty.com/learn). Rien de cette table n’est sauvegardé.
 
 ## Que vous montre Découvrir le jeu ? {#steps}
 
@@ -41,7 +41,7 @@ Si une case ou une carte porte un nom que vous ne reconnaissez pas, la page [Les
 
 ## Peut-on sauter des étapes ou partir ? {#controls}
 
-Oui, à tout moment. **Suivant** et **Retour** avancent ou reculent d’une étape ; **Toutes les étapes** liste les 16 pour aller directement à celle de votre choix. **Passer** ou **Fermer** termine le guide et vous conduit à [Comment jouer](https://rentparty.aoneahsan.com/how-to-play). Échap fait de même.
+Oui, à tout moment. **Suivant** et **Retour** avancent ou reculent d’une étape ; **Toutes les étapes** liste les 16 pour aller directement à celle de votre choix. **Passer** ou **Fermer** termine le guide et vous conduit à [Comment jouer](https://playrentparty.com/how-to-play). Échap fait de même.
 
 Chaque étape entoure une commande d’un cercle. La table reste active : vous pouvez toucher la commande indiquée pour voir son effet.
 
@@ -53,4 +53,4 @@ Non. Dimanche soir est une démonstration avec Noor, Maya, Sam et Pip, le person
 
 **Jouer une partie d’entraînement** ouvre la préparation d’une partie contre un personnage CPU, où le prochain lancer compte vraiment.
 
-La table vous attend. [Découvrir le jeu](https://rentparty.aoneahsan.com/learn).
+La table vous attend. [Découvrir le jeu](https://playrentparty.com/learn).

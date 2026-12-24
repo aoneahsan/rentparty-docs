@@ -5,7 +5,7 @@ sidebar_position: 3.2
 topics: [online]
 ---
 
-[当前在线](https://rentparty.aoneahsan.com/online-now)会显示此刻有哪些玩家。你可以挑战好友、邀请别人加入房间，或让 Rent Party 帮你配对。
+[当前在线](https://playrentparty.com/online-now)会显示此刻有哪些玩家。你可以挑战好友、邀请别人加入房间，或让 Rent Party 帮你配对。
 
 使用“当前在线”需要先登录。
 
@@ -17,7 +17,7 @@ topics: [online]
 
 ## 怎样隐藏自己？ {#hide}
 
-在[设置](https://rentparty.aoneahsan.com/settings)的**线上游戏与游戏币**中，关闭**在“当前在线”中显示我**。
+在[设置](https://playrentparty.com/settings)的**线上游戏与游戏币**中，关闭**在“当前在线”中显示我**。
 
 关闭后，别人不会在列表里看到你，你仍能看到他们。主动寻找对手时，配对仍可找到你。
 

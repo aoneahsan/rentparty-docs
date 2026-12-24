@@ -5,10 +5,10 @@ description: O que o Rent Party com marca própria inclui na web, no Android e n
 topics: [white-label]
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
-Cada plataforma licenciada oferece o mesmo jogo do Rent Party com a sua marca. As regras, o mecanismo do tabuleiro e os modos são os que estão disponíveis hoje em rentparty.aoneahsan.com.
+Cada plataforma licenciada oferece o mesmo jogo do Rent Party com a sua marca. As regras, o mecanismo do tabuleiro e os modos são os que estão disponíveis hoje em playrentparty.com.
 
 Comece pela [visão geral da marca própria](./index.md) para escolher entre licença e compra integral. O [guia de configuração](./setup.md) trata do domínio, do logotipo e das cores depois da compra.
 
@@ -22,10 +22,10 @@ O aplicativo Android, com sua marca e o mesmo jogo da web. A plataforma móvel t
 
 ## O que muda com a minha marca? {#brand}
 
-Seu nome, logotipo e cores aparecem no lugar dos elementos do Rent Party, e seu domínio substitui o nosso. Mudanças além disso, como uma regra nova ou um tabuleiro próprio, são [trabalho personalizado](https://rentparty.aoneahsan.com/white-label/custom-work).
+Seu nome, logotipo e cores aparecem no lugar dos elementos do Rent Party, e seu domínio substitui o nosso. Mudanças além disso, como uma regra nova ou um tabuleiro próprio, são [trabalho personalizado](https://playrentparty.com/white-label/custom-work).
 
 ## Algo fica de fora? {#left-out}
 
-A licença não inclui o código-fonte; apenas uma [compra integral](https://rentparty.aoneahsan.com/white-label/buyout) inclui. Serviços pagos que você escolher adicionar e seu domínio são despesas suas.
+A licença não inclui o código-fonte; apenas uma [compra integral](https://playrentparty.com/white-label/buyout) inclui. Serviços pagos que você escolher adicionar e seu domínio são despesas suas.
 
 [Atualizações e renovações](./updates-and-renewals.md) explica os seis meses incluídos em qualquer uma das compras e o que vem depois deles.

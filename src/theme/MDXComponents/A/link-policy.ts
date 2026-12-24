@@ -2,7 +2,14 @@
 import ecosystem from '../../../data/ecosystem.json';
 import { PLATFORMS } from '../../../data/platforms';
 
-const OWN_HOSTS = new Set(['aoneahsan.com', 'zaions.com']);
+const OWN_HOSTS = new Set([
+  'aoneahsan.com',
+  'zaions.com',
+  'lifewellapp.com',
+  'nativeupdate.com',
+  'emporacommerce.com',
+  'playrentparty.com',
+]);
 const OWNER_PATHS = [
   ['github.com', '/aoneahsan'],
   ['www.linkedin.com', '/in/aoneahsan'],

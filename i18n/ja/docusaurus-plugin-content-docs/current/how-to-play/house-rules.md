@@ -9,7 +9,7 @@ topics: [rules]
 
 :::note[このページの数値]
 
-現在のゲーム設定に合わせています。最新の設定は、ゲーム内の[遊び方](https://rentparty.aoneahsan.com/how-to-play)で確認できます。
+現在のゲーム設定に合わせています。最新の設定は、ゲーム内の[遊び方](https://playrentparty.com/how-to-play)で確認できます。
 
 :::
 

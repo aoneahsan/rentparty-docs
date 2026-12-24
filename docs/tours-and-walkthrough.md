@@ -6,7 +6,7 @@ sidebar_position: 1.5
 topics: [help]
 ---
 
-New here? Rent Party shows you around two ways. A page tour walks through the page you’re on, and [How Rent Party works](https://rentparty.aoneahsan.com/how-rent-party-works) covers the whole game in six screens. It takes about a minute, and you can leave at any step.
+New here? Rent Party shows you around two ways. A page tour walks through the page you’re on, and [How Rent Party works](https://playrentparty.com/how-rent-party-works) covers the whole game in six screens. It takes about a minute, and you can leave at any step.
 
 ## How do I start a page tour? {#page-tour}
 
@@ -16,14 +16,14 @@ Press **Take a tour of this page** in the header. On a phone it’s in the bar a
 
 | Page | What the tour shows |
 |---|---|
-| [Home](https://rentparty.aoneahsan.com/) | Every game can pause, the ways to play, how a game night goes, and the rivals |
-| [Play](https://rentparty.aoneahsan.com/play) | Pick your kind of game night, pass-and-play, Join a room, Install Rent Party |
-| [Your games](https://rentparty.aoneahsan.com/games) | Every game you started, sorted by how you played it |
-| [Play online](https://rentparty.aoneahsan.com/online) | Start a room, join with a code, public rooms |
-| [Shop](https://rentparty.aoneahsan.com/shop) | Tokens, boards, dice and frames, bought with the coins you earn playing |
-| [Leaderboard](https://rentparty.aoneahsan.com/leaderboard) | Where you stand, and how ratings work |
-| [Profile](https://rentparty.aoneahsan.com/profile) | Your table name, your avatar, what you have equipped, your stats |
-| [Settings](https://rentparty.aoneahsan.com/settings) | Your account, alerts, how the game looks, and your data |
+| [Home](https://playrentparty.com/) | Every game can pause, the ways to play, how a game night goes, and the rivals |
+| [Play](https://playrentparty.com/play) | Pick your kind of game night, pass-and-play, Join a room, Install Rent Party |
+| [Your games](https://playrentparty.com/games) | Every game you started, sorted by how you played it |
+| [Play online](https://playrentparty.com/online) | Start a room, join with a code, public rooms |
+| [Shop](https://playrentparty.com/shop) | Tokens, boards, dice and frames, bought with the coins you earn playing |
+| [Leaderboard](https://playrentparty.com/leaderboard) | Where you stand, and how ratings work |
+| [Profile](https://playrentparty.com/profile) | Your table name, your avatar, what you have equipped, your stats |
+| [Settings](https://playrentparty.com/settings) | Your account, alerts, how the game looks, and your data |
 
 ## Can I skip steps or leave the tour? {#controls}
 
@@ -42,4 +42,4 @@ A quick walk through the game, six screens long:
 
 Open it from **How Rent Party works** in the site footer or in your account menu. It’s also on the last step of onboarding: *New to Rent Party? See how it works.*
 
-Ready to play? [Start a game](https://rentparty.aoneahsan.com/play).
+Ready to play? [Start a game](https://playrentparty.com/play).

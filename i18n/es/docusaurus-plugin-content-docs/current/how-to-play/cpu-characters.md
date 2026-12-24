@@ -25,7 +25,7 @@ Todos responden en la mesa, y uno guarda rencor. También puedes escucharlos en 
 | Pip | Nunca olvida una subasta. | Experto | «Ofreciste más que yo. Lo recordaré». |
 | Professor Hoot | Se sabe todas las reglas y cita casi todas. | Experto | «Paciencia. Las reglas la recompensan, tarde o temprano». |
 
-Diez de ellos se sientan a cualquier mesa. Auntie Fern se toma su tiempo. Se une cuando quien prepara la partida ya consiguió «La partida larga», la insignia por terminar una partida que duró una semana o más. Tus insignias están en [Logros](https://rentparty.aoneahsan.com/achievements).
+Diez de ellos se sientan a cualquier mesa. Auntie Fern se toma su tiempo. Se une cuando quien prepara la partida ya consiguió «La partida larga», la insignia por terminar una partida que duró una semana o más. Tus insignias están en [Logros](https://playrentparty.com/achievements).
 
 ## ¿Cómo juegas contra ellos? {#playing}
 
@@ -46,4 +46,4 @@ Al final de la lista de personajes, después de los rivales que ya conoces, hay 
 
 El asiento muestra quién juega en ese momento, por ejemplo «Vecino misterioso, como Pip en este turno», para que sepas a qué estilo de juego te enfrentas. Nunca se pone la cara de un personaje que ya está en el tablero, así que no hay dos fichas iguales. Mantiene el nivel que elegiste. En una sala en línea, el anfitrión asigna los asientos CPU en la sala de espera, donde un asiento «Al azar» sigue diciendo «Al azar» hasta que empieza la partida.
 
-Juega una ronda antes de la noche de juegos. [Practicar contra un personaje CPU](https://rentparty.aoneahsan.com/play).
+Juega una ronda antes de la noche de juegos. [Practicar contra un personaje CPU](https://playrentparty.com/play).

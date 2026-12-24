@@ -9,7 +9,7 @@ topics: [rules]
 
 :::note[本页数值]
 
-这里的数值对应游戏的当前设置。游戏内的[玩法说明](https://rentparty.aoneahsan.com/how-to-play)始终显示最新信息。
+这里的数值对应游戏的当前设置。游戏内的[玩法说明](https://playrentparty.com/how-to-play)始终显示最新信息。
 
 :::
 

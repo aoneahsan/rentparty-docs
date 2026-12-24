@@ -25,7 +25,7 @@ Ils ont tous de la répartie, et l’un d’eux a la mémoire longue. Vous pouve
 | Pip | N’oublie jamais une enchère. | Expert | « Vous avez surenchéri. Je m’en souviendrai. » |
 | Professeur Hoot | Connaît toutes les règles, et en cite la plupart. | Expert | « Patience. Les règles finissent toujours par la récompenser. » |
 
-Dix d’entre eux s’installent à n’importe quelle table. Tante Fern prend son temps. Elle ne vient qu’une fois que la personne qui prépare la partie a obtenu « La partie au long cours », le badge décerné pour avoir terminé une partie qui a duré au moins une semaine. Vos badges se trouvent sur la page [Succès](https://rentparty.aoneahsan.com/achievements).
+Dix d’entre eux s’installent à n’importe quelle table. Tante Fern prend son temps. Elle ne vient qu’une fois que la personne qui prépare la partie a obtenu « La partie au long cours », le badge décerné pour avoir terminé une partie qui a duré au moins une semaine. Vos badges se trouvent sur la page [Succès](https://playrentparty.com/achievements).
 
 ## Comment jouer contre eux ? {#playing}
 
@@ -46,4 +46,4 @@ Deux autres choix figurent à la fin de la liste des personnages, après les adv
 
 La place indique qui joue en ce moment, par exemple « Voisin mystère, en Pip ce tour-ci », pour que vous sachiez à quelles habitudes vous avez affaire. Le Voisin mystère ne prend jamais un visage déjà présent sur le plateau, si bien que deux pions ne se ressemblent jamais. Il garde le niveau que vous avez choisi. Dans un salon en ligne, l’hôte remplit les places CPU dans le hall, où une place Au hasard affiche « Au hasard » jusqu’au début de la partie.
 
-Faites un tour avant la soirée de jeu. [S’entraîner contre un personnage CPU](https://rentparty.aoneahsan.com/play).
+Faites un tour avant la soirée de jeu. [S’entraîner contre un personnage CPU](https://playrentparty.com/play).

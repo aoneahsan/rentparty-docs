@@ -5,10 +5,10 @@ description: व्हाइट लेबल Rent Party का लाइसे�
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-24
 ---
 
-कोई भी [लाइसेंस जाँच पेज](https://rentparty.aoneahsan.com/verify-license) पर व्हाइट लेबल Rent Party जाँच सकता है। जाँच हमारी लाइसेंस सेवा करती है।
+कोई भी [लाइसेंस जाँच पेज](https://playrentparty.com/verify-license) पर व्हाइट लेबल Rent Party जाँच सकता है। जाँच हमारी लाइसेंस सेवा करती है।
 
 ## कुंजी से कैसे जाँचें? {#by-key}
 

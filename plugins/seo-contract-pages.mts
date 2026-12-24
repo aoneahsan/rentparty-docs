@@ -12,7 +12,7 @@ import {readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 
 /** The product this site documents, and the store its Android app is downloaded from. */
-const APP = 'https://rentparty.aoneahsan.com';
+const APP = 'https://playrentparty.com';
 const DOWNLOAD = 'https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty';
 
 /** An attribute's value in Docusaurus's minified output, quoted or bare. */

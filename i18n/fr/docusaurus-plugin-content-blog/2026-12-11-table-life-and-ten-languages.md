@@ -4,7 +4,7 @@ title: "Onze adversaires, des enchères plus équitables et dix langues"
 description: "Depuis octobre dans la doc Rent Party : onze personnages CPU, enchères visibles, sourdine, son de votre tour, « Hors échange », dix langues et nouvelles pages."
 authors:
   - name: "L’équipe Rent Party"
-    url: https://rentparty.aoneahsan.com
+    url: https://playrentparty.com
 date: 2026-12-11
 ---
 

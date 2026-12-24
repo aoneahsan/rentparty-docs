@@ -5,10 +5,10 @@ description: "Every finished Rent Party game has a replay. Where to open one, wh
 sidebar_position: 3.7
 topics: [basics, online]
 last_update:
-  date: 2026-12-15
+  date: 2026-12-24
 ---
 
-Your game just ended, and its replay is already waiting: **Watch replay** on the results page, or under **History** in [Games](https://rentparty.aoneahsan.com/games). Open it and the whole game plays back, from the table it started on to the last move. Online, pass-and-play or against CPU characters: all three.
+Your game just ended, and its replay is already waiting: **Watch replay** on the results page, or under **History** in [Games](https://playrentparty.com/games). Open it and the whole game plays back, from the table it started on to the last move. Online, pass-and-play or against CPU characters: all three.
 
 ## How do I open a replay? {#open}
 
@@ -38,7 +38,7 @@ If you played in it, it’s under **How it went** on the game’s results page a
 
 An unsaved online replay is kept for a set number of days after the game ends, the same on every plan. After that it reads *This replay has expired. Its results are still in Games.*
 
-To keep one longer, choose **Save replay**. It then stays as long as your plan allows; the **Replays kept for** row on [Plans and pricing](./plans-and-pricing.md#limits) has that period. You’ll see *Saved. Kept until* with the date. The **Saved replays** row on the same page says how many you can keep at once, and the [Pricing page](https://rentparty.aoneahsan.com/pricing) shows the current numbers. Full? Delete one to save another.
+To keep one longer, choose **Save replay**. It then stays as long as your plan allows; the **Replays kept for** row on [Plans and pricing](./plans-and-pricing.md#limits) has that period. You’ll see *Saved. Kept until* with the date. The **Saved replays** row on the same page says how many you can keep at once, and the [Pricing page](https://playrentparty.com/pricing) shows the current numbers. Full? Delete one to save another.
 
 Deleting your account deletes your saved replays at once. [Your account](./account.md#delete-account) lists everything else that goes with it.
 
@@ -48,4 +48,4 @@ Yes. A game played on one device is rebuilt on that device from its own record: 
 
 These replays have no **Save replay** and no fair-dice line. The replay is the device’s own copy, and its dice were rolled on the device.
 
-Want another one to watch back? [Practice against a CPU character](https://rentparty.aoneahsan.com/play).
+Want another one to watch back? [Practice against a CPU character](https://playrentparty.com/play).

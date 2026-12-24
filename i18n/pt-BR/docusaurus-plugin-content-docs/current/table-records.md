@@ -7,7 +7,7 @@ topics: [basics, online]
 
 Jogando em um tabuleiro físico ao longo de várias noites? Guarde as escrituras, o dinheiro do jogo e as peças da caixa em um registro de mesa. Assim, ninguém precisa lembrar quem possuía cada propriedade.
 
-Abra [Registros de mesa](https://rentparty.aoneahsan.com/table-records) e escolha **Novo registro**. Dê um nome de 2 a 40 caracteres que o grupo reconheça, como “Mesa da cozinha, sextas-feiras”.
+Abra [Registros de mesa](https://playrentparty.com/table-records) e escolha **Novo registro**. Dê um nome de 2 a 40 caracteres que o grupo reconheça, como “Mesa da cozinha, sextas-feiras”.
 
 ## O que entra em um registro? {#what-goes-in}
 

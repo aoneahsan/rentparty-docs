@@ -5,7 +5,7 @@ description: ما يحدث بين دفع ثمن ترخيص Rent Party بعلام
 topics: [white-label]
 sidebar_position: 3
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 يمضي الإعداد بالترتيب أدناه. نخبرك في كل خطوة بما نحتاجه بعد ذلك.
@@ -30,4 +30,4 @@ last_update:
 
 ## ماذا لو أردت تغييرات أثناء الإعداد؟ {#changes}
 
-التغييرات الخاصة بك وحدك أعمال مخصصة تُسعّر على حدة. أرسل طلبك من [صفحة العمل المخصص](https://rentparty.aoneahsan.com/white-label/custom-work) وسنرد بالبريد.
+التغييرات الخاصة بك وحدك أعمال مخصصة تُسعّر على حدة. أرسل طلبك من [صفحة العمل المخصص](https://playrentparty.com/white-label/custom-work) وسنرد بالبريد.

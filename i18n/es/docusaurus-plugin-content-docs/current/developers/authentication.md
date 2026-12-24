@@ -5,7 +5,7 @@ sidebar_position: 2
 description: "Cómo prueba tu código que puede leer tus datos de Rent Party: claves de acceso y permisos, la regla de 10 minutos, vencimientos, OAuth, límites y errores."
 topics: [account]
 last_update:
-  date: 2026-12-11
+  date: 2026-12-24
 ---
 
 Una clave de acceso es un secreto largo que tu código envía en cada solicitud como `Authorization: Bearer <key>`. La creas en **Ajustes → Otras apps**, marcas qué puede ver, eliges cuándo deja de funcionar y la quitas cuando quieras. Una app que se conecta en tu nombre usa OAuth, así que nunca tienes que entregarle una clave.
@@ -57,7 +57,7 @@ Al eliminar tu cuenta de Rent Party, también se quitan todas tus claves, apps c
 
 ## ¿Cómo se conecta una app sin una clave? {#oauth}
 
-Mediante OAuth 2.1, el mismo inicio de sesión que usa un asistente de IA. La app te envía a la página de consentimiento de Rent Party, `https://rentparty.aoneahsan.com/oauth/consent`, donde ves:
+Mediante OAuth 2.1, el mismo inicio de sesión que usa un asistente de IA. La app te envía a la página de consentimiento de Rent Party, `https://playrentparty.com/oauth/consent`, donde ves:
 
 - el nombre de la app y la dirección a la que te devolverá;
 - la cuenta de Rent Party a la que está a punto de acceder;

@@ -5,14 +5,14 @@ description: Rent Party व्हाइट लेबल लाइसेंस �
 topics: [white-label]
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-24
 ---
 
 होस्ट किए लाइसेंस और स्रोत कोड की पूरी खरीद के बीच फैसला कर रहे हैं तो [व्हाइट लेबल परिचय](./index.md) से शुरू करें। चुनने के बाद [सेटअप गाइड](./setup.md) डोमेन और ब्रांड फ़ाइलों के कदम बताती है।
 
 ## लाइसेंस से स्रोत कोड मिलता है? {#source-code}
 
-नहीं। लाइसेंस में हम आपके ब्रांड के साथ Rent Party होस्ट और चलाते हैं। स्रोत कोड केवल [पूरी खरीद](https://rentparty.aoneahsan.com/white-label/buyout) पर दिया जाता है।
+नहीं। लाइसेंस में हम आपके ब्रांड के साथ Rent Party होस्ट और चलाते हैं। स्रोत कोड केवल [पूरी खरीद](https://playrentparty.com/white-label/buyout) पर दिया जाता है।
 
 ## क्या कोई और भी Rent Party का लाइसेंस ले सकता है? {#others}
 
@@ -28,7 +28,7 @@ last_update:
 
 ## कई प्लेटफ़ॉर्म साथ लेने पर कीमत कम होती है? {#bundle}
 
-हाँ। दो या अधिक प्लेटफ़ॉर्म पर छूट मिलती है। [कीमतों का पेज](https://rentparty.aoneahsan.com/white-label/pricing) आपके चुने प्लेटफ़ॉर्म की कुल राशि दिखाता है।
+हाँ। दो या अधिक प्लेटफ़ॉर्म पर छूट मिलती है। [कीमतों का पेज](https://playrentparty.com/white-label/pricing) आपके चुने प्लेटफ़ॉर्म की कुल राशि दिखाता है।
 
 ## क्या उस पर किसी दूसरे खेल का नाम लग सकता है? {#trademarks}
 
@@ -40,4 +40,4 @@ last_update:
 
 ## भुगतान की शर्तें कहाँ हैं? {#payments}
 
-लाइसेंस, नवीनीकरण और पूरी खरीद का भुगतान Wise ट्रांसफ़र से होता है। ट्रांसफ़र की पुष्टि के बाद लाइसेंस जारी होता है। पूरी शर्तें [सेवा की शर्तों](https://rentparty.aoneahsan.com/terms#what-do-white-label-licenses-and-buyouts-cover) और [गोपनीयता नीति](https://rentparty.aoneahsan.com/privacy#white-label-buyers) में हैं।
+लाइसेंस, नवीनीकरण और पूरी खरीद का भुगतान Wise ट्रांसफ़र से होता है। ट्रांसफ़र की पुष्टि के बाद लाइसेंस जारी होता है। पूरी शर्तें [सेवा की शर्तों](https://playrentparty.com/terms#what-do-white-label-licenses-and-buyouts-cover) और [गोपनीयता नीति](https://playrentparty.com/privacy#white-label-buyers) में हैं।

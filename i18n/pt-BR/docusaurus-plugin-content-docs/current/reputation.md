@@ -18,7 +18,7 @@ Sua nota vai até 100 e tem quatro partes:
 | Voltar todos os dias | Sua sequência diária. |
 | Tempo no Rent Party | Há quanto tempo você tem a conta. |
 
-Cada parte corresponde a uma fração dos 100 pontos. Seu [perfil](https://rentparty.aoneahsan.com/profile) mostra a divisão em **Como sua nota é calculada**. Só você vê esse detalhamento.
+Cada parte corresponde a uma fração dos 100 pontos. Seu [perfil](https://playrentparty.com/profile) mostra a divisão em **Como sua nota é calculada**. Só você vê esse detalhamento.
 
 ## O que significam os níveis? {#levels}
 
@@ -46,7 +46,7 @@ Há duas medalhas ligadas a ela:
 | Uma semana de noites de jogos | Abra Rent Party por sete dias consecutivos. |
 | Um mês de noites de jogos | Abra Rent Party por 30 dias consecutivos. |
 
-Suas medalhas ficam em [Conquistas](https://rentparty.aoneahsan.com/achievements).
+Suas medalhas ficam em [Conquistas](https://playrentparty.com/achievements).
 
 ## O que prejudica a reputação? {#left-early}
 
