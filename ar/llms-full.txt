@@ -2,7 +2,7 @@
 
 ## ابدأ مع Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/](https://rentparty-docs.aoneahsan.com/ar/)
+[https://docs.playrentparty.com/ar/](https://docs.playrentparty.com/ar/)
 
 ما هو Rent Party، وطرق اللعب الثلاث، وكيف تبدأ لعبتك الأولى بحساب أو دونه.
 
@@ -210,11 +210,11 @@ Rent Party لعبة جماعية لتجارة العقارات للأصدقاء 
 
 تفضل التعلم باللعب؟ تدرّب ضد شخصية كمبيوتر.
 تعديل هذه الصفحة
-آخر تحديث في 21 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## جولات الصفحات والدليل المصور
 
-[https://rentparty-docs.aoneahsan.com/ar/tours-and-walkthrough/](https://rentparty-docs.aoneahsan.com/ar/tours-and-walkthrough/)
+[https://docs.playrentparty.com/ar/tours-and-walkthrough/](https://docs.playrentparty.com/ar/tours-and-walkthrough/)
 
 طريقتان للتعرف على Rent Party: جولة في الصفحة التي تراها من زر الترويسة، ودليل «كيف يعمل Rent Party» في ست شاشات لليلة لعب واحدة.
 
@@ -254,17 +254,17 @@ Rent Party لعبة جماعية لتجارة العقارات للأصدقاء 
 
 جاهز للعب؟ ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 17 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## تعلّم اللعبة
 
-[https://rentparty-docs.aoneahsan.com/ar/learn-the-game/](https://rentparty-docs.aoneahsan.com/ar/learn-the-game/)
+[https://docs.playrentparty.com/ar/learn-the-game/](https://docs.playrentparty.com/ar/learn-the-game/)
 
 تشرح لك «تعلّم اللعبة» شاشة Rent Party الحقيقية على طاولة تجريبية، ويمر بك مرشد على أدواتها في 16 خطوة، ثم يقودك إلى لعبة تدريبية ضد الكمبيوتر.
 
 محتويات هذه الصفحة
 تعلّم اللعبة
-تعرض «تعلّم اللعبة» شاشة Rent Party الحقيقية على طاولة تجريبية، مع مرشد يشرح كل أداة في 16 خطوة ثم يأخذك لإعداد لعبة تدريب. افتحها على rentparty.aoneahsan.com/learn. لا يُحفظ شيء من الطاولة التجريبية.
+تعرض «تعلّم اللعبة» شاشة Rent Party الحقيقية على طاولة تجريبية، مع مرشد يشرح كل أداة في 16 خطوة ثم يأخذك لإعداد لعبة تدريب. افتحها على playrentparty.com/learn. لا يُحفظ شيء من الطاولة التجريبية.
 
 ### ماذا تعرض «تعلّم اللعبة»؟​
 
@@ -328,11 +328,11 @@ Rent Party لعبة جماعية لتجارة العقارات للأصدقاء 
 
 حين تصبح جاهزًا: تعلّم اللعبة.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## اللعب عبر الإنترنت
 
-[https://rentparty-docs.aoneahsan.com/ar/online-play/](https://rentparty-docs.aoneahsan.com/ar/online-play/)
+[https://docs.playrentparty.com/ar/online-play/](https://docs.playrentparty.com/ar/online-play/)
 
 Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيام، والدعوات ورموز الغرف، ومؤقتات الأدوار والإنذارات، وقاعدة غياب الدقيقتين، والدردشة والصوت والألعاب المصنفة.
 
@@ -467,11 +467,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 إذا قال Rent Party إن اللعب عبر الإنترنت ممتلئ حاليًا، تظل ألعابك المحلية متاحة. وإذا قال إن الألعاب الممتدة لأيام متوقفة مؤقتًا، تبقى الغرف المباشرة متاحة.
 تعديل هذه الصفحة
-آخر تحديث في 17 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## المتصلون الآن والمواجهات
 
-[https://rentparty-docs.aoneahsan.com/ar/online-now/](https://rentparty-docs.aoneahsan.com/ar/online-now/)
+[https://docs.playrentparty.com/ar/online-now/](https://docs.playrentparty.com/ar/online-now/)
 
 من الموجود في Rent Party الآن، وإخفاء نفسك من القائمة، وتحدي صديق في لعبة ودية أو تحدي عملات، ودعوة شخص إلى غرفتك، والعثور على خصم من مستوى سمعة قريب.
 
@@ -529,11 +529,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 وبين لعبة وأخرى، تمنح منشورات المجتمع مجموعتك مكانًا آخر للحديث عن الطاولة الأخيرة.
 تعديل هذه الصفحة
-آخر تحديث في 17 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## السمعة وسلاسل الاستمرار
 
-[https://rentparty-docs.aoneahsan.com/ar/reputation/](https://rentparty-docs.aoneahsan.com/ar/reputation/)
+[https://docs.playrentparty.com/ar/reputation/](https://docs.playrentparty.com/ar/reputation/)
 
 كيف تعمل السمعة في Rent Party، وما تحتسبه الدرجة، والمستويات العشرة، ووسم «جديد»، وسلسلة الحضور اليومي، وشارات 7 و30 يومًا متتاليًا.
 
@@ -581,11 +581,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 تُحتسب طاولات العملات في تصنيفك وسمعتك مثل أي لعبة أخرى عبر الإنترنت.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## سجلات الطاولات
 
-[https://rentparty-docs.aoneahsan.com/ar/table-records/](https://rentparty-docs.aoneahsan.com/ar/table-records/)
+[https://docs.playrentparty.com/ar/table-records/](https://docs.playrentparty.com/ar/table-records/)
 
 حفظ لعبة Rent Party على لوحة حقيقية بين الليالي: تسجيل الصكوك والأموال وما في الصندوق، ومراجعة سجل التعديلات، ومشاركتها ونقلها إلى الإنترنت كلعبة ودية.
 
@@ -653,11 +653,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 بعد نقل اللعبة، يعرض السجل نُقل إلى الإنترنت ويصبح للقراءة فقط.
 تعديل هذه الصفحة
-آخر تحديث في 15 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## إعادات اللعب
 
-[https://rentparty-docs.aoneahsan.com/ar/replays/](https://rentparty-docs.aoneahsan.com/ar/replays/)
+[https://docs.playrentparty.com/ar/replays/](https://docs.playrentparty.com/ar/replays/)
 
 لكل لعبة Rent Party منتهية إعادة لعب. أين تفتحها، وماذا تعرض، وأدوات التحكم بها، ومدة الاحتفاظ بإعادة اللعب عبر الإنترنت.
 
@@ -705,11 +705,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 تريد لعبة أخرى تعود لمشاهدتها؟ تدرّب ضد شخصية كمبيوتر.
 تعديل هذه الصفحة
-آخر تحديث في 15 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## كيف تعمل مشاركة لعبة؟
 
-[https://rentparty-docs.aoneahsan.com/ar/sharing-a-game/](https://rentparty-docs.aoneahsan.com/ar/sharing-a-game/)
+[https://docs.playrentparty.com/ar/sharing-a-game/](https://docs.playrentparty.com/ar/sharing-a-game/)
 
 ما تعرضه لعبة Rent Party المشاركة، وأسماء من تظهر، وإيقاف «مشاركة ألعابي»، ومدة بقاء الرسم البياني وإعادة اللعب.
 
@@ -747,11 +747,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 انتهت لعبتك للتو؟ افتح نتائجك واضغط مشاركة.
 تعديل هذه الصفحة
-آخر تحديث في 15 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## العملات: الحزم والطاولات وإرسال العملات
 
-[https://rentparty-docs.aoneahsan.com/ar/coins/](https://rentparty-docs.aoneahsan.com/ar/coins/)
+[https://docs.playrentparty.com/ar/coins/](https://docs.playrentparty.com/ar/coins/)
 
 مصادر العملات في Rent Party وحزمها على الموقع وطاولات العملات وتسوية رسومها وتحديات الأصدقاء وإرسال العملات إلى لاعب آخر.
 
@@ -842,11 +842,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 يؤكد رمز PIN كل تحويل عملات ترسله. تؤدي المحاولات الخاطئة الكثيرة إلى قفله مؤقتًا، ويمكنك تسجيل الدخول مجددًا لتأكيد تحويل. ويمكنك تغييره أو حذفه من المكان نفسه. ومن دون PIN، يطلب منك Rent Party تسجيل الدخول مرة أخرى.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## لوحات المدن
 
-[https://rentparty-docs.aoneahsan.com/ar/city-boards/](https://rentparty-docs.aoneahsan.com/ar/city-boards/)
+[https://docs.playrentparty.com/ar/city-boards/](https://docs.playrentparty.com/ar/city-boards/)
 
 خذ طاولتك إلى مدينة جديدة. تحمل شوارعها وبطاقاتها أسماء محلية، وتبقى القواعد كما هي. العملات تشتري المظهر، لا الحظ.
 
@@ -868,7 +868,7 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 ## حسابك
 
-[https://rentparty-docs.aoneahsan.com/ar/account/](https://rentparty-docs.aoneahsan.com/ar/account/)
+[https://docs.playrentparty.com/ar/account/](https://docs.playrentparty.com/ar/account/)
 
 تسجيل الدخول بحساب Google، واسمك وصورتك الرمزية وملفك في Rent Party، ولوحة المتصدرين، والتنبيهات، وبياناتك، والحظر والإبلاغ، وحذف الحساب.
 
@@ -964,11 +964,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 تسرد صفحة حذف الحساب كل ما يُحذف وكل ما يبقى.
 تعديل هذه الصفحة
-آخر تحديث في 17 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## المجتمع
 
-[https://rentparty-docs.aoneahsan.com/ar/community/](https://rentparty-docs.aoneahsan.com/ar/community/)
+[https://docs.playrentparty.com/ar/community/](https://docs.playrentparty.com/ar/community/)
 
 خلاصة مجتمع Rent Party: كتابة منشور وتحديد من يراه والإعجابات والتعليقات والإبلاغ عن منشور أو تعليق وحظر شخص، ولماذا قد يُرفض منشور.
 
@@ -1014,11 +1014,11 @@ Rent Party عبر الإنترنت: غرف مباشرة أو ممتدة لأيا
 
 تشرح صفحة الأصدقاء والحظر والبلاغات الحظر والإبلاغ في بقية اللعبة.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الخطط والأسعار
 
-[https://rentparty-docs.aoneahsan.com/ar/plans-and-pricing/](https://rentparty-docs.aoneahsan.com/ar/plans-and-pricing/)
+[https://docs.playrentparty.com/ar/plans-and-pricing/](https://docs.playrentparty.com/ar/plans-and-pricing/)
 
 Rent Party مجاني للعب من البداية إلى النهاية. ما تضيفه خطتا Pro وFamily، وكيف تشتري خطة، ومتى تبدأ وتنتهي، وكيف تكسب Pro بدعوات الأصدقاء.
 
@@ -1108,11 +1108,11 @@ Rent Party مجاني للعب من البداية إلى النهاية. ما �
 
 ابدأ بـ Free، واختر Pro حين تحتاج إلى مساحة أكبر. قارن الخطط.
 تعديل هذه الصفحة
-آخر تحديث في 18 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## ميزات الذكاء الاصطناعي والصوت
 
-[https://rentparty-docs.aoneahsan.com/ar/ai-features/](https://rentparty-docs.aoneahsan.com/ar/ai-features/)
+[https://docs.playrentparty.com/ar/ai-features/](https://docs.playrentparty.com/ar/ai-features/)
 
 مساعد Rent Party وملخصات الألعاب وقراءة المبادلة وحديث الطاولة والتسجيلات الصوتية: أين تجدها، وما ترسله، ومستويات الذكاء الاصطناعي والحصص وأصوات الكمبيوتر.
 
@@ -1266,11 +1266,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 لديك سؤال الآن؟ اسأل مساعد اللعبة.
 تعديل هذه الصفحة
-آخر تحديث في 20 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## حان وقت الإصدار الجديد
 
-[https://rentparty-docs.aoneahsan.com/ar/new-versions/](https://rentparty-docs.aoneahsan.com/ar/new-versions/)
+[https://docs.playrentparty.com/ar/new-versions/](https://docs.playrentparty.com/ar/new-versions/)
 
 حدّث الآن، وإلا فسيطلب منك Rent Party التحديث في المرة التالية التي تفتحه فيها. ألعابك محفوظة، وستعود إلى الموضع الذي توقفت عنده.
 
@@ -1304,7 +1304,7 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ## المساعدة والأسئلة الشائعة
 
-[https://rentparty-docs.aoneahsan.com/ar/help/](https://rentparty-docs.aoneahsan.com/ar/help/)
+[https://docs.playrentparty.com/ar/help/](https://docs.playrentparty.com/ar/help/)
 
 إجابات عن تسجيل الدخول ومكان حفظ الألعاب وتغيير الجهاز والألعاب المتوقفة وشراء خطة وتنبيهات الدور وحذف الحساب والإبلاغ عن شخص، وكيف تصل إلى فريق Rent Party.
 
@@ -1367,17 +1367,17 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 وجدت خطأ في هذه الأدلة؟ افتح بلاغًا في مستودع الأدلة.
 تعديل هذه الصفحة
-آخر تحديث في 17 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الخصوصية والشروط
 
-[https://rentparty-docs.aoneahsan.com/ar/privacy-and-terms/](https://rentparty-docs.aoneahsan.com/ar/privacy-and-terms/)
+[https://docs.playrentparty.com/ar/privacy-and-terms/](https://docs.playrentparty.com/ar/privacy-and-terms/)
 
 ملخص لما تغطيه صفحات الخصوصية والشروط والأذونات وحذف الحساب في Rent Party، مع رابط لكل صفحة. تسري الصفحات الموجودة داخل اللعبة نفسها.
 
 محتويات هذه الصفحة
 الخصوصية والشروط
-هذه أدلة قصيرة إلى صفحات اللعبة القانونية وليست بديلًا عنها. تسري الصفحات المنشورة على rentparty.aoneahsan.com، وتعرض كل منها تاريخ آخر تحديث.
+هذه أدلة قصيرة إلى صفحات اللعبة القانونية وليست بديلًا عنها. تسري الصفحات المنشورة على playrentparty.com، وتعرض كل منها تاريخ آخر تحديث.
 
 ### الخصوصية​
 
@@ -1403,7 +1403,7 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ### الشروط​
 
-هذه الشروط هي قواعد استخدام Rent Party، سواء على الموقع rentparty.aoneahsan.com أو في تطبيق Android. وباللعب توافق عليها. وهي تغطي:
+هذه الشروط هي قواعد استخدام Rent Party، سواء على الموقع playrentparty.com أو في تطبيق Android. وباللعب توافق عليها. وهي تغطي:
 
 - من يمكنه استخدام Rent Party؛
 
@@ -1445,11 +1445,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 تجد في صفحة الخصوصية عنوان التواصل بشأن الخصوصية والمسائل القانونية. ولأي أمر آخر، راسلنا من صفحة المساعدة.
 تعديل هذه الصفحة
-آخر تحديث في 17 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## من بنى Rent Party؟
 
-[https://rentparty-docs.aoneahsan.com/ar/about-developer/](https://rentparty-docs.aoneahsan.com/ar/about-developer/)
+[https://docs.playrentparty.com/ar/about-developer/](https://docs.playrentparty.com/ar/about-developer/)
 
 بنى Ahsan Mahmood وفريق Zaions لعبة Rent Party لأمسيات الأسرة والأصدقاء.
 
@@ -1488,7 +1488,7 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ## احصل على Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/apps/](https://rentparty-docs.aoneahsan.com/ar/apps/)
+[https://docs.playrentparty.com/ar/apps/](https://docs.playrentparty.com/ar/apps/)
 
 كل مكان صدر فيه Rent Party: لعبة المتصفح، وتطبيق Android على Google Play، وهذه الأدلة.
 
@@ -1505,7 +1505,7 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ## كيف تلعب Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/how-to-play/](https://rentparty-docs.aoneahsan.com/ar/how-to-play/)
+[https://docs.playrentparty.com/ar/how-to-play/](https://docs.playrentparty.com/ar/how-to-play/)
 
 القواعد الكلاسيكية لتجارة العقارات، تطبّقها اللعبة عنك: المزادات والإيجار والبناء والرهون والسجن والإفلاس وقواعد الطاولة وإيقاف اللعبة لإكمالها على أيام.
 
@@ -1514,7 +1514,7 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ## القواعد
 
-[https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/](https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/)
+[https://docs.playrentparty.com/ar/how-to-play/rules/](https://docs.playrentparty.com/ar/how-to-play/rules/)
 
 كيف تسير لعبة Rent Party قاعدةً قاعدة: الأدوار والشراء والمزادات والإيجار والسجن ومجموعتا البطاقات والبناء والمبادلة والرهن والإفلاس والفوز.
 
@@ -1655,11 +1655,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 تفضل التعلم باللعب؟ تدرّب ضد شخصية كمبيوتر.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## قواعد الطاولة
 
-[https://rentparty-docs.aoneahsan.com/ar/how-to-play/house-rules/](https://rentparty-docs.aoneahsan.com/ar/how-to-play/house-rules/)
+[https://docs.playrentparty.com/ar/how-to-play/house-rules/](https://docs.playrentparty.com/ar/how-to-play/house-rules/)
 
 الإعدادات الجاهزة الأربعة وكل قاعدة يمكنك تفعيلها قبل لعبة Rent Party، من حصالة ساحة البلدة إلى المزايدات السرية والصفقة السريعة.
 
@@ -1684,11 +1684,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 الرسمية أو البطولة فقط. تُحتسب اللعبة عبر الإنترنت في تصنيفك إذا كان كل جالس شخصًا حقيقيًا. تشرح صفحة اللعب عبر الإنترنت التصنيف.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## إيقاف اللعبة مؤقتًا
 
-[https://rentparty-docs.aoneahsan.com/ar/how-to-play/pausing/](https://rentparty-docs.aoneahsan.com/ar/how-to-play/pausing/)
+[https://docs.playrentparty.com/ar/how-to-play/pausing/](https://docs.playrentparty.com/ar/how-to-play/pausing/)
 
 الإيقاف المؤقت في Rent Party: الألعاب المحلية وضد الكمبيوتر في أي وقت، وألعاب الإنترنت بموافقة الطاولة كلها، وتنتظر اللعبة مع حفظ كل مقعد.
 
@@ -1731,11 +1731,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 إذا احتجت إلى الابتعاد، فاطلب من الطاولة إيقاف اللعبة بدلًا من المغادرة. ينطبق على من يتوقف عن اللعب ببساطة حكم الأدوار الفائتة.
 تعديل هذه الصفحة
-آخر تحديث في 15 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## شخصيات الكمبيوتر
 
-[https://rentparty-docs.aoneahsan.com/ar/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/ar/how-to-play/cpu-characters/)
+[https://docs.playrentparty.com/ar/how-to-play/cpu-characters/](https://docs.playrentparty.com/ar/how-to-play/cpu-characters/)
 
 خصوم Rent Party الأحد عشر الذين يديرهم الكمبيوتر، والمستوى الأنسب لكل منهم، ومقعد «عشوائي» ومقعد «الجار الغامض»، وكيف تتدرب معهم دون حساب.
 
@@ -1769,11 +1769,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 جرّب جولة قبل ليلة اللعب. تدرّب ضد شخصية كمبيوتر.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## مصطلحات Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/how-to-play/names/](https://rentparty-docs.aoneahsan.com/ar/how-to-play/names/)
+[https://docs.playrentparty.com/ar/how-to-play/names/](https://docs.playrentparty.com/ar/how-to-play/names/)
 
 معاني مصطلحات Rent Party، من الشوارع والصكوك والمحطات إلى ساحة البلدة و«فرصة سعيدة» و«بريد الحي»، وأموال اللعب والعملات وأنواع الدعوات الثلاثة.
 
@@ -1794,7 +1794,7 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ## الانتقال إلى Rent Party من لعبة أخرى
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/](https://rentparty-docs.aoneahsan.com/ar/compare/)
+[https://docs.playrentparty.com/ar/compare/](https://docs.playrentparty.com/ar/compare/)
 
 كيف يختلف Rent Party عن إحدى عشرة لعبة أخرى، وما يبقى هناك عندما تجربه، وكيف تبدأ اللعب. كل سعر ومعلومة مؤرخان وموثقان.
 
@@ -1834,11 +1834,11 @@ Spark وPulse وSurge هي المستويات الثلاثة للذكاء الا
 
 ابدأ كما تشاء: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 15 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Board Game Arena إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/board-game-arena/](https://rentparty-docs.aoneahsan.com/ar/compare/board-game-arena/)
+[https://docs.playrentparty.com/ar/compare/board-game-arena/](https://docs.playrentparty.com/ar/compare/board-game-arena/)
 
 تضم Board Game Arena مئات الألعاب، بينما يقدم Rent Party لعبة واحدة. متى تكون هذه اللعبة خيارك، وكيف تبدأ لعبة تمتد لأيام، ومعلومات مؤرخة عن كلتيهما.
 
@@ -1882,11 +1882,11 @@ Board Game Arena أنسب لذلك، بطاولات مباشرة وبالأدو�
 
 لعبة واحدة أُعدت بعناية: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Business Tour إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/business-tour/](https://rentparty-docs.aoneahsan.com/ar/compare/business-tour/)
+[https://docs.playrentparty.com/ar/compare/business-tour/](https://docs.playrentparty.com/ar/compare/business-tour/)
 
 تملك Business Tour محرر خرائط، بينما لا يملكه Rent Party بعد. ما الذي ستتركه، وكيف تبدأ اللعب في المتصفح، ومعلومات مؤرخة عن اللعبتين.
 
@@ -1926,11 +1926,11 @@ Board Game Arena أنسب لذلك، بطاولات مباشرة وبالأدو�
 
 لا تنزيل، وتفصلك رمية واحدة: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Get Rent إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/get-rent/](https://rentparty-docs.aoneahsan.com/ar/compare/get-rent/)
+[https://docs.playrentparty.com/ar/compare/get-rent/](https://docs.playrentparty.com/ar/compare/get-rent/)
 
 لوحة Get Rent هي العالم الحقيقي، ولوحة Rent Party طاولة مع الأصدقاء. لعبتان مختلفتان؛ إليك ما يتغير وكيف تبدأ، مع معلومات مؤرخة.
 
@@ -1972,11 +1972,11 @@ Board Game Arena أنسب لذلك، بطاولات مباشرة وبالأدو�
 
 جرّب ليلة حول طاولة واحدة: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Jackbox Party Pack إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/jackbox-party-packs/](https://rentparty-docs.aoneahsan.com/ar/compare/jackbox-party-packs/)
+[https://docs.playrentparty.com/ar/compare/jackbox-party-packs/](https://docs.playrentparty.com/ar/compare/jackbox-party-packs/)
 
 حزم Jackbox جولات سريعة على شاشة مشتركة، بينما يقدم Rent Party لعبة طويلة واحدة. احتفظ باللعبتين لليالٍ مختلفة. طريقة البدء ومعلومات مؤرخة عنهما.
 
@@ -2018,11 +2018,11 @@ Board Game Arena أنسب لذلك، بطاولات مباشرة وبالأدو�
 
 ليلة أطول مع الأصدقاء أنفسهم: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Ludo King إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/ludo-king/](https://rentparty-docs.aoneahsan.com/ar/compare/ludo-king/)
+[https://docs.playrentparty.com/ar/compare/ludo-king/](https://docs.playrentparty.com/ar/compare/ludo-king/)
 
 Ludo King سباق لعشر دقائق مع إعلانات، أما Rent Party فسهرة أطول حول صكوك الملكية. كيف تعلّم الأسرة وتبدأ، مع معلومات مؤرخة عن اللعبتين.
 
@@ -2062,11 +2062,11 @@ Ludo King سباق لعشر دقائق مع إعلانات، أما Rent Party �
 
 لعبة أطول لمساء أطول: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Quadropoly إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/quadropoly/](https://rentparty-docs.aoneahsan.com/ar/compare/quadropoly/)
+[https://docs.playrentparty.com/ar/compare/quadropoly/](https://docs.playrentparty.com/ar/compare/quadropoly/)
 
 تتمحور Quadropoly حول اللعب الفردي بثمانية مستويات ذكاء اصطناعي. ما الذي تقدمه شخصيات الكمبيوتر في Rent Party، وكيف تدعو الأصدقاء، مع معلومات مؤرخة.
 
@@ -2110,11 +2110,11 @@ Quadropoly لعبة فردية في جوهرها، بثمانية مستويات
 
 اختر خصمًا له اسم: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Rento إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/rento/](https://rentparty-docs.aoneahsan.com/ar/compare/rento/)
+[https://docs.playrentparty.com/ar/compare/rento/](https://docs.playrentparty.com/ar/compare/rento/)
 
 لا تنتقل محتويات Rento، ولا يلزم ذلك. كيف تدعو أصدقاءك إلى طاولة Rent Party في المتصفح، مع معلومات مؤرخة عن اللعبتين.
 
@@ -2156,11 +2156,11 @@ Quadropoly لعبة فردية في جوهرها، بثمانية مستويات
 
 حين يصبحون جاهزين: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Richup.io إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/richup-io/](https://rentparty-docs.aoneahsan.com/ar/compare/richup-io/)
+[https://docs.playrentparty.com/ar/compare/richup-io/](https://docs.playrentparty.com/ar/compare/richup-io/)
 
 تفتح اللعبتان في المتصفح، لذا يكفي رابط للانتقال من Richup.io. ما الذي يبقى هناك وكيف تفتح غرفة للأصدقاء، مع معلومات مؤرخة عنهما.
 
@@ -2202,11 +2202,11 @@ Quadropoly لعبة فردية في جوهرها، بثمانية مستويات
 
 جرّب الطاولة الأخرى: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Rumble Avenue إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/rumble-avenue/](https://rentparty-docs.aoneahsan.com/ar/compare/rumble-avenue/)
+[https://docs.playrentparty.com/ar/compare/rumble-avenue/](https://docs.playrentparty.com/ar/compare/rumble-avenue/)
 
 لا تتطلب Rumble Avenue حسابًا، بينما لا يطلبه Rent Party إلا للعب عبر الإنترنت. كيف تبدأ، ومعلومات مؤرخة عن اللعبتين.
 
@@ -2250,11 +2250,11 @@ Quadropoly لعبة فردية في جوهرها، بثمانية مستويات
 
 مقعدك ينتظرك: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Tabletop Simulator إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/tabletop-simulator/](https://rentparty-docs.aoneahsan.com/ar/compare/tabletop-simulator/)
+[https://docs.playrentparty.com/ar/compare/tabletop-simulator/](https://docs.playrentparty.com/ar/compare/tabletop-simulator/)
 
 Tabletop Simulator مساحة لعب للحاسوب يشتريها كل لاعب. يفتح Rent Party في المتصفح وقواعده مدمجة. ما الذي يتغير وكيف تبدأ، مع معلومات مؤرخة.
 
@@ -2296,11 +2296,11 @@ Tabletop Simulator مساحة لعب للحاسوب يشتريها كل لاعب
 
 لا نسخة للشراء: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## الانتقال من Tabletopia إلى Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/compare/tabletopia/](https://rentparty-docs.aoneahsan.com/ar/compare/tabletopia/)
+[https://docs.playrentparty.com/ar/compare/tabletopia/](https://docs.playrentparty.com/ar/compare/tabletopia/)
 
 تحرك المجموعة القطع وتتابع القواعد بنفسها في Tabletopia. يتولى Rent Party ذلك. ما الذي تتركه وكيف تبدأ، مع معلومات مؤرخة.
 
@@ -2342,11 +2342,11 @@ Tabletopia مكان مناسب للألعاب المرخصة على طاولة �
 
 دع اللعبة تتولى القواعد: ابدأ لعبة.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## Rent Party بعلامتك
 
-[https://rentparty-docs.aoneahsan.com/ar/white-label/](https://rentparty-docs.aoneahsan.com/ar/white-label/)
+[https://docs.playrentparty.com/ar/white-label/](https://docs.playrentparty.com/ar/white-label/)
 
 شغّل Rent Party باسمك وشعارك ونطاقك، مع استضافة فريق Rent Party، أو اشترِ شفرته المصدرية كاملة. ما يشمله الترخيص والفرق بينه وبين شراء الملكية.
 
@@ -2382,17 +2382,17 @@ Rent Party بعلامتك
 
 تشرح صفحة التحديثات والتجديدات ما يحدث بعد انتهاء فترة التحديثات المشمولة.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## ما تحصل عليه على كل منصة
 
-[https://rentparty-docs.aoneahsan.com/ar/white-label/delivered/](https://rentparty-docs.aoneahsan.com/ar/white-label/delivered/)
+[https://docs.playrentparty.com/ar/white-label/delivered/](https://docs.playrentparty.com/ar/white-label/delivered/)
 
 ما تتضمنه نسخة Rent Party بعلامتك على الويب وAndroid وiOS، وما يبقى كما هو في Rent Party الأصلي.
 
 محتويات هذه الصفحة
 ما تحصل عليه على كل منصة
-تشغّل كل منصة ترخّصها لعبة Rent Party نفسها تحت اسمك. القواعد ومحرك اللوحة وأنماط اللعب هي الموجودة اليوم على rentparty.aoneahsan.com.
+تشغّل كل منصة ترخّصها لعبة Rent Party نفسها تحت اسمك. القواعد ومحرك اللوحة وأنماط اللعب هي الموجودة اليوم على playrentparty.com.
 
 ابدأ من النظرة العامة على الترخيص بعلامتك لتختار بين الترخيص وشراء الملكية الكامل. ويشرح دليل الإعداد النطاق والشعار والألوان بعد الشراء.
 
@@ -2414,11 +2414,11 @@ Rent Party بعلامتك
 
 تشرح صفحة التحديثات والتجديدات أشهر التحديث الستة المشمولة مع الترخيص أو شراء الملكية، وما يأتي بعدها.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## إعداد نسختك من Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/white-label/setup/](https://rentparty-docs.aoneahsan.com/ar/white-label/setup/)
+[https://docs.playrentparty.com/ar/white-label/setup/](https://docs.playrentparty.com/ar/white-label/setup/)
 
 ما يحدث بين دفع ثمن ترخيص Rent Party بعلامتك وإطلاق نسختك، خطوة بخطوة.
 
@@ -2450,11 +2450,11 @@ Rent Party بعلامتك
 
 التغييرات الخاصة بك وحدك أعمال مخصصة تُسعّر على حدة. أرسل طلبك من صفحة العمل المخصص وسنرد بالبريد.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## التحديثات والتجديدات
 
-[https://rentparty-docs.aoneahsan.com/ar/white-label/updates-and-renewals/](https://rentparty-docs.aoneahsan.com/ar/white-label/updates-and-renewals/)
+[https://docs.playrentparty.com/ar/white-label/updates-and-renewals/](https://docs.playrentparty.com/ar/white-label/updates-and-renewals/)
 
 التحديثات التي يشملها ترخيص Rent Party بعلامتك أو شراء ملكيته، وما يُعد تحديثًا وكيف تجدد بمفتاح الترخيص.
 
@@ -2478,11 +2478,11 @@ Rent Party بعلامتك
 
 من التاريخ اللاحق: اليوم أو يوم انتهاء تحديثاتك الحالية. لا ينقص التجديد المبكر ما لديك من مدة.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## التحقق من ترخيص
 
-[https://rentparty-docs.aoneahsan.com/ar/white-label/verify-a-license/](https://rentparty-docs.aoneahsan.com/ar/white-label/verify-a-license/)
+[https://docs.playrentparty.com/ar/white-label/verify-a-license/](https://docs.playrentparty.com/ar/white-label/verify-a-license/)
 
 كيف تتحقق من ترخيص نسخة Rent Party بعلامة أخرى باستخدام مفتاحها أو نطاقها، وما تعنيه كل نتيجة.
 
@@ -2503,11 +2503,11 @@ Rent Party بعلامتك
 النتيجةمعناهانشطالترخيص صالح.قيد الإعدادصدر الترخيص ولم تصبح نسخته متاحة بعد.ملغىأُنهي الترخيص لاستخدام خارج شروطه.النطاق غير مشموليوجد ملف ترخيص على النطاق، لكن ترخيصه لا يشمله.لا يوجد ملف ترخيصلا يقدم النطاق ملف ترخيص Rent Party.
 
 تعديل هذه الصفحة
-آخر تحديث في 13 نوفمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## أسئلة عن الترخيص بعلامتك
 
-[https://rentparty-docs.aoneahsan.com/ar/white-label/faq/](https://rentparty-docs.aoneahsan.com/ar/white-label/faq/)
+[https://docs.playrentparty.com/ar/white-label/faq/](https://docs.playrentparty.com/ar/white-label/faq/)
 
 إجابات عن تراخيص Rent Party بعلامة العميل وشراء الشفرة المصدرية، من الحصرية إلى iOS والعلامات التجارية والمدفوعات.
 
@@ -2547,11 +2547,11 @@ Rent Party بعلامتك
 
 تُدفع التراخيص والتجديدات وعمليات شراء الملكية بتحويل Wise، ويُصدر الترخيص بعد تأكيد التحويل. الشروط الكاملة في شروط الخدمة وسياسة الخصوصية.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## Rent Party للمطورين
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/](https://rentparty-docs.aoneahsan.com/ar/developers/)
+[https://docs.playrentparty.com/ar/developers/](https://docs.playrentparty.com/ar/developers/)
 
 ثلاث طرق لاستخدام سجلاتك في Rent Party خارج اللعبة: شفرة بمفتاح وصول، أو مساعد ذكاء اصطناعي عبر MCP، أو خادمك عبر خطافات الويب، وما لا يستطيع أي منها فعله.
 
@@ -2599,7 +2599,7 @@ Rent Party للمطورين
 
 ## مفاتيح الوصول ودخول التطبيقات
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/authentication/](https://rentparty-docs.aoneahsan.com/ar/developers/authentication/)
+[https://docs.playrentparty.com/ar/developers/authentication/](https://docs.playrentparty.com/ar/developers/authentication/)
 
 كيف تثبت شفرتك حق قراءة سجلاتك في Rent Party: مفاتيح الوصول وصلاحياتها، وقاعدة الدقائق العشر، وتواريخ الانتهاء، وOAuth، وحدود الطلبات والأخطاء.
 
@@ -2651,7 +2651,7 @@ Rent Party للمطورين
 
 ### كيف يتصل تطبيق دون مفتاح؟​
 
-عبر OAuth 2.1، بالطريقة التي يستخدمها مساعد الذكاء الاصطناعي. يأخذك التطبيق إلى صفحة موافقة Rent Party عند https://rentparty.aoneahsan.com/oauth/consent، وهي تعرض:
+عبر OAuth 2.1، بالطريقة التي يستخدمها مساعد الذكاء الاصطناعي. يأخذك التطبيق إلى صفحة موافقة Rent Party عند https://playrentparty.com/oauth/consent، وهي تعرض:
 
 - اسم التطبيق والعنوان الذي سيعيدك إليه؛
 
@@ -2701,11 +2701,11 @@ Rent Party للمطورين
 
 تجد قائمة الرموز كاملة في ملف OpenAPI.
 تعديل هذه الصفحة
-آخر تحديث في 11 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## واجهة API في Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/api/](https://rentparty-docs.aoneahsan.com/ar/developers/api/)
+[https://docs.playrentparty.com/ar/developers/api/](https://docs.playrentparty.com/ar/developers/api/)
 
 واجهة REST في Rent Party: عنوانها الأساسي وما تقرؤه وتقسيم النتائج بمؤشر، 20 صفًا افتراضيًا و50 كحد أقصى، وملف OpenAPI الذي يصف كل مسار وحقل.
 
@@ -2769,7 +2769,7 @@ https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.json
 
 ## توصيل مساعد ذكاء اصطناعي (MCP)
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/mcp/](https://rentparty-docs.aoneahsan.com/ar/developers/mcp/)
+[https://docs.playrentparty.com/ar/developers/mcp/](https://docs.playrentparty.com/ar/developers/mcp/)
 
 صِل Claude أو ChatGPT أو Claude Code أو Cursor بسجلاتك في Rent Party عبر خادم MCP. العنوان، وصفحة الموافقة، وتأكيد إزالة لعبة محفوظة، وطريقة قطع الاتصال.
 
@@ -2831,7 +2831,7 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 
 ### ماذا تطلب صفحة الموافقة؟​
 
-قبل أن يرى المساعد أي شيء، يعرض لك Rent Party عند https://rentparty.aoneahsan.com/oauth/consent:
+قبل أن يرى المساعد أي شيء، يعرض لك Rent Party عند https://playrentparty.com/oauth/consent:
 
 - التطبيق الذي يطلب الوصول والعنوان الذي سيعيدك إليه؛
 
@@ -2862,11 +2862,11 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 ما تراهما تفعلهيريد المساعد أن تسجل الدخول مجددًاانتهت جلسة دخوله. سجّل الدخول إلى Rent Party من المساعد مجددًا.يقول إنه يفتقر إلى صلاحيةلم تمنحه تلك الصلاحية. اقطع اتصاله وأعده وحددها في صفحة الموافقة.اختفى Rent Party من أدواته أو فشلت كل الطلباتأُزيل اتصاله. تحقق من التطبيقات المتصلة ثم أعد وصله إن أردت.لا تزال اللعبة التي قال إنه سيحذفها موجودةلم تؤكد الإزالة في Rent Party خلال 10 دقائق. اطلبها مجددًا.تريد معرفة آخر نشاطهتعرض التطبيقات المتصلة آخر وقت لاستخدام كل تطبيق.
 
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## خطافات الويب
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/webhooks/](https://rentparty-docs.aoneahsan.com/ar/developers/webhooks/)
+[https://docs.playrentparty.com/ar/developers/webhooks/](https://docs.playrentparty.com/ar/developers/webhooks/)
 
 تُبلغ خطافات الويب في Rent Party خادمك عند انتهاء لعبة أو نيل شارة أو حفظ لعبة أو حذفها: توقيعات Standard Webhooks، والتحقق في Node وPython وPHP.
 
@@ -2987,7 +2987,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ## التحقق بخطوتين
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/two-step-sign-in/](https://rentparty-docs.aoneahsan.com/ar/developers/two-step-sign-in/)
+[https://docs.playrentparty.com/ar/developers/two-step-sign-in/](https://docs.playrentparty.com/ar/developers/two-step-sign-in/)
 
 فعّل التحقق بخطوتين لحسابك في Rent Party بتطبيق رموز تحقق، واحفظ رموز الاسترداد، واختر الثقة بالمتصفح لسبعة أيام، واعرف ما تفعل إذا فقدت هاتفك.
 
@@ -3039,11 +3039,11 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 نعم. لا يفتح أحد شاشات إدارة Rent Party دون إدخال رمز في الجلسة نفسها، ولا يكفي المتصفح الموثوق هناك.
 تعديل هذه الصفحة
-آخر تحديث في 5 ديسمبر 2026
+آخر تحديث في 24 ديسمبر 2026
 
 ## سجل تغييرات المطورين
 
-[https://rentparty-docs.aoneahsan.com/ar/developers/changelog/](https://rentparty-docs.aoneahsan.com/ar/developers/changelog/)
+[https://docs.playrentparty.com/ar/developers/changelog/](https://docs.playrentparty.com/ar/developers/changelog/)
 
 كل تغيير في API وخادم MCP وخطافات الويب في Rent Party، من الأحدث إلى الأقدم.
 
@@ -3070,7 +3070,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ## المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/)
+[https://docs.playrentparty.com/ar/ecosystem/](https://docs.playrentparty.com/ar/ecosystem/)
 
 التطبيقات والأدوات الأخرى من فريق Zaions، كما تُرى من طاولة Rent Party.
 
@@ -3092,7 +3092,7 @@ Rent Party طاولة واحدة في غرفة أكبر بكثير. ألقِ ن�
 
 ## LifeWell · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/lifewell/)
+[https://docs.playrentparty.com/ar/ecosystem/lifewell/](https://docs.playrentparty.com/ar/ecosystem/lifewell/)
 
 لا يُلزمك أبدًا بتتبّع الصحة أو المزاج، لذلك يمكنه أن يبقى كتابًا عن أحبّائك.
 
@@ -3115,7 +3115,7 @@ LifeWell · المزيد من Zaions
 
 ## Native Update · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/native-update/)
+[https://docs.playrentparty.com/ar/ecosystem/native-update/](https://docs.playrentparty.com/ar/ecosystem/native-update/)
 
 لا يربطك بخوادمه أبدًا، لذلك يمكن أن تأتي التحديثات من خوادمك وفق العقد الموثّق.
 
@@ -3138,7 +3138,7 @@ Native Update · المزيد من Zaions
 
 ## Ahsan Mahmood · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/aoneahsan-portfolio/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/aoneahsan-portfolio/)
+[https://docs.playrentparty.com/ar/ecosystem/aoneahsan-portfolio/](https://docs.playrentparty.com/ar/ecosystem/aoneahsan-portfolio/)
 
 لا يقدّم عرض سعر قبل مكالمة أبدًا، فيعرف الطرفان أولًا ما الذي سيُبنى.
 
@@ -3161,7 +3161,7 @@ Ahsan Mahmood · المزيد من Zaions
 
 ## LabFlow · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/labflow/)
+[https://docs.playrentparty.com/ar/ecosystem/labflow/](https://docs.playrentparty.com/ar/ecosystem/labflow/)
 
 لا يعتمد نتيجة من المسودة مباشرة أبدًا، لذلك تمرّ كل نتيجة بالتحقق أولًا.
 
@@ -3184,7 +3184,7 @@ LabFlow · المزيد من Zaions
 
 ## Video Controls Plus · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/video-controls-plus/)
+[https://docs.playrentparty.com/ar/ecosystem/video-controls-plus/](https://docs.playrentparty.com/ar/ecosystem/video-controls-plus/)
 
 لا يتوقف أبدًا عند سقف الصوت في المشغّل، لذلك يمكن رفع الصوت الخافت حتى 400٪.
 
@@ -3207,7 +3207,7 @@ Video Controls Plus · المزيد من Zaions
 
 ## ZTools · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/ztools/)
+[https://docs.playrentparty.com/ar/ecosystem/ztools/](https://docs.playrentparty.com/ar/ecosystem/ztools/)
 
 لا يسكت أبدًا عن وجهة ملفك، لذلك تعرف قبل الاستخدام هل تبقى الأداة داخل متصفحك.
 
@@ -3230,7 +3230,7 @@ ZTools · المزيد من Zaions
 
 ## windowsweep · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/windowsweep/)
+[https://docs.playrentparty.com/ar/ecosystem/windowsweep/](https://docs.playrentparty.com/ar/ecosystem/windowsweep/)
 
 لا يلمس مسارًا أبدًا قبل أن يسمّيه، لذلك تقرأ القائمة قبل أن يبدأ التنظيف.
 
@@ -3253,7 +3253,7 @@ windowsweep · المزيد من Zaions
 
 ## AchatAI · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/achat/)
+[https://docs.playrentparty.com/ar/ecosystem/achat/](https://docs.playrentparty.com/ar/ecosystem/achat/)
 
 لا يعامل الغريب أبدًا كجهة اتصال: AchatAI للأشخاص الذين تختارهم، على الويب وAndroid.
 
@@ -3276,7 +3276,7 @@ AChat تطبيق مراسلة على الويب وAndroid للأشخاص الذ�
 
 ## ClearHire · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/clearhire/)
+[https://docs.playrentparty.com/ar/ecosystem/clearhire/](https://docs.playrentparty.com/ar/ecosystem/clearhire/)
 
 لا يعرض سجلّك المهني أبدًا قبل أن تنشر ملفًا شخصيًا أو رابط سيرة ذاتية، لذلك التوقيت بيدك.
 
@@ -3299,7 +3299,7 @@ ClearHire · المزيد من Zaions
 
 ## NetCage · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/netcage/)
+[https://docs.playrentparty.com/ar/ecosystem/netcage/](https://docs.playrentparty.com/ar/ecosystem/netcage/)
 
 لا يقطع الهاتف كله أبدًا، لذلك لا يفقد شبكة Wi-Fi أو بيانات الجوال إلا التطبيق الذي تختاره.
 
@@ -3322,7 +3322,7 @@ NetCage · المزيد من Zaions
 
 ## HabitForge · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/habitforge/)
+[https://docs.playrentparty.com/ar/ecosystem/habitforge/](https://docs.playrentparty.com/ar/ecosystem/habitforge/)
 
 لا يُخفي يومًا فائتًا أبدًا، لذلك يتنسّل الحبل حيث توقفت.
 
@@ -3345,7 +3345,7 @@ HabitForge · المزيد من Zaions
 
 ## Empora · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/empora/)
+[https://docs.playrentparty.com/ar/ecosystem/empora/](https://docs.playrentparty.com/ar/ecosystem/empora/)
 
 لا يشغّل أبدًا وحدة لم تفعّلها، لذلك لا يحمل متجر WooCommerce إلا ما يستخدمه.
 
@@ -3368,7 +3368,7 @@ Empora · المزيد من Zaions
 
 ## Trizlink · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/trizlink/)
+[https://docs.playrentparty.com/ar/ecosystem/trizlink/](https://docs.playrentparty.com/ar/ecosystem/trizlink/)
 
 لا يغيّر رابطًا قصيرًا شاركته أبدًا، لذلك يمكنك تغيير وجهته لاحقًا.
 
@@ -3391,7 +3391,7 @@ Trizlink · المزيد من Zaions
 
 ## CallVault · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/callvault/)
+[https://docs.playrentparty.com/ar/ecosystem/callvault/](https://docs.playrentparty.com/ar/ecosystem/callvault/)
 
 لا يُخرج التسجيل من هاتفك أبدًا ما لم تشغّل النسخ الاحتياطي، لذلك تبقى مكالماتك معك.
 
@@ -3414,7 +3414,7 @@ CallVault · المزيد من Zaions
 
 ## PregnancyPal · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/pregnancypal/)
+[https://docs.playrentparty.com/ar/ecosystem/pregnancypal/](https://docs.playrentparty.com/ar/ecosystem/pregnancypal/)
 
 لا يسبق أسبوعك أبدًا، لذلك تأتي المتابعة والتغذية والتمارين أسبوعًا بعد أسبوع.
 
@@ -3437,7 +3437,7 @@ PregnancyPal · المزيد من Zaions
 
 ## Tilawah · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/tilawah/)
+[https://docs.playrentparty.com/ar/ecosystem/tilawah/](https://docs.playrentparty.com/ar/ecosystem/tilawah/)
 
 لا يحدّد متى تدرس أبدًا، لذلك تنتظرك دروس التجويد والتفسير المسجّلة حتى تكون مستعدًا.
 
@@ -3460,7 +3460,7 @@ Tilawah · المزيد من Zaions
 
 ## macleanup · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/macleanup/)
+[https://docs.playrentparty.com/ar/ecosystem/macleanup/](https://docs.playrentparty.com/ar/ecosystem/macleanup/)
 
 افتراضيًا لا يحذف أبدًا من قسم دون أن يسأل أولًا، لذلك ينتظر كل قسم يحذف موافقتك.
 
@@ -3483,7 +3483,7 @@ macleanup · المزيد من Zaions
 
 ## linux-cleanup · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/linux-cleanup/)
+[https://docs.playrentparty.com/ar/ecosystem/linux-cleanup/](https://docs.playrentparty.com/ar/ecosystem/linux-cleanup/)
 
 لا يحذف شيئًا أبدًا أثناء الفحص أو التشغيل التجريبي، لذلك ترى القائمة قبل أن يذهب أي شيء.
 
@@ -3506,7 +3506,7 @@ linux-cleanup · المزيد من Zaions
 
 ## Waylock · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/waylock/)
+[https://docs.playrentparty.com/ar/ecosystem/waylock/](https://docs.playrentparty.com/ar/ecosystem/waylock/)
 
 لا يطلب منك ترتيب المحطات بنفسك أبدًا، لذلك يصلك المسار مرتّبًا (قيد الاختبار الداخلي، بلا تثبيت عام بعد).
 
@@ -3529,7 +3529,7 @@ Waylock مخطِّط مسارات لنظام Android يرتّب محطاتك و�
 
 ## Capacitor Auth Manager · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/capacitor-auth-manager/)
+[https://docs.playrentparty.com/ar/ecosystem/capacitor-auth-manager/](https://docs.playrentparty.com/ar/ecosystem/capacitor-auth-manager/)
 
 لا يقدّم مزوّدًا ثانيًا أبدًا في الإصدار 4.x، لذلك Google هو تسجيل الدخول الوحيد الذي يجريه في كل مكان.
 
@@ -3552,7 +3552,7 @@ Capacitor Auth Manager · المزيد من Zaions
 
 ## Eat This · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/eatthis/)
+[https://docs.playrentparty.com/ar/ecosystem/eatthis/](https://docs.playrentparty.com/ar/ecosystem/eatthis/)
 
 لا يجيب أبدًا عن سؤال مكانه عند الطبيب، لذلك يخبرك متى تسأل طبيبًا.
 
@@ -3575,7 +3575,7 @@ Eat This · المزيد من Zaions
 
 ## SlackVault · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/slackvault/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/slackvault/)
+[https://docs.playrentparty.com/ar/ecosystem/slackvault/](https://docs.playrentparty.com/ar/ecosystem/slackvault/)
 
 لا ينشر شيئًا في Slack لديك ولا يعدّله ولا يحذفه أبدًا، لأن كل أذوناته للقراءة فقط.
 
@@ -3598,7 +3598,7 @@ SlackVault إضافة متصفح تنسخ الرسائل وسلاسل النقا
 
 ## SMS App · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/smsapp/)
+[https://docs.playrentparty.com/ar/ecosystem/smsapp/](https://docs.playrentparty.com/ar/ecosystem/smsapp/)
 
 لا يرسل أبدًا قبل أن تطلق المهمة، لذلك يمكنك مراجعة كل رقم أولًا.
 
@@ -3621,7 +3621,7 @@ SMS App · المزيد من Zaions
 
 ## Strata Storage · المزيد من Zaions
 
-[https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/ar/ecosystem/strata-storage/)
+[https://docs.playrentparty.com/ar/ecosystem/strata-storage/](https://docs.playrentparty.com/ar/ecosystem/strata-storage/)
 
 لا يجلب معه أي اعتمادية أبدًا، لذلك لا تضيف واجهة تخزين واحدة شيئًا آخر إلى بناء الويب أو الجوال.
 
@@ -3644,7 +3644,7 @@ Strata Storage · المزيد من Zaions
 
 ## الجديد في وثائق Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ar/blog/](https://rentparty-docs.aoneahsan.com/ar/blog/)
+[https://docs.playrentparty.com/ar/blog/](https://docs.playrentparty.com/ar/blog/)
 
 تغييرات وثائق Rent Party، من الأحدث إلى الأقدم.
 
@@ -3657,7 +3657,7 @@ Strata Storage · المزيد من Zaions
 
 ## أحد عشر خصمًا، ومزادات أعدل، وعشر لغات
 
-[https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/)
+[https://docs.playrentparty.com/ar/blog/table-life-and-ten-languages/](https://docs.playrentparty.com/ar/blog/table-life-and-ten-languages/)
 
 الجديد في أدلة Rent Party منذ أكتوبر: إحدى عشرة شخصية كمبيوتر، ومزايدات ظاهرة للجميع، والكتم، وصوت دورك، و«ليس للمبادلة»، وعشر لغات، وصفحات جديدة.
 
@@ -3685,7 +3685,7 @@ Strata Storage · المزيد من Zaions
 
 ## سجلات الطاولة والعملات والمتصلون الآن والمجتمع
 
-[https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/](https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/)
+[https://docs.playrentparty.com/ar/blog/table-records-coins-and-community/](https://docs.playrentparty.com/ar/blog/table-records-coins-and-community/)
 
 خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.
 
@@ -3709,7 +3709,7 @@ Strata Storage · المزيد من Zaions
 
 ## أدلة Rent Party أصبحت هنا
 
-[https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/](https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/)
+[https://docs.playrentparty.com/ar/blog/rent-party-docs-are-here/](https://docs.playrentparty.com/ar/blog/rent-party-docs-are-here/)
 
 القواعد واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.
 

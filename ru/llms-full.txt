@@ -2,7 +2,7 @@
 
 ## Начало игры в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/](https://rentparty-docs.aoneahsan.com/ru/)
+[https://docs.playrentparty.com/ru/](https://docs.playrentparty.com/ru/)
 
 Что такое Rent Party, три способа играть и как начать первую игру с аккаунтом или без него.
 
@@ -210,11 +210,11 @@ Kettleford входит в игру. Двадцать городских пол�
 
 Хотите учиться в игре? Потренируйтесь против компьютерного соперника.
 Отредактировать эту страницу
-Последнее обновление 21 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Подсказки по страницам и знакомство с игрой
 
-[https://rentparty-docs.aoneahsan.com/ru/tours-and-walkthrough/](https://rentparty-docs.aoneahsan.com/ru/tours-and-walkthrough/)
+[https://docs.playrentparty.com/ru/tours-and-walkthrough/](https://docs.playrentparty.com/ru/tours-and-walkthrough/)
 
 Два способа освоить Rent Party: подсказки по текущей странице из кнопки в шапке и «Как работает Rent Party» — шесть экранов одного игрового вечера.
 
@@ -254,17 +254,17 @@ Kettleford входит в игру. Двадцать городских пол�
 
 Готовы играть? Начните партию.
 Отредактировать эту страницу
-Последнее обновление 17 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Как играть
 
-[https://rentparty-docs.aoneahsan.com/ru/learn-the-game/](https://rentparty-docs.aoneahsan.com/ru/learn-the-game/)
+[https://docs.playrentparty.com/ru/learn-the-game/](https://docs.playrentparty.com/ru/learn-the-game/)
 
 «Как играть» в Rent Party: настоящий экран партии на демонстрационном столе, подсказки по каждому элементу за 16 шагов и тренировочная партия с компьютером.
 
 Содержание этой страницы
 Как играть
-«Как играть» — настоящий экран партии Rent Party с демонстрационным столом. За 16 шагов подсказки проведут вас по каждому элементу, а потом помогут настроить тренировочную партию. Откройте rentparty.aoneahsan.com/learn. Действия за демонстрационным столом не сохраняются.
+«Как играть» — настоящий экран партии Rent Party с демонстрационным столом. За 16 шагов подсказки проведут вас по каждому элементу, а потом помогут настроить тренировочную партию. Откройте playrentparty.com/learn. Действия за демонстрационным столом не сохраняются.
 
 ### Что показывают шаги?​
 
@@ -328,11 +328,11 @@ Kettleford входит в игру. Двадцать городских пол�
 
 Когда будете готовы — «Как играть».
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Игра онлайн
 
-[https://rentparty-docs.aoneahsan.com/ru/online-play/](https://rentparty-docs.aoneahsan.com/ru/online-play/)
+[https://docs.playrentparty.com/ru/online-play/](https://docs.playrentparty.com/ru/online-play/)
 
 Rent Party онлайн: живые и многодневные комнаты, приглашения и коды, таймеры и пропуски хода, правило двух минут без связи, чат, голос и рейтинговые игры.
 
@@ -467,11 +467,11 @@ Rent Party онлайн: живые и многодневные комнаты, 
 
 Если Rent Party сообщает, что онлайн-игры сейчас заполнены, локальные игры по-прежнему работают. Если временно приостановлены многодневные игры, живые комнаты остаются доступны.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Кто сейчас онлайн и поиск соперника
 
-[https://rentparty-docs.aoneahsan.com/ru/online-now/](https://rentparty-docs.aoneahsan.com/ru/online-now/)
+[https://docs.playrentparty.com/ru/online-now/](https://docs.playrentparty.com/ru/online-now/)
 
 Кто сейчас в Rent Party, как скрыться, вызвать друга на дружескую игру или игру на монеты, приглашения в комнату и соперники с похожей репутацией.
 
@@ -529,11 +529,11 @@ Rent Party подбирает человека с близким уровнем 
 
 А для разговора между играми записи сообщества дают вашей компании место обсудить прошлый стол.
 Отредактировать эту страницу
-Последнее обновление 18 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Репутация и серии
 
-[https://rentparty-docs.aoneahsan.com/ru/reputation/](https://rentparty-docs.aoneahsan.com/ru/reputation/)
+[https://docs.playrentparty.com/ru/reputation/](https://docs.playrentparty.com/ru/reputation/)
 
 Как работает репутация Rent Party: что учитывает оценка, десять уровней, отметка «Новичок», ежедневная серия и значки за 7 и 30 дней подряд.
 
@@ -581,11 +581,11 @@ Rent Party подбирает человека с близким уровнем 
 
 Столы с монетами влияют на рейтинг и репутацию, как и другие онлайн-игры.
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Записи настольных партий
 
-[https://rentparty-docs.aoneahsan.com/ru/table-records/](https://rentparty-docs.aoneahsan.com/ru/table-records/)
+[https://docs.playrentparty.com/ru/table-records/](https://docs.playrentparty.com/ru/table-records/)
 
 Партия на настоящем поле между вечерами: записывайте собственность, баксы и коробку, читайте журнал правок, делитесь записью и продолжайте онлайн с друзьями.
 
@@ -653,11 +653,11 @@ Rent Party подбирает человека с близким уровнем 
 
 После переноса у записи появится отметка «Перенесена в онлайн», и она станет доступной только для чтения.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Повторы
 
-[https://rentparty-docs.aoneahsan.com/ru/replays/](https://rentparty-docs.aoneahsan.com/ru/replays/)
+[https://docs.playrentparty.com/ru/replays/](https://docs.playrentparty.com/ru/replays/)
 
 У каждой завершённой игры Rent Party есть повтор. Где его открыть, что в нём видно, как им управлять и сколько хранится онлайн-повтор.
 
@@ -705,11 +705,11 @@ Rent Party подбирает человека с близким уровнем 
 
 Хотите игру, которую потом можно пересмотреть? Потренируйтесь против компьютерного соперника.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Как делиться партиями?
 
-[https://rentparty-docs.aoneahsan.com/ru/sharing-a-game/](https://rentparty-docs.aoneahsan.com/ru/sharing-a-game/)
+[https://docs.playrentparty.com/ru/sharing-a-game/](https://docs.playrentparty.com/ru/sharing-a-game/)
 
 Что видно в партии Rent Party, которой поделились, чьи имена показаны, как выключить «Делиться моими партиями» и сколько хранятся график и повтор.
 
@@ -747,11 +747,11 @@ Rent Party подбирает человека с близким уровнем 
 
 Только что закончили? Откройте результаты и нажмите Поделиться.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Монеты: наборы, столы и переводы
 
-[https://rentparty-docs.aoneahsan.com/ru/coins/](https://rentparty-docs.aoneahsan.com/ru/coins/)
+[https://docs.playrentparty.com/ru/coins/](https://docs.playrentparty.com/ru/coins/)
 
 Откуда берутся монеты Rent Party, наборы на сайте, столы на монеты и распределение взносов, вызовы на монеты и перевод монет другому игроку.
 
@@ -842,11 +842,11 @@ Rent Party подбирает человека с близким уровнем 
 
 PIN подтверждает каждый исходящий перевод монет. После слишком многих неверных попыток он временно блокируется; перевод всё ещё можно подтвердить повторным входом. Изменить или удалить PIN можно там же. Без него Rent Party запросит повторный вход.
 Отредактировать эту страницу
-Последнее обновление 18 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Поля городов
 
-[https://rentparty-docs.aoneahsan.com/ru/city-boards/](https://rentparty-docs.aoneahsan.com/ru/city-boards/)
+[https://docs.playrentparty.com/ru/city-boards/](https://docs.playrentparty.com/ru/city-boards/)
 
 Перенесите свой стол в другой город. Улицы и карты получат местные названия, а правила останутся прежними. Монеты покупают оформление, а не удачу.
 
@@ -868,7 +868,7 @@ PIN подтверждает каждый исходящий перевод мо
 
 ## Ваш аккаунт
 
-[https://rentparty-docs.aoneahsan.com/ru/account/](https://rentparty-docs.aoneahsan.com/ru/account/)
+[https://docs.playrentparty.com/ru/account/](https://docs.playrentparty.com/ru/account/)
 
 Вход через Google, ваше имя, аватар и профиль в Rent Party, таблица лидеров, уведомления, ваши данные, блокировка, жалобы и удаление аккаунта.
 
@@ -964,11 +964,11 @@ Rent Party считает обезличенное использование и
 
 На странице удаления перечислено всё, что удаляется и что остаётся.
 Отредактировать эту страницу
-Последнее обновление 17 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Сообщество
 
-[https://rentparty-docs.aoneahsan.com/ru/community/](https://rentparty-docs.aoneahsan.com/ru/community/)
+[https://docs.playrentparty.com/ru/community/](https://docs.playrentparty.com/ru/community/)
 
 Лента сообщества Rent Party: как написать запись и выбрать читателей, отметки и комментарии, жалобы и блокировка, и почему запись может не пройти.
 
@@ -1014,11 +1014,11 @@ Rent Party считает обезличенное использование и
 
 Друзья, блокировки и жалобы объясняют эти действия в остальных частях игры.
 Отредактировать эту страницу
-Последнее обновление 17 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Планы и цены
 
-[https://rentparty-docs.aoneahsan.com/ru/plans-and-pricing/](https://rentparty-docs.aoneahsan.com/ru/plans-and-pricing/)
+[https://docs.playrentparty.com/ru/plans-and-pricing/](https://docs.playrentparty.com/ru/plans-and-pricing/)
 
 Rent Party бесплатна от начала до конца. Что дают Pro и Family, как купить план, когда он начинается и заканчивается и как приглашения друзей приносят Pro.
 
@@ -1108,11 +1108,11 @@ Family оплачивается за каждого участника, вклю
 
 Начните с Free и выберите Pro, когда понадобится больше места. Сравните планы.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Возможности ИИ и голос
 
-[https://rentparty-docs.aoneahsan.com/ru/ai-features/](https://rentparty-docs.aoneahsan.com/ru/ai-features/)
+[https://docs.playrentparty.com/ru/ai-features/](https://docs.playrentparty.com/ru/ai-features/)
 
 Помощник, обзоры партий, разбор сделок, реплики за столом и голосовые записи в Rent Party: где их найти, что отправляют, уровни ИИ, лимиты и голоса соперников.
 
@@ -1266,11 +1266,11 @@ Spark, Pulse и Surge — три уровня ИИ. Ваш уровень опр
 
 Хотите спросить прямо сейчас? Откройте помощника.
 Отредактировать эту страницу
-Последнее обновление 20 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Пора обновить игру
 
-[https://rentparty-docs.aoneahsan.com/ru/new-versions/](https://rentparty-docs.aoneahsan.com/ru/new-versions/)
+[https://docs.playrentparty.com/ru/new-versions/](https://docs.playrentparty.com/ru/new-versions/)
 
 Обновите Rent Party сейчас или при следующем открытии. Ваши игры сохранены: вы продолжите с того же места.
 
@@ -1304,7 +1304,7 @@ Rent Party сохраняет незаконченный стол, пока об
 
 ## Помощь и вопросы
 
-[https://rentparty-docs.aoneahsan.com/ru/help/](https://rentparty-docs.aoneahsan.com/ru/help/)
+[https://docs.playrentparty.com/ru/help/](https://docs.playrentparty.com/ru/help/)
 
 Справка Rent Party: вход, сохранённые игры, смена устройства, пауза, планы, уведомления о ходе, удаление аккаунта, жалобы и связь с командой.
 
@@ -1367,17 +1367,17 @@ Rent Party сохраняет незаконченный стол, пока об
 
 Нашли ошибку в справке? Откройте задачу в её репозитории.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Конфиденциальность и условия
 
-[https://rentparty-docs.aoneahsan.com/ru/privacy-and-terms/](https://rentparty-docs.aoneahsan.com/ru/privacy-and-terms/)
+[https://docs.playrentparty.com/ru/privacy-and-terms/](https://docs.playrentparty.com/ru/privacy-and-terms/)
 
 Кратко о политике конфиденциальности Rent Party, условиях, разрешениях и удалении аккаунта, со ссылками на действующие страницы игры.
 
 Содержание этой страницы
 Конфиденциальность и условия
-Здесь — краткие пояснения к юридическим страницам игры. Действуют сами страницы на rentparty.aoneahsan.com. На каждой указана дата последнего обновления.
+Здесь — краткие пояснения к юридическим страницам игры. Действуют сами страницы на playrentparty.com. На каждой указана дата последнего обновления.
 
 ### Конфиденциальность​
 
@@ -1403,7 +1403,7 @@ Rent Party сохраняет незаконченный стол, пока об
 
 ### Условия​
 
-Условия регулируют использование Rent Party на сайте rentparty.aoneahsan.com и в приложении Android. Начиная играть, вы соглашаетесь с ними. В них описано:
+Условия регулируют использование Rent Party на сайте playrentparty.com и в приложении Android. Начиная играть, вы соглашаетесь с ними. В них описано:
 
 - кто может пользоваться Rent Party;
 
@@ -1445,11 +1445,11 @@ Rent Party запрашивает доступ к уведомлениям, ми
 
 Адрес для запросов о конфиденциальности и юридических вопросах указан в политике конфиденциальности. По другим вопросам напишите нам через страницу помощи.
 Отредактировать эту страницу
-Последнее обновление 17 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Кто создал Rent Party?
 
-[https://rentparty-docs.aoneahsan.com/ru/about-developer/](https://rentparty-docs.aoneahsan.com/ru/about-developer/)
+[https://docs.playrentparty.com/ru/about-developer/](https://docs.playrentparty.com/ru/about-developer/)
 
 Ahsan Mahmood и команда Zaions создали Rent Party для вечеров с семьёй и друзьями.
 
@@ -1488,7 +1488,7 @@ Ahsan создал Rent Party для вечеров с семьёй и близ�
 
 ## Получить Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/apps/](https://rentparty-docs.aoneahsan.com/ru/apps/)
+[https://docs.playrentparty.com/ru/apps/](https://docs.playrentparty.com/ru/apps/)
 
 Все выпущенные версии Rent Party — игра в браузере, Android-приложение в Google Play и эта справка.
 
@@ -1505,7 +1505,7 @@ Rent Party в браузере
 
 ## Правила игры в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/how-to-play/](https://rentparty-docs.aoneahsan.com/ru/how-to-play/)
+[https://docs.playrentparty.com/ru/how-to-play/](https://docs.playrentparty.com/ru/how-to-play/)
 
 Знакомые правила сделок с собственностью, за которыми следит игра: аукционы, аренда, дома, залог, тюрьма, банкротство, домашние правила и многодневная пауза.
 
@@ -1514,7 +1514,7 @@ Rent Party в браузере
 
 ## Правила
 
-[https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/](https://rentparty-docs.aoneahsan.com/ru/how-to-play/rules/)
+[https://docs.playrentparty.com/ru/how-to-play/rules/](https://docs.playrentparty.com/ru/how-to-play/rules/)
 
 Как проходит партия в Rent Party — ходы, покупки, аукционы, аренда, тюрьма, две колоды карт, строительство, сделки, залог, банкротство и победа.
 
@@ -1655,11 +1655,11 @@ Maya попала на одну из ваших станций, а у вас и�
 
 Предпочитаете учиться за партией? Потренируйтесь против компьютерного соперника.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Домашние правила
 
-[https://rentparty-docs.aoneahsan.com/ru/how-to-play/house-rules/](https://rentparty-docs.aoneahsan.com/ru/how-to-play/house-rules/)
+[https://docs.playrentparty.com/ru/how-to-play/house-rules/](https://docs.playrentparty.com/ru/how-to-play/house-rules/)
 
 Четыре готовых набора и все домашние правила перед игрой Rent Party: от копилки на Городской площади до закрытых ставок и быстрой раздачи.
 
@@ -1684,11 +1684,11 @@ Maya попала на одну из ваших станций, а у вас и�
 
 Только официальные или турнирные. Рейтинговая онлайн-игра влияет на ваш рейтинг, когда за каждым местом человек. Подробности — в разделе онлайн-игры.
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Пауза в игре
 
-[https://rentparty-docs.aoneahsan.com/ru/how-to-play/pausing/](https://rentparty-docs.aoneahsan.com/ru/how-to-play/pausing/)
+[https://docs.playrentparty.com/ru/how-to-play/pausing/](https://docs.playrentparty.com/ru/how-to-play/pausing/)
 
 Пауза в Rent Party: локальные игры и игры с компьютером — в любой момент, онлайн — по согласию всего стола, а партия ждёт, сохранив все места.
 
@@ -1731,11 +1731,11 @@ Maya попала на одну из ваших станций, а у вас и�
 
 Если нужно отойти, попросите остальных сделать паузу. Если друг просто перестал ходить, действует правило пропущенных ходов.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Компьютерные соперники
 
-[https://rentparty-docs.aoneahsan.com/ru/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/ru/how-to-play/cpu-characters/)
+[https://docs.playrentparty.com/ru/how-to-play/cpu-characters/](https://docs.playrentparty.com/ru/how-to-play/cpu-characters/)
 
 Одиннадцать компьютерных соперников Rent Party, подходящий каждому уровень, места «Случайный» и «Таинственный сосед» и тренировка без аккаунта.
 
@@ -1769,11 +1769,11 @@ Maya попала на одну из ваших станций, а у вас и�
 
 Сыграйте раунд до встречи с друзьями: потренироваться против компьютерного соперника.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Названия Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/how-to-play/names/](https://rentparty-docs.aoneahsan.com/ru/how-to-play/names/)
+[https://docs.playrentparty.com/ru/how-to-play/names/](https://docs.playrentparty.com/ru/how-to-play/names/)
 
 Словарь Rent Party: улицы, карточки собственности, станции, Городская площадь, Счастливый случай, Письма соседей, баксы, монеты и три вида приглашений.
 
@@ -1794,7 +1794,7 @@ Maya попала на одну из ваших станций, а у вас и�
 
 ## Переход в Rent Party из другой игры
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/](https://rentparty-docs.aoneahsan.com/ru/compare/)
+[https://docs.playrentparty.com/ru/compare/](https://docs.playrentparty.com/ru/compare/)
 
 Чем Rent Party отличается от одиннадцати других игр, что останется в прежней игре и как собрать друзей за столом. У каждой цены и строки есть дата и источник.
 
@@ -1834,11 +1834,11 @@ Maya попала на одну из ваших станций, а у вас и�
 
 Начните там, где вам удобно: начать игру.
 Отредактировать эту страницу
-Последнее обновление 15 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Board Game Arena в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/board-game-arena/](https://rentparty-docs.aoneahsan.com/ru/compare/board-game-arena/)
+[https://docs.playrentparty.com/ru/compare/board-game-arena/](https://docs.playrentparty.com/ru/compare/board-game-arena/)
 
 В Board Game Arena сотни игр, а Rent Party предлагает одну. Когда стоит выбрать именно её, как начать многодневную игру и где проверить факты об обеих.
 
@@ -1882,11 +1882,11 @@ Board Game Arena описывает режим Premium с игрой на одн
 
 Одна игра, сделанная как следует: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Business Tour в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/business-tour/](https://rentparty-docs.aoneahsan.com/ru/compare/business-tour/)
+[https://docs.playrentparty.com/ru/compare/business-tour/](https://docs.playrentparty.com/ru/compare/business-tour/)
 
 В Business Tour есть редактор карт, а в Rent Party пока нет. Что вы оставите, как начать игру в браузере и где проверить сведения об обеих играх.
 
@@ -1926,11 +1926,11 @@ Board Game Arena описывает режим Premium с игрой на одн
 
 Без загрузки, до первого броска один шаг: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Get Rent в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/get-rent/](https://rentparty-docs.aoneahsan.com/ru/compare/get-rent/)
+[https://docs.playrentparty.com/ru/compare/get-rent/](https://docs.playrentparty.com/ru/compare/get-rent/)
 
 Поле Get Rent — реальный мир, а поле Rent Party — общий стол с друзьями. Это разные игры. Рассказываем, что изменится и как начать, с датами проверки фактов.
 
@@ -1972,11 +1972,11 @@ Board Game Arena описывает режим Premium с игрой на одн
 
 Попробуйте вечер за одним столом: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Jackbox Party Pack в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/jackbox-party-packs/](https://rentparty-docs.aoneahsan.com/ru/compare/jackbox-party-packs/)
+[https://docs.playrentparty.com/ru/compare/jackbox-party-packs/](https://docs.playrentparty.com/ru/compare/jackbox-party-packs/)
 
 Наборы Jackbox — короткие раунды на общем экране, а Rent Party — одна долгая игра. Оставьте обе для разных вечеров. Как начать и датированные факты об обеих.
 
@@ -2018,11 +2018,11 @@ Board Game Arena описывает режим Premium с игрой на одн
 
 Более длинный вечер с теми же друзьями: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Ludo King в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/ludo-king/](https://rentparty-docs.aoneahsan.com/ru/compare/ludo-king/)
+[https://docs.playrentparty.com/ru/compare/ludo-king/](https://docs.playrentparty.com/ru/compare/ludo-king/)
 
 Ludo King — быстрая гонка с рекламой, а Rent Party — более длинный вечер с собственностью. Как объяснить игру семье, начать и проверить сведения об обеих играх.
 
@@ -2062,11 +2062,11 @@ Ludo King — быстрая гонка с рекламой, а Rent Party — �
 
 Более длинная игра для более долгого вечера: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Quadropoly в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/quadropoly/](https://rentparty-docs.aoneahsan.com/ru/compare/quadropoly/)
+[https://docs.playrentparty.com/ru/compare/quadropoly/](https://docs.playrentparty.com/ru/compare/quadropoly/)
 
 Quadropoly рассчитана на одиночную игру с 8 уровнями ИИ. Что предлагают компьютерные соперники Rent Party, как позвать друзей и датированные факты об обеих.
 
@@ -2110,11 +2110,11 @@ Rent Party работает на Android в браузере и доступна
 
 Выберите соперника с именем: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Rento в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/rento/](https://rentparty-docs.aoneahsan.com/ru/compare/rento/)
+[https://docs.playrentparty.com/ru/compare/rento/](https://docs.playrentparty.com/ru/compare/rento/)
 
 Данные из Rento не переносятся, да это и не нужно. Как собрать свою компанию из Rento за столом Rent Party в браузере и датированные факты об обеих играх.
 
@@ -2156,11 +2156,11 @@ Rent Party работает на Android в браузере и доступна
 
 Когда будете готовы: начните партию.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Richup.io в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/richup-io/](https://rentparty-docs.aoneahsan.com/ru/compare/richup-io/)
+[https://docs.playrentparty.com/ru/compare/richup-io/](https://docs.playrentparty.com/ru/compare/richup-io/)
 
 Обе игры открываются в браузере, так что из Richup.io переходят по одной ссылке. Что останется, как открыть комнату для друзей и датированные факты об обеих.
 
@@ -2202,11 +2202,11 @@ Richup.io и Rent Party открываются в браузере, поэтом
 
 Попробуйте другой стол: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Rumble Avenue в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/rumble-avenue/](https://rentparty-docs.aoneahsan.com/ru/compare/rumble-avenue/)
+[https://docs.playrentparty.com/ru/compare/rumble-avenue/](https://docs.playrentparty.com/ru/compare/rumble-avenue/)
 
 Rumble Avenue не требует аккаунта; Rent Party просит войти только для игры онлайн. Как открыть стол и где проверить сведения об обеих играх.
 
@@ -2250,11 +2250,11 @@ Rumble Avenue продаёт оформление поля и фишек. В е�
 
 Ваше место ждёт: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Tabletop Simulator в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/tabletop-simulator/](https://rentparty-docs.aoneahsan.com/ru/compare/tabletop-simulator/)
+[https://docs.playrentparty.com/ru/compare/tabletop-simulator/](https://docs.playrentparty.com/ru/compare/tabletop-simulator/)
 
 Tabletop Simulator — песочница для ПК, её покупает каждый игрок. Rent Party — в браузере, правила встроены. Что изменится, как начать и датированные факты.
 
@@ -2296,11 +2296,11 @@ Tabletop Simulator — песочница для ПК, её покупает к�
 
 Никому не нужно покупать копию: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Переход из Tabletopia в Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/compare/tabletopia/](https://rentparty-docs.aoneahsan.com/ru/compare/tabletopia/)
+[https://docs.playrentparty.com/ru/compare/tabletopia/](https://docs.playrentparty.com/ru/compare/tabletopia/)
 
 В Tabletopia игроки двигают фигуры и сами следят за правилами. В Rent Party это делает игра. Что вы оставите, как начать и где проверить сведения об обеих.
 
@@ -2342,11 +2342,11 @@ Tabletopia описывает игру на одном устройстве и 3
 
 Пусть игра следит за правилами: начать игру.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Rent Party под вашим брендом
 
-[https://rentparty-docs.aoneahsan.com/ru/white-label/](https://rentparty-docs.aoneahsan.com/ru/white-label/)
+[https://docs.playrentparty.com/ru/white-label/](https://docs.playrentparty.com/ru/white-label/)
 
 Rent Party под вашим именем, логотипом и доменом на нашем хостинге или полный выкуп исходного кода. Что покрывает лицензия и чем отличается выкуп.
 
@@ -2382,17 +2382,17 @@ Rent Party под вашим брендом
 
 Обновления и продления объясняют, что происходит по окончании включённого срока обновлений.
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Что входит в каждую платформу
 
-[https://rentparty-docs.aoneahsan.com/ru/white-label/delivered/](https://rentparty-docs.aoneahsan.com/ru/white-label/delivered/)
+[https://docs.playrentparty.com/ru/white-label/delivered/](https://docs.playrentparty.com/ru/white-label/delivered/)
 
 Что включает версия Rent Party под вашим брендом в интернете, на Android и iOS и что остаётся таким же, как в самой игре.
 
 Содержание этой страницы
 Что входит в каждую платформу
-Каждая лицензированная платформа запускает ту же игру, что и Rent Party, под вашим именем. Правила, движок поля и режимы такие же, как сегодня на rentparty.aoneahsan.com.
+Каждая лицензированная платформа запускает ту же игру, что и Rent Party, под вашим именем. Правила, движок поля и режимы такие же, как сегодня на playrentparty.com.
 
 Начните с обзора версии под вашим брендом, чтобы выбрать лицензию или полный выкуп. Руководство по настройке объясняет домен, логотип и цвета после покупки.
 
@@ -2414,11 +2414,11 @@ Android-приложение под вашим именем, с той же иг
 
 Обновления и продления объясняют, что входит в шесть месяцев после любой покупки и что будет затем.
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Настройка вашей версии Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/white-label/setup/](https://rentparty-docs.aoneahsan.com/ru/white-label/setup/)
+[https://docs.playrentparty.com/ru/white-label/setup/](https://docs.playrentparty.com/ru/white-label/setup/)
 
 Что происходит от оплаты лицензии версии под вашим брендом до запуска вашей Rent Party, шаг за шагом.
 
@@ -2450,11 +2450,11 @@ Android-приложение под вашим именем, с той же иг
 
 Изменения только для вас считаются индивидуальной разработкой и оцениваются отдельно. Отправьте запрос со страницы индивидуальной разработки, и мы ответим по электронной почте.
 Отредактировать эту страницу
-Последнее обновление 28 нояб. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Обновления и продления
 
-[https://rentparty-docs.aoneahsan.com/ru/white-label/updates-and-renewals/](https://rentparty-docs.aoneahsan.com/ru/white-label/updates-and-renewals/)
+[https://docs.playrentparty.com/ru/white-label/updates-and-renewals/](https://docs.playrentparty.com/ru/white-label/updates-and-renewals/)
 
 Какие обновления входят в лицензию Rent Party под вашим брендом или полный выкуп, что считается обновлением и как продлить срок по ключу лицензии.
 
@@ -2478,11 +2478,11 @@ Android-приложение под вашим именем, с той же иг
 
 От более поздней даты: сегодня или окончание вашего текущего срока обновлений. При раннем продлении уже оплаченный срок не сокращается.
 Отредактировать эту страницу
-Последнее обновление 13 нояб. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Проверить лицензию
 
-[https://rentparty-docs.aoneahsan.com/ru/white-label/verify-a-license/](https://rentparty-docs.aoneahsan.com/ru/white-label/verify-a-license/)
+[https://docs.playrentparty.com/ru/white-label/verify-a-license/](https://docs.playrentparty.com/ru/white-label/verify-a-license/)
 
 Как проверить лицензию версии Rent Party под другим брендом по ключу или домену и что означают результаты.
 
@@ -2503,11 +2503,11 @@ Android-приложение под вашим именем, с той же иг
 ОтветЗначениеДействуетЛицензия действительна.ГотовитсяЛицензия выдана, но версия ещё не запущена.ОтозванаДействие лицензии прекращено из-за использования вне её условий.Домен не покрытНа домене есть файл лицензии, но эта лицензия не покрывает домен.Нет файла лицензииДомен не отдаёт файл лицензии Rent Party.
 
 Отредактировать эту страницу
-Последнее обновление 13 нояб. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Вопросы о версии под вашим брендом
 
-[https://rentparty-docs.aoneahsan.com/ru/white-label/faq/](https://rentparty-docs.aoneahsan.com/ru/white-label/faq/)
+[https://docs.playrentparty.com/ru/white-label/faq/](https://docs.playrentparty.com/ru/white-label/faq/)
 
 Ответы о лицензиях Rent Party под вашим брендом и полном выкупе: исходный код, эксклюзивность, iOS, товарные знаки и оплата.
 
@@ -2547,11 +2547,11 @@ Android-приложение под вашим именем, с той же иг
 
 Лицензии, продления и выкуп оплачиваются переводом Wise. Лицензия выдаётся после подтверждения перевода. Полные условия изложены в Условиях использования и Политике конфиденциальности.
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Rent Party для разработчиков
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/](https://rentparty-docs.aoneahsan.com/ru/developers/)
+[https://docs.playrentparty.com/ru/developers/](https://docs.playrentparty.com/ru/developers/)
 
 Три способа вынести данные Rent Party за пределы игры: скрипт с ключом доступа, ИИ-помощник через MCP или ваш сервер через вебхуки, и чего не может ни один.
 
@@ -2599,7 +2599,7 @@ Rent Party для разработчиков
 
 ## Ключи доступа и вход для приложений
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/authentication/](https://rentparty-docs.aoneahsan.com/ru/developers/authentication/)
+[https://docs.playrentparty.com/ru/developers/authentication/](https://docs.playrentparty.com/ru/developers/authentication/)
 
 Как ваш код доказывает право читать записи Rent Party: ключи доступа и разрешения, правило 10 минут, сроки действия, OAuth, лимиты запросов и ошибки.
 
@@ -2651,7 +2651,7 @@ Rent Party для разработчиков
 
 ### Как приложение подключается без ключа?​
 
-Через OAuth 2.1 — так же подключается ИИ-помощник. Приложение направит вас на страницу согласия Rent Party по адресу https://rentparty.aoneahsan.com/oauth/consent. Там показаны:
+Через OAuth 2.1 — так же подключается ИИ-помощник. Приложение направит вас на страницу согласия Rent Party по адресу https://playrentparty.com/oauth/consent. Там показаны:
 
 - имя приложения и адрес возврата;
 
@@ -2701,11 +2701,11 @@ Rent Party для разработчиков
 
 Полный список кодов приведён в файле OpenAPI.
 Отредактировать эту страницу
-Последнее обновление 11 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## API Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/api/](https://rentparty-docs.aoneahsan.com/ru/developers/api/)
+[https://docs.playrentparty.com/ru/developers/api/](https://docs.playrentparty.com/ru/developers/api/)
 
 REST API Rent Party: базовый адрес, что он читает, выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями.
 
@@ -2769,7 +2769,7 @@ https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.json
 
 ## Подключение ИИ-помощника (MCP)
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/mcp/](https://rentparty-docs.aoneahsan.com/ru/developers/mcp/)
+[https://docs.playrentparty.com/ru/developers/mcp/](https://docs.playrentparty.com/ru/developers/mcp/)
 
 Подключите Claude, ChatGPT, Claude Code или Cursor к записям Rent Party через MCP: адрес, страница согласия, подтверждение удаления и отключение.
 
@@ -2831,7 +2831,7 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 
 ### О чём спрашивает страница согласия?​
 
-Прежде чем помощник увидит какие-либо данные, Rent Party покажет страницу https://rentparty.aoneahsan.com/oauth/consent. На ней указано:
+Прежде чем помощник увидит какие-либо данные, Rent Party покажет страницу https://playrentparty.com/oauth/consent. На ней указано:
 
 - какое приложение запрашивает доступ и куда оно вернёт вас после входа;
 
@@ -2862,11 +2862,11 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 Что вы видитеЧто делатьПомощник снова просит войтиСрок его входа истёк. Войдите в Rent Party из помощника ещё раз.Не хватает разрешенияВы не дали это право. Отключите помощника и подключите снова, отметив нужный пункт на странице согласия.Rent Party исчезла из списка инструментов или каждый вызов завершается ошибкойПодключение было удалено. Проверьте Подключённые приложения и при желании подключите снова.Помощник обещал удалить сохранение, но оно осталосьВы не подтвердили удаление в Rent Party в течение 10 минут. Попросите ещё раз.Вы хотите узнать, когда помощник обращался к даннымВ разделе Подключённые приложения указано время последнего использования каждого подключения.
 
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Вебхуки
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/webhooks/](https://rentparty-docs.aoneahsan.com/ru/developers/webhooks/)
+[https://docs.playrentparty.com/ru/developers/webhooks/](https://docs.playrentparty.com/ru/developers/webhooks/)
 
 Вебхуки Rent Party сообщают серверу о конце партии, новом значке, новом или удалённом сохранении: подписи Standard Webhooks, проверка на Node, Python и PHP.
 
@@ -2987,7 +2987,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ## Двухэтапный вход
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/two-step-sign-in/](https://rentparty-docs.aoneahsan.com/ru/developers/two-step-sign-in/)
+[https://docs.playrentparty.com/ru/developers/two-step-sign-in/](https://docs.playrentparty.com/ru/developers/two-step-sign-in/)
 
 Как включить двухэтапный вход в Rent Party, сохранить резервные коды, запомнить браузер на семь дней и восстановить доступ при потере телефона.
 
@@ -3039,11 +3039,11 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 Да. Экраны администратора Rent Party открываются только после ввода кода в текущем сеансе. Запомненный браузер для этого не подходит.
 Отредактировать эту страницу
-Последнее обновление 5 дек. 2026 г.
+Последнее обновление 24 дек. 2026 г.
 
 ## Изменения для разработчиков
 
-[https://rentparty-docs.aoneahsan.com/ru/developers/changelog/](https://rentparty-docs.aoneahsan.com/ru/developers/changelog/)
+[https://docs.playrentparty.com/ru/developers/changelog/](https://docs.playrentparty.com/ru/developers/changelog/)
 
 Изменения API Rent Party, сервера MCP и вебхуков, начиная с последних.
 
@@ -3070,7 +3070,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ## Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/)
+[https://docs.playrentparty.com/ru/ecosystem/](https://docs.playrentparty.com/ru/ecosystem/)
 
 Другие приложения и инструменты команды Zaions — взгляд из-за стола Rent Party.
 
@@ -3092,7 +3092,7 @@ Rent Party — один стол в гораздо большей комнате
 
 ## LifeWell · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/lifewell/)
+[https://docs.playrentparty.com/ru/ecosystem/lifewell/](https://docs.playrentparty.com/ru/ecosystem/lifewell/)
 
 Он никогда не заставляет следить за здоровьем или настроением: он может остаться книгой о ваших людях.
 
@@ -3115,7 +3115,7 @@ LifeWell держит в одном месте людей, которых вы �
 
 ## Native Update · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/native-update/)
+[https://docs.playrentparty.com/ru/ecosystem/native-update/](https://docs.playrentparty.com/ru/ecosystem/native-update/)
 
 Он никогда не привязывает вас к своим серверам: обновления могут приходить с ваших по описанному контракту.
 
@@ -3138,7 +3138,7 @@ Native Update отправляет обновления веб-пакета пр
 
 ## Ahsan Mahmood · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/aoneahsan-portfolio/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/aoneahsan-portfolio/)
+[https://docs.playrentparty.com/ru/ecosystem/aoneahsan-portfolio/](https://docs.playrentparty.com/ru/ecosystem/aoneahsan-portfolio/)
 
 Он никогда не называет цену до звонка: сначала обеим сторонам понятно, что предстоит сделать.
 
@@ -3161,7 +3161,7 @@ Ahsan Mahmood · Другие продукты Zaions
 
 ## LabFlow · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/labflow/)
+[https://docs.playrentparty.com/ru/ecosystem/labflow/](https://docs.playrentparty.com/ru/ecosystem/labflow/)
 
 Он никогда не выпускает результат прямо из черновика: каждый сначала проходит проверку.
 
@@ -3184,7 +3184,7 @@ LabFlow помогает управлять диагностической ла�
 
 ## Video Controls Plus · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/video-controls-plus/)
+[https://docs.playrentparty.com/ru/ecosystem/video-controls-plus/](https://docs.playrentparty.com/ru/ecosystem/video-controls-plus/)
 
 Он никогда не упирается в потолок громкости плеера: тихий звук можно поднять до 400 %.
 
@@ -3207,7 +3207,7 @@ Video Controls Plus даёт полный контроль над поддерж
 
 ## ZTools · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/ztools/)
+[https://docs.playrentparty.com/ru/ecosystem/ztools/](https://docs.playrentparty.com/ru/ecosystem/ztools/)
 
 Он никогда не молчит о том, куда уходит ваш файл: вы знаете, остаётся ли инструмент в браузере, ещё до работы с ним.
 
@@ -3230,7 +3230,7 @@ ZTools держит в одном месте форматировщики, ко�
 
 ## windowsweep · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/windowsweep/)
+[https://docs.playrentparty.com/ru/ecosystem/windowsweep/](https://docs.playrentparty.com/ru/ecosystem/windowsweep/)
 
 Он никогда не трогает путь, не назвав его: вы читаете список до начала очистки.
 
@@ -3253,7 +3253,7 @@ windowsweep показывает уборку Windows до того, как пр
 
 ## AchatAI · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/achat/)
+[https://docs.playrentparty.com/ru/ecosystem/achat/](https://docs.playrentparty.com/ru/ecosystem/achat/)
 
 Он никогда не считает незнакомца контактом: AchatAI — для людей, которых вы выбираете сами, в вебе и на Android.
 
@@ -3276,7 +3276,7 @@ AChat — приложение для переписки с выбранными
 
 ## ClearHire · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/clearhire/)
+[https://docs.playrentparty.com/ru/ecosystem/clearhire/](https://docs.playrentparty.com/ru/ecosystem/clearhire/)
 
 Ваша трудовая история никогда не видна, пока вы не опубликуете профиль или ссылку на резюме: момент выбираете вы.
 
@@ -3299,7 +3299,7 @@ ClearHire собирает резюме из одного профиля и со
 
 ## NetCage · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/netcage/)
+[https://docs.playrentparty.com/ru/ecosystem/netcage/](https://docs.playrentparty.com/ru/ecosystem/netcage/)
 
 Он никогда не отключает весь телефон: Wi-Fi или мобильные данные теряет только выбранное приложение.
 
@@ -3322,7 +3322,7 @@ NetCage может запретить выбранному приложению 
 
 ## HabitForge · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/habitforge/)
+[https://docs.playrentparty.com/ru/ecosystem/habitforge/](https://docs.playrentparty.com/ru/ecosystem/habitforge/)
 
 Он никогда не прячет пропущенный день: канат истрёпывается там, где вы остановились.
 
@@ -3345,7 +3345,7 @@ HabitForge показывает регулярность привычки в в�
 
 ## Empora · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/empora/)
+[https://docs.playrentparty.com/ru/ecosystem/empora/](https://docs.playrentparty.com/ru/ecosystem/empora/)
 
 Он никогда не запускает модуль, который вы не включили: ваш магазин WooCommerce несёт только то, чем пользуется.
 
@@ -3368,7 +3368,7 @@ Empora объединяет модули магазина WooCommerce в одн�
 
 ## Trizlink · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/trizlink/)
+[https://docs.playrentparty.com/ru/ecosystem/trizlink/](https://docs.playrentparty.com/ru/ecosystem/trizlink/)
 
 Он никогда не меняет короткую ссылку, которой вы уже поделились: куда она ведёт, можно поменять позже.
 
@@ -3391,7 +3391,7 @@ Trizlink делает короткие ссылки с окончанием, к�
 
 ## CallVault · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/callvault/)
+[https://docs.playrentparty.com/ru/ecosystem/callvault/](https://docs.playrentparty.com/ru/ecosystem/callvault/)
 
 Запись никогда не покидает телефон, если вы не включили резервное копирование: ваши звонки остаются у вас.
 
@@ -3414,7 +3414,7 @@ CallVault записывает звонки на Android через доступ
 
 ## PregnancyPal · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/pregnancypal/)
+[https://docs.playrentparty.com/ru/ecosystem/pregnancypal/](https://docs.playrentparty.com/ru/ecosystem/pregnancypal/)
 
 Он никогда не забегает вперёд вашей недели: наблюдение, питание и упражнения приходят по одной неделе.
 
@@ -3437,7 +3437,7 @@ PregnancyPal ведёт беременность неделя за неделе�
 
 ## Tilawah · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/tilawah/)
+[https://docs.playrentparty.com/ru/ecosystem/tilawah/](https://docs.playrentparty.com/ru/ecosystem/tilawah/)
 
 Здесь никогда не назначают, когда вам учиться: записанные уроки таджвида и тафсира ждут, пока вы будете готовы.
 
@@ -3460,7 +3460,7 @@ Tilawah предлагает уроки в записи по таджвиду, �
 
 ## macleanup · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/macleanup/)
+[https://docs.playrentparty.com/ru/ecosystem/macleanup/](https://docs.playrentparty.com/ru/ecosystem/macleanup/)
 
 По умолчанию он никогда не удаляет в разделе, не спросив: каждый удаляющий раздел ждёт вашего «да».
 
@@ -3483,7 +3483,7 @@ macleanup делит уборку Mac на пронумерованные раз
 
 ## linux-cleanup · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/linux-cleanup/)
+[https://docs.playrentparty.com/ru/ecosystem/linux-cleanup/](https://docs.playrentparty.com/ru/ecosystem/linux-cleanup/)
 
 Он никогда не удаляет при сканировании или пробном прогоне: вы видите список до того, как что-то исчезнет.
 
@@ -3506,7 +3506,7 @@ linux-cleanup · Другие продукты Zaions
 
 ## Waylock · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/waylock/)
+[https://docs.playrentparty.com/ru/ecosystem/waylock/](https://docs.playrentparty.com/ru/ecosystem/waylock/)
 
 Он никогда не просит расставлять остановки самому: маршрут приходит упорядоченным (на внутреннем тестировании, публичной установки пока нет).
 
@@ -3529,7 +3529,7 @@ Waylock — планировщик маршрутов для Android: он ра�
 
 ## Capacitor Auth Manager · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/capacitor-auth-manager/)
+[https://docs.playrentparty.com/ru/ecosystem/capacitor-auth-manager/](https://docs.playrentparty.com/ru/ecosystem/capacitor-auth-manager/)
 
 В версии 4.x никогда нет второго провайдера: Google — единственный вход, который он делает, везде.
 
@@ -3552,7 +3552,7 @@ Capacitor Auth Manager предоставляет единый вызов вхо
 
 ## Eat This · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/eatthis/)
+[https://docs.playrentparty.com/ru/ecosystem/eatthis/](https://docs.playrentparty.com/ru/ecosystem/eatthis/)
 
 Он никогда не отвечает на вопрос, который относится к врачу: он подсказывает, когда к врачу обратиться.
 
@@ -3575,7 +3575,7 @@ Eat This помогает искать продукты по питательн�
 
 ## SlackVault · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/slackvault/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/slackvault/)
+[https://docs.playrentparty.com/ru/ecosystem/slackvault/](https://docs.playrentparty.com/ru/ecosystem/slackvault/)
 
 Он никогда ничего не публикует, не меняет и не удаляет в вашем Slack: все его разрешения только на чтение.
 
@@ -3598,7 +3598,7 @@ SlackVault принимает и официальный экспорт Slack, т
 
 ## SMS App · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/smsapp/)
+[https://docs.playrentparty.com/ru/ecosystem/smsapp/](https://docs.playrentparty.com/ru/ecosystem/smsapp/)
 
 Он никогда не отправляет до того, как вы запустите задание: можно сначала проверить каждый номер.
 
@@ -3621,7 +3621,7 @@ SMS App делает отправителем ваш телефон. Собер�
 
 ## Strata Storage · Другие продукты Zaions
 
-[https://rentparty-docs.aoneahsan.com/ru/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/ru/ecosystem/strata-storage/)
+[https://docs.playrentparty.com/ru/ecosystem/strata-storage/](https://docs.playrentparty.com/ru/ecosystem/strata-storage/)
 
 Он никогда не тянет зависимостей: один API хранилища ничего больше не добавляет в веб- или мобильную сборку.
 
@@ -3644,7 +3644,7 @@ Strata Storage ставит один API поверх localStorage, IndexedDB, c
 
 ## Что нового в справке Rent Party
 
-[https://rentparty-docs.aoneahsan.com/ru/blog/](https://rentparty-docs.aoneahsan.com/ru/blog/)
+[https://docs.playrentparty.com/ru/blog/](https://docs.playrentparty.com/ru/blog/)
 
 Изменения справки Rent Party, начиная с последних.
 
@@ -3657,7 +3657,7 @@ Strata Storage ставит один API поверх localStorage, IndexedDB, c
 
 ## Одиннадцать соперников, более честные аукционы и десять языков
 
-[https://rentparty-docs.aoneahsan.com/ru/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/ru/blog/table-life-and-ten-languages/)
+[https://docs.playrentparty.com/ru/blog/table-life-and-ten-languages/](https://docs.playrentparty.com/ru/blog/table-life-and-ten-languages/)
 
 С октября в документации Rent Party: 11 компьютерных соперников, ставки на виду, выключение голосов, звук хода, «Не для обмена», 10 языков и новые страницы.
 
@@ -3685,7 +3685,7 @@ Strata Storage ставит один API поверх localStorage, IndexedDB, c
 
 ## Записи настольных партий, монеты, игроки онлайн и сообщество
 
-[https://rentparty-docs.aoneahsan.com/ru/blog/table-records-coins-and-community/](https://rentparty-docs.aoneahsan.com/ru/blog/table-records-coins-and-community/)
+[https://docs.playrentparty.com/ru/blog/table-records-coins-and-community/](https://docs.playrentparty.com/ru/blog/table-records-coins-and-community/)
 
 Пять новых разделов о записях настольных партий, игроках онлайн, репутации, монетах и сообществе, а также правило двух минут без связи в сетевой партии.
 
@@ -3709,7 +3709,7 @@ Strata Storage ставит один API поверх localStorage, IndexedDB, c
 
 ## Документация Rent Party открыта
 
-[https://rentparty-docs.aoneahsan.com/ru/blog/rent-party-docs-are-here/](https://rentparty-docs.aoneahsan.com/ru/blog/rent-party-docs-are-here/)
+[https://docs.playrentparty.com/ru/blog/rent-party-docs-are-here/](https://docs.playrentparty.com/ru/blog/rent-party-docs-are-here/)
 
 Правила, онлайн-игра, аккаунт, планы и помощь по Rent Party собраны в одном месте. Поиск доступен на каждой странице.
 

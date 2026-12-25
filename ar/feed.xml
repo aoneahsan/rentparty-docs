@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="/ar/blog/rss.xsl"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <atom:link href="https://rentparty-docs.aoneahsan.com/ar/feed.xml" rel="self" type="application/rss+xml"/>
+        <atom:link href="https://docs.playrentparty.com/ar/feed.xml" rel="self" type="application/rss+xml"/>
         <title>الجديد في وثائق Rent Party</title>
-        <link>https://rentparty-docs.aoneahsan.com/ar/blog/</link>
+        <link>https://docs.playrentparty.com/ar/blog/</link>
         <description>تغييرات وثائق Rent Party، من الأحدث إلى الأقدم.</description>
         <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
@@ -12,20 +12,20 @@
         <copyright>طوّرها فريق Zaions بمحبة</copyright>
         <item>
             <title><![CDATA[أحد عشر خصمًا، ومزادات أعدل، وعشر لغات]]></title>
-            <link>https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/</link>
-            <guid>https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/</guid>
+            <link>https://docs.playrentparty.com/ar/blog/table-life-and-ten-languages/</link>
+            <guid isPermaLink="false">https://rentparty-docs.aoneahsan.com/ar/blog/table-life-and-ten-languages/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[الجديد في أدلة Rent Party منذ أكتوبر: إحدى عشرة شخصية كمبيوتر، ومزايدات ظاهرة للجميع، والكتم، وصوت دورك، و«ليس للمبادلة»، وعشر لغات، وصفحات جديدة.]]></description>
             <content:encoded><![CDATA[<p>انتقل إلى الحي خمسة جيران جدد، وصارت المزادات أعدل، وكل ذلك بعشر لغات.</p>
 <!-- -->
 <ul>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/cpu-characters/">شخصيات الكمبيوتر</a>: ينضم إلى الطاولة Mr Tock وDot وRusty وProfessor Hoot وZuzu، ويمكن لأي مقعد من مقاعد شخصيات الكمبيوتر أن يكون «عشوائي» أو «الجار الغامض».</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/#auctions">المزادات</a>: يعرض كل مقعد آخر مزايدة له، وعبر الإنترنت تُحسب المزايدة التي ينفد وقتك فيها تجاوزًا، لا إنذارًا أبدًا.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/#trading">المبادلة</a>: احجب عروض لاعب واحد، أو خذ استراحة منها كلها، أو ضع علامة «ليس للمبادلة» على صك.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-play/#voice">الصوت على الطاولة</a>: اكتم صوت أحدهم عندك وحدك، أو للطاولة كلها إن كنت المضيف. ويخبرك <a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-play/#turn-sound">صوت حلول دورك</a> بأن دورك قد حان.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/learn-the-game/">تعلّم اللعبة</a> و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/replays/">إعادات اللعب</a> و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/city-boards/">لوحات المدن</a>: طاولة تجريبية مع مرشد، وإعادة لكل لعبة منتهية، ومدن جديدة تلعب فيها.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/developers/">Rent Party للمطورين</a>: مفاتيح الوصول، والتطبيقات المتصلة مثل Claude وChatGPT، وخطافات الويب، والتحقق بخطوتين.</li>
-<li class="">صفحات جديدة أخرى: <a class="" href="https://rentparty-docs.aoneahsan.com/ar/apps/">احصل على Rent Party</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/new-versions/">حان وقت الإصدار الجديد</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/compare/">الانتقال إلى Rent Party</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/white-label/">Rent Party بعلامتك</a>، و<a class="" href="https://rentparty-docs.aoneahsan.com/ar/ecosystem/">المزيد من Zaions</a>.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/how-to-play/cpu-characters/">شخصيات الكمبيوتر</a>: ينضم إلى الطاولة Mr Tock وDot وRusty وProfessor Hoot وZuzu، ويمكن لأي مقعد من مقاعد شخصيات الكمبيوتر أن يكون «عشوائي» أو «الجار الغامض».</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/how-to-play/rules/#auctions">المزادات</a>: يعرض كل مقعد آخر مزايدة له، وعبر الإنترنت تُحسب المزايدة التي ينفد وقتك فيها تجاوزًا، لا إنذارًا أبدًا.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/how-to-play/rules/#trading">المبادلة</a>: احجب عروض لاعب واحد، أو خذ استراحة منها كلها، أو ضع علامة «ليس للمبادلة» على صك.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/online-play/#voice">الصوت على الطاولة</a>: اكتم صوت أحدهم عندك وحدك، أو للطاولة كلها إن كنت المضيف. ويخبرك <a class="" href="https://docs.playrentparty.com/ar/online-play/#turn-sound">صوت حلول دورك</a> بأن دورك قد حان.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/learn-the-game/">تعلّم اللعبة</a> و<a class="" href="https://docs.playrentparty.com/ar/replays/">إعادات اللعب</a> و<a class="" href="https://docs.playrentparty.com/ar/city-boards/">لوحات المدن</a>: طاولة تجريبية مع مرشد، وإعادة لكل لعبة منتهية، ومدن جديدة تلعب فيها.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/developers/">Rent Party للمطورين</a>: مفاتيح الوصول، والتطبيقات المتصلة مثل Claude وChatGPT، وخطافات الويب، والتحقق بخطوتين.</li>
+<li class="">صفحات جديدة أخرى: <a class="" href="https://docs.playrentparty.com/ar/apps/">احصل على Rent Party</a>، و<a class="" href="https://docs.playrentparty.com/ar/new-versions/">حان وقت الإصدار الجديد</a>، و<a class="" href="https://docs.playrentparty.com/ar/compare/">الانتقال إلى Rent Party</a>، و<a class="" href="https://docs.playrentparty.com/ar/white-label/">Rent Party بعلامتك</a>، و<a class="" href="https://docs.playrentparty.com/ar/ecosystem/">المزيد من Zaions</a>.</li>
 </ul>
 <p>كل صفحة متاحة الآن بعشر لغات. اختر لغتك من قائمة اللغة في أعلى أي صفحة.</p>]]></content:encoded>
             <category>القواعد</category>
@@ -33,34 +33,34 @@
         </item>
         <item>
             <title><![CDATA[سجلات الطاولة والعملات والمتصلون الآن والمجتمع]]></title>
-            <link>https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/</link>
-            <guid>https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/</guid>
+            <link>https://docs.playrentparty.com/ar/blog/table-records-coins-and-community/</link>
+            <guid isPermaLink="false">https://rentparty-docs.aoneahsan.com/ar/blog/table-records-coins-and-community/</guid>
             <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[خمس صفحات جديدة في أدلة Rent Party عن سجلات الطاولة والمواجهات والسمعة والعملات والمجتمع، مع قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.]]></description>
             <content:encoded><![CDATA[<p>تغطي خمس صفحات جديدة إضافات Rent Party: سجلات الطاولة، والمتصلون الآن والمواجهات، والسمعة وسلاسل الاستمرار، والعملات، وخلاصة المجتمع.</p>
 <!-- -->
 <ul>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/table-records/">سجلات الطاولة</a>: احتفظ بصكوك لعبة على لوحة حقيقية وأموالها ومحتويات الصندوق بين الليالي، وشارك السجل مع الأصدقاء، ثم انقل اللعبة إلى الإنترنت.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-now/">المتصلون الآن والمواجهات</a>: اعرف من حولك، وأخفِ نفسك، وتحدَّ صديقًا أو اعثر على مواجهة من مستوى قريب.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/reputation/">السمعة وسلاسل الاستمرار</a>: ما تحتسبه درجتك، والمستويات العشرة، ووسم «جديد»، وشارات الحضور اليومي.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/coins/">العملات</a>: حزم العملات على الموقع، وطاولات العملات وتحدياتها وإرسالها. تُستخدم العملات داخل التطبيق فقط، بلا قيمة نقدية.</li>
-<li class=""><a class="" href="https://rentparty-docs.aoneahsan.com/ar/community/">المجتمع</a>: المنشورات وجمهورها والإعجابات والتعليقات والإبلاغ والحظر.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/table-records/">سجلات الطاولة</a>: احتفظ بصكوك لعبة على لوحة حقيقية وأموالها ومحتويات الصندوق بين الليالي، وشارك السجل مع الأصدقاء، ثم انقل اللعبة إلى الإنترنت.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/online-now/">المتصلون الآن والمواجهات</a>: اعرف من حولك، وأخفِ نفسك، وتحدَّ صديقًا أو اعثر على مواجهة من مستوى قريب.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/reputation/">السمعة وسلاسل الاستمرار</a>: ما تحتسبه درجتك، والمستويات العشرة، ووسم «جديد»، وشارات الحضور اليومي.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/coins/">العملات</a>: حزم العملات على الموقع، وطاولات العملات وتحدياتها وإرسالها. تُستخدم العملات داخل التطبيق فقط، بلا قيمة نقدية.</li>
+<li class=""><a class="" href="https://docs.playrentparty.com/ar/community/">المجتمع</a>: المنشورات وجمهورها والإعجابات والتعليقات والإبلاغ والحظر.</li>
 </ul>
-<p>تشرح <a class="" href="https://rentparty-docs.aoneahsan.com/ar/online-play/#offline">صفحة اللعب عبر الإنترنت</a> الآن قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.</p>]]></content:encoded>
+<p>تشرح <a class="" href="https://docs.playrentparty.com/ar/online-play/#offline">صفحة اللعب عبر الإنترنت</a> الآن قاعدة انقطاع الاتصال لدقيقتين في الألعاب المباشرة.</p>]]></content:encoded>
             <category>اللعب عبر الإنترنت</category>
             <category>العملات</category>
             <category>المجتمع</category>
         </item>
         <item>
             <title><![CDATA[أدلة Rent Party أصبحت هنا]]></title>
-            <link>https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/</link>
-            <guid>https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/</guid>
+            <link>https://docs.playrentparty.com/ar/blog/rent-party-docs-are-here/</link>
+            <guid isPermaLink="false">https://rentparty-docs.aoneahsan.com/ar/blog/rent-party-docs-are-here/</guid>
             <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[القواعد واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.]]></description>
             <content:encoded><![CDATA[<p>أصبحت قواعد Rent Party واللعب عبر الإنترنت وحسابك والخطط والمساعدة في مكان واحد، مع البحث في كل صفحة.</p>
 <!-- -->
-<p>تأتي الكلمات من اللعبة نفسها: تطابق <a class="" href="https://rentparty-docs.aoneahsan.com/ar/how-to-play/rules/">القواعد</a> صفحة <a href="https://rentparty.aoneahsan.com/how-to-play" target="_blank" rel="noopener" class="">طريقة اللعب</a> فيها، وتطابق <a class="" href="https://rentparty-docs.aoneahsan.com/ar/help/">المساعدة والأسئلة الشائعة</a> صفحة <a href="https://rentparty.aoneahsan.com/help" target="_blank" rel="noopener" class="">المساعدة</a>. رتبناها هنا بحسب الموضوع لتصل مباشرة إلى القاعدة التي تحتاجها.</p>
-<p>جديد هنا؟ ابدأ من <a class="" href="https://rentparty-docs.aoneahsan.com/ar/">دليل البداية</a>. تفضل التعلم باللعب؟ <a href="https://rentparty.aoneahsan.com/play" target="_blank" rel="noopener" class="">تدرّب ضد شخصية كمبيوتر</a>.</p>]]></content:encoded>
+<p>تأتي الكلمات من اللعبة نفسها: تطابق <a class="" href="https://docs.playrentparty.com/ar/how-to-play/rules/">القواعد</a> صفحة <a href="https://playrentparty.com/how-to-play" target="_blank" rel="noopener" class="">طريقة اللعب</a> فيها، وتطابق <a class="" href="https://docs.playrentparty.com/ar/help/">المساعدة والأسئلة الشائعة</a> صفحة <a href="https://playrentparty.com/help" target="_blank" rel="noopener" class="">المساعدة</a>. رتبناها هنا بحسب الموضوع لتصل مباشرة إلى القاعدة التي تحتاجها.</p>
+<p>جديد هنا؟ ابدأ من <a class="" href="https://docs.playrentparty.com/ar/">دليل البداية</a>. تفضل التعلم باللعب؟ <a href="https://playrentparty.com/play" target="_blank" rel="noopener" class="">تدرّب ضد شخصية كمبيوتر</a>.</p>]]></content:encoded>
             <category>القواعد</category>
             <category>اللعب عبر الإنترنت</category>
             <category>المساعدة</category>

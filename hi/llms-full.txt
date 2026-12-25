@@ -2,7 +2,7 @@
 
 ## Rent Party की शुरुआत
 
-[https://rentparty-docs.aoneahsan.com/hi/](https://rentparty-docs.aoneahsan.com/hi/)
+[https://docs.playrentparty.com/hi/](https://docs.playrentparty.com/hi/)
 
 Rent Party क्या है, खेलने के तीन तरीके और अपना पहला खेल कैसे शुरू करें—खाते के साथ या उसके बिना।
 
@@ -210,11 +210,11 @@ Rent Party के नाम में वे सारे नाम हैं �
 
 पढ़ने से बेहतर खेलकर सीखना है? CPU किरदार के साथ अभ्यास करें।
 इस पेज को बदलें
-आखरी अपडेट 21 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## पेज की सैर और खेल की झलक
 
-[https://rentparty-docs.aoneahsan.com/hi/tours-and-walkthrough/](https://rentparty-docs.aoneahsan.com/hi/tours-and-walkthrough/)
+[https://docs.playrentparty.com/hi/tours-and-walkthrough/](https://docs.playrentparty.com/hi/tours-and-walkthrough/)
 
 Rent Party सीखने के दो तरीके: शीर्ष बटन से मौजूदा पेज की छोटी सैर, और छह स्क्रीन में पूरी खेल की शाम दिखाने वाला “Rent Party कैसे चलता है”।
 
@@ -254,17 +254,17 @@ Rent Party सीखने के दो तरीके: शीर्ष बट
 
 खेलने को तैयार? खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## खेल सीखें
 
-[https://rentparty-docs.aoneahsan.com/hi/learn-the-game/](https://rentparty-docs.aoneahsan.com/hi/learn-the-game/)
+[https://docs.playrentparty.com/hi/learn-the-game/](https://docs.playrentparty.com/hi/learn-the-game/)
 
 Rent Party का असली गेम स्क्रीन एक अभ्यास मेज़ पर: 16 कदमों में हर नियंत्रण सीखें, फिर CPU किरदार के साथ अभ्यास खेल शुरू करें।
 
 इस पेज पर
 खेल सीखें
-“खेल सीखें” असली Rent Party गेम स्क्रीन पर एक अभ्यास मेज़ है। सहायक 16 कदमों में हर नियंत्रण दिखाता है, फिर CPU किरदार के साथ अभ्यास खेल की तैयारी पर ले जाता है। rentparty.aoneahsan.com/learn पर खोलें। अभ्यास मेज़ पर कुछ सहेजा नहीं जाता।
+“खेल सीखें” असली Rent Party गेम स्क्रीन पर एक अभ्यास मेज़ है। सहायक 16 कदमों में हर नियंत्रण दिखाता है, फिर CPU किरदार के साथ अभ्यास खेल की तैयारी पर ले जाता है। playrentparty.com/learn पर खोलें। अभ्यास मेज़ पर कुछ सहेजा नहीं जाता।
 
 ### “खेल सीखें” क्या दिखाता है?​
 
@@ -328,11 +328,11 @@ Rent Party का असली गेम स्क्रीन एक अभ्�
 
 जब तैयार हों, खेल सीखें।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## ऑनलाइन खेल
 
-[https://rentparty-docs.aoneahsan.com/hi/online-play/](https://rentparty-docs.aoneahsan.com/hi/online-play/)
+[https://docs.playrentparty.com/hi/online-play/](https://docs.playrentparty.com/hi/online-play/)
 
 Rent Party ऑनलाइन: लाइव या कई दिनों वाले कमरे, निमंत्रण, कमरे का कोड, बारी की समय सीमा और चूक, 2 मिनट का ऑफ़लाइन नियम, चैट, आवाज़ और रेटिंग वाले खेल।
 
@@ -467,11 +467,11 @@ Rent Party ऑनलाइन: लाइव या कई दिनों वा
 
 Rent Party कहे कि ऑनलाइन खेल अभी भरा है तो आपके स्थानीय खेल चलते रहेंगे। कई दिनों वाले खेल अभी रुके हों तो लाइव कमरे चलेंगे।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## अभी ऑनलाइन और मैच
 
-[https://rentparty-docs.aoneahsan.com/hi/online-now/](https://rentparty-docs.aoneahsan.com/hi/online-now/)
+[https://docs.playrentparty.com/hi/online-now/](https://docs.playrentparty.com/hi/online-now/)
 
 अभी Rent Party पर कौन है, खुद को सूची से छिपाना, दोस्त को खेल या सिक्कों वाली चुनौती देना, कमरे में बुलाना और समान प्रतिष्ठा स्तर का मैच पाना।
 
@@ -529,11 +529,11 @@ Rent Party आपको समान प्रतिष्ठा स्तर �
 
 खेलों के बीच बात करने के लिए समुदाय पोस्ट समूह को पिछली मेज़ पर बात करने की दूसरी जगह देती हैं।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## प्रतिष्ठा और लगातार खेलने का क्रम
 
-[https://rentparty-docs.aoneahsan.com/hi/reputation/](https://rentparty-docs.aoneahsan.com/hi/reputation/)
+[https://docs.playrentparty.com/hi/reputation/](https://docs.playrentparty.com/hi/reputation/)
 
 Rent Party की प्रतिष्ठा कैसे गिनी जाती है—स्कोर के हिस्से, 10 स्तर, “नया” का मतलब, रोज़ का क्रम और 7 व 30 दिनों के बैज।
 
@@ -581,11 +581,11 @@ Rent Party की प्रतिष्ठा कैसे गिनी जा�
 
 दूसरे ऑनलाइन खेलों की तरह सिक्कों वाली मेज़ें भी आपकी रेटिंग और प्रतिष्ठा में गिनी जाती हैं।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## मेज़ के रिकॉर्ड
 
-[https://rentparty-docs.aoneahsan.com/hi/table-records/](https://rentparty-docs.aoneahsan.com/hi/table-records/)
+[https://docs.playrentparty.com/hi/table-records/](https://docs.playrentparty.com/hi/table-records/)
 
 असली बोर्ड वाला Rent Party खेल अगली शाम तक रखें: मालिकाना कार्ड, खेल के पैसे और डिब्बा दर्ज करें, बदलाव पढ़ें, साझा करें और दोस्तों के साथ ऑनलाइन ले जाएँ।
 
@@ -653,11 +653,11 @@ Rent Party की प्रतिष्ठा कैसे गिनी जा�
 
 खेल ऑनलाइन जाते ही रिकॉर्ड पर ऑनलाइन ले जाया गया दिखता है और वह केवल पढ़ने के लिए हो जाता है।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## खेल की रिकॉर्डिंग
 
-[https://rentparty-docs.aoneahsan.com/hi/replays/](https://rentparty-docs.aoneahsan.com/hi/replays/)
+[https://docs.playrentparty.com/hi/replays/](https://docs.playrentparty.com/hi/replays/)
 
 हर पूरे हुए Rent Party खेल की रिकॉर्डिंग बनती है। उसे कहाँ खोलें, उसमें क्या दिखता है, नियंत्रण कैसे चलते हैं और ऑनलाइन खेल की रिकॉर्डिंग कितने समय रहती है।
 
@@ -705,11 +705,11 @@ Rent Party की प्रतिष्ठा कैसे गिनी जा�
 
 फिर देखने के लिए एक और खेल चाहिए? CPU किरदार के साथ अभ्यास करें।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## खेल साझा करना कैसे काम करता है?
 
-[https://rentparty-docs.aoneahsan.com/hi/sharing-a-game/](https://rentparty-docs.aoneahsan.com/hi/sharing-a-game/)
+[https://docs.playrentparty.com/hi/sharing-a-game/](https://docs.playrentparty.com/hi/sharing-a-game/)
 
 साझा किए गए Rent Party खेल में क्या दिखता है, किनके नाम दिखते हैं, “मेरे खेल साझा करें” कैसे बंद करें और ग्राफ़ व रिकॉर्डिंग कितने समय रहते हैं।
 
@@ -747,11 +747,11 @@ Rent Party की प्रतिष्ठा कैसे गिनी जा�
 
 अभी खेल खत्म हुआ? अपने नतीजे खोलें और साझा करें दबाएँ।
 इस पेज को बदलें
-आखरी अपडेट 15 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## सिक्के: पैक, सिक्कों वाली मेज़ें और सिक्के भेजना
 
-[https://rentparty-docs.aoneahsan.com/hi/coins/](https://rentparty-docs.aoneahsan.com/hi/coins/)
+[https://docs.playrentparty.com/hi/coins/](https://docs.playrentparty.com/hi/coins/)
 
 Rent Party के सिक्के कहाँ से मिलते हैं, वेबसाइट पर सिक्कों के पैक, सिक्कों वाली मेज़ें और उनका शुल्क, सिक्कों की चुनौतियाँ और दूसरे खिलाड़ी को सिक्के भेजना।
 
@@ -842,11 +842,11 @@ Rent Party के सिक्के कहाँ से मिलते है�
 
 PIN सिक्के भेजने के आपके हर लेन-देन की पुष्टि करता है। बार-बार गलत डालने पर यह कुछ समय के लिए बंद हो जाता है; तब भी दोबारा साइन इन करके भेजने की पुष्टि की जा सकती है। इसे वहीं बदला या हटाया जा सकता है। PIN न हो तो Rent Party दोबारा साइन इन माँगेगा।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## शहर वाले बोर्ड
 
-[https://rentparty-docs.aoneahsan.com/hi/city-boards/](https://rentparty-docs.aoneahsan.com/hi/city-boards/)
+[https://docs.playrentparty.com/hi/city-boards/](https://docs.playrentparty.com/hi/city-boards/)
 
 अपनी मेज़ नए शहर ले जाएँ। सड़कों और कार्डों के नाम स्थानीय होंगे; नियम वही रहेंगे। सिक्कों से रूप बदलता है, किस्मत नहीं।
 
@@ -868,7 +868,7 @@ PIN सिक्के भेजने के आपके हर लेन-द�
 
 ## आपका खाता
 
-[https://rentparty-docs.aoneahsan.com/hi/account/](https://rentparty-docs.aoneahsan.com/hi/account/)
+[https://docs.playrentparty.com/hi/account/](https://docs.playrentparty.com/hi/account/)
 
 Google से Rent Party में साइन इन, नाम और अवतार चुनना, प्रोफ़ाइल और लीडरबोर्ड, इनबॉक्स और सूचनाएँ, अपना डेटा डाउनलोड करना, ब्लॉक और रिपोर्ट, और खाता हटाना।
 
@@ -964,11 +964,11 @@ Rent Party खेल को बेहतर बनाने के लिए ब
 
 खाता हटाएँ पेज पर हटने और रहने वाली हर चीज़ सूची में है।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## समुदाय
 
-[https://rentparty-docs.aoneahsan.com/hi/community/](https://rentparty-docs.aoneahsan.com/hi/community/)
+[https://docs.playrentparty.com/hi/community/](https://docs.playrentparty.com/hi/community/)
 
 Rent Party की समुदाय फ़ीड—पोस्ट लिखना, पाठक चुनना, पसंद और टिप्पणी, रिपोर्ट करना, ब्लॉक करना और पोस्ट न जाने के कारण।
 
@@ -1014,11 +1014,11 @@ Rent Party की समुदाय फ़ीड—पोस्ट लिखन
 
 खेल के बाकी हिस्सों में ब्लॉक और रिपोर्ट के लिए दोस्त, ब्लॉक और रिपोर्ट पढ़ें।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## प्लान और कीमतें
 
-[https://rentparty-docs.aoneahsan.com/hi/plans-and-pricing/](https://rentparty-docs.aoneahsan.com/hi/plans-and-pricing/)
+[https://docs.playrentparty.com/hi/plans-and-pricing/](https://docs.playrentparty.com/hi/plans-and-pricing/)
 
 Rent Party शुरू से अंत तक मुफ़्त है। Pro और Family प्लान में क्या बढ़ता है, प्लान कैसे खरीदें, कब शुरू और खत्म होता है, और दोस्त बुलाकर Pro कैसे पाएँ।
 
@@ -1108,11 +1108,11 @@ Rent Party वेबसाइट के कीमतें पेज से। �
 
 Free पर शुरू करें और अधिक जगह चाहिए तब Pro चुनें। प्लान की तुलना करें।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## AI सुविधाएँ और आवाज़
 
-[https://rentparty-docs.aoneahsan.com/hi/ai-features/](https://rentparty-docs.aoneahsan.com/hi/ai-features/)
+[https://docs.playrentparty.com/hi/ai-features/](https://docs.playrentparty.com/hi/ai-features/)
 
 Rent Party का मदद सहायक, खेल का सार, सौदा पढ़ना, मेज़ की बातचीत और आवाज़ रिकॉर्डिंग—कहाँ मिलते हैं, क्या भेजते हैं, स्तर, सीमाएँ और इन्हें कैसे नियंत्रित करें।
 
@@ -1266,11 +1266,11 @@ CPU किरदारों को चुप करने के लिए स�
 
 अभी कोई सवाल है? मदद सहायक से पूछें।
 इस पेज को बदलें
-आखरी अपडेट 20 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## नया संस्करण आ गया है
 
-[https://rentparty-docs.aoneahsan.com/hi/new-versions/](https://rentparty-docs.aoneahsan.com/hi/new-versions/)
+[https://docs.playrentparty.com/hi/new-versions/](https://docs.playrentparty.com/hi/new-versions/)
 
 अभी अपडेट करें, या अगली बार खोलने पर Rent Party आपसे फिर पूछेगा। आपके खेल सहेजे हुए हैं, और खेल ठीक वहीं से आगे बढ़ेगा, जहाँ छूटा था।
 
@@ -1304,7 +1304,7 @@ CPU किरदारों को चुप करने के लिए स�
 
 ## मदद और अक्सर पूछे गए सवाल
 
-[https://rentparty-docs.aoneahsan.com/hi/help/](https://rentparty-docs.aoneahsan.com/hi/help/)
+[https://docs.playrentparty.com/hi/help/](https://docs.playrentparty.com/hi/help/)
 
 साइन इन, खेल कहाँ सहेजे जाते हैं, डिवाइस बदलना, रुके खेल, प्लान, बारी की सूचनाएँ, खाता हटाना और रिपोर्ट करना; Rent Party टीम से संपर्क।
 
@@ -1367,17 +1367,17 @@ Rent Party वेबसाइट के कीमतें पेज से। �
 
 इन गाइडों में गलती मिली? गाइड के रिपॉज़िटरी पर समस्या दर्ज करें।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## गोपनीयता और शर्तें
 
-[https://rentparty-docs.aoneahsan.com/hi/privacy-and-terms/](https://rentparty-docs.aoneahsan.com/hi/privacy-and-terms/)
+[https://docs.playrentparty.com/hi/privacy-and-terms/](https://docs.playrentparty.com/hi/privacy-and-terms/)
 
 Rent Party की गोपनीयता नीति, शर्तें, अनुमतियाँ और खाता हटाने वाले पेज क्या बताते हैं; हर पेज का लिंक भी। लागू नियम खेल की वेबसाइट के अपने पेजों पर हैं।
 
 इस पेज पर
 गोपनीयता और शर्तें
-ये खेल के कानूनी पेजों की छोटी गाइड हैं, स्वयं वे पेज नहीं। rentparty.aoneahsan.com पर मौजूद पेज लागू होते हैं और हर एक पर आखिरी बदलाव की तारीख है।
+ये खेल के कानूनी पेजों की छोटी गाइड हैं, स्वयं वे पेज नहीं। playrentparty.com पर मौजूद पेज लागू होते हैं और हर एक पर आखिरी बदलाव की तारीख है।
 
 ### गोपनीयता​
 
@@ -1403,7 +1403,7 @@ Rent Party की गोपनीयता नीति, शर्तें, अ
 
 ### शर्तें​
 
-ये rentparty.aoneahsan.com की वेबसाइट और Android ऐप पर Rent Party इस्तेमाल करने के नियम हैं। खेलने का अर्थ है कि आप इनसे सहमत हैं। इनमें शामिल हैं:
+ये playrentparty.com की वेबसाइट और Android ऐप पर Rent Party इस्तेमाल करने के नियम हैं। खेलने का अर्थ है कि आप इनसे सहमत हैं। इनमें शामिल हैं:
 
 - Rent Party कौन इस्तेमाल कर सकता है;
 
@@ -1445,11 +1445,11 @@ Rent Party सूचनाओं, माइक्रोफ़ोन और क�
 
 गोपनीयता और कानूनी अनुरोधों के लिए लिखने का पता गोपनीयता पेज पर है। बाकी बातों के लिए मदद पेज से हमें लिखें।
 इस पेज को बदलें
-आखरी अपडेट 17 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Rent Party किसने बनाया?
 
-[https://rentparty-docs.aoneahsan.com/hi/about-developer/](https://rentparty-docs.aoneahsan.com/hi/about-developer/)
+[https://docs.playrentparty.com/hi/about-developer/](https://docs.playrentparty.com/hi/about-developer/)
 
 Ahsan Mahmood और Zaions टीम ने परिवार और दोस्तों के साथ खेल की शाम के लिए Rent Party बनाया।
 
@@ -1488,7 +1488,7 @@ Rent Party टीम से मदद माँगें।
 
 ## Rent Party पाएँ
 
-[https://rentparty-docs.aoneahsan.com/hi/apps/](https://rentparty-docs.aoneahsan.com/hi/apps/)
+[https://docs.playrentparty.com/hi/apps/](https://docs.playrentparty.com/hi/apps/)
 
 Rent Party जहाँ उपलब्ध है—ब्राउज़र में खेल, Google Play पर Android ऐप और ये गाइड।
 
@@ -1505,7 +1505,7 @@ Rent Party वेब ऐप
 
 ## Rent Party खेलने का तरीका
 
-[https://rentparty-docs.aoneahsan.com/hi/how-to-play/](https://rentparty-docs.aoneahsan.com/hi/how-to-play/)
+[https://docs.playrentparty.com/hi/how-to-play/](https://docs.playrentparty.com/hi/how-to-play/)
 
 संपत्ति के सौदों के जाने-पहचाने नियम, जो खेल खुद लागू करता है: नीलामी, किराया, निर्माण, गिरवी, जेल, दिवालिया, घरेलू नियम और कई दिनों तक खेल रोकना।
 
@@ -1514,7 +1514,7 @@ Rent Party का खेल कैसे चलता है—बारी, ख
 
 ## खेल के नियम
 
-[https://rentparty-docs.aoneahsan.com/hi/how-to-play/rules/](https://rentparty-docs.aoneahsan.com/hi/how-to-play/rules/)
+[https://docs.playrentparty.com/hi/how-to-play/rules/](https://docs.playrentparty.com/hi/how-to-play/rules/)
 
 Rent Party का खेल कैसे चलता है—बारी, खरीद, नीलामी, किराया, जेल, दोनों कार्ड सेट, निर्माण, सौदे, गिरवी, दिवालिया होना और जीत।
 
@@ -1655,11 +1655,11 @@ Maya आपके स्टेशन पर पहुँची हैं और 
 
 खेलकर सीखना पसंद है? CPU किरदार के साथ अभ्यास करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## घरेलू नियम
 
-[https://rentparty-docs.aoneahsan.com/hi/how-to-play/house-rules/](https://rentparty-docs.aoneahsan.com/hi/how-to-play/house-rules/)
+[https://docs.playrentparty.com/hi/how-to-play/house-rules/](https://docs.playrentparty.com/hi/how-to-play/house-rules/)
 
 Rent Party खेल से पहले चुने जा सकने वाले चार तैयार नियम समूह और हर अलग घरेलू नियम, शहर के चौक की गुल्लक से लेकर “गुप्त बोलियाँ” और “तेज़ बाँट” तक।
 
@@ -1684,11 +1684,11 @@ Rent Party खेल से पहले चुने जा सकने वा
 
 केवल मूल या प्रतियोगिता। हर सीट पर इंसान हो तो रेटिंग वाला ऑनलाइन खेल आपकी रेटिंग में गिना जाता है। ऑनलाइन खेल रेटिंग समझाता है।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## खेल रोकना
 
-[https://rentparty-docs.aoneahsan.com/hi/how-to-play/pausing/](https://rentparty-docs.aoneahsan.com/hi/how-to-play/pausing/)
+[https://docs.playrentparty.com/hi/how-to-play/pausing/](https://docs.playrentparty.com/hi/how-to-play/pausing/)
 
 Rent Party में खेल कैसे रुकता और फिर शुरू होता है। एक डिवाइस या CPU वाला खेल कभी भी रुक सकता है; ऑनलाइन खेल के लिए पूरी मेज़ की सहमति चाहिए।
 
@@ -1731,11 +1731,11 @@ Rent Party में खेल कैसे रुकता और फिर श
 
 बीच में जाना हो तो मेज़ से खेल रोकने को कहें। कोई दोस्त केवल अपनी बारी लेना बंद कर दे तो छूटी बारी का नियम लागू होता है।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## CPU किरदार
 
-[https://rentparty-docs.aoneahsan.com/hi/how-to-play/cpu-characters/](https://rentparty-docs.aoneahsan.com/hi/how-to-play/cpu-characters/)
+[https://docs.playrentparty.com/hi/how-to-play/cpu-characters/](https://docs.playrentparty.com/hi/how-to-play/cpu-characters/)
 
 Rent Party के ग्यारह कंप्यूटर प्रतिद्वंद्वी, हर एक किस स्तर पर अच्छा है, रैंडम और रहस्यमय पड़ोसी वाली सीटें, और बिना खाते के उनसे अभ्यास कैसे करें।
 
@@ -1769,11 +1769,11 @@ CPU खेल कभी भी रुक सकता है। अभ्या�
 
 खेल की शाम से पहले एक राउंड खेलें। CPU किरदार के साथ अभ्यास करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Rent Party के नाम और शब्द
 
-[https://rentparty-docs.aoneahsan.com/hi/how-to-play/names/](https://rentparty-docs.aoneahsan.com/hi/how-to-play/names/)
+[https://docs.playrentparty.com/hi/how-to-play/names/](https://docs.playrentparty.com/hi/how-to-play/names/)
 
 Rent Party की भाषा में सड़क, मालिकाना कार्ड, स्टेशन, शहर का चौक, लकी ब्रेक, मोहल्ले की डाक, खेल के पैसे, सिक्के और तीन तरह के निमंत्रण का अर्थ।
 
@@ -1794,7 +1794,7 @@ Rent Party का शब्दउसका अर्थCPU किरदारक
 
 ## दूसरे खेल से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/](https://rentparty-docs.aoneahsan.com/hi/compare/)
+[https://docs.playrentparty.com/hi/compare/](https://docs.playrentparty.com/hi/compare/)
 
 Rent Party ग्यारह दूसरे खेलों से कैसे अलग है, आज़माने पर वहाँ क्या रहेगा और यहाँ मेज़ कैसे शुरू करें। हर कीमत और तथ्य तारीख़ व स्रोत सहित है।
 
@@ -1834,11 +1834,11 @@ Rent Party ग्यारह दूसरे खेलों से कैस�
 
 जहाँ से चाहें शुरू करें: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 15 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Board Game Arena से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/board-game-arena/](https://rentparty-docs.aoneahsan.com/hi/compare/board-game-arena/)
+[https://docs.playrentparty.com/hi/compare/board-game-arena/](https://docs.playrentparty.com/hi/compare/board-game-arena/)
 
 Board Game Arena में सैकड़ों खेल हैं; Rent Party में एक। यह एक कब सही चुनाव है, कई दिनों वाला खेल कैसे शुरू करें और दोनों के तारीख़ वाले तथ्य।
 
@@ -1882,11 +1882,11 @@ Board Game Arena एक डिवाइस पर Premium hotseat का वि�
 
 एक खेल, ध्यान से बनाया: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Business Tour से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/business-tour/](https://rentparty-docs.aoneahsan.com/hi/compare/business-tour/)
+[https://docs.playrentparty.com/hi/compare/business-tour/](https://docs.playrentparty.com/hi/compare/business-tour/)
 
 Business Tour में नक़्शा संपादक है, Rent Party में अभी नहीं। क्या छूटेगा, ब्राउज़र में मेज़ कैसे बनेगी और दोनों के तारीख़ वाले तथ्य।
 
@@ -1926,11 +1926,11 @@ CPU प्रतिद्वंद्वियों वाला दूसर�
 
 डाउनलोड नहीं, बस एक पासा: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Get Rent से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/get-rent/](https://rentparty-docs.aoneahsan.com/hi/compare/get-rent/)
+[https://docs.playrentparty.com/hi/compare/get-rent/](https://docs.playrentparty.com/hi/compare/get-rent/)
 
 Get Rent का बोर्ड असली दुनिया है; Rent Party की मेज़ दोस्तों के साथ है। दोनों अलग खेल हैं—क्या बदलेगा, कैसे शुरू करें और तारीख़ वाले तथ्य।
 
@@ -1972,11 +1972,11 @@ Get Rent के पेजों ने दोस्तों के निजी
 
 एक मेज़ पर शाम आज़माएँ: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Jackbox Party Pack से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/jackbox-party-packs/](https://rentparty-docs.aoneahsan.com/hi/compare/jackbox-party-packs/)
+[https://docs.playrentparty.com/hi/compare/jackbox-party-packs/](https://docs.playrentparty.com/hi/compare/jackbox-party-packs/)
 
 Jackbox पैक साझा स्क्रीन पर छोटे राउंड हैं; Rent Party एक लंबा खेल। अलग शामों के लिए दोनों रखें। कैसे शुरू करें और तारीख़ वाले तथ्य।
 
@@ -2018,11 +2018,11 @@ Jackbox के पेजों ने पैक में रेटिंग व
 
 लंबी शाम, वही दोस्त: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Ludo King से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/ludo-king/](https://rentparty-docs.aoneahsan.com/hi/compare/ludo-king/)
+[https://docs.playrentparty.com/hi/compare/ludo-king/](https://docs.playrentparty.com/hi/compare/ludo-king/)
 
 Ludo King विज्ञापनों वाला दस मिनट का दौड़ खेल है; Rent Party मालिकाना कार्डों वाली लंबी शाम। परिवार को कैसे सिखाएँ, कैसे शुरू करें और दोनों के तारीख़ वाले तथ्य।
 
@@ -2062,11 +2062,11 @@ Ludo King इसके लिए सही है: Android या iPhone पर 
 
 लंबी शाम का लंबा खेल: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Quadropoly से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/quadropoly/](https://rentparty-docs.aoneahsan.com/hi/compare/quadropoly/)
+[https://docs.playrentparty.com/hi/compare/quadropoly/](https://docs.playrentparty.com/hi/compare/quadropoly/)
 
 Quadropoly अकेले खेलने और AI के आठ स्तरों पर केंद्रित है। Rent Party के CPU किरदार, दोस्तों को लाने का तरीका और दोनों के तारीख़ वाले तथ्य।
 
@@ -2110,11 +2110,11 @@ CPU वाले संपत्ति खेल चुन रहे हों �
 
 नाम वाला प्रतिद्वंद्वी चुनें: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Rento से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/rento/](https://rentparty-docs.aoneahsan.com/hi/compare/rento/)
+[https://docs.playrentparty.com/hi/compare/rento/](https://docs.playrentparty.com/hi/compare/rento/)
 
 Rento की चीज़ें यहाँ नहीं आतीं और उनकी ज़रूरत भी नहीं। दोस्तों को ब्राउज़र में Rent Party की मेज़ पर कैसे लाएँ, दोनों खेलों के तारीख़ सहित तथ्य।
 
@@ -2156,11 +2156,11 @@ Rento ही रखें। Rent Party का कंसोल संस्क�
 
 दोस्त तैयार हों तो खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Richup.io से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/richup-io/](https://rentparty-docs.aoneahsan.com/hi/compare/richup-io/)
+[https://docs.playrentparty.com/hi/compare/richup-io/](https://docs.playrentparty.com/hi/compare/richup-io/)
 
 दोनों खेल ब्राउज़र में खुलते हैं, इसलिए Richup.io से आने को एक लिंक चाहिए। क्या वहीं रहेगा, दोस्तों का कमरा कैसे बनाएँ और दोनों के तारीख़ वाले तथ्य।
 
@@ -2202,11 +2202,11 @@ Richup.io के पेजों ने रेटिंग वाले खे�
 
 दूसरी मेज़ आज़माएँ: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Rumble Avenue से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/rumble-avenue/](https://rentparty-docs.aoneahsan.com/hi/compare/rumble-avenue/)
+[https://docs.playrentparty.com/hi/compare/rumble-avenue/](https://docs.playrentparty.com/hi/compare/rumble-avenue/)
 
 Rumble Avenue खाता नहीं माँगता; Rent Party केवल ऑनलाइन खेल में माँगता है। मेज़ कैसे शुरू करें और दोनों खेलों के तारीख़ वाले तथ्य।
 
@@ -2250,11 +2250,11 @@ Rumble Avenue बोर्ड और गोटियों के रूप ब�
 
 आपकी जगह इंतज़ार कर रही है: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Tabletop Simulator से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/tabletop-simulator/](https://rentparty-docs.aoneahsan.com/hi/compare/tabletop-simulator/)
+[https://docs.playrentparty.com/hi/compare/tabletop-simulator/](https://docs.playrentparty.com/hi/compare/tabletop-simulator/)
 
 Tabletop Simulator PC का सैंडबॉक्स है जिसे हर खिलाड़ी खरीदता है। Rent Party ब्राउज़र में अपने नियमों के साथ खुलता है। क्या बदलता है और कैसे शुरू करें।
 
@@ -2296,11 +2296,11 @@ Tabletop Simulator के पेजों ने रेटिंग वाले
 
 खरीदने को प्रति नहीं: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Tabletopia से Rent Party पर आना
 
-[https://rentparty-docs.aoneahsan.com/hi/compare/tabletopia/](https://rentparty-docs.aoneahsan.com/hi/compare/tabletopia/)
+[https://docs.playrentparty.com/hi/compare/tabletopia/](https://docs.playrentparty.com/hi/compare/tabletopia/)
 
 Tabletopia पर आपका समूह मोहरे और नियम चलाता है; Rent Party में खेल ऐसा करता है। क्या छूटेगा, कैसे शुरू करें और दोनों के तारीख़ वाले तथ्य।
 
@@ -2342,11 +2342,11 @@ Tabletopia मोबाइल पर hotseat खेल और भुगतान
 
 नियम खेल को सँभालने दें: खेल शुरू करें।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## व्हाइट लेबल Rent Party
 
-[https://rentparty-docs.aoneahsan.com/hi/white-label/](https://rentparty-docs.aoneahsan.com/hi/white-label/)
+[https://docs.playrentparty.com/hi/white-label/](https://docs.playrentparty.com/hi/white-label/)
 
 Rent Party को अपने नाम, लोगो और डोमेन से हमारी मेज़बानी में चलाएँ या उसका स्रोत कोड पूरा खरीदें। लाइसेंस और पूरी खरीद में फर्क।
 
@@ -2382,17 +2382,17 @@ Rent Party को अपने नाम, लोगो और डोमेन �
 
 अपडेट और नवीनीकरण शामिल अपडेट अवधि के बाद क्या होगा, बताता है।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## हर प्लेटफ़ॉर्म पर क्या मिलता है
 
-[https://rentparty-docs.aoneahsan.com/hi/white-label/delivered/](https://rentparty-docs.aoneahsan.com/hi/white-label/delivered/)
+[https://docs.playrentparty.com/hi/white-label/delivered/](https://docs.playrentparty.com/hi/white-label/delivered/)
 
 व्हाइट लेबल Rent Party में वेब, Android और iOS पर क्या मिलता है और मूल Rent Party जैसा क्या रहता है।
 
 इस पेज पर
 हर प्लेटफ़ॉर्म पर क्या मिलता है
-आपके लाइसेंस वाला हर प्लेटफ़ॉर्म आपके नाम के साथ वही खेल चलाता है जो Rent Party चलाता है। नियम, बोर्ड इंजन और खेल के तरीके आज rentparty.aoneahsan.com पर मौजूद हैं।
+आपके लाइसेंस वाला हर प्लेटफ़ॉर्म आपके नाम के साथ वही खेल चलाता है जो Rent Party चलाता है। नियम, बोर्ड इंजन और खेल के तरीके आज playrentparty.com पर मौजूद हैं।
 
 लाइसेंस या पूरा खरीदने के विकल्प के लिए व्हाइट लेबल परिचय से शुरू करें। खरीद के बाद डोमेन, लोगो और रंग सेटअप गाइड में हैं।
 
@@ -2414,11 +2414,11 @@ Rent Party को अपने नाम, लोगो और डोमेन �
 
 अपडेट और नवीनीकरण दोनों खरीदों के साथ शामिल छह महीने और उसके बाद का तरीका समझाता है।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## अपना Rent Party तैयार करना
 
-[https://rentparty-docs.aoneahsan.com/hi/white-label/setup/](https://rentparty-docs.aoneahsan.com/hi/white-label/setup/)
+[https://docs.playrentparty.com/hi/white-label/setup/](https://docs.playrentparty.com/hi/white-label/setup/)
 
 व्हाइट लेबल लाइसेंस का भुगतान होने से आपके Rent Party के लाइव होने तक क्या होता है, कदम दर कदम।
 
@@ -2450,11 +2450,11 @@ Rent Party को अपने नाम, लोगो और डोमेन �
 
 केवल आपके लिए बदलाव अलग काम हैं, जिनकी कीमत अलग तय होती है। अलग काम वाले पेज से भेजें; हम ईमेल से जवाब देंगे।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## अपडेट और नवीनीकरण
 
-[https://rentparty-docs.aoneahsan.com/hi/white-label/updates-and-renewals/](https://rentparty-docs.aoneahsan.com/hi/white-label/updates-and-renewals/)
+[https://docs.playrentparty.com/hi/white-label/updates-and-renewals/](https://docs.playrentparty.com/hi/white-label/updates-and-renewals/)
 
 व्हाइट लेबल लाइसेंस या पूरी खरीद में शामिल अपडेट, किसे अपडेट कहते हैं और लाइसेंस कुंजी से नवीनीकरण कैसे करें।
 
@@ -2478,11 +2478,11 @@ Rent Party को अपने नाम, लोगो और डोमेन �
 
 आज या आपके मौजूदा अपडेट खत्म होने का दिन—जो बाद में हो। जल्दी नवीनीकरण करने से आपके पास मौजूद समय कम नहीं होता।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## लाइसेंस जाँचें
 
-[https://rentparty-docs.aoneahsan.com/hi/white-label/verify-a-license/](https://rentparty-docs.aoneahsan.com/hi/white-label/verify-a-license/)
+[https://docs.playrentparty.com/hi/white-label/verify-a-license/](https://docs.playrentparty.com/hi/white-label/verify-a-license/)
 
 व्हाइट लेबल Rent Party का लाइसेंस कुंजी या उसके डोमेन से कैसे जाँचें और हर जवाब का मतलब।
 
@@ -2503,11 +2503,11 @@ Rent Party को अपने नाम, लोगो और डोमेन �
 जवाबमतलबसक्रियलाइसेंस मान्य है।तैयार हो रहा हैलाइसेंस जारी है, लेकिन डिप्लॉयमेंट अभी लाइव नहीं।रद्दशर्तों से बाहर इस्तेमाल के कारण लाइसेंस खत्म किया गया।डोमेन शामिल नहींडोमेन पर लाइसेंस फ़ाइल है, लेकिन उसका लाइसेंस इस डोमेन को नहीं ढकता।लाइसेंस फ़ाइल नहींडोमेन पर Rent Party की लाइसेंस फ़ाइल नहीं है।
 
 इस पेज को बदलें
-आखरी अपडेट 13 नव॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## व्हाइट लेबल के सवाल
 
-[https://rentparty-docs.aoneahsan.com/hi/white-label/faq/](https://rentparty-docs.aoneahsan.com/hi/white-label/faq/)
+[https://docs.playrentparty.com/hi/white-label/faq/](https://docs.playrentparty.com/hi/white-label/faq/)
 
 Rent Party व्हाइट लेबल लाइसेंस और स्रोत कोड की पूरी खरीद पर सवाल—कोड, विशिष्ट अधिकार, iOS, ट्रेडमार्क और भुगतान।
 
@@ -2547,11 +2547,11 @@ Rent Party व्हाइट लेबल लाइसेंस और स्�
 
 लाइसेंस, नवीनीकरण और पूरी खरीद का भुगतान Wise ट्रांसफ़र से होता है। ट्रांसफ़र की पुष्टि के बाद लाइसेंस जारी होता है। पूरी शर्तें सेवा की शर्तों और गोपनीयता नीति में हैं।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## डेवलपर के लिए Rent Party
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/](https://rentparty-docs.aoneahsan.com/hi/developers/)
+[https://docs.playrentparty.com/hi/developers/](https://docs.playrentparty.com/hi/developers/)
 
 Rent Party रिकॉर्ड कहीं और ले जाने के तीन तरीके: पहुँच कुंजी वाली स्क्रिप्ट, MCP से AI सहायक या वेबहुक से आपका सर्वर, और जो इनमें से कोई नहीं कर सकता।
 
@@ -2599,7 +2599,7 @@ API, MCP सर्वर और वेबहुक के बदलाव डे
 
 ## पहुँच कुंजियाँ और ऐप के लिए साइन-इन
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/authentication/](https://rentparty-docs.aoneahsan.com/hi/developers/authentication/)
+[https://docs.playrentparty.com/hi/developers/authentication/](https://docs.playrentparty.com/hi/developers/authentication/)
 
 आपका कोड Rent Party रिकॉर्ड पढ़ने का हक़ कैसे साबित करता है: पहुँच कुंजियाँ और अनुमतियाँ, 10 मिनट का नियम, अंतिम तारीख, OAuth, अनुरोध सीमाएँ और त्रुटियाँ।
 
@@ -2651,7 +2651,7 @@ Rent Party खाता हटाने पर उसकी सभी कुं�
 
 ### बिना कुंजी दिए ऐप कैसे जोड़ें?​
 
-OAuth 2.1 से—AI सहायक भी इसी तरीके से जुड़ता है। ऐप आपको Rent Party के सहमति पेज https://rentparty.aoneahsan.com/oauth/consent पर भेजता है। वहाँ दिखता है:
+OAuth 2.1 से—AI सहायक भी इसी तरीके से जुड़ता है। ऐप आपको Rent Party के सहमति पेज https://playrentparty.com/oauth/consent पर भेजता है। वहाँ दिखता है:
 
 - ऐप का नाम और वह पता जहाँ वह आपको वापस भेजेगा;
 
@@ -2701,11 +2701,11 @@ OAuth 2.1 से—AI सहायक भी इसी तरीके से �
 
 सभी कोड OpenAPI फ़ाइल में दिए गए हैं।
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## Rent Party API
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/api/](https://rentparty-docs.aoneahsan.com/hi/developers/api/)
+[https://docs.playrentparty.com/hi/developers/api/](https://docs.playrentparty.com/hi/developers/api/)
 
 Rent Party REST API का पता, पढ़े जा सकने वाले रिकॉर्ड, डिफ़ॉल्ट 20 और अधिकतम 50 पंक्तियों वाला कर्सर पेजिनेशन, और हर रूट व फ़ील्ड बताने वाली OpenAPI फ़ाइल।
 
@@ -2769,7 +2769,7 @@ https://bgajltrjcqnchwhewouc.supabase.co/functions/v1/api/v1/openapi.json
 
 ## AI सहायक जोड़ें (MCP)
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/mcp/](https://rentparty-docs.aoneahsan.com/hi/developers/mcp/)
+[https://docs.playrentparty.com/hi/developers/mcp/](https://docs.playrentparty.com/hi/developers/mcp/)
 
 Claude, ChatGPT, Claude Code या Cursor को MCP से अपने Rent Party रिकॉर्ड से जोड़ें: पता, सहमति पेज, हटाने की पुष्टि और कनेक्शन बंद करना।
 
@@ -2831,7 +2831,7 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 
 ### सहमति पेज क्या पूछता है?​
 
-सहायक कुछ भी देखे, उससे पहले https://rentparty.aoneahsan.com/oauth/consent पर Rent Party आपको दिखाता है:
+सहायक कुछ भी देखे, उससे पहले https://playrentparty.com/oauth/consent पर Rent Party आपको दिखाता है:
 
 - कौन-सा ऐप अनुमति माँग रहा है, और वह आपको किस पते पर वापस भेजेगा;
 
@@ -2862,11 +2862,11 @@ claude mcp add --transport http rentparty https://bgajltrjcqnchwhewouc.supabase.
 आपको क्या दिखता हैक्या करेंसहायक फिर से साइन-इन माँगता हैउसका साइन-इन समाप्त हो गया है। सहायक से Rent Party में दोबारा साइन-इन करें।वह अनुमति कम होने की बात कहता हैवह अनुमति नहीं दी गई थी। कनेक्शन बंद कर फिर जोड़ें और सहमति पेज पर अनुमति चुनें।Rent Party उसके टूल में नहीं है या हर अनुरोध विफल होता हैकनेक्शन हटा दिया गया है। जुड़े हुए ऐप देखें; चाहें तो फिर जोड़ें।उसने सेव हटाने को कहा था लेकिन सेव अभी भी हैRent Party में 10 मिनट के भीतर पुष्टि नहीं हुई थी। फिर पूछें।आपको उसका पिछला इस्तेमाल देखना हैजुड़े हुए ऐप में हर ऐप का पिछला इस्तेमाल दिखता है।
 
 इस पेज को बदलें
-आखरी अपडेट 11 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## वेबहुक
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/webhooks/](https://rentparty-docs.aoneahsan.com/hi/developers/webhooks/)
+[https://docs.playrentparty.com/hi/developers/webhooks/](https://docs.playrentparty.com/hi/developers/webhooks/)
 
 Rent Party वेबहुक खेल खत्म होने, बैज मिलने या सेव बनने-हटने पर आपके सर्वर को बताते हैं: Standard Webhooks हस्ताक्षर, Node, Python और PHP में जाँच।
 
@@ -2987,7 +2987,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ## दो चरण वाला साइन इन
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/two-step-sign-in/](https://rentparty-docs.aoneahsan.com/hi/developers/two-step-sign-in/)
+[https://docs.playrentparty.com/hi/developers/two-step-sign-in/](https://docs.playrentparty.com/hi/developers/two-step-sign-in/)
 
 ऑथेंटिकेटर ऐप से Rent Party खाते में दो चरण वाला साइन इन चालू करें, रिकवरी कोड सँभालें, ब्राउज़र पर 7 दिन भरोसा करने का विकल्प समझें और फोन खोने पर सहायता पाएँ।
 
@@ -3039,11 +3039,11 @@ Google से साइन-इन के बाद दो चरण वाला
 
 हाँ। उसी सत्र में कोड दर्ज किए बिना कोई Rent Party की एडमिन स्क्रीन नहीं खोल सकता। भरोसेमंद ब्राउज़र वहाँ पर्याप्त नहीं है।
 इस पेज को बदलें
-आखरी अपडेट 5 दिस॰ 2026 पर
+आखरी अपडेट 24 दिस॰ 2026 पर
 
 ## डेवलपर बदलाव सूची
 
-[https://rentparty-docs.aoneahsan.com/hi/developers/changelog/](https://rentparty-docs.aoneahsan.com/hi/developers/changelog/)
+[https://docs.playrentparty.com/hi/developers/changelog/](https://docs.playrentparty.com/hi/developers/changelog/)
 
 Rent Party API, MCP सर्वर और वेबहुक में हर बदलाव, सबसे नया पहले।
 
@@ -3070,7 +3070,7 @@ API, MCP सर्वर और वेबहुक में हर बदला
 
 ## Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/)
+[https://docs.playrentparty.com/hi/ecosystem/](https://docs.playrentparty.com/hi/ecosystem/)
 
 Rent Party की मेज़ से Zaions टीम के दूसरे ऐप और औज़ार देखें।
 
@@ -3092,7 +3092,7 @@ Rent Party किसने बनाया? इस खेल और इसके
 
 ## LifeWell · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/lifewell/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/lifewell/)
+[https://docs.playrentparty.com/hi/ecosystem/lifewell/](https://docs.playrentparty.com/hi/ecosystem/lifewell/)
 
 यह कभी सेहत या मूड दर्ज करने पर ज़ोर नहीं देता, इसलिए यह आपके अपनों की किताब बना रह सकता है।
 
@@ -3115,7 +3115,7 @@ LifeWell देखें · सभी उत्पादों पर लौट�
 
 ## Native Update · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/native-update/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/native-update/)
+[https://docs.playrentparty.com/hi/ecosystem/native-update/](https://docs.playrentparty.com/hi/ecosystem/native-update/)
 
 यह आपको कभी अपने सर्वरों से नहीं बाँधता, इसलिए दस्तावेज़ी अनुबंध के मुताबिक़ अपडेट आपके सर्वर से भी आ सकते हैं।
 
@@ -3138,7 +3138,7 @@ Native Update देखें · सभी उत्पादों पर ल�
 
 ## Ahsan Mahmood · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/aoneahsan-portfolio/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/aoneahsan-portfolio/)
+[https://docs.playrentparty.com/hi/ecosystem/aoneahsan-portfolio/](https://docs.playrentparty.com/hi/ecosystem/aoneahsan-portfolio/)
 
 वे कॉल से पहले कभी कीमत नहीं बताते, इसलिए दोनों को पहले पता होता है कि बनाना क्या है।
 
@@ -3161,7 +3161,7 @@ aoneahsan.com देखें · सभी उत्पादों पर ल�
 
 ## LabFlow · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/labflow/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/labflow/)
+[https://docs.playrentparty.com/hi/ecosystem/labflow/](https://docs.playrentparty.com/hi/ecosystem/labflow/)
 
 यह कभी ड्राफ़्ट से सीधे नतीजा जारी नहीं करता, इसलिए हर नतीजा पहले जाँच से गुज़रता है।
 
@@ -3184,7 +3184,7 @@ LabFlow देखें · सभी उत्पादों पर लौट�
 
 ## Video Controls Plus · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/video-controls-plus/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/video-controls-plus/)
+[https://docs.playrentparty.com/hi/ecosystem/video-controls-plus/](https://docs.playrentparty.com/hi/ecosystem/video-controls-plus/)
 
 यह प्लेयर की आवाज़ की सीमा पर कभी नहीं रुकता, इसलिए धीमी आवाज़ 400% तक जा सकती है।
 
@@ -3207,7 +3207,7 @@ Video Controls Plus देखें · सभी उत्पादों पर
 
 ## ZTools · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/ztools/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/ztools/)
+[https://docs.playrentparty.com/hi/ecosystem/ztools/](https://docs.playrentparty.com/hi/ecosystem/ztools/)
 
 आपकी फ़ाइल कहाँ जाती है, इस पर यह कभी चुप नहीं रहता, इसलिए इस्तेमाल से पहले पता रहता है कि औज़ार ब्राउज़र में ही चलता है या नहीं।
 
@@ -3230,7 +3230,7 @@ ZTools देखें · सभी उत्पादों पर लौटे
 
 ## windowsweep · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/windowsweep/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/windowsweep/)
+[https://docs.playrentparty.com/hi/ecosystem/windowsweep/](https://docs.playrentparty.com/hi/ecosystem/windowsweep/)
 
 यह किसी पाथ का नाम बताए बिना उसे कभी नहीं छूता, इसलिए सफ़ाई चलने से पहले आप सूची पढ़ते हैं।
 
@@ -3253,7 +3253,7 @@ windowsweep देखें · सभी उत्पादों पर लौ�
 
 ## AchatAI · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/achat/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/achat/)
+[https://docs.playrentparty.com/hi/ecosystem/achat/](https://docs.playrentparty.com/hi/ecosystem/achat/)
 
 यह किसी अजनबी को कभी संपर्क नहीं मानता: AchatAI उन लोगों के लिए है जिन्हें आप चुनते हैं, वेब और Android पर।
 
@@ -3276,7 +3276,7 @@ AchatAI देखें · सभी उत्पादों पर लौट�
 
 ## ClearHire · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/clearhire/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/clearhire/)
+[https://docs.playrentparty.com/hi/ecosystem/clearhire/](https://docs.playrentparty.com/hi/ecosystem/clearhire/)
 
 जब तक आप प्रोफ़ाइल या रिज़्यूमे लिंक प्रकाशित न करें, यह कभी आपका कामकाजी इतिहास नहीं दिखाता, इसलिए समय आप तय करते हैं।
 
@@ -3299,7 +3299,7 @@ ClearHire देखें · सभी उत्पादों पर लौट
 
 ## NetCage · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/netcage/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/netcage/)
+[https://docs.playrentparty.com/hi/ecosystem/netcage/](https://docs.playrentparty.com/hi/ecosystem/netcage/)
 
 यह कभी पूरा फ़ोन नहीं काटता, इसलिए Wi-Fi या मोबाइल डेटा सिर्फ़ चुना हुआ ऐप खोता है।
 
@@ -3322,7 +3322,7 @@ NetCage देखें · सभी उत्पादों पर लौट�
 
 ## HabitForge · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/habitforge/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/habitforge/)
+[https://docs.playrentparty.com/hi/ecosystem/habitforge/](https://docs.playrentparty.com/hi/ecosystem/habitforge/)
 
 यह छूटा हुआ दिन कभी नहीं छिपाता, इसलिए जहाँ आप रुके वहाँ रस्सी उधड़ जाती है।
 
@@ -3345,7 +3345,7 @@ HabitForge देखें · सभी उत्पादों पर लौ�
 
 ## Empora · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/empora/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/empora/)
+[https://docs.playrentparty.com/hi/ecosystem/empora/](https://docs.playrentparty.com/hi/ecosystem/empora/)
 
 जो मॉड्यूल आपने चालू नहीं किया, उसे यह कभी नहीं चलाता, इसलिए आपकी WooCommerce दुकान में सिर्फ़ वही रहता है जो काम आता है।
 
@@ -3368,7 +3368,7 @@ Empora देखें · सभी उत्पादों पर लौटे
 
 ## Trizlink · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/trizlink/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/trizlink/)
+[https://docs.playrentparty.com/hi/ecosystem/trizlink/](https://docs.playrentparty.com/hi/ecosystem/trizlink/)
 
 साझा किया छोटा लिंक यह कभी नहीं बदलता, इसलिए आप बाद में उसकी मंज़िल बदल सकते हैं।
 
@@ -3391,7 +3391,7 @@ Trizlink देखें · सभी उत्पादों पर लौट�
 
 ## CallVault · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/callvault/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/callvault/)
+[https://docs.playrentparty.com/hi/ecosystem/callvault/](https://docs.playrentparty.com/hi/ecosystem/callvault/)
 
 जब तक आप बैकअप चालू न करें, यह कभी रिकॉर्डिंग फ़ोन से बाहर नहीं भेजता, इसलिए आपकी कॉल आपके पास रहती हैं।
 
@@ -3414,7 +3414,7 @@ CallVault देखें · सभी उत्पादों पर लौट
 
 ## PregnancyPal · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/pregnancypal/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/pregnancypal/)
+[https://docs.playrentparty.com/hi/ecosystem/pregnancypal/](https://docs.playrentparty.com/hi/ecosystem/pregnancypal/)
 
 यह कभी आपके हफ़्ते से आगे नहीं भागता, इसलिए ट्रैकिंग, पोषण और व्यायाम हफ़्ता-दर-हफ़्ता आते हैं।
 
@@ -3437,7 +3437,7 @@ PregnancyPal देखें · सभी उत्पादों पर लौ
 
 ## Tilawah · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/tilawah/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/tilawah/)
+[https://docs.playrentparty.com/hi/ecosystem/tilawah/](https://docs.playrentparty.com/hi/ecosystem/tilawah/)
 
 यह कभी तय नहीं करता कि आप कब पढ़ें, इसलिए तजवीद और तफ़सीर के रिकॉर्ड किए पाठ आपके तैयार होने तक रुकते हैं।
 
@@ -3460,7 +3460,7 @@ Tilawah देखें · सभी उत्पादों पर लौट�
 
 ## macleanup · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/macleanup/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/macleanup/)
+[https://docs.playrentparty.com/hi/ecosystem/macleanup/](https://docs.playrentparty.com/hi/ecosystem/macleanup/)
 
 डिफ़ॉल्ट रूप से यह बिना पूछे किसी हिस्से से कभी कुछ नहीं मिटाता, इसलिए मिटाने वाला हर हिस्सा आपकी हाँ का इंतज़ार करता है।
 
@@ -3483,7 +3483,7 @@ macleanup देखें · सभी उत्पादों पर लौट
 
 ## linux-cleanup · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/linux-cleanup/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/linux-cleanup/)
+[https://docs.playrentparty.com/hi/ecosystem/linux-cleanup/](https://docs.playrentparty.com/hi/ecosystem/linux-cleanup/)
 
 स्कैन या ड्राई रन में यह कभी कुछ नहीं मिटाता, इसलिए कुछ भी जाने से पहले आप सूची देख लेते हैं।
 
@@ -3506,7 +3506,7 @@ linux-cleanup देखें · सभी उत्पादों पर ल�
 
 ## Waylock · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/waylock/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/waylock/)
+[https://docs.playrentparty.com/hi/ecosystem/waylock/](https://docs.playrentparty.com/hi/ecosystem/waylock/)
 
 यह आपसे कभी पड़ाव खुद क्रम में लगाने को नहीं कहता, इसलिए रास्ता क्रम में आता है (अंदरूनी जाँच में, अभी सार्वजनिक इंस्टॉल नहीं)।
 
@@ -3529,7 +3529,7 @@ Waylock देखें · सभी उत्पादों पर लौट�
 
 ## Capacitor Auth Manager · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/capacitor-auth-manager/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/capacitor-auth-manager/)
+[https://docs.playrentparty.com/hi/ecosystem/capacitor-auth-manager/](https://docs.playrentparty.com/hi/ecosystem/capacitor-auth-manager/)
 
 वर्शन 4.x में यह कभी दूसरा प्रोवाइडर नहीं देता, इसलिए हर जगह साइन-इन सिर्फ़ Google से होता है।
 
@@ -3552,7 +3552,7 @@ Capacitor Auth Manager देखें · सभी उत्पादों प
 
 ## Eat This · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/eatthis/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/eatthis/)
+[https://docs.playrentparty.com/hi/ecosystem/eatthis/](https://docs.playrentparty.com/hi/ecosystem/eatthis/)
 
 जो सवाल डॉक्टर से पूछने का है, उसका जवाब यह कभी नहीं देता, इसलिए बताता है कि डॉक्टर से कब पूछें।
 
@@ -3575,7 +3575,7 @@ Eat This देखें · सभी उत्पादों पर लौट�
 
 ## SlackVault · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/slackvault/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/slackvault/)
+[https://docs.playrentparty.com/hi/ecosystem/slackvault/](https://docs.playrentparty.com/hi/ecosystem/slackvault/)
 
 यह आपके Slack में कभी कुछ पोस्ट, संपादित या डिलीट नहीं करता, क्योंकि इसकी हर अनुमति सिर्फ़ पढ़ने की है।
 
@@ -3598,7 +3598,7 @@ SlackVault देखें · सभी उत्पादों पर लौ�
 
 ## SMS App · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/smsapp/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/smsapp/)
+[https://docs.playrentparty.com/hi/ecosystem/smsapp/](https://docs.playrentparty.com/hi/ecosystem/smsapp/)
 
 जब तक आप काम जारी न करें, यह कभी नहीं भेजता, इसलिए आप पहले हर नंबर जाँच सकते हैं।
 
@@ -3621,7 +3621,7 @@ SMS App देखें · सभी उत्पादों पर लौट�
 
 ## Strata Storage · Zaions के और उत्पाद
 
-[https://rentparty-docs.aoneahsan.com/hi/ecosystem/strata-storage/](https://rentparty-docs.aoneahsan.com/hi/ecosystem/strata-storage/)
+[https://docs.playrentparty.com/hi/ecosystem/strata-storage/](https://docs.playrentparty.com/hi/ecosystem/strata-storage/)
 
 यह कभी कोई डिपेंडेंसी साथ नहीं लाता, इसलिए एक स्टोरेज API आपके वेब या मोबाइल बिल्ड में और कुछ नहीं जोड़ता।
 
@@ -3644,7 +3644,7 @@ Strata Storage देखें · सभी उत्पादों पर ल�
 
 ## Rent Party गाइड में नया क्या है
 
-[https://rentparty-docs.aoneahsan.com/hi/blog/](https://rentparty-docs.aoneahsan.com/hi/blog/)
+[https://docs.playrentparty.com/hi/blog/](https://docs.playrentparty.com/hi/blog/)
 
 Rent Party गाइड में बदलाव, सबसे नए पहले।
 
@@ -3657,7 +3657,7 @@ Rent Party की टीम
 
 ## ग्यारह प्रतिद्वंद्वी, ज़्यादा निष्पक्ष नीलामी और दस भाषाएँ
 
-[https://rentparty-docs.aoneahsan.com/hi/blog/table-life-and-ten-languages/](https://rentparty-docs.aoneahsan.com/hi/blog/table-life-and-ten-languages/)
+[https://docs.playrentparty.com/hi/blog/table-life-and-ten-languages/](https://docs.playrentparty.com/hi/blog/table-life-and-ten-languages/)
 
 अक्टूबर से Rent Party गाइड में नया: ग्यारह CPU किरदार, हर बोली सबके सामने, म्यूट, आपकी बारी की आवाज़, “सौदे से बाहर”, दस भाषाएँ और नए पेज।
 
@@ -3685,7 +3685,7 @@ Rent Party की टीम
 
 ## मेज़ के रिकॉर्ड, सिक्के, अभी ऑनलाइन और समुदाय
 
-[https://rentparty-docs.aoneahsan.com/hi/blog/table-records-coins-and-community/](https://rentparty-docs.aoneahsan.com/hi/blog/table-records-coins-and-community/)
+[https://docs.playrentparty.com/hi/blog/table-records-coins-and-community/](https://docs.playrentparty.com/hi/blog/table-records-coins-and-community/)
 
 Rent Party की पाँच नई गाइड: मेज़ के रिकॉर्ड, अभी ऑनलाइन और मैच, प्रतिष्ठा और सिलसिला, सिक्के और समुदाय फ़ीड, साथ ही 2 मिनट का ऑफ़लाइन नियम।
 
@@ -3709,7 +3709,7 @@ Rent Party की टीम
 
 ## Rent Party की गाइड यहाँ हैं
 
-[https://rentparty-docs.aoneahsan.com/hi/blog/rent-party-docs-are-here/](https://rentparty-docs.aoneahsan.com/hi/blog/rent-party-docs-are-here/)
+[https://docs.playrentparty.com/hi/blog/rent-party-docs-are-here/](https://docs.playrentparty.com/hi/blog/rent-party-docs-are-here/)
 
 Rent Party के नियम, ऑनलाइन खेल, आपका खाता, प्लान और मदद एक जगह हैं; हर पेज पर खोज की जा सकती है।
 

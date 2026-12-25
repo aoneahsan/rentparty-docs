@@ -4,111 +4,111 @@
 
 ## Rent Party
 
-- [开始玩 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/): 认识 Rent Party 的三种玩法，了解有无账号时如何开始第一局游戏。
-- [页面导览与游戏介绍](https://rentparty-docs.aoneahsan.com/zh-Hans/tours-and-walkthrough/): Rent Party 有两种入门方式：从页眉按钮打开当前页面的导览，或通过六个画面了解一场游戏夜如何进行。
-- [学习玩法](https://rentparty-docs.aoneahsan.com/zh-Hans/learn-the-game/): Rent Party 的“学习玩法”：在演示棋桌上打开真正的游戏画面，用 16 步带你认识每个操作，最后和电脑角色玩一局练习赛。
-- [在线玩法](https://rentparty-docs.aoneahsan.com/zh-Hans/online-play/): 了解 Rent Party 在线玩法：实时房间与跨日对局、邀请和房间代码、回合计时和漏回合、两分钟离线规则、密封出价、棋桌投票、协商结束游戏、观战、聊天、棋桌语音与静音、轮到你的提示音、非自己回合交易以及计分对局。
-- [当前在线与配对](https://rentparty-docs.aoneahsan.com/zh-Hans/online-now/): 查看谁正在 Rent Party、如何隐藏自己、向好友发起好友局或游戏币挑战、邀请别人加入房间，以及寻找声誉等级相近的对手。
-- [声誉与连续登录](https://rentparty-docs.aoneahsan.com/zh-Hans/reputation/): 了解 Rent Party 的声誉分数由什么组成、十个等级、“新玩家”标记、每日连续登录，以及连续 7 天和 30 天的徽章。
-- [对局记录](https://rentparty-docs.aoneahsan.com/zh-Hans/table-records/): 把现实棋盘上的 Rent Party 游戏留到下次聚会：记录地契、游戏现金与盒中物件，查看修改日志、与好友共享，或将游戏转为在线好友对局。
-- [游戏回放](https://rentparty-docs.aoneahsan.com/zh-Hans/replays/): 每局结束的 Rent Party 游戏都有回放。了解从哪里打开、回放会显示什么、如何操作，以及在线回放会保留多久。
-- [分享游戏如何运作？](https://rentparty-docs.aoneahsan.com/zh-Hans/sharing-a-game/): 分享出去的 Rent Party 游戏会显示什么、会出现谁的名字、怎样关闭“分享我的游戏”，以及图表和回放会保留多久。
-- [游戏币：游戏币包、游戏币桌与赠送游戏币](https://rentparty-docs.aoneahsan.com/zh-Hans/coins/): 了解 Rent Party 游戏币从哪里来、如何在网站购买游戏币包、游戏币桌和入桌费如何结算、怎样挑战好友及向其他玩家赠送游戏币。
-- [城市棋盘](https://rentparty-docs.aoneahsan.com/zh-Hans/city-boards/): 把游戏桌带到新城市。街道和卡牌换上当地名字，规则仍然相同。游戏币买外观，不买运气。
-- [你的账号](https://rentparty-docs.aoneahsan.com/zh-Hans/account/): 了解如何用 Google 登录 Rent Party，设置名字和头像，查看个人资料、排行榜与收件箱，管理通知、下载数据、屏蔽和举报，以及删除账号。
-- [社区](https://rentparty-docs.aoneahsan.com/zh-Hans/community/): 了解 Rent Party 社区动态：如何发帖、选择可见范围、点赞和评论、举报或屏蔽，以及帖子无法发布时的原因。
-- [方案与价格](https://rentparty-docs.aoneahsan.com/zh-Hans/plans-and-pricing/): Rent Party 从开局到结束都能免费玩。了解 Pro 和 Family 方案增加的额度、如何购买、方案何时开始和结束，以及邀请好友如何获得 Pro。
-- [AI 功能与语音](https://rentparty-docs.aoneahsan.com/zh-Hans/ai-features/): 了解 Rent Party 的帮助助手、游戏回顾、交易分析、桌边闲聊和录音：入口、发送内容、AI 等级和用量、如何关闭电脑角色语音，以及 AI 功能暂时休息时会怎样。
-- [该更新到新版本了](https://rentparty-docs.aoneahsan.com/zh-Hans/new-versions/): 现在更新，或者下次打开 Rent Party 时再按提示更新。游戏进度已经保存，更新后可以从离开的地方接着玩。
-- [帮助与常见问题](https://rentparty-docs.aoneahsan.com/zh-Hans/help/): 解答登录、存档位置、切换设备、暂停游戏、购买方案、回合提醒、删除账号与举报等问题，并介绍如何联系 Rent Party 团队。
-- [隐私与条款](https://rentparty-docs.aoneahsan.com/zh-Hans/privacy-and-terms/): 了解 Rent Party 的隐私政策、服务条款、权限和删除账号页面，以及每个页面的链接。游戏网站上的正式页面具有约束力。
-- [谁制作了 Rent Party？](https://rentparty-docs.aoneahsan.com/zh-Hans/about-developer/): Ahsan Mahmood 和 Zaions 团队为家人与朋友的相聚之夜制作了 Rent Party。
-- [获取 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/apps/): Rent Party 已发布的全部入口：浏览器游戏、Google Play 上的 Android 应用，以及这份文档。
+- [开始玩 Rent Party](https://docs.playrentparty.com/zh-Hans/): 认识 Rent Party 的三种玩法，了解有无账号时如何开始第一局游戏。
+- [页面导览与游戏介绍](https://docs.playrentparty.com/zh-Hans/tours-and-walkthrough/): Rent Party 有两种入门方式：从页眉按钮打开当前页面的导览，或通过六个画面了解一场游戏夜如何进行。
+- [学习玩法](https://docs.playrentparty.com/zh-Hans/learn-the-game/): Rent Party 的“学习玩法”：在演示棋桌上打开真正的游戏画面，用 16 步带你认识每个操作，最后和电脑角色玩一局练习赛。
+- [在线玩法](https://docs.playrentparty.com/zh-Hans/online-play/): 了解 Rent Party 在线玩法：实时房间与跨日对局、邀请和房间代码、回合计时和漏回合、两分钟离线规则、密封出价、棋桌投票、协商结束游戏、观战、聊天、棋桌语音与静音、轮到你的提示音、非自己回合交易以及计分对局。
+- [当前在线与配对](https://docs.playrentparty.com/zh-Hans/online-now/): 查看谁正在 Rent Party、如何隐藏自己、向好友发起好友局或游戏币挑战、邀请别人加入房间，以及寻找声誉等级相近的对手。
+- [声誉与连续登录](https://docs.playrentparty.com/zh-Hans/reputation/): 了解 Rent Party 的声誉分数由什么组成、十个等级、“新玩家”标记、每日连续登录，以及连续 7 天和 30 天的徽章。
+- [对局记录](https://docs.playrentparty.com/zh-Hans/table-records/): 把现实棋盘上的 Rent Party 游戏留到下次聚会：记录地契、游戏现金与盒中物件，查看修改日志、与好友共享，或将游戏转为在线好友对局。
+- [游戏回放](https://docs.playrentparty.com/zh-Hans/replays/): 每局结束的 Rent Party 游戏都有回放。了解从哪里打开、回放会显示什么、如何操作，以及在线回放会保留多久。
+- [分享游戏如何运作？](https://docs.playrentparty.com/zh-Hans/sharing-a-game/): 分享出去的 Rent Party 游戏会显示什么、会出现谁的名字、怎样关闭“分享我的游戏”，以及图表和回放会保留多久。
+- [游戏币：游戏币包、游戏币桌与赠送游戏币](https://docs.playrentparty.com/zh-Hans/coins/): 了解 Rent Party 游戏币从哪里来、如何在网站购买游戏币包、游戏币桌和入桌费如何结算、怎样挑战好友及向其他玩家赠送游戏币。
+- [城市棋盘](https://docs.playrentparty.com/zh-Hans/city-boards/): 把游戏桌带到新城市。街道和卡牌换上当地名字，规则仍然相同。游戏币买外观，不买运气。
+- [你的账号](https://docs.playrentparty.com/zh-Hans/account/): 了解如何用 Google 登录 Rent Party，设置名字和头像，查看个人资料、排行榜与收件箱，管理通知、下载数据、屏蔽和举报，以及删除账号。
+- [社区](https://docs.playrentparty.com/zh-Hans/community/): 了解 Rent Party 社区动态：如何发帖、选择可见范围、点赞和评论、举报或屏蔽，以及帖子无法发布时的原因。
+- [方案与价格](https://docs.playrentparty.com/zh-Hans/plans-and-pricing/): Rent Party 从开局到结束都能免费玩。了解 Pro 和 Family 方案增加的额度、如何购买、方案何时开始和结束，以及邀请好友如何获得 Pro。
+- [AI 功能与语音](https://docs.playrentparty.com/zh-Hans/ai-features/): 了解 Rent Party 的帮助助手、游戏回顾、交易分析、桌边闲聊和录音：入口、发送内容、AI 等级和用量、如何关闭电脑角色语音，以及 AI 功能暂时休息时会怎样。
+- [该更新到新版本了](https://docs.playrentparty.com/zh-Hans/new-versions/): 现在更新，或者下次打开 Rent Party 时再按提示更新。游戏进度已经保存，更新后可以从离开的地方接着玩。
+- [帮助与常见问题](https://docs.playrentparty.com/zh-Hans/help/): 解答登录、存档位置、切换设备、暂停游戏、购买方案、回合提醒、删除账号与举报等问题，并介绍如何联系 Rent Party 团队。
+- [隐私与条款](https://docs.playrentparty.com/zh-Hans/privacy-and-terms/): 了解 Rent Party 的隐私政策、服务条款、权限和删除账号页面，以及每个页面的链接。游戏网站上的正式页面具有约束力。
+- [谁制作了 Rent Party？](https://docs.playrentparty.com/zh-Hans/about-developer/): Ahsan Mahmood 和 Zaions 团队为家人与朋友的相聚之夜制作了 Rent Party。
+- [获取 Rent Party](https://docs.playrentparty.com/zh-Hans/apps/): Rent Party 已发布的全部入口：浏览器游戏、Google Play 上的 Android 应用，以及这份文档。
 
 ## 玩法说明
 
-- [Rent Party 玩法说明](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/): 经典的地产交易规则，由游戏替你执行。这里介绍拍卖、租金、建房、抵押、监狱、破产、自定规则、电脑角色，以及暂停后跨天继续。
-- [游戏规则](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/rules/): 逐条了解 Rent Party 怎么玩：回合、买地、拍卖、租金、监狱、两套卡牌、建房、交易、抵押、破产和获胜。
-- [自定规则](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/house-rules/): 了解 Rent Party 开局前可选择的四套预设及全部自定规则，从城镇广场的储蓄罐到密封出价和开局发地契。
-- [暂停游戏](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/pausing/): 了解 Rent Party 的暂停方式：本地和电脑对局随时可暂停，在线对局须全桌同意，暂停后每个人的座位都会保留。
-- [电脑角色](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/cpu-characters/): 认识 Rent Party 的十一位电脑对手，了解各自擅长的难度、“随机”和“神秘邻居”两种座位，以及如何不用账号和他们练习。
-- [Rent Party 名词](https://rentparty-docs.aoneahsan.com/zh-Hans/how-to-play/names/): 认识 Rent Party 自己的叫法：街道、地契、车站、城镇广场、幸运时刻、街坊来信、游戏现金、游戏币，以及三种邀请。
+- [Rent Party 玩法说明](https://docs.playrentparty.com/zh-Hans/how-to-play/): 经典的地产交易规则，由游戏替你执行。这里介绍拍卖、租金、建房、抵押、监狱、破产、自定规则、电脑角色，以及暂停后跨天继续。
+- [游戏规则](https://docs.playrentparty.com/zh-Hans/how-to-play/rules/): 逐条了解 Rent Party 怎么玩：回合、买地、拍卖、租金、监狱、两套卡牌、建房、交易、抵押、破产和获胜。
+- [自定规则](https://docs.playrentparty.com/zh-Hans/how-to-play/house-rules/): 了解 Rent Party 开局前可选择的四套预设及全部自定规则，从城镇广场的储蓄罐到密封出价和开局发地契。
+- [暂停游戏](https://docs.playrentparty.com/zh-Hans/how-to-play/pausing/): 了解 Rent Party 的暂停方式：本地和电脑对局随时可暂停，在线对局须全桌同意，暂停后每个人的座位都会保留。
+- [电脑角色](https://docs.playrentparty.com/zh-Hans/how-to-play/cpu-characters/): 认识 Rent Party 的十一位电脑对手，了解各自擅长的难度、“随机”和“神秘邻居”两种座位，以及如何不用账号和他们练习。
+- [Rent Party 名词](https://docs.playrentparty.com/zh-Hans/how-to-play/names/): 认识 Rent Party 自己的叫法：街道、地契、车站、城镇广场、幸运时刻、街坊来信、游戏现金、游戏币，以及三种邀请。
 
 ## 开始使用 Rent Party
 
-- [从其他游戏来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/): 了解 Rent Party 与另外十一款游戏的区别、尝试新游戏时原有内容如何处理，以及怎样开一桌。所有价格和对比条目都标注了核查日期与来源。
-- [从 Board Game Arena 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/board-game-arena/): Board Game Arena 有数百款游戏，Rent Party 只有一款。看看什么时候适合玩这款游戏、如何跨几天进行对局，以及两边经过核查的资料。
-- [从 Business Tour 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/business-tour/): Business Tour 有地图编辑器，Rent Party 目前没有。了解取舍、如何用浏览器开桌，以及两款游戏经过核查的资料。
-- [从 Get Rent 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/get-rent/): Get Rent 以真实世界为棋盘，Rent Party 让朋友围坐一桌。两款游戏玩法不同；这里介绍区别、开局方式和核查过的资料。
-- [从 Jackbox Party Pack 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/jackbox-party-packs/): Jackbox 游戏包适合共享屏幕上的快节奏游戏，Rent Party 是一场更长的对局。两款游戏适合不同的夜晚；这里介绍开局方式和核查过的资料。
-- [从 Ludo King 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/ludo-king/): Ludo King 是带广告的十分钟竞速游戏；Rent Party 则是一场更长的地产交易之夜。了解怎样教家人玩、怎样开局，以及两边经过核查的资料。
-- [从 Quadropoly 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/quadropoly/): Quadropoly 主打单人对战，拥有八档 AI 难度。看看 Rent Party 的电脑角色有什么不同、如何邀请朋友，以及两款游戏经核查的资料。
-- [从 Rento 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/rento/): Rento 的内容无法迁移，但开一张新棋桌很简单。了解如何让原来的朋友在浏览器中加入 Rent Party，以及两款游戏经过核查的资料。
-- [从 Richup.io 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/richup-io/): 两款游戏都能在浏览器中打开，因此只需一个链接就能从 Richup.io 来到 Rent Party。了解原有内容如何处理、怎样邀请朋友，以及经过核查的资料。
-- [从 Rumble Avenue 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/rumble-avenue/): Rumble Avenue 不用账号；Rent Party 只有在线玩法需要登录。了解如何开桌，以及两款游戏经过核查的资料。
-- [从 Tabletop Simulator 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/tabletop-simulator/): Tabletop Simulator 是每位玩家都需要购买的电脑沙盒。Rent Party 在浏览器中打开，规则由游戏执行。了解区别、开局方法和经过核查的资料。
-- [从 Tabletopia 来到 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/compare/tabletopia/): 在 Tabletopia，玩家自己移动棋子并执行规则；在 Rent Party，这些由游戏处理。了解取舍、开局方法和两边经过核查的资料。
+- [从其他游戏来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/): 了解 Rent Party 与另外十一款游戏的区别、尝试新游戏时原有内容如何处理，以及怎样开一桌。所有价格和对比条目都标注了核查日期与来源。
+- [从 Board Game Arena 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/board-game-arena/): Board Game Arena 有数百款游戏，Rent Party 只有一款。看看什么时候适合玩这款游戏、如何跨几天进行对局，以及两边经过核查的资料。
+- [从 Business Tour 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/business-tour/): Business Tour 有地图编辑器，Rent Party 目前没有。了解取舍、如何用浏览器开桌，以及两款游戏经过核查的资料。
+- [从 Get Rent 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/get-rent/): Get Rent 以真实世界为棋盘，Rent Party 让朋友围坐一桌。两款游戏玩法不同；这里介绍区别、开局方式和核查过的资料。
+- [从 Jackbox Party Pack 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/jackbox-party-packs/): Jackbox 游戏包适合共享屏幕上的快节奏游戏，Rent Party 是一场更长的对局。两款游戏适合不同的夜晚；这里介绍开局方式和核查过的资料。
+- [从 Ludo King 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/ludo-king/): Ludo King 是带广告的十分钟竞速游戏；Rent Party 则是一场更长的地产交易之夜。了解怎样教家人玩、怎样开局，以及两边经过核查的资料。
+- [从 Quadropoly 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/quadropoly/): Quadropoly 主打单人对战，拥有八档 AI 难度。看看 Rent Party 的电脑角色有什么不同、如何邀请朋友，以及两款游戏经核查的资料。
+- [从 Rento 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/rento/): Rento 的内容无法迁移，但开一张新棋桌很简单。了解如何让原来的朋友在浏览器中加入 Rent Party，以及两款游戏经过核查的资料。
+- [从 Richup.io 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/richup-io/): 两款游戏都能在浏览器中打开，因此只需一个链接就能从 Richup.io 来到 Rent Party。了解原有内容如何处理、怎样邀请朋友，以及经过核查的资料。
+- [从 Rumble Avenue 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/rumble-avenue/): Rumble Avenue 不用账号；Rent Party 只有在线玩法需要登录。了解如何开桌，以及两款游戏经过核查的资料。
+- [从 Tabletop Simulator 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/tabletop-simulator/): Tabletop Simulator 是每位玩家都需要购买的电脑沙盒。Rent Party 在浏览器中打开，规则由游戏执行。了解区别、开局方法和经过核查的资料。
+- [从 Tabletopia 来到 Rent Party](https://docs.playrentparty.com/zh-Hans/compare/tabletopia/): 在 Tabletopia，玩家自己移动棋子并执行规则；在 Rent Party，这些由游戏处理。了解取舍、开局方法和两边经过核查的资料。
 
 ## 白标与授权
 
-- [Rent Party 白标版](https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/): 让 Rent Party 以你的名称、标志和域名运行，由 Rent Party 团队托管；也可以直接买断源代码。了解授权范围及其与买断的区别。
-- [各平台包含什么](https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/delivered/): 了解 Rent Party 白标版在网页、Android 和 iOS 上包含什么，以及哪些游戏内容与原版相同。
-- [配置你的 Rent Party](https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/setup/): 从支付白标授权费用到你的 Rent Party 上线，每一步会发生什么。
-- [更新与续期](https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/updates-and-renewals/): 了解白标授权或买断包含哪些更新、什么算作更新，以及如何凭授权密钥续期。
-- [核验授权](https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/verify-a-license/): 了解如何用授权密钥或运行域名核验 Rent Party 白标版，以及各种查询结果的含义。
-- [白标授权常见问题](https://rentparty-docs.aoneahsan.com/zh-Hans/white-label/faq/): 解答 Rent Party 白标授权及源代码买断的问题，包括源代码、独占权、iOS、商标和付款。
+- [Rent Party 白标版](https://docs.playrentparty.com/zh-Hans/white-label/): 让 Rent Party 以你的名称、标志和域名运行，由 Rent Party 团队托管；也可以直接买断源代码。了解授权范围及其与买断的区别。
+- [各平台包含什么](https://docs.playrentparty.com/zh-Hans/white-label/delivered/): 了解 Rent Party 白标版在网页、Android 和 iOS 上包含什么，以及哪些游戏内容与原版相同。
+- [配置你的 Rent Party](https://docs.playrentparty.com/zh-Hans/white-label/setup/): 从支付白标授权费用到你的 Rent Party 上线，每一步会发生什么。
+- [更新与续期](https://docs.playrentparty.com/zh-Hans/white-label/updates-and-renewals/): 了解白标授权或买断包含哪些更新、什么算作更新，以及如何凭授权密钥续期。
+- [核验授权](https://docs.playrentparty.com/zh-Hans/white-label/verify-a-license/): 了解如何用授权密钥或运行域名核验 Rent Party 白标版，以及各种查询结果的含义。
+- [白标授权常见问题](https://docs.playrentparty.com/zh-Hans/white-label/faq/): 解答 Rent Party 白标授权及源代码买断的问题，包括源代码、独占权、iOS、商标和付款。
 
 ## 开发者
 
-- [Rent Party 开发者指南](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/): 通过访问密钥在脚本中读取 Rent Party 记录、通过 MCP 连接 AI 助手，或用 Webhook 让自己的服务器接收事件；了解三种方式能做什么、不能做什么。
-- [访问密钥与应用登录](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/authentication/): 了解自己的代码如何证明有权读取 Rent Party 记录：访问密钥与权限范围、重新显示密钥的十分钟规则、到期日期、应用 OAuth、请求上限及错误格式。
-- [Rent Party API](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/api/): Rent Party REST API 的基本地址、可读取的数据、默认每页 20 条且最多 50 条的游标分页，以及描述全部路由和字段的 OpenAPI 文件。
-- [连接 AI 助手（MCP）](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/mcp/): 通过 MCP 服务器让 Claude、ChatGPT、Claude Code 或 Cursor 访问你的 Rent Party 记录。了解地址、授权页面、删除存档时的确认步骤，以及如何断开连接。
-- [Webhook](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/webhooks/): Rent Party 通过 Webhook 通知你的服务器游戏结束、获得徽章或存档增删。请求使用 Standard Webhooks 签名，失败后重试一天多，并提供 Node、Python 和 PHP 验证示例。
-- [两步登录](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/two-step-sign-in/): 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 7 天，并了解丢失手机时怎么办。
-- [开发者更新记录](https://rentparty-docs.aoneahsan.com/zh-Hans/developers/changelog/): Rent Party API、MCP 服务器和 Webhook 的全部变化，按时间从近到远排列。
+- [Rent Party 开发者指南](https://docs.playrentparty.com/zh-Hans/developers/): 通过访问密钥在脚本中读取 Rent Party 记录、通过 MCP 连接 AI 助手，或用 Webhook 让自己的服务器接收事件；了解三种方式能做什么、不能做什么。
+- [访问密钥与应用登录](https://docs.playrentparty.com/zh-Hans/developers/authentication/): 了解自己的代码如何证明有权读取 Rent Party 记录：访问密钥与权限范围、重新显示密钥的十分钟规则、到期日期、应用 OAuth、请求上限及错误格式。
+- [Rent Party API](https://docs.playrentparty.com/zh-Hans/developers/api/): Rent Party REST API 的基本地址、可读取的数据、默认每页 20 条且最多 50 条的游标分页，以及描述全部路由和字段的 OpenAPI 文件。
+- [连接 AI 助手（MCP）](https://docs.playrentparty.com/zh-Hans/developers/mcp/): 通过 MCP 服务器让 Claude、ChatGPT、Claude Code 或 Cursor 访问你的 Rent Party 记录。了解地址、授权页面、删除存档时的确认步骤，以及如何断开连接。
+- [Webhook](https://docs.playrentparty.com/zh-Hans/developers/webhooks/): Rent Party 通过 Webhook 通知你的服务器游戏结束、获得徽章或存档增删。请求使用 Standard Webhooks 签名，失败后重试一天多，并提供 Node、Python 和 PHP 验证示例。
+- [两步登录](https://docs.playrentparty.com/zh-Hans/developers/two-step-sign-in/): 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 7 天，并了解丢失手机时怎么办。
+- [开发者更新记录](https://docs.playrentparty.com/zh-Hans/developers/changelog/): Rent Party API、MCP 服务器和 Webhook 的全部变化，按时间从近到远排列。
 
 ## Zaions 的其他产品
 
-- [Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/): 从 Rent Party 的游戏桌出发，认识 Zaions 团队的其他应用和工具。
-- [LifeWell · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/lifewell/): LifeWell：它从不要求你记录健康或心情，所以它可以一直是一本关于你的亲友的书。
-- [Native Update · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/native-update/): 它从不把你绑在它自己的服务器上，所以更新也可以按文档里的约定从你的服务器发出。
-- [Ahsan Mahmood · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio/): 他从不在通话之前报价，所以双方会先弄清楚要做什么。
-- [LabFlow · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/labflow/): LabFlow：它从不把草稿直接发布为结果，所以每个结果都先经过验证。
-- [Video Controls Plus · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus/): Video Controls Plus：它从不止步于播放器的音量上限，所以太小的声音可以调到 400%。
-- [ZTools · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/ztools/): 它从不对文件去向保持沉默，所以用之前你就知道这个工具是否留在浏览器里运行。
-- [windowsweep · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep/): 它从不在说出路径名之前动它，所以清理开始前你能先读清单。
-- [AchatAI · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/achat/): 它从不把陌生人当作联系人：AchatAI 只属于你选择的人，网页和 Android 都能用。
-- [ClearHire · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire/): ClearHire：在你发布个人资料或简历链接之前，它从不展示你的工作经历，所以时机由你定。
-- [NetCage · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/netcage/): NetCage：它从不切断整部手机，所以只有你选中的应用失去 Wi-Fi 或移动数据。
-- [HabitForge · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge/): HabitForge：它从不藏起漏掉的一天，所以绳子会在你停下的地方磨损。
-- [Empora · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/empora/): 你没打开的模块它从不运行，所以你的 WooCommerce 店铺只带着用得上的东西。
-- [Trizlink · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink/): Trizlink：已分享的短链接它从不改变，所以之后可以换它指向的地方。
-- [CallVault · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/callvault/): CallVault：除非你打开备份，它从不把录音带出手机，所以你的通话留在你身边。
-- [PregnancyPal · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal/): PregnancyPal：它从不抢在你这一周前面，所以记录、饮食和运动按周一一到来。
-- [Tilawah · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah/): Tilawah：它从不规定你什么时候学，所以录好的泰吉威德和泰夫西尔课程会等你准备好。
-- [macleanup · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup/): macleanup：默认情况下，它从不在没问过你时从分区里删除，所以每个会删除的分区都等你点头。
-- [linux-cleanup · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup/): linux-cleanup：扫描或演练时它从不删除，所以在任何东西被删之前你都能看到清单。
-- [Waylock · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/waylock/): Waylock：它从不让你自己排站点顺序，所以路线到手就是排好的（内部测试中，尚未公开安装）。
-- [Capacitor Auth Manager · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager/): 4.x 版本从不提供第二个登录方，所以它在哪里都只做 Google 登录。
-- [Eat This · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis/): Eat This：该问医生的问题它从不替医生回答，所以它会告诉你什么时候该去问医生。
-- [SlackVault · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/slackvault/): 它从不在你的 Slack 里发布、编辑或删除任何内容，因为它申请的权限全部只读。
-- [SMS App · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp/): 在你放行任务之前它从不发送，所以你可以先逐个核对号码。
-- [Strata Storage · Zaions 的其他产品](https://rentparty-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage/): Strata Storage：它从不带进任何依赖，所以一个存储 API 不会给你的网页或移动构建多加东西。
+- [Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/): 从 Rent Party 的游戏桌出发，认识 Zaions 团队的其他应用和工具。
+- [LifeWell · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/lifewell/): LifeWell：它从不要求你记录健康或心情，所以它可以一直是一本关于你的亲友的书。
+- [Native Update · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/native-update/): 它从不把你绑在它自己的服务器上，所以更新也可以按文档里的约定从你的服务器发出。
+- [Ahsan Mahmood · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/aoneahsan-portfolio/): 他从不在通话之前报价，所以双方会先弄清楚要做什么。
+- [LabFlow · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/labflow/): LabFlow：它从不把草稿直接发布为结果，所以每个结果都先经过验证。
+- [Video Controls Plus · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/video-controls-plus/): Video Controls Plus：它从不止步于播放器的音量上限，所以太小的声音可以调到 400%。
+- [ZTools · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/ztools/): 它从不对文件去向保持沉默，所以用之前你就知道这个工具是否留在浏览器里运行。
+- [windowsweep · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/windowsweep/): 它从不在说出路径名之前动它，所以清理开始前你能先读清单。
+- [AchatAI · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/achat/): 它从不把陌生人当作联系人：AchatAI 只属于你选择的人，网页和 Android 都能用。
+- [ClearHire · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/clearhire/): ClearHire：在你发布个人资料或简历链接之前，它从不展示你的工作经历，所以时机由你定。
+- [NetCage · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/netcage/): NetCage：它从不切断整部手机，所以只有你选中的应用失去 Wi-Fi 或移动数据。
+- [HabitForge · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/habitforge/): HabitForge：它从不藏起漏掉的一天，所以绳子会在你停下的地方磨损。
+- [Empora · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/empora/): 你没打开的模块它从不运行，所以你的 WooCommerce 店铺只带着用得上的东西。
+- [Trizlink · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/trizlink/): Trizlink：已分享的短链接它从不改变，所以之后可以换它指向的地方。
+- [CallVault · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/callvault/): CallVault：除非你打开备份，它从不把录音带出手机，所以你的通话留在你身边。
+- [PregnancyPal · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/pregnancypal/): PregnancyPal：它从不抢在你这一周前面，所以记录、饮食和运动按周一一到来。
+- [Tilawah · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/tilawah/): Tilawah：它从不规定你什么时候学，所以录好的泰吉威德和泰夫西尔课程会等你准备好。
+- [macleanup · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/macleanup/): macleanup：默认情况下，它从不在没问过你时从分区里删除，所以每个会删除的分区都等你点头。
+- [linux-cleanup · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/linux-cleanup/): linux-cleanup：扫描或演练时它从不删除，所以在任何东西被删之前你都能看到清单。
+- [Waylock · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/waylock/): Waylock：它从不让你自己排站点顺序，所以路线到手就是排好的（内部测试中，尚未公开安装）。
+- [Capacitor Auth Manager · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/capacitor-auth-manager/): 4.x 版本从不提供第二个登录方，所以它在哪里都只做 Google 登录。
+- [Eat This · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/eatthis/): Eat This：该问医生的问题它从不替医生回答，所以它会告诉你什么时候该去问医生。
+- [SlackVault · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/slackvault/): 它从不在你的 Slack 里发布、编辑或删除任何内容，因为它申请的权限全部只读。
+- [SMS App · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/smsapp/): 在你放行任务之前它从不发送，所以你可以先逐个核对号码。
+- [Strata Storage · Zaions 的其他产品](https://docs.playrentparty.com/zh-Hans/ecosystem/strata-storage/): Strata Storage：它从不带进任何依赖，所以一个存储 API 不会给你的网页或移动构建多加东西。
 
 ## Rent Party 文档更新
 
-- [Rent Party 文档更新](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/): Rent Party 文档的最新变更，按时间从新到旧排列。
-- [十一位对手、更公平的拍卖和十种语言](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-life-and-ten-languages/): Rent Party 文档自 10 月以来的新内容：十一位电脑角色、每次出价一目了然、静音、轮到你的提示音、屏蔽报价和“不参与交易”、十种语言，以及从“学习玩法”到“开发者指南”的一批新页面。
-- [游戏桌记录、游戏币、在线玩家与社区](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/table-records-coins-and-community/): Rent Party 文档新增五个页面，介绍游戏桌记录、在线玩家与匹配、声望与连续参与、游戏币和社区信息流，以及实时游戏的两分钟离线规则。
-- [Rent Party 文档上线了](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/rent-party-docs-are-here/): Rent Party 的规则、在线玩法、账号、方案和帮助都在这里，每个页面都能搜索。
-- [更新动态](https://rentparty-docs.aoneahsan.com/zh-Hans/feed/): Rent Party 文档的最新消息，按发布时间从新到旧排列。可用 RSS 或 Atom 在订阅应用中阅读。
-- [feed.xml](https://rentparty-docs.aoneahsan.com/zh-Hans/feed.xml): 新博客文章，可在订阅应用中阅读。
-- [RSS 订阅](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/rss.xml): 与 feed.xml 相同的文章，位于博客地址。
-- [Atom 订阅](https://rentparty-docs.aoneahsan.com/zh-Hans/blog/atom.xml): 同样的文章，使用 Atom 格式。
-- [网站地图](https://rentparty-docs.aoneahsan.com/zh-Hans/sitemap/): Rent Party 文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、方案、帮助与更新。
-- [sitemap.xml](https://rentparty-docs.aoneahsan.com/zh-Hans/sitemap.xml): 同一份页面列表，采用搜索引擎读取的格式。
+- [Rent Party 文档更新](https://docs.playrentparty.com/zh-Hans/blog/): Rent Party 文档的最新变更，按时间从新到旧排列。
+- [十一位对手、更公平的拍卖和十种语言](https://docs.playrentparty.com/zh-Hans/blog/table-life-and-ten-languages/): Rent Party 文档自 10 月以来的新内容：十一位电脑角色、每次出价一目了然、静音、轮到你的提示音、屏蔽报价和“不参与交易”、十种语言，以及从“学习玩法”到“开发者指南”的一批新页面。
+- [游戏桌记录、游戏币、在线玩家与社区](https://docs.playrentparty.com/zh-Hans/blog/table-records-coins-and-community/): Rent Party 文档新增五个页面，介绍游戏桌记录、在线玩家与匹配、声望与连续参与、游戏币和社区信息流，以及实时游戏的两分钟离线规则。
+- [Rent Party 文档上线了](https://docs.playrentparty.com/zh-Hans/blog/rent-party-docs-are-here/): Rent Party 的规则、在线玩法、账号、方案和帮助都在这里，每个页面都能搜索。
+- [更新动态](https://docs.playrentparty.com/zh-Hans/feed/): Rent Party 文档的最新消息，按发布时间从新到旧排列。可用 RSS 或 Atom 在订阅应用中阅读。
+- [feed.xml](https://docs.playrentparty.com/zh-Hans/feed.xml): 新博客文章，可在订阅应用中阅读。
+- [RSS 订阅](https://docs.playrentparty.com/zh-Hans/blog/rss.xml): 与 feed.xml 相同的文章，位于博客地址。
+- [Atom 订阅](https://docs.playrentparty.com/zh-Hans/blog/atom.xml): 同样的文章，使用 Atom 格式。
+- [网站地图](https://docs.playrentparty.com/zh-Hans/sitemap/): Rent Party 文档的全部页面，按主题分组并可搜索：游戏规则、在线玩法、账号、方案、帮助与更新。
+- [sitemap.xml](https://docs.playrentparty.com/zh-Hans/sitemap.xml): 同一份页面列表，采用搜索引擎读取的格式。
 
 ## llms-full.txt
 
-- [llms-full.txt](https://rentparty-docs.aoneahsan.com/zh-Hans/llms-full.txt)
+- [llms-full.txt](https://docs.playrentparty.com/zh-Hans/llms-full.txt)

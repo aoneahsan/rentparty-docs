@@ -4,111 +4,111 @@
 
 ## Rent Party
 
-- [Rent Party を始める](https://rentparty-docs.aoneahsan.com/ja/): Rent Party の遊び方は三つ。アカウントの有無にかかわらず、最初のゲームを始める方法を説明します。
-- [ページツアーとウォークスルー](https://rentparty-docs.aoneahsan.com/ja/tours-and-walkthrough/): Rent Partyを知る2つの方法。ヘッダーから今いるページを案内するツアーと、ゲーム会の流れを6画面で紹介する「Rent Party の仕組み」。
-- [遊び方を学ぶ](https://rentparty-docs.aoneahsan.com/ja/learn-the-game/): Rent Partyの「遊び方を学ぶ」では、実際のゲーム画面にあるデモテーブルで16手順の案内を受け、その後CPU相手の練習ゲームを始められます。
-- [オンライン対戦](https://rentparty-docs.aoneahsan.com/ja/online-play/): Rent Partyのライブと数日かけるゲーム、招待とルームコード、手番の制限時間、2分間のオフラインルール、非公開入札、投票、観戦、チャット、音声とミュート、手番の通知音、取引、レーティング対象ゲーム。
-- [「現在オンライン」と対戦相手探し](https://rentparty-docs.aoneahsan.com/ja/online-now/): Rent Partyで今オンラインの人、自分を一覧から隠す方法、友達とのフレンドリー対戦やコイン対戦、ルームへの招待、評判レベルが近い相手を探す方法。
-- [評判と連続記録](https://rentparty-docs.aoneahsan.com/ja/reputation/): Rent Partyの評判スコアの内訳、10段階のレベル、「新人」表示、毎日の連続記録、7日・30日連続のバッジを説明します。
-- [テーブルの記録](https://rentparty-docs.aoneahsan.com/ja/table-records/): 実物のボードを使ったRent Partyを別の日に続ける方法。権利書、バックス、箱の中身、編集履歴、友達との共有、オンラインへの移行を説明します。
-- [リプレイ](https://rentparty-docs.aoneahsan.com/ja/replays/): Rent Partyの終了したゲームはすべてリプレイできます。開き方、表示内容、操作方法、オンラインリプレイの保存期間を説明します。
-- [ゲーム共有のしくみ](https://rentparty-docs.aoneahsan.com/ja/sharing-a-game/): 共有したRent Partyのゲームに表示される内容、表示される名前、「自分のゲームを共有」をオフにする方法、グラフとリプレイが残る期間を説明します。
-- [コイン：パック、テーブル、送金](https://rentparty-docs.aoneahsan.com/ja/coins/): Rent Partyのコインの入手方法、ウェブサイトのコインパック、コインのテーブルと参加料の分配、友達とのコイン対戦、ほかのプレイヤーへの送金を説明します。
-- [都市ボード](https://rentparty-docs.aoneahsan.com/ja/city-boards/): テーブルを新しい都市へ。通りやカードにはその街の名前が付きますが、ルールは同じ。コインで変わるのは見た目だけです。
-- [アカウント](https://rentparty-docs.aoneahsan.com/ja/account/): Googleでのログイン、名前とアバター、プロフィールとランキング、受信箱と通知、データのダウンロード、ブロックと通報、アカウント削除を説明します。
-- [コミュニティ](https://rentparty-docs.aoneahsan.com/ja/community/): Rent Partyのコミュニティ投稿。公開範囲、いいね、コメント、通報、ブロック、投稿できないときの理由を説明します。
-- [プランと料金](https://rentparty-docs.aoneahsan.com/ja/plans-and-pricing/): Rent Partyは最初から最後まで無料で遊べます。ProとFamilyで増える上限、購入と利用期間、友達の招待でProを得る方法を説明します。
-- [AI機能と音声](https://rentparty-docs.aoneahsan.com/ja/ai-features/): Rent Partyのヘルプアシスタント、ゲームの振り返り、取引分析、テーブルトーク、音声録音。使う場所、送信する内容、AIのレベルと利用枠、CPUの声を止める方法、AIが休止中の動作を説明します。
-- [新しいバージョンが必要です](https://rentparty-docs.aoneahsan.com/ja/new-versions/): 今すぐ更新するか、次に Rent Party を開くときに更新します。ゲームは保存されており、続きから遊べます。
-- [ヘルプとよくある質問](https://rentparty-docs.aoneahsan.com/ja/help/): ログイン、ゲームの保存、端末の変更、一時停止、プラン購入、手番の通知、アカウント削除、通報、Rent Partyチームへの連絡方法。
-- [プライバシーと利用規約](https://rentparty-docs.aoneahsan.com/ja/privacy-and-terms/): Rent Partyのプライバシーポリシー、利用規約、権限、アカウント削除ページの概要とリンク。適用されるのはゲーム本体のページです。
-- [Rent Partyを作ったのは誰ですか？](https://rentparty-docs.aoneahsan.com/ja/about-developer/): Ahsan MahmoodとZaionsチームは、家族や友人と過ごす夜のためにRent Partyを作りました。
-- [Rent Party を手に入れる](https://rentparty-docs.aoneahsan.com/ja/apps/): Rent Party を遊べる場所。ブラウザーのゲーム、Google Play の Android アプリ、そしてこのガイドです。
+- [Rent Party を始める](https://docs.playrentparty.com/ja/): Rent Party の遊び方は三つ。アカウントの有無にかかわらず、最初のゲームを始める方法を説明します。
+- [ページツアーとウォークスルー](https://docs.playrentparty.com/ja/tours-and-walkthrough/): Rent Partyを知る2つの方法。ヘッダーから今いるページを案内するツアーと、ゲーム会の流れを6画面で紹介する「Rent Party の仕組み」。
+- [遊び方を学ぶ](https://docs.playrentparty.com/ja/learn-the-game/): Rent Partyの「遊び方を学ぶ」では、実際のゲーム画面にあるデモテーブルで16手順の案内を受け、その後CPU相手の練習ゲームを始められます。
+- [オンライン対戦](https://docs.playrentparty.com/ja/online-play/): Rent Partyのライブと数日かけるゲーム、招待とルームコード、手番の制限時間、2分間のオフラインルール、非公開入札、投票、観戦、チャット、音声とミュート、手番の通知音、取引、レーティング対象ゲーム。
+- [「現在オンライン」と対戦相手探し](https://docs.playrentparty.com/ja/online-now/): Rent Partyで今オンラインの人、自分を一覧から隠す方法、友達とのフレンドリー対戦やコイン対戦、ルームへの招待、評判レベルが近い相手を探す方法。
+- [評判と連続記録](https://docs.playrentparty.com/ja/reputation/): Rent Partyの評判スコアの内訳、10段階のレベル、「新人」表示、毎日の連続記録、7日・30日連続のバッジを説明します。
+- [テーブルの記録](https://docs.playrentparty.com/ja/table-records/): 実物のボードを使ったRent Partyを別の日に続ける方法。権利書、バックス、箱の中身、編集履歴、友達との共有、オンラインへの移行を説明します。
+- [リプレイ](https://docs.playrentparty.com/ja/replays/): Rent Partyの終了したゲームはすべてリプレイできます。開き方、表示内容、操作方法、オンラインリプレイの保存期間を説明します。
+- [ゲーム共有のしくみ](https://docs.playrentparty.com/ja/sharing-a-game/): 共有したRent Partyのゲームに表示される内容、表示される名前、「自分のゲームを共有」をオフにする方法、グラフとリプレイが残る期間を説明します。
+- [コイン：パック、テーブル、送金](https://docs.playrentparty.com/ja/coins/): Rent Partyのコインの入手方法、ウェブサイトのコインパック、コインのテーブルと参加料の分配、友達とのコイン対戦、ほかのプレイヤーへの送金を説明します。
+- [都市ボード](https://docs.playrentparty.com/ja/city-boards/): テーブルを新しい都市へ。通りやカードにはその街の名前が付きますが、ルールは同じ。コインで変わるのは見た目だけです。
+- [アカウント](https://docs.playrentparty.com/ja/account/): Googleでのログイン、名前とアバター、プロフィールとランキング、受信箱と通知、データのダウンロード、ブロックと通報、アカウント削除を説明します。
+- [コミュニティ](https://docs.playrentparty.com/ja/community/): Rent Partyのコミュニティ投稿。公開範囲、いいね、コメント、通報、ブロック、投稿できないときの理由を説明します。
+- [プランと料金](https://docs.playrentparty.com/ja/plans-and-pricing/): Rent Partyは最初から最後まで無料で遊べます。ProとFamilyで増える上限、購入と利用期間、友達の招待でProを得る方法を説明します。
+- [AI機能と音声](https://docs.playrentparty.com/ja/ai-features/): Rent Partyのヘルプアシスタント、ゲームの振り返り、取引分析、テーブルトーク、音声録音。使う場所、送信する内容、AIのレベルと利用枠、CPUの声を止める方法、AIが休止中の動作を説明します。
+- [新しいバージョンが必要です](https://docs.playrentparty.com/ja/new-versions/): 今すぐ更新するか、次に Rent Party を開くときに更新します。ゲームは保存されており、続きから遊べます。
+- [ヘルプとよくある質問](https://docs.playrentparty.com/ja/help/): ログイン、ゲームの保存、端末の変更、一時停止、プラン購入、手番の通知、アカウント削除、通報、Rent Partyチームへの連絡方法。
+- [プライバシーと利用規約](https://docs.playrentparty.com/ja/privacy-and-terms/): Rent Partyのプライバシーポリシー、利用規約、権限、アカウント削除ページの概要とリンク。適用されるのはゲーム本体のページです。
+- [Rent Partyを作ったのは誰ですか？](https://docs.playrentparty.com/ja/about-developer/): Ahsan MahmoodとZaionsチームは、家族や友人と過ごす夜のためにRent Partyを作りました。
+- [Rent Party を手に入れる](https://docs.playrentparty.com/ja/apps/): Rent Party を遊べる場所。ブラウザーのゲーム、Google Play の Android アプリ、そしてこのガイドです。
 
 ## 遊び方
 
-- [Rent Partyの遊び方](https://rentparty-docs.aoneahsan.com/ja/how-to-play/): 土地取引の定番ルールをゲームが処理します。競売、家賃、建築、抵当、刑務所、破産、ハウスルール、CPUキャラクター、数日かけて遊ぶための一時停止を紹介します。
-- [ゲームのルール](https://rentparty-docs.aoneahsan.com/ja/how-to-play/rules/): Rent Partyの手番、購入、競売、家賃、刑務所、2種類のカード、建築、取引、抵当、破産、勝利条件を順に説明します。
-- [ハウスルール](https://rentparty-docs.aoneahsan.com/ja/how-to-play/house-rules/): Rent Partyの4つのプリセットと、ゲーム開始前に選べるハウスルール。街の広場の貯金箱から非公開入札、最初に権利書を配るルールまで。
-- [ゲームの一時停止](https://rentparty-docs.aoneahsan.com/ja/how-to-play/pausing/): Rent Partyの一時停止。ローカルとCPUのゲームはいつでも止められ、オンラインでは全員の同意が必要です。席と状態は保たれます。
-- [CPUキャラクター](https://rentparty-docs.aoneahsan.com/ja/how-to-play/cpu-characters/): Rent Partyの11人のコンピューター対戦相手と、それぞれが得意な難易度、ランダムと謎のご近所さんの席、アカウントなしで練習する方法を紹介します。
-- [Rent Partyの用語](https://rentparty-docs.aoneahsan.com/ja/how-to-play/names/): 通り、権利書、駅、街の広場、幸運のチャンス、ご近所からの便り、バックス、コイン、3種類の招待など、Rent Party独自の言葉を説明します。
+- [Rent Partyの遊び方](https://docs.playrentparty.com/ja/how-to-play/): 土地取引の定番ルールをゲームが処理します。競売、家賃、建築、抵当、刑務所、破産、ハウスルール、CPUキャラクター、数日かけて遊ぶための一時停止を紹介します。
+- [ゲームのルール](https://docs.playrentparty.com/ja/how-to-play/rules/): Rent Partyの手番、購入、競売、家賃、刑務所、2種類のカード、建築、取引、抵当、破産、勝利条件を順に説明します。
+- [ハウスルール](https://docs.playrentparty.com/ja/how-to-play/house-rules/): Rent Partyの4つのプリセットと、ゲーム開始前に選べるハウスルール。街の広場の貯金箱から非公開入札、最初に権利書を配るルールまで。
+- [ゲームの一時停止](https://docs.playrentparty.com/ja/how-to-play/pausing/): Rent Partyの一時停止。ローカルとCPUのゲームはいつでも止められ、オンラインでは全員の同意が必要です。席と状態は保たれます。
+- [CPUキャラクター](https://docs.playrentparty.com/ja/how-to-play/cpu-characters/): Rent Partyの11人のコンピューター対戦相手と、それぞれが得意な難易度、ランダムと謎のご近所さんの席、アカウントなしで練習する方法を紹介します。
+- [Rent Partyの用語](https://docs.playrentparty.com/ja/how-to-play/names/): 通り、権利書、駅、街の広場、幸運のチャンス、ご近所からの便り、バックス、コイン、3種類の招待など、Rent Party独自の言葉を説明します。
 
 ## Rent Partyへの移行
 
-- [ほかのゲームから Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/): 11本のゲームとの違い、引き継げないもの、仲間とテーブルを始める方法。料金と機能の比較には確認日と出典があります。
-- [Board Game Arena から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/board-game-arena/): 何百ものゲームがある Board Game Arena と、一つの物件ゲーム Rent Party。数日にわたる対戦の始め方と事実を比べます。
-- [Business Tour から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/business-tour/): Business Tour にはマップエディターがあり、Rent Party にはまだありません。違い、ブラウザーでテーブルを開く方法、両ゲームの確認日付きの事実です。
-- [Get Rent から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/get-rent/): Get Rent のボードは現実の街。Rent Party は友達と囲む一つのテーブルです。違いと始め方を、確認日付きの事実で説明します。
-- [Jackbox Party Pack から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/jackbox-party-packs/): Jackbox は共有画面で短いラウンドを、Rent Party は一つの長いゲームを遊びます。向いている夜と始め方を比べます。
-- [Ludo King から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/ludo-king/): Ludo King は広告のある約10分の競走ゲーム。Rent Party は権利書を交わす長いゲームです。家族への教え方、始め方、両ゲームの確認日付きの事実です。
-- [Quadropoly から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/quadropoly/): 八段階の AI と遊ぶ Quadropoly と、友達も呼べる Rent Party。始め方と確認日付きの事実を比べます。
-- [Rento から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/rento/): Rento のコインやボードは引き継がれません。仲間をブラウザーの Rent Party テーブルに招く方法と、両ゲームの確認日付きの比較です。
-- [Richup.io から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/richup-io/): どちらもブラウザーで開けるため、移動に必要なのは一つのリンクです。残るもの、友達とのルームの始め方、両ゲームの確認日付きの事実を説明します。
-- [Rumble Avenue から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/rumble-avenue/): Rumble Avenue はアカウント不要。Rent Party も必要なのはオンライン対戦のときだけです。始め方と確認日付きの事実を比べます。
-- [Tabletop Simulator から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/tabletop-simulator/): Tabletop Simulator は各自が購入するパソコン向けの広場。Rent Party はルール付きでブラウザーから開けます。違い、始め方、両ゲームの確認日付きの事実です。
-- [Tabletopia から Rent Party に移る](https://rentparty-docs.aoneahsan.com/ja/compare/tabletopia/): Tabletopia ではグループがコマを動かし、ルールを管理します。Rent Party ではゲームが処理します。違い、始め方、両ゲームの確認日付きの事実です。
+- [ほかのゲームから Rent Party に移る](https://docs.playrentparty.com/ja/compare/): 11本のゲームとの違い、引き継げないもの、仲間とテーブルを始める方法。料金と機能の比較には確認日と出典があります。
+- [Board Game Arena から Rent Party に移る](https://docs.playrentparty.com/ja/compare/board-game-arena/): 何百ものゲームがある Board Game Arena と、一つの物件ゲーム Rent Party。数日にわたる対戦の始め方と事実を比べます。
+- [Business Tour から Rent Party に移る](https://docs.playrentparty.com/ja/compare/business-tour/): Business Tour にはマップエディターがあり、Rent Party にはまだありません。違い、ブラウザーでテーブルを開く方法、両ゲームの確認日付きの事実です。
+- [Get Rent から Rent Party に移る](https://docs.playrentparty.com/ja/compare/get-rent/): Get Rent のボードは現実の街。Rent Party は友達と囲む一つのテーブルです。違いと始め方を、確認日付きの事実で説明します。
+- [Jackbox Party Pack から Rent Party に移る](https://docs.playrentparty.com/ja/compare/jackbox-party-packs/): Jackbox は共有画面で短いラウンドを、Rent Party は一つの長いゲームを遊びます。向いている夜と始め方を比べます。
+- [Ludo King から Rent Party に移る](https://docs.playrentparty.com/ja/compare/ludo-king/): Ludo King は広告のある約10分の競走ゲーム。Rent Party は権利書を交わす長いゲームです。家族への教え方、始め方、両ゲームの確認日付きの事実です。
+- [Quadropoly から Rent Party に移る](https://docs.playrentparty.com/ja/compare/quadropoly/): 八段階の AI と遊ぶ Quadropoly と、友達も呼べる Rent Party。始め方と確認日付きの事実を比べます。
+- [Rento から Rent Party に移る](https://docs.playrentparty.com/ja/compare/rento/): Rento のコインやボードは引き継がれません。仲間をブラウザーの Rent Party テーブルに招く方法と、両ゲームの確認日付きの比較です。
+- [Richup.io から Rent Party に移る](https://docs.playrentparty.com/ja/compare/richup-io/): どちらもブラウザーで開けるため、移動に必要なのは一つのリンクです。残るもの、友達とのルームの始め方、両ゲームの確認日付きの事実を説明します。
+- [Rumble Avenue から Rent Party に移る](https://docs.playrentparty.com/ja/compare/rumble-avenue/): Rumble Avenue はアカウント不要。Rent Party も必要なのはオンライン対戦のときだけです。始め方と確認日付きの事実を比べます。
+- [Tabletop Simulator から Rent Party に移る](https://docs.playrentparty.com/ja/compare/tabletop-simulator/): Tabletop Simulator は各自が購入するパソコン向けの広場。Rent Party はルール付きでブラウザーから開けます。違い、始め方、両ゲームの確認日付きの事実です。
+- [Tabletopia から Rent Party に移る](https://docs.playrentparty.com/ja/compare/tabletopia/): Tabletopia ではグループがコマを動かし、ルールを管理します。Rent Party ではゲームが処理します。違い、始め方、両ゲームの確認日付きの事実です。
 
 ## ホワイトラベルとライセンス
 
-- [ホワイトラベル版Rent Party](https://rentparty-docs.aoneahsan.com/ja/white-label/): Rent Partyを自分の名前、ロゴ、ドメインで運用するライセンスと、ソースコードの買収。ライセンスの範囲と買収との違いを説明します。
-- [プラットフォームごとの提供内容](https://rentparty-docs.aoneahsan.com/ja/white-label/delivered/): ホワイトラベル版Rent Partyのウェブ、Android、iOSで提供するものと、Rent Party本体と共通する部分。
-- [Rent Partyの設定手順](https://rentparty-docs.aoneahsan.com/ja/white-label/setup/): ホワイトラベルライセンスの支払いから、あなたのRent Partyが公開されるまでの流れ。
-- [更新と延長](https://rentparty-docs.aoneahsan.com/ja/white-label/updates-and-renewals/): ホワイトラベルライセンスとソース買収に含まれる更新内容、更新期間の終了後の動作、ライセンスキーを使った延長方法。
-- [ライセンスを確認する](https://rentparty-docs.aoneahsan.com/ja/white-label/verify-a-license/): ホワイトラベル版Rent Partyのライセンスをキーまたは運用ドメインから確認する方法と、表示される結果の意味。
-- [ホワイトラベルのよくある質問](https://rentparty-docs.aoneahsan.com/ja/white-label/faq/): ホワイトラベル版Rent Partyのライセンスとソース買収について、ソースコード、独占性、iOS、商標、支払いを説明します。
+- [ホワイトラベル版Rent Party](https://docs.playrentparty.com/ja/white-label/): Rent Partyを自分の名前、ロゴ、ドメインで運用するライセンスと、ソースコードの買収。ライセンスの範囲と買収との違いを説明します。
+- [プラットフォームごとの提供内容](https://docs.playrentparty.com/ja/white-label/delivered/): ホワイトラベル版Rent Partyのウェブ、Android、iOSで提供するものと、Rent Party本体と共通する部分。
+- [Rent Partyの設定手順](https://docs.playrentparty.com/ja/white-label/setup/): ホワイトラベルライセンスの支払いから、あなたのRent Partyが公開されるまでの流れ。
+- [更新と延長](https://docs.playrentparty.com/ja/white-label/updates-and-renewals/): ホワイトラベルライセンスとソース買収に含まれる更新内容、更新期間の終了後の動作、ライセンスキーを使った延長方法。
+- [ライセンスを確認する](https://docs.playrentparty.com/ja/white-label/verify-a-license/): ホワイトラベル版Rent Partyのライセンスをキーまたは運用ドメインから確認する方法と、表示される結果の意味。
+- [ホワイトラベルのよくある質問](https://docs.playrentparty.com/ja/white-label/faq/): ホワイトラベル版Rent Partyのライセンスとソース買収について、ソースコード、独占性、iOS、商標、支払いを説明します。
 
 ## 開発者向け
 
-- [開発者向けRent Party](https://rentparty-docs.aoneahsan.com/ja/developers/): アクセスキーを使うAPI、MCP経由のAIアシスタント、Webhookの3つの方法で自分のゲーム記録を利用できます。それぞれの権限と、できないことも説明します。
-- [アクセスキーとアプリのログイン](https://rentparty-docs.aoneahsan.com/ja/developers/authentication/): 自分のコードがRent Partyの記録を読み取るための認証方法。アクセスキーと権限、再表示の10分間ルール、有効期限、アプリ向けのOAuth、回数制限、エラー形式。
-- [Rent Party API](https://rentparty-docs.aoneahsan.com/ja/developers/api/): Rent PartyのREST API。ベースURL、読み取れる情報、初期値20件・最大50件のカーソルページング、全ルートとフィールドを記したOpenAPIファイル。
-- [AIアシスタントを接続する（MCP）](https://rentparty-docs.aoneahsan.com/ja/developers/mcp/): MCPサーバー経由でClaude、ChatGPT、Claude Code、CursorをRent Partyの記録に接続する方法。アドレス、同意画面、保存ゲームの削除確認、切断方法。
-- [Webhook](https://rentparty-docs.aoneahsan.com/ja/developers/webhooks/): Rent PartyのWebhookはゲーム終了、バッジ獲得、保存ゲームの追加・削除を自分のサーバーに知らせます。Standard Webhooksで署名され、1日強にわたって再試行されます。Node、Python、PHPでの検証例を紹介します。
-- [2段階ログイン](https://rentparty-docs.aoneahsan.com/ja/developers/two-step-sign-in/): 認証アプリでRent Partyの2段階ログインを有効にする方法、リカバリーコード、ブラウザーを7日間信頼する設定、端末を失くした場合の対処法。
-- [開発者向け変更履歴](https://rentparty-docs.aoneahsan.com/ja/developers/changelog/): Rent Party API、MCP サーバー、Webhook の変更を新しい順に記録します。
+- [開発者向けRent Party](https://docs.playrentparty.com/ja/developers/): アクセスキーを使うAPI、MCP経由のAIアシスタント、Webhookの3つの方法で自分のゲーム記録を利用できます。それぞれの権限と、できないことも説明します。
+- [アクセスキーとアプリのログイン](https://docs.playrentparty.com/ja/developers/authentication/): 自分のコードがRent Partyの記録を読み取るための認証方法。アクセスキーと権限、再表示の10分間ルール、有効期限、アプリ向けのOAuth、回数制限、エラー形式。
+- [Rent Party API](https://docs.playrentparty.com/ja/developers/api/): Rent PartyのREST API。ベースURL、読み取れる情報、初期値20件・最大50件のカーソルページング、全ルートとフィールドを記したOpenAPIファイル。
+- [AIアシスタントを接続する（MCP）](https://docs.playrentparty.com/ja/developers/mcp/): MCPサーバー経由でClaude、ChatGPT、Claude Code、CursorをRent Partyの記録に接続する方法。アドレス、同意画面、保存ゲームの削除確認、切断方法。
+- [Webhook](https://docs.playrentparty.com/ja/developers/webhooks/): Rent PartyのWebhookはゲーム終了、バッジ獲得、保存ゲームの追加・削除を自分のサーバーに知らせます。Standard Webhooksで署名され、1日強にわたって再試行されます。Node、Python、PHPでの検証例を紹介します。
+- [2段階ログイン](https://docs.playrentparty.com/ja/developers/two-step-sign-in/): 認証アプリでRent Partyの2段階ログインを有効にする方法、リカバリーコード、ブラウザーを7日間信頼する設定、端末を失くした場合の対処法。
+- [開発者向け変更履歴](https://docs.playrentparty.com/ja/developers/changelog/): Rent Party API、MCP サーバー、Webhook の変更を新しい順に記録します。
 
 ## Zaionsのほかのプロダクト
 
-- [Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/): Rent Party のテーブルから、Zaions チームが作ったほかのアプリとツールを紹介します。
-- [LifeWell · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/lifewell/): 健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられます。
-- [Native Update · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/native-update/): 自社サーバーだけに頼らせることはありません。だから文書化された契約に沿って、あなたのサーバーからも更新を配れます。
-- [Ahsan Mahmood · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio/): 通話で話す前に見積もりを出すことはありません。だから何を作るかを、まずお互いに確かめられます。
-- [LabFlow · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/labflow/): LabFlowなら、検体を依頼から確認済みの結果まで追えます。
-- [Video Controls Plus · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/video-controls-plus/): Video Controls Plusなら、動画を一コマずつでも自分のペースで見られます。
-- [ZTools · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/ztools/): ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
-- [windowsweep · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/windowsweep/): 名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
-- [AchatAI · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/achat/): 見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
-- [ClearHire · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/clearhire/): プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
-- [NetCage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/netcage/): スマホ全体を切ることはありません。だから Wi-Fi やモバイルデータを失うのは選んだアプリだけです。
-- [HabitForge · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/habitforge/): 休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
-- [Empora · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/empora/): オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
-- [Trizlink · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/trizlink/): 共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
-- [CallVault · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/callvault/): バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
-- [PregnancyPal · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/pregnancypal/): あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます。
-- [Tilawah · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/tilawah/): 学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
-- [macleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/macleanup/): macleanup：既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
-- [linux-cleanup · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/linux-cleanup/): スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
-- [Waylock · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/waylock/): 立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
-- [Capacitor Auth Manager · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager/): バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
-- [Eat This · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/eatthis/): Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
-- [SlackVault · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/slackvault/): Slack に投稿したり、編集や削除をしたりすることはありません。求める権限がすべて読み取り専用だからです。
-- [SMS App · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/smsapp/): ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます。
-- [Strata Storage · Zaions のほかの作品](https://rentparty-docs.aoneahsan.com/ja/ecosystem/strata-storage/): 依存パッケージを持ち込むことはありません。だから 1 つのストレージ API が Web やモバイルのビルドに余計なものを足しません。
+- [Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/): Rent Party のテーブルから、Zaions チームが作ったほかのアプリとツールを紹介します。
+- [LifeWell · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/lifewell/): 健康や気分の記録を強いることはありません。だから大切な人たちの本のままでいられます。
+- [Native Update · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/native-update/): 自社サーバーだけに頼らせることはありません。だから文書化された契約に沿って、あなたのサーバーからも更新を配れます。
+- [Ahsan Mahmood · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/aoneahsan-portfolio/): 通話で話す前に見積もりを出すことはありません。だから何を作るかを、まずお互いに確かめられます。
+- [LabFlow · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/labflow/): LabFlowなら、検体を依頼から確認済みの結果まで追えます。
+- [Video Controls Plus · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/video-controls-plus/): Video Controls Plusなら、動画を一コマずつでも自分のペースで見られます。
+- [ZTools · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/ztools/): ファイルの行き先を隠すことはありません。だから使う前に、そのツールがブラウザー内で動くかわかります。
+- [windowsweep · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/windowsweep/): 名前を示す前にパスに触れることはありません。だから掃除が始まる前に一覧を読めます。
+- [AchatAI · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/achat/): 見知らぬ人を連絡先として扱うことはありません。AchatAI はあなたが選んだ人のためのもので、ウェブと Android で使えます。
+- [ClearHire · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/clearhire/): プロフィールか履歴書リンクを公開するまで、職歴を見せることはありません。だからタイミングはあなたが決めます。
+- [NetCage · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/netcage/): スマホ全体を切ることはありません。だから Wi-Fi やモバイルデータを失うのは選んだアプリだけです。
+- [HabitForge · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/habitforge/): 休んだ日を隠すことはありません。だからロープは止まったところでほつれます。
+- [Empora · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/empora/): オンにしていないモジュールを動かすことはありません。だから WooCommerce のストアは使うものだけを抱えます。
+- [Trizlink · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/trizlink/): 共有済みの短縮リンクを変えることはありません。だから行き先は後から変えられます。
+- [CallVault · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/callvault/): バックアップをオンにしない限り、録音がスマホの外へ出ることはありません。だから通話は手元に残ります。
+- [PregnancyPal · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/pregnancypal/): あなたの週を先回りすることはありません。だから記録、食事、運動は 1 週ずつ届きます。
+- [Tilawah · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/tilawah/): 学ぶ時間を決めつけることはありません。だから録画のタジュウィードとタフスィールの授業は準備ができるまで待ちます。
+- [macleanup · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/macleanup/): macleanup：既定では、確認なしにセクションから削除することはありません。だから削除するセクションはあなたの承認を待ちます。
+- [linux-cleanup · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/linux-cleanup/): スキャンやドライランの間に削除することはありません。だから何かが消える前に一覧を確認できます。
+- [Waylock · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/waylock/): 立ち寄り先を自分で並べさせることはありません。だからルートは並んだ状態で届きます（社内テスト中、一般公開前）。
+- [Capacitor Auth Manager · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/capacitor-auth-manager/): バージョン 4.x で 2 つ目のプロバイダーを出すことはありません。だからどこでもログインは Google だけです。
+- [Eat This · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/eatthis/): Eat Thisなら、栄養素や一日の時間帯から食事を選べます。
+- [SlackVault · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/slackvault/): Slack に投稿したり、編集や削除をしたりすることはありません。求める権限がすべて読み取り専用だからです。
+- [SMS App · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/smsapp/): ジョブを解放する前に送ることはありません。だからまず番号を 1 つずつ確認できます。
+- [Strata Storage · Zaions のほかの作品](https://docs.playrentparty.com/ja/ecosystem/strata-storage/): 依存パッケージを持ち込むことはありません。だから 1 つのストレージ API が Web やモバイルのビルドに余計なものを足しません。
 
 ## Rent Partyドキュメントの新着情報
 
-- [Rent Partyドキュメントの新着情報](https://rentparty-docs.aoneahsan.com/ja/blog/): Rent Partyドキュメントの変更を新しい順に掲載します。
-- [11人の対戦相手、より公平な競売、10の言語](https://rentparty-docs.aoneahsan.com/ja/blog/table-life-and-ten-languages/): 10月以降のRent Partyドキュメントの新着です。11人のCPUキャラクター、全員の入札の表示、ミュート、手番の通知音、提案のブロックと「取引に出さない」、10の言語、そして「遊び方を学ぶ」から「開発者向けRent Party」までの新しいページを紹介します。
-- [テーブルの記録、コイン、オンライン中、コミュニティ](https://rentparty-docs.aoneahsan.com/ja/blog/table-records-coins-and-community/): テーブルの記録、オンライン中のプレイヤーと対戦、評判と連続記録、コイン、コミュニティの5ページと、ライブゲームでの2分間のオフラインルールを追加しました。
-- [Rent Partyのドキュメントができました](https://rentparty-docs.aoneahsan.com/ja/blog/rent-party-docs-are-here/): Rent Partyのルール、オンライン対戦、アカウント、プラン、ヘルプを1か所にまとめ、全ページを検索できます。
-- [フィード](https://rentparty-docs.aoneahsan.com/ja/feed/): Rent Partyドキュメントの新着情報を新しい順に掲載。フィードリーダー用のRSSとAtomリンクもあります。
-- [feed.xml](https://rentparty-docs.aoneahsan.com/ja/feed.xml): フィードリーダーで読む新しいブログ投稿です。
-- [RSSフィード](https://rentparty-docs.aoneahsan.com/ja/blog/rss.xml): ブログのアドレスにあるfeed.xmlと同じ投稿です。
-- [Atomフィード](https://rentparty-docs.aoneahsan.com/ja/blog/atom.xml): 同じ投稿をAtom形式で読めます。
-- [サイトマップ](https://rentparty-docs.aoneahsan.com/ja/sitemap/): Rent Partyドキュメントの全ページ。ルール、オンライン対戦、アカウント、プラン、ヘルプ、新着情報を分類し、検索できます。
-- [sitemap.xml](https://rentparty-docs.aoneahsan.com/ja/sitemap.xml): 検索エンジンが読み取る形式の同じページ一覧です。
+- [Rent Partyドキュメントの新着情報](https://docs.playrentparty.com/ja/blog/): Rent Partyドキュメントの変更を新しい順に掲載します。
+- [11人の対戦相手、より公平な競売、10の言語](https://docs.playrentparty.com/ja/blog/table-life-and-ten-languages/): 10月以降のRent Partyドキュメントの新着です。11人のCPUキャラクター、全員の入札の表示、ミュート、手番の通知音、提案のブロックと「取引に出さない」、10の言語、そして「遊び方を学ぶ」から「開発者向けRent Party」までの新しいページを紹介します。
+- [テーブルの記録、コイン、オンライン中、コミュニティ](https://docs.playrentparty.com/ja/blog/table-records-coins-and-community/): テーブルの記録、オンライン中のプレイヤーと対戦、評判と連続記録、コイン、コミュニティの5ページと、ライブゲームでの2分間のオフラインルールを追加しました。
+- [Rent Partyのドキュメントができました](https://docs.playrentparty.com/ja/blog/rent-party-docs-are-here/): Rent Partyのルール、オンライン対戦、アカウント、プラン、ヘルプを1か所にまとめ、全ページを検索できます。
+- [フィード](https://docs.playrentparty.com/ja/feed/): Rent Partyドキュメントの新着情報を新しい順に掲載。フィードリーダー用のRSSとAtomリンクもあります。
+- [feed.xml](https://docs.playrentparty.com/ja/feed.xml): フィードリーダーで読む新しいブログ投稿です。
+- [RSSフィード](https://docs.playrentparty.com/ja/blog/rss.xml): ブログのアドレスにあるfeed.xmlと同じ投稿です。
+- [Atomフィード](https://docs.playrentparty.com/ja/blog/atom.xml): 同じ投稿をAtom形式で読めます。
+- [サイトマップ](https://docs.playrentparty.com/ja/sitemap/): Rent Partyドキュメントの全ページ。ルール、オンライン対戦、アカウント、プラン、ヘルプ、新着情報を分類し、検索できます。
+- [sitemap.xml](https://docs.playrentparty.com/ja/sitemap.xml): 検索エンジンが読み取る形式の同じページ一覧です。
 
 ## llms-full.txt
 
-- [llms-full.txt](https://rentparty-docs.aoneahsan.com/ja/llms-full.txt)
+- [llms-full.txt](https://docs.playrentparty.com/ja/llms-full.txt)
