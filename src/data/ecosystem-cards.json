@@ -3,7 +3,7 @@
         "id": "lifewell",
         "name": "LifeWell",
         "category": "web-app",
-        "liveUrl": "https://lifewell.aoneahsan.com",
+        "liveUrl": "https://lifewellapp.com",
         "angle": "It never makes you track health or moods, so it can stay a book about your people",
         "logo": "/ecosystem/lifewell.svg",
         "main": true
@@ -12,7 +12,7 @@
         "id": "native-update",
         "name": "Native Update",
         "category": "saas-package",
-        "liveUrl": "https://nativeupdate.aoneahsan.com",
+        "liveUrl": "https://nativeupdate.com",
         "angle": "It never ties you to its own servers, so updates can come from yours under the documented contract",
         "logo": "/ecosystem/native-update.svg",
         "main": true
@@ -103,7 +103,7 @@
         "id": "empora",
         "name": "Empora",
         "category": "wordpress-plugin-saas",
-        "liveUrl": "https://empora.aoneahsan.com",
+        "liveUrl": "https://emporacommerce.com",
         "angle": "It never runs a module you didn’t switch on, so your WooCommerce store carries only what it uses",
         "logo": "/ecosystem/empora.svg",
         "main": true

@@ -8,8 +8,8 @@
       "name": "LifeWell",
       "mainOrder": 2,
       "category": "web-app",
-      "liveUrl": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "liveUrl": "https://lifewellapp.com",
+      "docsUrl": "https://docs.lifewellapp.com",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
       },
@@ -44,8 +44,8 @@
       "name": "Native Update",
       "mainOrder": 3,
       "category": "saas-package",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "liveUrl": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/native-update",
         "pubDev": "https://pub.dev/packages/native_update",
@@ -439,8 +439,8 @@
       "name": "Empora",
       "mainOrder": 13,
       "category": "wordpress-plugin-saas",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "liveUrl": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "platforms": {},
       "facts": [
         {
