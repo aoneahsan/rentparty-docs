@@ -3111,7 +3111,7 @@ LifeWell は、知っている人たちと過ごした日々を一つにまと�
 
 LifeWell を開く · 作品一覧に戻る
 このページを編集
-2026年12月19日に最終更新
+2026年12月25日に最終更新
 
 ## Native Update · Zaions のほかの作品
 
@@ -3134,7 +3134,7 @@ Native Update は、Capacitor アプリに Web バンドルの更新を直接届
 
 Native Update を開く · 作品一覧に戻る
 このページを編集
-2026年12月19日に最終更新
+2026年12月25日に最終更新
 
 ## Ahsan Mahmood · Zaions のほかの作品
 
@@ -3364,7 +3364,7 @@ Empora は WooCommerce の店舗向けモジュールを一つの WordPress プ�
 
 Empora を開く · 作品一覧に戻る
 このページを編集
-2026年12月19日に最終更新
+2026年12月25日に最終更新
 
 ## Trizlink · Zaions のほかの作品
 
