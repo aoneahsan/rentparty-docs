@@ -482,7 +482,7 @@
     "message": "Escolha Richup.io se você quer uma mesa pública na hora, com desconhecidos, no navegador, com uma loja de mapas de tabuleiro para escolher."
   },
   "docs.compare.data.richup-io.here": {
-    "message": "Escolha Rent Party se você quer partidas no mesmo aparelho, personagens CPU para treinar, partidas classificadas e um lugar guardado quando a mesa pausa por dias."
+    "message": "Escolha Rent Party se você quer partidas no mesmo aparelho, partidas classificadas e um lugar guardado quando a mesa pausa por dias."
   },
   "docs.compare.data.richup-io.note.Free": {
     "message": "Jogo de tabuleiro online grátis; uma loja de moedas vende aparências, mapas de tabuleiro, mesas de 7 a 8 jogadores e Remove Ads"
@@ -605,7 +605,7 @@
     "message": "Só a menção; um plano mensal pago que também permite convidar jogadores gratuitos para jogos premium, sem preço nas páginas que lemos"
   },
   "docs.compare.data.tabletop-simulator.what": {
-    "message": "O sandbox com física da Berserk Games para PC: uma mesa em 3D para até 10 pessoas onde você traz ou cria qualquer jogo de tabuleiro, salva no meio da partida e compartilha na Workshop."
+    "message": "O sandbox com física da Berserk Games para PC: uma mesa em 3D para até 16 pessoas onde você traz ou cria qualquer jogo de tabuleiro, salva no meio da partida e compartilha na Workshop."
   },
   "docs.compare.data.tabletop-simulator.there": {
     "message": "Escolha Tabletop Simulator se o seu grupo joga no PC, quer qualquer jogo de tabuleiro imaginável em uma mesa em 3D e gosta de criar e compartilhar os seus."
@@ -614,10 +614,10 @@
     "message": "Escolha Rent Party se ninguém quer comprar uma cópia, as regras devem funcionar sozinhas e a mesa fica no navegador do celular, com personagens CPU e partidas classificadas."
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
-    "message": "Uma compra por jogador; só o anfitrião precisa de uma DLC para todos na mesa"
+    "message": "Preço de tabela, uma compra por jogador; só o anfitrião precisa de uma DLC para todos na mesa. Em promoção por US$ 9,99 até 4 de janeiro quando conferimos em 2026-12-28"
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
-    "message": "Quatro cópias"
+    "message": "Preço de tabela por quatro cópias. Em promoção por US$ 29,99 até 4 de janeiro quando conferimos em 2026-12-28"
   },
   "docs.compare.data.jackbox-party-packs.what": {
     "message": "Caixas de jogos de festa em que uma tela é a anfitriã e todo mundo entra pelo celular com um código de sala, no mesmo cômodo ou por stream."
@@ -629,10 +629,10 @@
     "message": "Escolha Rent Party se você quer uma partida longa de ruas e aluguéis, grátis para cada lugar, que roda só em celulares e pode pausar e continuar outro dia."
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "Preço de tabela; os Packs 5 a 12 custam US$ 29,99 e os Packs 1 a 4, US$ 24,99. A loja não mostrava nenhum preço promocional em 2026-12-10"
+    "message": "Preço de tabela; os Packs 5 a 12 custam US$ 29,99 e os Packs 1 a 4, US$ 24,99. Em promoção por US$ 22,49 quando conferimos em 2026-12-28, sem data de término informada"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "O primeiro pack, preço de tabela; a loja não mostrava nenhum preço promocional em 2026-12-10"
+    "message": "O primeiro pack, preço de tabela. Em promoção por US$ 9,99 quando conferimos em 2026-12-28, sem data de término informada"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "O app de Ludo e Cobras e Escadas da Gametion para famílias: salas online com amigos, partidas no mesmo aparelho para 2 a 6, ou contra o computador, com anúncios."

@@ -482,7 +482,7 @@
     "message": "如果你想现在就在浏览器里和陌生人坐上一张公开棋桌，还想从商店里挑选棋盘地图，就选 Richup.io。"
   },
   "docs.compare.data.richup-io.here": {
-    "message": "如果你想用一部手机轮流传机、和电脑角色练手、玩排位对局，还希望棋桌暂停几天时座位依然为你保留，就选 Rent Party。"
+    "message": "如果你想用一部手机轮流传机、玩排位对局，还希望棋桌暂停几天时座位依然为你保留，就选 Rent Party。"
   },
   "docs.compare.data.richup-io.note.Free": {
     "message": "免费线上桌游；游戏币商店出售外观、棋盘地图、7-8 人棋桌和去广告（Remove Ads）"
@@ -605,7 +605,7 @@
     "message": "未标明价格；付费月度方案，还能邀请免费玩家加入高级游戏，我们查阅的页面上没有标价"
   },
   "docs.compare.data.tabletop-simulator.what": {
-    "message": "Berserk Games 出品的 PC 物理沙盒：一张最多 10 人的 3D 桌面，任何桌游都能搬上来或自己制作，玩到一半可以存档，还能在 Workshop 上分享。"
+    "message": "Berserk Games 出品的 PC 物理沙盒：一张最多 16 人的 3D 桌面，任何桌游都能搬上来或自己制作，玩到一半可以存档，还能在 Workshop 上分享。"
   },
   "docs.compare.data.tabletop-simulator.there": {
     "message": "如果你们在 PC 上玩，想把能想到的任何桌游都搬上一张 3D 桌面，还喜欢自己制作和分享，就选 Tabletop Simulator。"
@@ -614,10 +614,10 @@
     "message": "如果谁都不想买一份游戏，希望规则自动执行，而且棋桌就在手机浏览器里，还有电脑角色和排位对局，就选 Rent Party。"
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
-    "message": "每位玩家各买一份；DLC 只需房主购买，全桌都能用"
+    "message": "这是标价，每位玩家各买一份；DLC 只需房主购买，全桌都能用。2026 年 12 月 28 日查看时促销价为 US$9.99，截至 1 月 4 日"
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
-    "message": "四份"
+    "message": "四份的标价。2026 年 12 月 28 日查看时促销价为 US$29.99，截至 1 月 4 日"
   },
   "docs.compare.data.jackbox-party-packs.what": {
     "message": "成套的派对游戏：由一块屏幕主持，大家用房间码从自己的手机加入，可以在同一个房间，也可以通过直播。"
@@ -629,10 +629,10 @@
     "message": "如果你想玩一场围绕街道和租金的长局，每个座位都免费，只用手机就能玩，还能暂停后改天继续，就选 Rent Party。"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "这是标价；第 5 到 12 包标价 US$29.99，第 1 到 4 包标价 US$24.99。2026 年 12 月 10 日，商店没有显示促销价"
+    "message": "这是标价；第 5 到 12 包标价 US$29.99，第 1 到 4 包标价 US$24.99。2026 年 12 月 28 日查看时促销价为 US$22.49，未注明截止日期"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "第一包的标价；2026 年 12 月 10 日，商店没有显示促销价"
+    "message": "第一包的标价。2026 年 12 月 28 日查看时促销价为 US$9.99，未注明截止日期"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "Gametion 出品的家庭应用，可以玩 Ludo 和蛇梯棋：和朋友开线上房间、2 到 6 人轮流传机，或对战电脑；有广告。"

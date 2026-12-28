@@ -482,7 +482,7 @@
     "message": "Choisissez Richup.io si vous voulez une table publique immédiate avec des inconnus, dans un navigateur, avec une boutique de cartes de plateau au choix."
   },
   "docs.compare.data.richup-io.here": {
-    "message": "Choisissez Rent Party si vous voulez le jeu à tour de rôle sur un seul téléphone, des personnages CPU pour vous entraîner, des parties classées et une place gardée quand la table fait une pause de plusieurs jours."
+    "message": "Choisissez Rent Party si vous voulez le jeu à tour de rôle sur un seul téléphone, des parties classées et une place gardée quand la table fait une pause de plusieurs jours."
   },
   "docs.compare.data.richup-io.note.Free": {
     "message": "Jeu de plateau en ligne gratuit ; une boutique à pièces vend des apparences, des cartes de plateau, des tables de 7 à 8 joueurs et Remove Ads"
@@ -605,7 +605,7 @@
     "message": "Mention seule ; un abonnement mensuel payant qui permet aussi d’inviter des joueurs gratuits à des jeux premium, sans prix sur les pages que nous avons lues"
   },
   "docs.compare.data.tabletop-simulator.what": {
-    "message": "Le bac à sable physique de Berserk Games pour PC : une table en 3D pour jusqu’à 10 joueurs où vous apportez ou créez n’importe quel jeu de société, le sauvegardez en pleine partie et le partagez sur le Workshop."
+    "message": "Le bac à sable physique de Berserk Games pour PC : une table en 3D pour jusqu’à 16 joueurs où vous apportez ou créez n’importe quel jeu de société, le sauvegardez en pleine partie et le partagez sur le Workshop."
   },
   "docs.compare.data.tabletop-simulator.there": {
     "message": "Choisissez Tabletop Simulator si votre groupe joue sur PC, veut n’importe quel jeu de société imaginable sur une seule table en 3D et aime créer et partager les siens."
@@ -614,10 +614,10 @@
     "message": "Choisissez Rent Party si personne ne veut acheter de copie, si les règles doivent s’appliquer toutes seules et si la table vit dans le navigateur d’un téléphone, avec des personnages CPU et des parties classées."
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
-    "message": "Un achat par joueur ; seul l’hôte a besoin d’un DLC pour toute la table"
+    "message": "Prix catalogue, un achat par joueur ; seul l’hôte a besoin d’un DLC pour toute la table. En promotion à 9,99 $US jusqu’au 4 janvier lors de notre vérification du 2026-12-28"
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
-    "message": "Quatre copies"
+    "message": "Prix catalogue pour quatre copies. En promotion à 29,99 $US jusqu’au 4 janvier lors de notre vérification du 2026-12-28"
   },
   "docs.compare.data.jackbox-party-packs.what": {
     "message": "Des boîtes de jeux de soirée où un écran sert d’hôte et chacun rejoint depuis son téléphone avec un code de salon, dans la même pièce ou en stream."
@@ -629,10 +629,10 @@
     "message": "Choisissez Rent Party si vous voulez une longue partie de rues et de loyers, gratuite pour chaque place, jouable sur téléphones seuls, qu’on peut mettre en pause et reprendre un autre jour."
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "Prix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. La boutique n’affichait aucun prix soldé le 2026-12-10"
+    "message": "Prix catalogue ; les Packs 5 à 12 sont à 29,99 $US et les Packs 1 à 4 à 24,99 $US. En promotion à 22,49 $US lors de notre vérification du 2026-12-28, sans date de fin affichée"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "Le premier pack, prix catalogue ; la boutique n’affichait aucun prix soldé le 2026-12-10"
+    "message": "Le premier pack, prix catalogue. En promotion à 9,99 $US lors de notre vérification du 2026-12-28, sans date de fin affichée"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "L’application de Ludo et de Serpents et échelles de Gametion pour les familles : salons en ligne entre amis, jeu à tour de rôle de 2 à 6, ou contre l’ordinateur, avec des publicités."

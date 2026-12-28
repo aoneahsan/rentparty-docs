@@ -1,0 +1,839 @@
+{
+ "project": "rentparty",
+ "date": "2026-12-28",
+ "checklist": "1.0.0",
+ "runs": {
+  "product-build": {
+   "verdict": "GATE SEO: FAIL (5 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "pages": 500,
+   "of": 820,
+   "results": [
+    {
+     "id": "SEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-03",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-04",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-05",
+     "severity": "blocker",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://playrentparty.com/robots.txt",
+       "measured": "https://docs.playrentparty.com/sitemap.xml",
+       "expected": "https://playrentparty.com/sitemap.xml"
+      }
+     ]
+    },
+    {
+     "id": "SEO-06",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-07",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-08",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-10",
+     "severity": "blocker",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-11",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-12",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-13",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-14",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-15",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-16",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-17",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-18",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-19",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-20",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-21",
+     "severity": "major",
+     "status": "fail",
+     "count": 103,
+     "evidence": [
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/play: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/online: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/pricing: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/privacy: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/terms: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/permissions: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/blog/",
+       "measured": "links https://playrentparty.com/delete-account: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/coins/",
+       "measured": "links https://playrentparty.com/shop: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/coins/",
+       "measured": "links https://playrentparty.com/coin-tables: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/coins/",
+       "measured": "links https://playrentparty.com/coins/send: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/how-to-play/cpu-characters/",
+       "measured": "links https://playrentparty.com/achievements: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/online-play/",
+       "measured": "links https://playrentparty.com/leaderboard: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/tours-and-walkthrough/",
+       "measured": "links https://playrentparty.com/how-rent-party-works: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/white-label/",
+       "measured": "links https://playrentparty.com/white-label/pricing: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/white-label/",
+       "measured": "links https://playrentparty.com/white-label/buyout: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/white-label/",
+       "measured": "links https://playrentparty.com/white-label/custom-work: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/white-label/",
+       "measured": "links https://playrentparty.com/white-label/license-terms: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/white-label/updates-and-renewals/",
+       "measured": "links https://playrentparty.com/white-label/updates: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/white-label/verify-a-license/",
+       "measured": "links https://playrentparty.com/verify-license: 404",
+       "expected": "200"
+      },
+      {
+       "url": "https://docs.playrentparty.com/zh-Hans/compare/board-game-arena/",
+       "measured": "links https://playrentparty.com/zh-Hans/pricing: 404",
+       "expected": "200"
+      }
+     ]
+    },
+    {
+     "id": "SEO-22",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-23",
+     "severity": "blocker",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://docs.playrentparty.com/",
+       "measured": "SoftwareApplication lacks description, applicationCategory, operatingSystem, offers, image, screenshot, author, publisher, datePublished, dateModified, downloadUrl",
+       "expected": "a complete app node"
+      }
+     ]
+    },
+    {
+     "id": "SEO-24",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-25",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-26",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-27",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-28",
+     "severity": "major",
+     "status": "fail",
+     "count": 9,
+     "evidence": [
+      {
+       "url": "https://playrentparty.com",
+       "measured": "no pricing page (/pricing)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "no features page (/how-rent-party-works)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "home does not link /compare",
+       "expected": "linked"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "no about page (/about)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "home does not link /about-developer",
+       "expected": "linked"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "no changelog page (/changelog)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "home does not link /ecosystem",
+       "expected": "linked"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "no privacy page (/privacy)",
+       "expected": "a page of its own"
+      },
+      {
+       "url": "https://playrentparty.com",
+       "measured": "no terms page (/terms)",
+       "expected": "a page of its own"
+      }
+     ]
+    },
+    {
+     "id": "SEO-29",
+     "severity": "major",
+     "status": "na",
+     "why": "docs only"
+    },
+    {
+     "id": "SEO-30",
+     "severity": "major",
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://playrentparty.com/feed.xml",
+       "measured": "3 links leave the host: https://docs.playrentparty.com/blog/table-life-and-ten-languages/",
+       "expected": "https://playrentparty.com"
+      }
+     ]
+    },
+    {
+     "id": "SEO-31",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-32",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-33",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-34",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-35",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-36",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "SEO-37",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "runs after the deploy"
+    },
+    {
+     "id": "SEO-38",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-01",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-02",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-03",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-04",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-05",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-06",
+     "severity": "minor",
+     "status": "na",
+     "why": "no related products named"
+    },
+    {
+     "id": "BL-07",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-08",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-09",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-10",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-11",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-15",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-16",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  },
+  "docs-build": {
+   "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "pages": 500,
+   "of": 820,
+   "results": [
+    {
+     "id": "SEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-03",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-04",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-05",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-06",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-07",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-08",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-10",
+     "severity": "blocker",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-11",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-12",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-13",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-14",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-15",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-16",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-17",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-18",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-19",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-20",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-21",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-22",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-23",
+     "severity": "blocker",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-24",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-25",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-26",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-27",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-28",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-29",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-30",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-31",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-32",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-33",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-34",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-35",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-36",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "SEO-37",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "runs after the deploy"
+    },
+    {
+     "id": "SEO-38",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-01",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-02",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-03",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-04",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-05",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-06",
+     "severity": "minor",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "BL-07",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-08",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-09",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-10",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-11",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-15",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-16",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  }
+ }
+}

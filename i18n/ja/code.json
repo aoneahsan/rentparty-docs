@@ -482,7 +482,7 @@
     "message": "今すぐブラウザーで知らない人と公開テーブルを囲みたい、ボードマップをストアから選びたいなら、Richup.io を選んでください。"
   },
   "docs.compare.data.richup-io.here": {
-    "message": "1台のスマートフォンでの持ち回りプレイ、練習相手になる CPU キャラクター、ランク戦、テーブルが何日も一時停止しても残る席がほしいなら、Rent Party を選んでください。"
+    "message": "1台のスマートフォンでの持ち回りプレイ、ランク戦、テーブルが何日も一時停止しても残る席がほしいなら、Rent Party を選んでください。"
   },
   "docs.compare.data.richup-io.note.Free": {
     "message": "無料のオンラインボードゲームです。コインストアでは見た目、ボードマップ、7〜8人用のテーブル、Remove Ads を販売しています。"
@@ -605,7 +605,7 @@
     "message": "価格は非公開です。無料プレイヤーをプレミアムゲームに招待することもできる有料の月額プランで、確認したページに料金の記載はありません。"
   },
   "docs.compare.data.tabletop-simulator.what": {
-    "message": "Berserk Games の PC 向け物理サンドボックスです。最大10人の 3D テーブルに好きなボードゲームを持ち込むか作り、途中で保存して、Workshop で共有できます。"
+    "message": "Berserk Games の PC 向け物理サンドボックスです。最大16人の 3D テーブルに好きなボードゲームを持ち込むか作り、途中で保存して、Workshop で共有できます。"
   },
   "docs.compare.data.tabletop-simulator.there": {
     "message": "仲間が PC で遊び、思いつく限りのボードゲームを一つの 3D テーブルで遊びたくて、自分たちで作って共有するのも好きなら、Tabletop Simulator を選んでください。"
@@ -614,10 +614,10 @@
     "message": "誰もソフトを買いたくない、ルールは自動で進んでほしい、テーブルは CPU キャラクターとランク戦のあるスマートフォンのブラウザーに置きたい。そんなときは Rent Party を選んでください。"
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator": {
-    "message": "プレイヤー1人につき1本の購入です。DLC はホストだけが持っていれば、テーブルの全員が使えます。"
+    "message": "定価で、プレイヤー1人につき1本の購入です。DLC はホストだけが持っていれば、テーブルの全員が使えます。2026年12月28日の確認時は、1月4日までのセールで $9.99 でした。"
   },
   "docs.compare.data.tabletop-simulator.note.Tabletop Simulator 4-pack": {
-    "message": "4本分"
+    "message": "4本分の定価です。2026年12月28日の確認時は、1月4日までのセールで $29.99 でした。"
   },
   "docs.compare.data.jackbox-party-packs.what": {
     "message": "パーティーゲームを詰め合わせたパックです。1つの画面が進行役になり、全員が自分のスマートフォンからルームコードで参加します。同じ部屋でも、配信越しでも遊べます。"
@@ -629,10 +629,10 @@
     "message": "どの席も無料で、スマートフォンだけで遊べて、一時停止して別の日に続けられる、通りと家賃の長い一戦がしたいなら、Rent Party を選んでください。"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack 12": {
-    "message": "定価です。Pack 5〜12 は $29.99、Pack 1〜4 は $24.99 が定価です。2026年12月10日にはショップにセール価格は表示されていませんでした。"
+    "message": "定価です。Pack 5〜12 は $29.99、Pack 1〜4 は $24.99 が定価です。2026年12月28日の確認時はセールで $22.49 でした。終了日の表示はありませんでした。"
   },
   "docs.compare.data.jackbox-party-packs.note.The Jackbox Party Pack": {
-    "message": "最初のパックの定価です。2026年12月10日にはショップにセール価格は表示されていませんでした。"
+    "message": "最初のパックの定価です。2026年12月28日の確認時はセールで $9.99 でした。終了日の表示はありませんでした。"
   },
   "docs.compare.data.ludo-king.what": {
     "message": "Gametion の家族向け Ludo と Snakes and Ladders のアプリです。友達とのオンラインルーム、2〜6人の持ち回りプレイ、コンピューター対戦があり、広告が表示されます。"
