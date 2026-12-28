@@ -143,8 +143,8 @@ const config: Config = {
     // one wording in every language, because the same ids describe them on every site; the website node is this
     // build's own language edition, named and addressed in that language (2026-12-05; it was English everywhere).
     { tagName: 'script', attributes: { type: 'application/ld+json' }, innerHTML: JSON.stringify({"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://aoneahsan.com/#person", "name": "Ahsan Mahmood", "alternateName": ["Ahsan", "aoneahsan", "a1ahsan", "A1 Ahsan", "AOne Ahsan"], "url": "https://aoneahsan.com", "jobTitle": "Founder and developer, Zaions", "worksFor": {"@id": "https://zaions.com/#organization"}, "sameAs": ["https://aoneahsan.com", "https://zaions.com", "https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan", "https://www.npmjs.com/~aoneahsan", "https://www.upwork.com/freelancers/aoneahsan", "https://orcid.org/0009-0006-2311-8687"]}, {"@type": "Organization", "@id": "https://zaions.com/#organization", "name": "Zaions", "alternateName": ["Zaions products", "Zaions projects"], "url": "https://zaions.com", "logo": "https://zaions.com/assets/logos/zaions-mark.png", "founder": {"@id": "https://aoneahsan.com/#person"}, "sameAs": ["https://zaions.com", "https://github.com/aoneahsan"]}, {"@type": "WebSite", "@id": `${SITE_HOME}#website`, "name": LOCALE === 'en' ? 'Rent Party Docs' : SITE_TITLE, "url": SITE_HOME, "inLanguage": LOCALE, "publisher": {"@id": "https://zaions.com/#organization"}, "author": {"@id": "https://aoneahsan.com/#person"}, "about": {"@type": "SoftwareApplication", "name": "Rent Party", "url": "https://playrentparty.com"}}]}) },
-    // GitHub Pages sends no headers of ours, so the page carries what a meta tag can: no plugins, no foreign base address
-    // and no plain http. Framing can only be refused by a header (security audit 2026-12-28, F4).
+    // Cloudflare sends the security headers in front of GitHub Pages (2026-12-28, F4: HSTS, no framing, CSP). These tags
+    // stay so a page keeps its rules when it is served straight from GitHub.
     {
       tagName: 'meta',
       attributes: {
