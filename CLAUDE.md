@@ -1,13 +1,13 @@
 # CLAUDE.md — Rent Party public docs
 
-**Last Updated:** 2026-12-20
+**Last Updated:** 2026-12-28
 
 | Context record | Value |
 |---|---|
 | Last optimized | 2026-11-10 |
-| Last verified | 2026-12-20 |
+| Last verified | 2026-12-28 |
 | Next routine optimization eligible | 2027-01-19 |
-| Guide bytes | 8274 B |
+| Guide bytes | 8798 B |
 
 The `AGENTS.md` and `CLAUDE.md` pair are mirrors except for the first heading. Update both together.
 
