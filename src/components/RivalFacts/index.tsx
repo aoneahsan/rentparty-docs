@@ -203,7 +203,7 @@ export default function RivalFacts({
           id="docs.compare.ours"
           values={{
             pricing: (
-              <a href={pricing}>
+              <a href={pricing} target="_blank" rel="noopener">
                 <Translate id="docs.compare.ours.link">Pricing page</Translate>
               </a>
             ),
