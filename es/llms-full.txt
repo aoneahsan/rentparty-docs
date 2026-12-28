@@ -1802,7 +1802,7 @@ En esta página
 Venir a Rent Party desde otro juego
 No hay nada que trasladar. Un juego de mesa no guarda documentos que debas importar: venir a Rent Party significa reunir a tu gente en una mesa. Cada guía explica cómo hacerlo y a quién le conviene seguir con el otro juego.
 
-Cada precio y característica se comprobó en las páginas del otro juego. Última revisión: 10 de diciembre de 2026. Para ver los datos de ambos juegos lado a lado, abre la comparación en el sitio de Rent Party.
+Cada precio y característica se comprobó en las páginas del otro juego. Última revisión: 28 de diciembre de 2026. Para ver los datos de ambos juegos lado a lado, abre la comparación en el sitio de Rent Party.
 
 ### ¿Desde qué juego vienes?​
 
@@ -1868,10 +1868,10 @@ Entonces Board Game Arena te ofrece más opciones: ya tiene mesas en vivo y por 
 
 Board Game Arena describe un modo Premium para jugar en un solo dispositivo. Sus páginas no decían si tiene jugadores de computadora, pausas, estilos para coleccionar, crear tu propio tablero, aplicaciones para Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Board Game Arena por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Board Game Arena por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Board Game Arena
-PlanPrecioSu notaConsultadoFreeUSD 0Cuentas gratuitas; solo los miembros Premium pueden crear mesas de juegos Premium10 de diciembre de 2026Premium monthlyUSD 5 al mesUSD 5 o 5€ al mes en la actualización de precios del 2025-07-01; la página Premium no nos mostró ningún precio el 2026-12-10 (5 € al mes el 2026-11-27)10 de diciembre de 2026Premium annualUSD 42 al añoUSD 42 o 42€ al año desde el 2025-07-01; la página Premium no nos mostró ningún precio el 2026-12-10 (42 € cobrados por adelantado el 2026-11-27)10 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Cuentas gratuitas; solo los miembros Premium pueden crear mesas de juegos Premium10 de diciembre de 2026Premium monthlyUSD 5 al mesUSD 5 o 5€ al mes en la actualización de precios del 2025-07-01; la página Premium no nos mostró ningún precio el 2026-12-10 (5 € al mes el 2026-11-27)28 de diciembre de 2026Premium annualUSD 42 al añoUSD 42 o 42€ al año desde el 2025-07-01; la página Premium no nos mostró ningún precio el 2026-12-10 (42 € cobrados por adelantado el 2026-11-27)28 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1912,10 +1912,10 @@ A quien crea mapas, quiere repetir una partida con la misma secuencia de dados o
 
 ### Datos fechados de ambos​
 
-Última revisión: 10 de diciembre de 2026. Comprueba Business Tour por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Business Tour por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Business Tour
-PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratuito, con compras dentro de la app10 de diciembre de 2026ClubUSD 1.99Compra dentro de la app en iOS; la ficha no muestra el periodo10 de diciembre de 2026Rare lootboxUSD 0.99Compra dentro de la app en iOS; los paquetes de oro que aparecen van de USD 0.99 a USD 3.9910 de diciembre de 2026
+PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratuito, con compras dentro de la app28 de diciembre de 2026ClubUSD 1.99Compra dentro de la app en iOS; la ficha no muestra el periodo28 de diciembre de 2026Rare lootboxUSD 0.99Compra dentro de la app en iOS; los paquetes de oro que aparecen van de USD 0.99 a USD 3.9928 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -1958,10 +1958,10 @@ Para tener lugares reales en un mapa real y competir con tu ciudad desde un iPho
 
 Las páginas de Get Rent no decían si tiene salas privadas para amigos, pasar y jugar, jugadores de computadora, turnos durante días, pausas, estilos para coleccionar, crear tu propio tablero, juego en el navegador o aplicación Android. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Get Rent (Landlord GO) por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Get Rent (Landlord GO) por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Get Rent (Landlord GO)
-PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app, cajas de botín y publicidad10 de diciembre de 2026Small PackUSD 1.99Compra dentro de la app10 de diciembre de 2026Normal PackUSD 4.99Compra dentro de la app10 de diciembre de 2026AssistantUSD 5.99Compra dentro de la app; el artículo más caro de la lista es Buffett Pack por USD 19.9910 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app, cajas de botín y publicidad28 de diciembre de 2026Small PackUSD 1.99Compra dentro de la app28 de diciembre de 2026Normal PackUSD 4.99Compra dentro de la app28 de diciembre de 2026AssistantUSD 5.99Compra dentro de la app; el artículo más caro de la lista es Buffett Pack por USD 19.9928 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2004,10 +2004,10 @@ Un grupo grande que quiere rondas breves en un televisor, donde alguien pueda en
 
 Las páginas de Jackbox no decían si sus paquetes tienen partidas clasificatorias, pasar y jugar, jugadores de computadora, turnos durante días, pausas, estilos para coleccionar, crear tu propio tablero, aplicaciones Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba The Jackbox Party Packs por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba The Jackbox Party Packs por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de The Jackbox Party Packs
-PlanPrecioSu notaConsultadoThe Jackbox Party Pack 12USD 29.99Precio de lista; los Packs 5 a 12 cuestan USD 29.99 de lista y los Packs 1 a 4, USD 24.99. La tienda no mostraba ningún precio rebajado el 2026-12-1010 de diciembre de 2026The Jackbox Party PackUSD 24.99El primer pack, precio de lista; la tienda no mostraba ningún precio rebajado el 2026-12-1010 de diciembre de 2026
+PlanPrecioSu notaConsultadoThe Jackbox Party Pack 12USD 29.99Precio de lista; los Packs 5 a 12 cuestan USD 29.99 de lista y los Packs 1 a 4, USD 24.99. En oferta a USD 22.49 cuando lo revisamos el 2026-12-28, sin fecha de fin a la vista28 de diciembre de 2026The Jackbox Party PackUSD 24.99El primer pack, precio de lista. En oferta a USD 9.99 cuando lo revisamos el 2026-12-28, sin fecha de fin a la vista28 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2048,10 +2048,10 @@ Ludo King funciona mejor para eso: amigos a un toque de distancia en Android o i
 
 ### Datos con fecha​
 
-Última revisión: 10 de diciembre de 2026. Comprueba Ludo King por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Ludo King por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Ludo King
-PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app10 de diciembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes10 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app28 de diciembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes28 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2096,10 +2096,10 @@ Si buscas ocho niveles de IA, cientos de reglas de la casa y repeticiones de los
 
 Las páginas de Quadropoly no decían si tiene pasar y jugar, turnos durante días, pausas, estilos para coleccionar, crear tu propio tablero, juego en el navegador o aplicación iOS. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Quadropoly por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Quadropoly por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Quadropoly
-PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app10 de diciembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes10 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Botón Instalar; contiene anuncios y compras dentro de la app28 de diciembre de 2026In-app purchasesNo se muestra el precioSolo se cita; la ficha no muestra importes28 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2142,10 +2142,10 @@ Sigue con Rento. Rent Party no tiene versión para consolas ni aplicación iOS; 
 
 ### Rento y Rent Party, con fecha​
 
-Última revisión: 10 de diciembre de 2026. Comprueba Rento por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Rento por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Rento
-PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app y publicidad10 de diciembre de 2026NO ADS SubscriptionUSD 1.99Suscripción; la ficha muestra el precio sin su periodo10 de diciembre de 2026Rento Deep BoardUSD 1.99Compra dentro de la app; los paquetes de monedas van de 10 Coins por USD 0.99 a 160 Coins por USD 8.9910 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Gratis, con compras dentro de la app y publicidad28 de diciembre de 2026NO ADS SubscriptionUSD 1.99Suscripción; la ficha muestra el precio sin su periodo28 de diciembre de 2026Rento Deep BoardUSD 1.99Compra dentro de la app; los paquetes de monedas van de 10 Coins por USD 0.99 a 160 Coins por USD 8.9928 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2166,7 +2166,7 @@ Ambos juegos se abren en un navegador. Qué se queda en Richup.io, cómo crear u
 
 En esta página
 De Richup.io a Rent Party
-Richup.io y Rent Party se abren en el navegador, así que basta un enlace para probar otra mesa. Lo que cambia es quién se sienta contigo. Richup.io funciona bien si quieres jugar ahora mismo en una mesa pública con desconocidos. Rent Party añade un celular que pasa por el sofá, personajes CPU para cuando estás solo, partidas clasificatorias y asientos guardados mientras la mesa hace una pausa de varios días.
+Richup.io y Rent Party se abren en el navegador, así que basta un enlace para probar otra mesa. Lo que cambia es quién se sienta contigo. Richup.io funciona bien si quieres jugar ahora mismo en una mesa pública con desconocidos. Rent Party añade un celular que pasa por el sofá, partidas clasificatorias y asientos guardados mientras la mesa hace una pausa de varios días.
 
 ### Lo que se queda en Richup.io​
 
@@ -2186,23 +2186,23 @@ Quédate en Richup.io si quieres una mesa pública inmediata o una tienda de map
 
 ### Ambas mesas, con fecha​
 
-Las páginas de Richup.io no decían si tiene partidas clasificatorias, pasar y jugar en un solo teléfono, jugadores de computadora, turnos durante días, pausas, crear tu propio tablero o aplicaciones para Android e iOS. Por eso no incluimos esas filas.
+Las páginas de Richup.io no decían si tiene partidas clasificatorias, pasar y jugar en un solo teléfono, turnos durante días, pausas, crear tu propio tablero o aplicaciones para Android e iOS. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Richup.io por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Richup.io por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Richup.io
-PlanPrecioSu notaConsultadoFreeUSD 0Juego de mesa en línea gratis; una tienda de monedas vende estilos, mapas de tablero, mesas de 7 a 8 jugadores y Remove Ads10 de diciembre de 2026Pile of coinsUSD 3.99100 monedas10 de diciembre de 2026Sack of coinsUSD 9.99250 monedas + 25 de bonificación10 de diciembre de 2026Wallet of coinsUSD 19.99500 monedas + 80 de bonificación; los paquetes más grandes llegan hasta Bank of coins por USD 99.9910 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Juego de mesa en línea gratis; una tienda de monedas vende estilos, mapas de tablero, mesas de 7 a 8 jugadores y Remove Ads28 de diciembre de 2026Pile of coinsUSD 3.99100 monedas28 de diciembre de 2026Sack of coinsUSD 9.99250 monedas + 25 de bonificación28 de diciembre de 2026Wallet of coinsUSD 19.99500 monedas + 80 de bonificación; los paquetes más grandes llegan hasta Bank of coins por USD 99.9928 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
 #### Lado a lado
-En la mesaRent PartyRichup.ioDónde lo consultamosPartidas amistosas con amigos en una sala privadaSíSíSu páginaEstilos de tablero, escrituras, fichas y avatar para coleccionarSíSíSu páginaSe juega en el navegador, sin instalar nadaSíSíSu páginaSin anuncios de tercerosEn parteNoSu página
+En la mesaRent PartyRichup.ioDónde lo consultamosPartidas amistosas con amigos en una sala privadaSíSíSu páginaRivales de la CPUSíSíSu páginaEstilos de tablero, escrituras, fichas y avatar para coleccionarSíSíSu páginaSe juega en el navegador, sin instalar nadaSíSíSu páginaSin anuncios de tercerosEn parteNoSu página
 
 Si estás comparando juegos de propiedades en el navegador, lee también la guía de Rumble Avenue.
 
 Prueba la otra mesa: Empezar una partida.
 Editar esta página
-Última actualización en 24 dic 2026
+Última actualización en 28 dic 2026
 
 ## De Rumble Avenue a Rent Party
 
@@ -2236,10 +2236,10 @@ Entonces Rumble Avenue quizá te convenga más: amigos o jugadores de computador
 
 Rumble Avenue vende aspectos para tableros y fichas. Sus preguntas frecuentes dicen que todavía no tiene versión en tiendas de aplicaciones. Sus páginas no decían si tiene partidas clasificatorias, pasar y jugar, turnos durante días, pausas, crear tu propio tablero o anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Rumble Avenue por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Rumble Avenue por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Rumble Avenue
-PlanPrecioSu notaConsultadoFreeUSD 0Gratis en el navegador; una tienda enlazada desde la página de inicio vende paquetes de tableros y fichas10 de diciembre de 2026Board packUSD 8.99Dos tableros temáticos, USD 8.99 cada uno, en el catálogo que carga la página de la tienda10 de diciembre de 2026Token packUSD 3.99Los paquetes de fichas van de USD 3.99 a USD 5.4910 de diciembre de 2026
+PlanPrecioSu notaConsultadoFreeUSD 0Gratis en el navegador; una tienda enlazada desde la página de inicio vende paquetes de tableros y fichas28 de diciembre de 2026Board packUSD 8.99Dos tableros temáticos, USD 8.99 cada uno, en el catálogo que carga la página de la tienda28 de diciembre de 2026Token packUSD 3.99Los paquetes de fichas van de USD 3.99 a USD 5.4928 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2282,10 +2282,10 @@ Sigue con Tabletop Simulator si quieres reunir en una mesa 3D cualquier juego de
 
 Las páginas de Tabletop Simulator no decían si tiene partidas clasificatorias, jugadores de computadora, turnos durante días, estilos para coleccionar, juego en el navegador, aplicaciones Android o iOS, ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Tabletop Simulator por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Tabletop Simulator por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Tabletop Simulator
-PlanPrecioSu notaConsultadoTabletop SimulatorUSD 19.99Una compra por jugador; solo el anfitrión necesita un DLC para todos en la mesa10 de diciembre de 2026Tabletop Simulator 4-packUSD 59.99Cuatro copias10 de diciembre de 2026
+PlanPrecioSu notaConsultadoTabletop SimulatorUSD 19.99Precio de lista, una compra por jugador; solo el anfitrión necesita un DLC para todos en la mesa. En oferta a USD 9.99 hasta el 4 de enero cuando lo revisamos el 2026-12-2828 de diciembre de 2026Tabletop Simulator 4-packUSD 59.99Precio de lista por cuatro copias. En oferta a USD 29.99 hasta el 4 de enero cuando lo revisamos el 2026-12-2828 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
@@ -2328,10 +2328,10 @@ Tabletopia te conviene si buscas juegos con licencia en una sola mesa o quieres 
 
 Tabletopia describe el juego pasando un dispositivo móvil y un plazo de devolución de 30 días para planes pagados. Sus páginas no decían si tiene partidas clasificatorias, jugadores de computadora, turnos durante días, estilos para coleccionar ni anuncios de terceros. Por eso no incluimos esas filas.
 
-Última revisión: 10 de diciembre de 2026. Comprueba Tabletopia por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
+Última revisión: 28 de diciembre de 2026. Comprueba Tabletopia por tu cuenta. Si su página dice algo distinto ahora, confía en ella.
 
 #### Precios de Tabletopia
-PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratis, con el plan Bronze gratuito; crear tu propio juego es gratis para un juego con dos configuraciones10 de diciembre de 2026Silver planNo se muestra el precioSolo se cita; un plan mensual de pago para juegos premium, sin precio en las páginas que leímos10 de diciembre de 2026Gold planNo se muestra el precioSolo se cita; un plan mensual de pago que además te deja invitar a jugadores gratuitos a juegos premium, sin precio en las páginas que leímos10 de diciembre de 2026
+PlanPrecioSu notaConsultadoFree To PlayUSD 0Gratis, con el plan Bronze gratuito; crear tu propio juego es gratis para un juego con dos configuraciones28 de diciembre de 2026Silver planNo se muestra el precioSolo se cita; un plan mensual de pago para juegos premium, sin precio en las páginas que leímos28 de diciembre de 2026Gold planNo se muestra el precioSolo se cita; un plan mensual de pago que además te deja invitar a jugadores gratuitos a juegos premium, sin precio en las páginas que leímos28 de diciembre de 2026
 
 Nuestros precios y límites están en la página Precios, con la fecha en que los fijamos.
 
