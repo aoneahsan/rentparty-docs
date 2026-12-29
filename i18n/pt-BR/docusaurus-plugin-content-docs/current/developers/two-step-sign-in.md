@@ -1,7 +1,7 @@
 ---
 title: Verificação em duas etapas
 sidebar_position: 6
-description: "Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 7 dias e o que fazer se perder o celular."
+description: "Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 30 dias e o que fazer se perder o celular."
 topics: [account]
 last_update:
   date: 2026-12-24
@@ -25,12 +25,12 @@ Ao ativar o recurso, você recebe **dez códigos de recuperação**, mostrados u
 
 ## O que faz “Confiar neste navegador”? {#remember-browser}
 
-Depois que você informa um código, a tela de login oferece **Confiar neste navegador por sete dias**. A opção começa desmarcada e só muda se você marcá-la.
+Depois que você informa um código, a tela de login oferece **Confiar neste navegador por 30 dias**. A opção começa desmarcada e só muda se você marcá-la.
 
 | Sua escolha | No próximo login |
 |---|---|
 | Desmarcada | O Rent Party pede um código novamente. |
-| Marcada | Este navegador neste dispositivo dispensa o código por sete dias. Outros navegadores e dispositivos continuam pedindo. |
+| Marcada | Este navegador neste dispositivo dispensa o código por 30 dias. Outros navegadores e dispositivos continuam pedindo. |
 
 Sair da conta encerra a confiança naquele navegador. **Configurações → Segurança → Navegadores confiáveis** lista cada navegador confiável, quando foi adicionado e quando a confiança expira. **Esquecer** remove um; **Esquecer todos** remove todos. Desativar a verificação em duas etapas também remove todos.
 

@@ -1,7 +1,7 @@
 ---
 title: Verificación en dos pasos
 sidebar_position: 6
-description: "Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 7 días y qué hacer si pierdes el teléfono."
+description: "Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 30 días y qué hacer si pierdes el teléfono."
 topics: [account]
 last_update:
   date: 2026-12-24
@@ -25,12 +25,12 @@ Al activarla, aparecen **10 códigos de recuperación** una sola vez. Son una ll
 
 ## ¿Qué hace «Confiar en este navegador»? {#remember-browser}
 
-Tras ingresar el código, la pantalla ofrece **Confiar en este navegador durante 7 días**. La casilla empieza desmarcada y solo se activa si tú la marcas.
+Tras ingresar el código, la pantalla ofrece **Confiar en este navegador durante 30 días**. La casilla empieza desmarcada y solo se activa si tú la marcas.
 
 | Si la dejas | En el siguiente inicio de sesión |
 |---|---|
 | Desmarcada | Rent Party volverá a pedir un código. |
-| Marcada | Este navegador en este dispositivo no lo pedirá durante siete días. Los demás navegadores y dispositivos sí. |
+| Marcada | Este navegador en este dispositivo no lo pedirá durante 30 días. Los demás navegadores y dispositivos sí. |
 
 Al cerrar sesión, ese navegador deja de ser de confianza. **Ajustes → Seguridad → Navegadores de confianza** muestra los navegadores de confianza, cuándo se añadieron y cuándo vence el plazo. **Olvidar** elimina uno; **Olvidar todos**, todos. Si desactivas la verificación, también se olvidan todos.
 

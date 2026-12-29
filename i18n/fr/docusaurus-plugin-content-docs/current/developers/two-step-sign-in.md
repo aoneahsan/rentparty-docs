@@ -25,7 +25,7 @@ L’activation affiche **10 codes de récupération**, une seule fois. Ils perme
 
 ## Que fait « Faire confiance à ce navigateur » ? {#remember-browser}
 
-Après avoir saisi un code, vous pouvez cocher **Faire confiance à ce navigateur pendant sept jours**. La case est décochée au départ.
+Après avoir saisi un code, vous pouvez cocher **Faire confiance à ce navigateur pendant 30 jours**. La case est décochée au départ.
 
 | Votre choix | À la prochaine connexion |
 |---|---|

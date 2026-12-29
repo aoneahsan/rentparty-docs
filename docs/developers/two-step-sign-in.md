@@ -1,7 +1,7 @@
 ---
 title: Two-step sign-in
 sidebar_position: 6
-description: "Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 7 days, and what to do if you lose your phone."
+description: "Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 30 days, and what to do if you lose your phone."
 topics: [account]
 last_update:
   date: 2026-12-24
@@ -25,12 +25,12 @@ Turning it on shows **10 recovery codes**, once. They’re your spare key for th
 
 ## What does “Trust this browser” do? {#remember-browser}
 
-After you enter a code, the sign-in screen offers **Trust this browser for 7 days**. It starts unticked, and it stays that way unless you tick it.
+After you enter a code, the sign-in screen offers **Trust this browser for 30 days**. It starts unticked, and it stays that way unless you tick it.
 
 | You leave it | Next time you sign in |
 |---|---|
 | Unticked | Rent Party asks for a code again. |
-| Ticked | This browser on this device skips the code for 7 days. Any other browser or device still asks. |
+| Ticked | This browser on this device skips the code for 30 days. Any other browser or device still asks. |
 
 Signing out ends it for that browser. **Settings → Security → Trusted browsers** lists every trusted browser, when it was trusted and when that runs out. **Forget** ends one, **Forget all** ends every one, and turning two-step off forgets them all.
 
