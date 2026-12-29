@@ -4,7 +4,7 @@ sidebar_position: 6
 description: "Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 30 days, and what to do if you lose your phone."
 topics: [account]
 last_update:
-  date: 2026-12-24
+  date: 2026-12-29
 ---
 
 Two-step sign-in asks for a six-digit code from an authenticator app after you sign in with Google. If someone gets into your Google account, they still can’t take your seat, your coins or your saves without your phone. It’s your choice for your own account. The Rent Party team doesn’t get that choice: two-step is required on every admin account.

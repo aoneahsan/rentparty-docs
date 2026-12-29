@@ -4,7 +4,7 @@ sidebar_position: 6
 description: "Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 30 días y qué hacer si pierdes el teléfono."
 topics: [account]
 last_update:
-  date: 2026-12-24
+  date: 2026-12-29
 ---
 
 La verificación en dos pasos pide un código de seis dígitos de una app de autenticación después de iniciar sesión con Google. Si alguien entra en tu cuenta de Google, aún necesita tu teléfono para quitarte tu asiento, tus monedas y tus partidas guardadas. Activarla en tu cuenta es decisión tuya. Para las cuentas de administración de Rent Party es obligatoria.
