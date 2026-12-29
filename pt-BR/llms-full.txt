@@ -2989,7 +2989,7 @@ Editar esta página
 
 [https://docs.playrentparty.com/pt-BR/developers/two-step-sign-in/](https://docs.playrentparty.com/pt-BR/developers/two-step-sign-in/)
 
-Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 7 dias e o que fazer se perder o celular.
+Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 30 dias e o que fazer se perder o celular.
 
 Nesta página
 Verificação em duas etapas
@@ -3015,9 +3015,9 @@ Ao ativar o recurso, você recebe dez códigos de recuperação, mostrados uma �
 
 ### O que faz “Confiar neste navegador”?​
 
-Depois que você informa um código, a tela de login oferece Confiar neste navegador por sete dias. A opção começa desmarcada e só muda se você marcá-la.
+Depois que você informa um código, a tela de login oferece Confiar neste navegador por 30 dias. A opção começa desmarcada e só muda se você marcá-la.
 
-Sua escolhaNo próximo loginDesmarcadaO Rent Party pede um código novamente.MarcadaEste navegador neste dispositivo dispensa o código por sete dias. Outros navegadores e dispositivos continuam pedindo.
+Sua escolhaNo próximo loginDesmarcadaO Rent Party pede um código novamente.MarcadaEste navegador neste dispositivo dispensa o código por 30 dias. Outros navegadores e dispositivos continuam pedindo.
 
 Sair da conta encerra a confiança naquele navegador. Configurações → Segurança → Navegadores confiáveis lista cada navegador confiável, quando foi adicionado e quando a confiança expira. Esquecer remove um; Esquecer todos remove todos. Desativar a verificação em duas etapas também remove todos.
 
@@ -3039,7 +3039,7 @@ Escreva para nós pela página de Ajuda. Antes de desativar a verificação em d
 
 Sim. Ninguém acessa as telas de administração do Rent Party sem informar um código na sessão atual. Um navegador confiável não substitui essa exigência.
 Editar esta página
-Última atualização em 24 de dez. de 2026
+Última atualização em 29 de dez. de 2026
 
 ## Histórico de alterações para desenvolvedores
 

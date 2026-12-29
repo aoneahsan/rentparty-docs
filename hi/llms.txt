@@ -65,7 +65,7 @@
 - [Rent Party API](https://docs.playrentparty.com/hi/developers/api/): Rent Party REST API का पता, पढ़े जा सकने वाले रिकॉर्ड, डिफ़ॉल्ट 20 और अधिकतम 50 पंक्तियों वाला कर्सर पेजिनेशन, और हर रूट व फ़ील्ड बताने वाली OpenAPI फ़ाइल।
 - [AI सहायक जोड़ें (MCP)](https://docs.playrentparty.com/hi/developers/mcp/): Claude, ChatGPT, Claude Code या Cursor को MCP से अपने Rent Party रिकॉर्ड से जोड़ें: पता, सहमति पेज, हटाने की पुष्टि और कनेक्शन बंद करना।
 - [वेबहुक](https://docs.playrentparty.com/hi/developers/webhooks/): Rent Party वेबहुक खेल खत्म होने, बैज मिलने या सेव बनने-हटने पर आपके सर्वर को बताते हैं: Standard Webhooks हस्ताक्षर, Node, Python और PHP में जाँच।
-- [दो चरण वाला साइन इन](https://docs.playrentparty.com/hi/developers/two-step-sign-in/): ऑथेंटिकेटर ऐप से Rent Party खाते में दो चरण वाला साइन इन चालू करें, रिकवरी कोड सँभालें, ब्राउज़र पर 7 दिन भरोसा करने का विकल्प समझें और फोन खोने पर सहायता पाएँ।
+- [दो चरण वाला साइन इन](https://docs.playrentparty.com/hi/developers/two-step-sign-in/): ऑथेंटिकेटर ऐप से Rent Party खाते में दो चरण वाला साइन इन चालू करें, रिकवरी कोड सँभालें, ब्राउज़र पर 30 दिन भरोसा करने का विकल्प समझें और फोन खोने पर मदद पाएँ।
 - [डेवलपर बदलाव सूची](https://docs.playrentparty.com/hi/developers/changelog/): Rent Party API, MCP सर्वर और वेबहुक में हर बदलाव, सबसे नया पहले।
 
 ## Zaions के और उत्पाद

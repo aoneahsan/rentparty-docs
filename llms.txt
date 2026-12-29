@@ -72,7 +72,7 @@ The docs repeat the words of the game's own pages. Numbers the team can change, 
 - [The API](https://docs.playrentparty.com/developers/api/): the base address, what it reads, pagination (20 a page by default, 50 at most) and the OpenAPI file at /v1/openapi.json and /v1/openapi.md
 - [AI assistants (MCP)](https://docs.playrentparty.com/developers/mcp/): the MCP server address, connecting Claude, ChatGPT, Claude Code and Cursor, the consent page, and confirming a saved-game removal inside Rent Party
 - [Webhooks to your own server](https://docs.playrentparty.com/developers/webhooks/): game.finished, achievement.earned, saved_game.created and saved_game.deleted, Standard Webhooks signatures with Node, Python and PHP samples, retries, test events and replay
-- [Two-step sign-in](https://docs.playrentparty.com/developers/two-step-sign-in/): authenticator codes, recovery codes, remembering a browser for 7 days, a lost phone, and why admins must use it
+- [Two-step sign-in](https://docs.playrentparty.com/developers/two-step-sign-in/): authenticator codes, recovery codes, remembering a browser for 30 days, a lost phone, and why admins must use it
 - [Developer changelog](https://docs.playrentparty.com/developers/changelog/): changes to the API, MCP server and webhooks, newest first
 
 ## More from Zaions

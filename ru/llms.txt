@@ -65,7 +65,7 @@
 - [API Rent Party](https://docs.playrentparty.com/ru/developers/api/): REST API Rent Party: базовый адрес, что он читает, выдача с курсором (20 записей по умолчанию, максимум 50) и файл OpenAPI со всеми маршрутами и полями.
 - [Подключение ИИ-помощника (MCP)](https://docs.playrentparty.com/ru/developers/mcp/): Подключите Claude, ChatGPT, Claude Code или Cursor к записям Rent Party через MCP: адрес, страница согласия, подтверждение удаления и отключение.
 - [Вебхуки](https://docs.playrentparty.com/ru/developers/webhooks/): Вебхуки Rent Party сообщают серверу о конце партии, новом значке, новом или удалённом сохранении: подписи Standard Webhooks, проверка на Node, Python и PHP.
-- [Двухэтапный вход](https://docs.playrentparty.com/ru/developers/two-step-sign-in/): Как включить двухэтапный вход в Rent Party, сохранить резервные коды, запомнить браузер на семь дней и восстановить доступ при потере телефона.
+- [Двухэтапный вход](https://docs.playrentparty.com/ru/developers/two-step-sign-in/): Как включить двухэтапный вход в Rent Party, сохранить резервные коды, запомнить браузер на 30 дней и восстановить доступ при потере телефона.
 - [Изменения для разработчиков](https://docs.playrentparty.com/ru/developers/changelog/): Изменения API Rent Party, сервера MCP и вебхуков, начиная с последних.
 
 ## Другие продукты Zaions

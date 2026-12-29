@@ -3001,7 +3001,7 @@ L’activation affiche 10 codes de récupération, une seule fois. Ils permetten
 
 ### Que fait « Faire confiance à ce navigateur » ?​
 
-Après avoir saisi un code, vous pouvez cocher Faire confiance à ce navigateur pendant sept jours. La case est décochée au départ.
+Après avoir saisi un code, vous pouvez cocher Faire confiance à ce navigateur pendant 30 jours. La case est décochée au départ.
 
 Votre choixÀ la prochaine connexionCase décochéeRent Party redemande un code.Case cochéeCe navigateur, sur cet appareil, ne demande pas de code pendant 7 jours. Les autres navigateurs et appareils en demandent toujours un.
 
@@ -3025,7 +3025,7 @@ Un navigateur de confiance demande quand même un code pour afficher une clé d�
 
 Oui. L’accès aux écrans d’administration exige un code saisi pendant la session ; un navigateur de confiance ne suffit pas.
 Éditer cette page
-Dernière mise à jour le 24 déc. 2026
+Dernière mise à jour le 29 déc. 2026
 
 ## Journal des modifications pour les développeurs
 

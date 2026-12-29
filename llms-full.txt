@@ -2987,7 +2987,7 @@ Last updated on Dec 11, 2026
 
 [https://docs.playrentparty.com/developers/two-step-sign-in/](https://docs.playrentparty.com/developers/two-step-sign-in/)
 
-Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 7 days, and what to do if you lose your phone.
+Two-step sign-in for Rent Party with an authenticator app: keeping recovery codes safe, trusting a browser for 30 days, and what to do if you lose your phone.
 
 On this page
 Two-step sign-in
@@ -3013,9 +3013,9 @@ Turning it on shows 10 recovery codes, once. They’re your spare key for the da
 
 ### What does “Trust this browser” do?​
 
-After you enter a code, the sign-in screen offers Trust this browser for 7 days. It starts unticked, and it stays that way unless you tick it.
+After you enter a code, the sign-in screen offers Trust this browser for 30 days. It starts unticked, and it stays that way unless you tick it.
 
-You leave itNext time you sign inUntickedRent Party asks for a code again.TickedThis browser on this device skips the code for 7 days. Any other browser or device still asks.
+You leave itNext time you sign inUntickedRent Party asks for a code again.TickedThis browser on this device skips the code for 30 days. Any other browser or device still asks.
 
 Signing out ends it for that browser. Settings → Security → Trusted browsers lists every trusted browser, when it was trusted and when that runs out. Forget ends one, Forget all ends every one, and turning two-step off forgets them all.
 
@@ -3037,7 +3037,7 @@ Write to us from Help. Before switching two-step off on an account, the team che
 
 Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a trusted browser doesn’t count there.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 29, 2026
 
 ## Developer changelog
 
@@ -5416,9 +5416,9 @@ Turning it on shows 10 recovery codes , once. They’re your spare key for the d
 
 ## What does “Trust this browser” do?
 
-After you enter a code, the sign-in screen offers Trust this browser for 7 days . It starts unticked, and it stays that way unless you tick it.
+After you enter a code, the sign-in screen offers Trust this browser for 30 days . It starts unticked, and it stays that way unless you tick it.
 
-You leave it Next time you sign in Unticked Rent Party asks for a code again. Ticked This browser on this device skips the code for 7 days. Any other browser or device still asks.
+You leave it Next time you sign in Unticked Rent Party asks for a code again. Ticked This browser on this device skips the code for 30 days. Any other browser or device still asks.
 
 Signing out ends it for that browser. Settings → Security → Trusted browsers lists every trusted browser, when it was trusted and when that runs out. Forget ends one, Forget all ends every one, and turning two-step off forgets them all.
 
@@ -5440,7 +5440,7 @@ Write to us from Help . Before switching two-step off on an account, the team ch
 
 Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a trusted browser doesn’t count there.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 29, 2026
 
 ---
 

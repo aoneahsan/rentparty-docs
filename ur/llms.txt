@@ -65,7 +65,7 @@
 - [Rent Party API](https://docs.playrentparty.com/ur/developers/api/): Rent Party کی REST API، اس کا بنیادی پتہ، پڑھے جانے والے ریکارڈ، فہرست کے صفحات اور ہر راستے اور فیلڈ کی OpenAPI فائل۔
 - [AI معاون منسلک کریں (MCP)](https://docs.playrentparty.com/ur/developers/mcp/): Claude، ChatGPT، Claude Code یا Cursor کو MCP سے اپنے Rent Party ریکارڈ سے جوڑیں: پتہ، اجازت کا صفحہ، ہٹانے کی تصدیق اور رابطہ منقطع کرنا۔
 - [ویب ہکس](https://docs.playrentparty.com/ur/developers/webhooks/): Rent Party ویب ہکس کھیل ختم ہونے، بیج ملنے یا محفوظ کھیل بننے اور ہٹنے پر آپ کے سرور کو بتاتے ہیں: Standard Webhooks دستخط، Node، Python اور PHP میں جانچ۔
-- [دو مرحلوں والا سائن اِن](https://docs.playrentparty.com/ur/developers/two-step-sign-in/): تصدیقی ایپ کے ساتھ Rent Party میں دو مرحلوں والا سائن اِن: بحالی کے کوڈ محفوظ رکھنا، براؤزر پر 7 دن اعتماد، اور فون کھو جائے تو کیا کریں۔
+- [دو مرحلوں والا سائن اِن](https://docs.playrentparty.com/ur/developers/two-step-sign-in/): تصدیقی ایپ کے ساتھ Rent Party میں دو مرحلوں والا سائن اِن: بحالی کے کوڈ محفوظ رکھنا، براؤزر پر 30 دن اعتماد، اور فون کھو جائے تو کیا کریں۔
 - [ڈیولپر تبدیلیوں کا ریکارڈ](https://docs.playrentparty.com/ur/developers/changelog/): Rent Party API، MCP سرور اور ویب ہکس میں ہر تبدیلی، نئی پہلے۔
 
 ## Zaions کی مزید چیزیں

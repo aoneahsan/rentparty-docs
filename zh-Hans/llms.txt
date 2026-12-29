@@ -65,7 +65,7 @@
 - [Rent Party API](https://docs.playrentparty.com/zh-Hans/developers/api/): Rent Party REST API 的基本地址、可读取的数据、默认每页 20 条且最多 50 条的游标分页，以及描述全部路由和字段的 OpenAPI 文件。
 - [连接 AI 助手（MCP）](https://docs.playrentparty.com/zh-Hans/developers/mcp/): 通过 MCP 服务器让 Claude、ChatGPT、Claude Code 或 Cursor 访问你的 Rent Party 记录。了解地址、授权页面、删除存档时的确认步骤，以及如何断开连接。
 - [Webhook](https://docs.playrentparty.com/zh-Hans/developers/webhooks/): Rent Party 通过 Webhook 通知你的服务器游戏结束、获得徽章或存档增删。请求使用 Standard Webhooks 签名，失败后重试一天多，并提供 Node、Python 和 PHP 验证示例。
-- [两步登录](https://docs.playrentparty.com/zh-Hans/developers/two-step-sign-in/): 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 7 天，并了解丢失手机时怎么办。
+- [两步登录](https://docs.playrentparty.com/zh-Hans/developers/two-step-sign-in/): 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 30 天，并了解丢失手机时怎么办。
 - [开发者更新记录](https://docs.playrentparty.com/zh-Hans/developers/changelog/): Rent Party API、MCP 服务器和 Webhook 的全部变化，按时间从近到远排列。
 
 ## Zaions 的其他产品

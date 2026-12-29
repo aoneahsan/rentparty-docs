@@ -2989,7 +2989,7 @@ Editar esta página
 
 [https://docs.playrentparty.com/es/developers/two-step-sign-in/](https://docs.playrentparty.com/es/developers/two-step-sign-in/)
 
-Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 7 días y qué hacer si pierdes el teléfono.
+Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 30 días y qué hacer si pierdes el teléfono.
 
 En esta página
 Verificación en dos pasos
@@ -3015,9 +3015,9 @@ Al activarla, aparecen 10 códigos de recuperación una sola vez. Son una llave 
 
 ### ¿Qué hace «Confiar en este navegador»?​
 
-Tras ingresar el código, la pantalla ofrece Confiar en este navegador durante 7 días. La casilla empieza desmarcada y solo se activa si tú la marcas.
+Tras ingresar el código, la pantalla ofrece Confiar en este navegador durante 30 días. La casilla empieza desmarcada y solo se activa si tú la marcas.
 
-Si la dejasEn el siguiente inicio de sesiónDesmarcadaRent Party volverá a pedir un código.MarcadaEste navegador en este dispositivo no lo pedirá durante siete días. Los demás navegadores y dispositivos sí.
+Si la dejasEn el siguiente inicio de sesiónDesmarcadaRent Party volverá a pedir un código.MarcadaEste navegador en este dispositivo no lo pedirá durante 30 días. Los demás navegadores y dispositivos sí.
 
 Al cerrar sesión, ese navegador deja de ser de confianza. Ajustes → Seguridad → Navegadores de confianza muestra los navegadores de confianza, cuándo se añadieron y cuándo vence el plazo. Olvidar elimina uno; Olvidar todos, todos. Si desactivas la verificación, también se olvidan todos.
 
@@ -3039,7 +3039,7 @@ Escríbenos desde Ayuda. Antes de desactivar la verificación de una cuenta, el 
 
 Sí. Nadie puede abrir las pantallas de administración sin ingresar un código durante esa sesión. Un navegador de confianza no sustituye ese requisito.
 Editar esta página
-Última actualización en 24 dic 2026
+Última actualización en 29 dic 2026
 
 ## Registro de cambios para desarrolladores
 

@@ -65,7 +65,7 @@
 - [La API de Rent Party](https://docs.playrentparty.com/es/developers/api/): La API REST de Rent Party: su dirección base, qué lee, paginación con cursor (20 filas por defecto, 50 como máximo) y el archivo OpenAPI de cada ruta y campo.
 - [Conectar un asistente de IA (MCP)](https://docs.playrentparty.com/es/developers/mcp/): Conecta Claude, ChatGPT, Claude Code o Cursor a tus datos de Rent Party por MCP: la dirección, el consentimiento, confirmar un borrado y desconectar.
 - [Webhooks](https://docs.playrentparty.com/es/developers/webhooks/): Los webhooks de Rent Party avisan a tu servidor de partidas terminadas, insignias y guardados: firmas Standard Webhooks y verificación en Node, Python y PHP.
-- [Verificación en dos pasos](https://docs.playrentparty.com/es/developers/two-step-sign-in/): Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 7 días y qué hacer si pierdes el teléfono.
+- [Verificación en dos pasos](https://docs.playrentparty.com/es/developers/two-step-sign-in/): Verificación en dos pasos de Rent Party con app de autenticación: códigos de recuperación, confiar en un navegador 30 días y qué hacer si pierdes el teléfono.
 - [Registro de cambios para desarrolladores](https://docs.playrentparty.com/es/developers/changelog/): Los cambios de la API, el servidor MCP y los webhooks de Rent Party, del más reciente al más antiguo.
 
 ## Más de Zaions

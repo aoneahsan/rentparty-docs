@@ -2989,7 +2989,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 [https://docs.playrentparty.com/zh-Hans/developers/two-step-sign-in/](https://docs.playrentparty.com/zh-Hans/developers/two-step-sign-in/)
 
-用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 7 天，并了解丢失手机时怎么办。
+用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 30 天，并了解丢失手机时怎么办。
 
 本页总览
 两步登录
@@ -3015,9 +3015,9 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ### “信任这台浏览器”有什么用？​
 
-输入验证码后，登录页面会提供信任这台浏览器 7 天。默认不勾选，只有你主动勾选才会启用。
+输入验证码后，登录页面会提供信任这台浏览器 30 天。默认不勾选，只有你主动勾选才会启用。
 
-你的选择下次登录时不勾选Rent Party 再次要求验证码。勾选这台设备上的这个浏览器 7 天内无需验证码；其他浏览器和设备仍需验证。
+你的选择下次登录时不勾选Rent Party 再次要求验证码。勾选这台设备上的这个浏览器 30 天内无需验证码；其他浏览器和设备仍需验证。
 
 退出登录会结束该浏览器的信任状态。设置 → 安全 → 可信任浏览器会列出每台可信任浏览器、开始信任的日期和到期日期。选择取消信任可移除一台，全部取消信任可移除所有；关闭两步登录也会移除全部。
 
@@ -3039,7 +3039,7 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 必须。任何人打开 Rent Party 管理页面前，都要在本次会话输入验证码；可信任浏览器不能免除这一步。
 编辑此页
-最后于 2026年12月24日 更新
+最后于 2026年12月29日 更新
 
 ## 开发者更新记录
 
