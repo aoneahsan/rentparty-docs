@@ -287,6 +287,7 @@ const config: Config = {
     },
     metadata: [
       { name: 'yandex-verification', content: 'bfb02722189028cf' },
+      { name: 'yandex-verification', content: 'a18a5c29c241972f' },
       { name: 'theme-color', content: '#faf3f8', media: '(prefers-color-scheme: light)' },
       { name: 'theme-color', content: '#1e111b', media: '(prefers-color-scheme: dark)' },
     ],
