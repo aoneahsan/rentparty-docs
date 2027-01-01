@@ -34,7 +34,7 @@ Tras ingresar el código, la pantalla ofrece **Confiar en este navegador durante
 
 Al cerrar sesión, ese navegador deja de ser de confianza. **Ajustes → Seguridad → Navegadores de confianza** muestra los navegadores de confianza, cuándo se añadieron y cuándo vence el plazo. **Olvidar** elimina uno; **Olvidar todos**, todos. Si desactivas la verificación, también se olvidan todos.
 
-Incluso en un navegador de confianza se pide un código para mostrar una clave de acceso o el secreto de un webhook, cambiar la verificación en dos pasos o abrir las pantallas de administración.
+Incluso en un navegador de confianza se pide un código para mostrar una clave de acceso o el secreto de un webhook, o para cambiar la verificación en dos pasos.
 
 ## ¿En qué otros casos se pide un código? {#other-codes}
 
@@ -48,4 +48,4 @@ Escríbenos desde [Ayuda](https://playrentparty.com/help). Antes de desactivar l
 
 ## ¿Los administradores deben usarla? {#admins}
 
-Sí. Nadie puede abrir las pantallas de administración sin ingresar un código durante esa sesión. Un navegador de confianza no sustituye ese requisito.
+Sí. Nadie puede abrir las pantallas de administración sin ella.

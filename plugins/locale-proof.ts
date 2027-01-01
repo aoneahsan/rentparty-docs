@@ -31,8 +31,8 @@ function hanLatinJoins(folder: string): string[] {
       entry.isDirectory() ? files(path.join(dir, entry.name)) : [path.join(dir, entry.name)]);
   return files(folder).flatMap((file) => {
     const relative = path.relative(folder, file);
-    // the two records the docs never publish (docusaurus.config.ts excludes them)
-    if (/(?:^|[\\/])(?:MANUAL-TASKS\.md$|search-consoles[\\/])/.test(relative)) return [];
+    // the records the docs never publish (docusaurus.config.ts excludes them)
+    if (/(?:^|[\\/])(?:(?:MANUAL-TASKS|PACKAGES)\.md$|search-consoles[\\/])/.test(relative)) return [];
     const text = readFileSync(file, 'utf8');
     if (/\.mdx?$/.test(file)) return unspacedHanLatin(text).map((hit) => `${relative} ${hit}`);
     if (file.endsWith('.json')) return unspacedHanLatinJson(text).map((hit) => `${relative} ${hit}`);
@@ -167,7 +167,7 @@ export default function localeProof(context: LoadContext): Plugin {
         for (const source of articles(sourceFolder)) {
           const relative = path.relative(sourceFolder, source);
           if (sourcePart === 'docs' &&
-              (relative === 'MANUAL-TASKS.md' || relative.startsWith(`search-consoles${path.sep}`))) continue;
+              (['MANUAL-TASKS.md', 'PACKAGES.md'].includes(relative) || relative.startsWith(`search-consoles${path.sep}`))) continue;
           const target = path.join(targetFolder, relative);
           if (!existsSync(target)) throw new Error(`locale-proof: ${locale} is missing ${relative}`);
           const english = readFileSync(source, 'utf8');

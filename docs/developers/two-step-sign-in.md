@@ -34,7 +34,7 @@ After you enter a code, the sign-in screen offers **Trust this browser for 30 da
 
 Signing out ends it for that browser. **Settings → Security → Trusted browsers** lists every trusted browser, when it was trusted and when that runs out. **Forget** ends one, **Forget all** ends every one, and turning two-step off forgets them all.
 
-A trusted browser still asks for a code to show an access key or a webhook secret, to change two-step sign-in itself, and to open the admin screens.
+A trusted browser still asks for a code to show an access key or a webhook secret, and to change two-step sign-in itself.
 
 ## Where else does it ask for a code? {#other-codes}
 
@@ -48,4 +48,4 @@ Write to us from [Help](https://playrentparty.com/help). Before switching two-st
 
 ## Do admins have to use it? {#admins}
 
-Yes. Nobody opens Rent Party’s admin screens without a code entered in that session, and a trusted browser doesn’t count there.
+Yes. Nobody opens Rent Party’s admin screens without it.

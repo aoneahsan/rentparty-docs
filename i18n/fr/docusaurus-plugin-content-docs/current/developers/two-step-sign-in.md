@@ -34,7 +34,7 @@ Après avoir saisi un code, vous pouvez cocher **Faire confiance à ce navigateu
 
 La déconnexion met fin à cette confiance pour ce navigateur. **Paramètres → Sécurité → Navigateurs de confiance** les liste tous, avec la date à laquelle chacun est devenu de confiance et celle où cette confiance prend fin. **Oublier** en retire un, **Tout oublier** les retire tous ; désactiver la connexion en deux étapes les oublie également.
 
-Un navigateur de confiance demande quand même un code pour afficher une clé d’accès ou un secret de webhook, modifier la connexion en deux étapes et accéder à l’administration.
+Un navigateur de confiance demande quand même un code pour afficher une clé d’accès ou un secret de webhook, et pour modifier la connexion en deux étapes.
 
 ## Quelles autres actions demandent un code ? {#other-codes}
 
@@ -48,4 +48,4 @@ Un navigateur de confiance demande quand même un code pour afficher une clé d�
 
 ## Les administrateurs doivent-ils l’utiliser ? {#admins}
 
-Oui. L’accès aux écrans d’administration exige un code saisi pendant la session ; un navigateur de confiance ne suffit pas.
+Oui. Personne n’accède aux écrans d’administration sans elle.

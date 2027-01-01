@@ -34,7 +34,7 @@ Depois que você informa um código, a tela de login oferece **Confiar neste nav
 
 Sair da conta encerra a confiança naquele navegador. **Configurações → Segurança → Navegadores confiáveis** lista cada navegador confiável, quando foi adicionado e quando a confiança expira. **Esquecer** remove um; **Esquecer todos** remove todos. Desativar a verificação em duas etapas também remove todos.
 
-Mesmo em um navegador confiável, você precisa informar um código para mostrar uma chave de acesso ou um segredo de webhook, alterar a própria verificação em duas etapas e abrir telas de administração.
+Mesmo em um navegador confiável, você precisa informar um código para mostrar uma chave de acesso ou um segredo de webhook e para alterar a própria verificação em duas etapas.
 
 ## Em que outras situações é pedido um código? {#other-codes}
 
@@ -48,4 +48,4 @@ Escreva para nós pela página de [Ajuda](https://playrentparty.com/help). Antes
 
 ## Administradores precisam usar a verificação? {#admins}
 
-Sim. Ninguém acessa as telas de administração do Rent Party sem informar um código na sessão atual. Um navegador confiável não substitui essa exigência.
+Sim. Ninguém acessa as telas de administração do Rent Party sem ela.

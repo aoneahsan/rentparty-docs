@@ -183,6 +183,8 @@ const config: Config = {
             '**/*.test.{js,jsx,ts,tsx}',
             '**/__tests__/**',
             'MANUAL-TASKS.md',
+            // docs/PACKAGES.md is the fleet's fixed-path dependency record, never a page.
+            'PACKAGES.md',
             // docs/search-consoles/ is the fleet's fixed-path record of search-console work, never a page.
             'search-consoles/**',
             'story/**',
