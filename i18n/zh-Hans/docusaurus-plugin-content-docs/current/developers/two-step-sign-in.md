@@ -4,7 +4,7 @@ sidebar_position: 6
 description: 用身份验证器应用为 Rent Party 账号开启两步登录，妥善保存恢复代码，选择是否信任浏览器 30 天，并了解丢失手机时怎么办。
 topics: [account]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
 ---
 
 两步登录会在 Google 登录后，要求输入身份验证器应用提供的六位验证码。即使有人拿到了你的 Google 账号，没有你的手机，也不能占用你的座位、游戏币或存档。个人账号是否开启由你决定；Rent Party 团队的管理员账号则必须开启两步登录。

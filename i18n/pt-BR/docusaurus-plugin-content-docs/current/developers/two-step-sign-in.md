@@ -4,7 +4,7 @@ sidebar_position: 6
 description: "Verificação em duas etapas no Rent Party com autenticador: códigos de recuperação seguros, confiar num navegador por 30 dias e o que fazer se perder o celular."
 topics: [account]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
 ---
 
 A verificação em duas etapas pede um código de seis dígitos de um aplicativo autenticador depois que você entra com Google. Mesmo que alguém acesse sua conta do Google, essa pessoa não poderá tomar seu lugar, suas moedas ou suas partidas salvas sem seu celular. Você decide se quer ativá-la na sua conta. Para a equipe Rent Party, não há escolha: todas as contas de administração precisam dela.
