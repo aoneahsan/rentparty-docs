@@ -3021,7 +3021,7 @@ Si la dejasEn el siguiente inicio de sesiónDesmarcadaRent Party volverá a pedi
 
 Al cerrar sesión, ese navegador deja de ser de confianza. Ajustes → Seguridad → Navegadores de confianza muestra los navegadores de confianza, cuándo se añadieron y cuándo vence el plazo. Olvidar elimina uno; Olvidar todos, todos. Si desactivas la verificación, también se olvidan todos.
 
-Incluso en un navegador de confianza se pide un código para mostrar una clave de acceso o el secreto de un webhook, cambiar la verificación en dos pasos o abrir las pantallas de administración.
+Incluso en un navegador de confianza se pide un código para mostrar una clave de acceso o el secreto de un webhook, o para cambiar la verificación en dos pasos.
 
 ### ¿En qué otros casos se pide un código?​
 
@@ -3037,9 +3037,9 @@ Escríbenos desde Ayuda. Antes de desactivar la verificación de una cuenta, el 
 
 ### ¿Los administradores deben usarla?​
 
-Sí. Nadie puede abrir las pantallas de administración sin ingresar un código durante esa sesión. Un navegador de confianza no sustituye ese requisito.
+Sí. Nadie puede abrir las pantallas de administración sin ella.
 Editar esta página
-Última actualización en 29 dic 2026
+Última actualización en 1 ene 2027
 
 ## Registro de cambios para desarrolladores
 
